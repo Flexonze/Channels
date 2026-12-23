@@ -1,0 +1,113 @@
+{
+  "id": "2027-01-01-hits-2000s",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:08",
+    "title": "Guess the 2000s Song in 4 Seconds | 72 Hits",
+    "titleOptions": [
+      "Guess the 2000s Song in 4 Seconds | 72 Hits",
+      "2000s Throwback Quiz: How Many of These 72 Songs Can You Name?",
+      "Name That 2000s Song | Speed Round, 72 Hits"
+    ],
+    "description": "72 hits from the 2000s, and you get four seconds to name each one.\n\nIt's a speed round, so say the first title that comes to you and keep going. It opens with songs like Mr. Brightside and Hips Don't Lie, then gets harder through four levels. Later songs are worth more points, and a perfect score is 151.\n\nA new quiz every day on @quickplay-daily\n\nChapters\n0:00 Level 1: Easy\n3:08 Level 2: Medium\n6:10 Level 3: Hard\n7:56 Level 4: Impossible\n8:44 How did you do?\n\nCredits\nMusic: made with Eleven Music (AI generated)\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+    "tags": [
+      "2000s music quiz",
+      "guess the song",
+      "guess the 2000s song",
+      "2000s songs",
+      "2000s hits",
+      "music quiz",
+      "name that tune",
+      "speed round",
+      "throwback songs",
+      "song quiz",
+      "y2k music",
+      "quiz",
+      "trivia"
+    ],
+    "thumbnail": "out/thumb.png",
+    "songs": true,
+    "ai": true,
+    "comment": "What did you score out of 151? And which song is stuck in your head now?"
+  },
+  "shorts": [
+    {
+      "kind": "mini",
+      "file": "out/short-mini.mp4",
+      "duration": "0:52",
+      "title": "Name the 2000s song in 3 seconds #shorts",
+      "description": "Eight 2000s hits, three seconds each. How many can you name?\n#2000s #musicquiz #throwback\n\nFull quiz: \"Guess the 2000s Song in 4 Seconds | 72 Hits\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+      "tags": [
+        "2000s music quiz",
+        "guess the song",
+        "guess the 2000s song",
+        "2000s songs",
+        "2000s hits",
+        "music quiz",
+        "name that tune",
+        "speed round",
+        "throwback songs",
+        "song quiz",
+        "y2k music",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-mini.png",
+      "songs": true,
+      "ai": true
+    },
+    {
+      "kind": "choices",
+      "file": "out/short-choices.mp4",
+      "duration": "0:48",
+      "title": "Which 2000s song is this? A, B, C or D #shorts",
+      "description": "Five songs from the 2000s, four choices each.\n#2000smusic #musicquiz #quiz\n\nFull quiz: \"Guess the 2000s Song in 4 Seconds | 72 Hits\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+      "tags": [
+        "2000s music quiz",
+        "guess the song",
+        "guess the 2000s song",
+        "2000s songs",
+        "2000s hits",
+        "music quiz",
+        "name that tune",
+        "speed round",
+        "throwback songs",
+        "song quiz",
+        "y2k music",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-choices.png",
+      "songs": true,
+      "ai": true
+    },
+    {
+      "kind": "missing-letters",
+      "file": "out/short-missing-letters.mp4",
+      "duration": "0:48",
+      "title": "Guess the 2000s song with most letters missing #shorts",
+      "description": "Six 2000s hits, and most of the letters are gone.\n#2000s #musicquiz #quiz\n\nFull quiz: \"Guess the 2000s Song in 4 Seconds | 72 Hits\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+      "tags": [
+        "2000s music quiz",
+        "guess the song",
+        "guess the 2000s song",
+        "2000s songs",
+        "2000s hits",
+        "music quiz",
+        "name that tune",
+        "speed round",
+        "throwback songs",
+        "song quiz",
+        "y2k music",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-missing-letters.png",
+      "ai": true
+    }
+  ]
+}

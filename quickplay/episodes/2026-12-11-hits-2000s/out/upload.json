@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-11-hits-2000s",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:09",
+    "title": "2000s Song Quiz: Name 50 Throwback Hits from a Few Seconds",
+    "titleOptions": [
+      "2000s Song Quiz: Name 50 Throwback Hits from a Few Seconds",
+      "Guess the 2000s Song | 50 Throwback Hits from Easy to Impossible",
+      "Can You Name These 50 Hits from the 2000s? Music Quiz"
+    ],
+    "description": "50 hit songs from the 2000s, from Avril Lavigne and OutKast to Lady Gaga and Kid Cudi. Each one plays for just a few seconds, and the clips get shorter as the levels go up, from six seconds on easy to three on impossible. Keep score and see how many you can name.\n\nChapters\n0:00 Level 1: Easy\n2:56 Level 2: Medium\n5:36 Level 3: Hard\n7:31 Level 4: Impossible\n8:41 How did you do?\n\nCredits\nMusic: \"Wallpaper\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Funkorama\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Carefree\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+    "tags": [
+      "2000s song quiz",
+      "guess the song",
+      "guess the 2000s song",
+      "2000s songs",
+      "2000s hits",
+      "2000s music quiz",
+      "music quiz",
+      "song quiz",
+      "throwback songs",
+      "name that tune",
+      "guess the song challenge",
+      "2000s throwback"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 50 songs did you name? Post your score, and the one that got you on impossible."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:57",
+    "title": "Name all 6 of these 2000s hits from a few seconds #shorts",
+    "description": "Six 2000s hits, a few seconds each. How many can you name? #musicquiz #2000s #guessthesong\n\nMusic: \"Wallpaper\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+    "tags": [
+      "2000s song quiz",
+      "guess the song",
+      "guess the 2000s song",
+      "2000s songs",
+      "2000s hits",
+      "2000s music quiz",
+      "music quiz",
+      "song quiz",
+      "throwback songs",
+      "name that tune",
+      "guess the song challenge",
+      "2000s throwback"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

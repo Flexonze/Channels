@@ -1,0 +1,61 @@
+{
+  "note": "Per question kind: levels set the tier sizes of a pool (an episode's own levels and think times come from its game, data/formats.json), clip how long a song plays. minGapDays: a topic doesn't play the same game again sooner than this (topicGapDays in formats.json covers other games). crossTopicDays: an answer used by any topic this recently goes to the back of the line in every other topic.",
+  "minGapDays": 90,
+  "crossTopicDays": 30,
+  "kinds": {
+    "logo": {
+      "levels": [
+        {"key": "easy", "count": 15, "seconds": 5},
+        {"key": "medium", "count": 15, "seconds": 6},
+        {"key": "hard", "count": 12, "seconds": 7},
+        {"key": "impossible", "count": 8, "seconds": 8}
+      ]
+    },
+    "image": {
+      "levels": [
+        {"key": "easy", "count": 15, "seconds": 5},
+        {"key": "medium", "count": 15, "seconds": 6},
+        {"key": "hard", "count": 12, "seconds": 7},
+        {"key": "impossible", "count": 8, "seconds": 8}
+      ]
+    },
+    "emoji": {
+      "levels": [
+        {"key": "easy", "count": 15, "seconds": 6},
+        {"key": "medium", "count": 15, "seconds": 7},
+        {"key": "hard", "count": 12, "seconds": 8},
+        {"key": "impossible", "count": 8, "seconds": 9}
+      ]
+    },
+    "screens": {
+      "levels": [
+        {"key": "easy", "count": 10, "seconds": 9},
+        {"key": "medium", "count": 10, "seconds": 9},
+        {"key": "hard", "count": 10, "seconds": 12},
+        {"key": "impossible", "count": 6, "seconds": 12}
+      ]
+    },
+    "audio": {
+      "levels": [
+        {"key": "easy", "count": 15, "seconds": 8},
+        {"key": "medium", "count": 15, "seconds": 7},
+        {"key": "hard", "count": 12, "seconds": 6},
+        {"key": "impossible", "count": 8, "seconds": 5}
+      ],
+      "clip": {
+        "easy": 6,
+        "medium": 5,
+        "hard": 5,
+        "impossible": 4
+      }
+    },
+    "text": {
+      "levels": [
+        {"key": "easy", "count": 15, "seconds": 6},
+        {"key": "medium", "count": 15, "seconds": 7},
+        {"key": "hard", "count": 12, "seconds": 8},
+        {"key": "impossible", "count": 8, "seconds": 9}
+      ]
+    }
+  }
+}

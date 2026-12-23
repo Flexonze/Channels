@@ -1,0 +1,1629 @@
+{
+  "source": "wiki-image",
+  "from": [
+    "List of hip-hop musicians",
+    "List of most-streamed artists on Spotify"
+  ],
+  "built": "2026-12-21",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Fix a tier that is clearly off with qp pool-edit.",
+  "items": [
+    {
+      "id": "nicki-minaj",
+      "answer": "Nicki Minaj",
+      "tier": 1,
+      "wiki": "Nicki Minaj",
+      "views": 823633,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Nicki_Minaj_2025_%283x4_cropped%29.jpg/1280px-Nicki_Minaj_2025_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.752,
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tupac-shakur",
+      "answer": "Tupac Shakur",
+      "tier": 1,
+      "wiki": "Tupac Shakur",
+      "views": 608771,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tupac_Shakur_in_1995.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749
+    },
+    {
+      "id": "eminem",
+      "answer": "Eminem",
+      "tier": 1,
+      "wiki": "Eminem",
+      "views": 474222,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Eminem_2021_Color_Corrected.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.756
+    },
+    {
+      "id": "will-smith",
+      "answer": "Will Smith",
+      "tier": 1,
+      "wiki": "Will Smith",
+      "views": 371530,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg/1280px-TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.739,
+      "credit": "TechCrunch (CC BY 2.0)"
+    },
+    {
+      "id": "machine-gun-kelly",
+      "answer": "Machine Gun Kelly",
+      "tier": 1,
+      "wiki": "MGK",
+      "views": 346533,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/MGK_Charity_Softball_Game_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.866,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "jay-z",
+      "answer": "Jay-Z",
+      "tier": 1,
+      "wiki": "Jay-Z",
+      "views": 336044,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_%28cropped%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.732,
+      "credit": "Photo Courtesy of NYS Senate Media Services (CC BY 2.0)"
+    },
+    {
+      "id": "drake",
+      "answer": "Drake",
+      "tier": 1,
+      "wiki": "Drake (musician)",
+      "views": 324428,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.722,
+      "credit": "GabboT (CC BY-SA 2.0)"
+    },
+    {
+      "id": "queen-latifah",
+      "answer": "Queen Latifah",
+      "tier": 1,
+      "wiki": "Queen Latifah",
+      "views": 319053,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Queen_Latifah_by_Gage_Skidmore.jpg/1280px-Queen_Latifah_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.759,
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "cardi-b",
+      "answer": "Cardi B",
+      "tier": 1,
+      "wiki": "Cardi B",
+      "views": 298807,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Cardi_B_at_2026_Essence_Festival_of_Culture_02_%28cropped%29_%28cropped%29.jpg/1280px-Cardi_B_at_2026_Essence_Festival_of_Culture_02_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.738,
+      "credit": "Runawaymo (CC BY-SA 4.0)"
+    },
+    {
+      "id": "travis-scott",
+      "answer": "Travis Scott",
+      "tier": 1,
+      "wiki": "Travis Scott",
+      "views": 278041,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/TravisScott-byPhilipRomano_%28cropped%29.jpg/1280px-TravisScott-byPhilipRomano_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.599,
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "snoop-dogg",
+      "answer": "Snoop Dogg",
+      "tier": 1,
+      "wiki": "Snoop Dogg",
+      "views": 267167,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Snoop_Dogg%2C_WrestleMania_XL_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.779,
+      "credit": "Diego Serrano (CC BY 2.0)"
+    },
+    {
+      "id": "ll-cool-j",
+      "answer": "LL Cool J",
+      "tier": 1,
+      "wiki": "LL Cool J",
+      "views": 262865,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/LL_COOL_J_%28cropped_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "don-toliver",
+      "answer": "Don Toliver",
+      "tier": 3,
+      "wiki": "Don Toliver",
+      "views": 257414,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Don_Toliver_at_nitrous_octane_world_tour_leg_2_in_Oslo_%28cropped%29.jpg/1280px-Don_Toliver_at_nitrous_octane_world_tour_leg_2_in_Oslo_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Premeditated (CC BY-SA 4.0)"
+    },
+    {
+      "id": "50-cent",
+      "answer": "50 Cent",
+      "tier": 1,
+      "wiki": "50 Cent",
+      "views": 254466,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Curtis_%2250_Cent%22_Jackson_visits_Barksdale_AFB_%285%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749
+    },
+    {
+      "id": "nelly",
+      "answer": "Nelly",
+      "tier": 1,
+      "wiki": "Nelly",
+      "views": 250041,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Iverson_Nelly_2_%28cropped%29_%282%29_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "reeb0k2008 (CC BY 2.0)"
+    },
+    {
+      "id": "jaden-smith",
+      "answer": "Jaden Smith",
+      "tier": 2,
+      "wiki": "Jaden Smith",
+      "views": 238618,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2019_-_Opening_Night_SM1_0502_%2849014567373%29.jpg/1280px-2019_-_Opening_Night_SM1_0502_%2849014567373%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.801,
+      "credit": "Web Summit (CC BY 2.0)"
+    },
+    {
+      "id": "lil-wayne",
+      "answer": "Lil Wayne",
+      "tier": 1,
+      "wiki": "Lil Wayne",
+      "views": 229797,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Lil_Wayne_%2823513397583%29.jpg/1280px-Lil_Wayne_%2823513397583%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Megan Elice Meadows (CC BY-SA 2.0)"
+    },
+    {
+      "id": "ol-dirty-bastard",
+      "answer": "Ol' Dirty Bastard",
+      "tier": 3,
+      "wiki": "Ol' Dirty Bastard",
+      "views": 219479,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Ol%27_Dirty_Bastard.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.776,
+      "credit": "MTV UK (CC BY 3.0)"
+    },
+    {
+      "id": "asap-rocky",
+      "answer": "ASAP Rocky",
+      "tier": 1,
+      "wiki": "ASAP Rocky",
+      "views": 210396,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/A%24AP_Rocky_at_the_2025_Cannes_Film_Festival_%28cropped_3x4%29.jpg/1280px-A%24AP_Rocky_at_the_2025_Cannes_Film_Festival_%28cropped_3x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Gabriel Hutchinson (CC BY-SA 4.0)"
+    },
+    {
+      "id": "doja-cat",
+      "answer": "Doja Cat",
+      "tier": 1,
+      "wiki": "Doja Cat",
+      "views": 209306,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Doja_Cat_x_Amazon1.1_%28cropped%29.jpg/1280px-Doja_Cat_x_Amazon1.1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.753,
+      "credit": "Nate the Director (CC BY-SA 3.0)"
+    },
+    {
+      "id": "megan-thee-stallion",
+      "answer": "Megan Thee Stallion",
+      "tier": 1,
+      "wiki": "Megan Thee Stallion",
+      "views": 203622,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Megan_Thee_Stallion_Adweek_pose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.8,
+      "credit": "Adweek (CC BY 3.0)"
+    },
+    {
+      "id": "ice-cube",
+      "answer": "Ice Cube",
+      "tier": 1,
+      "wiki": "Ice Cube",
+      "views": 202870,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ice_Cube_September_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.737,
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 3.0)"
+    },
+    {
+      "id": "bad-bunny",
+      "answer": "Bad Bunny",
+      "tier": 1,
+      "wiki": "Bad Bunny",
+      "views": 199931,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.661,
+      "credit": "Toglenn (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kendrick-lamar",
+      "answer": "Kendrick Lamar",
+      "tier": 1,
+      "wiki": "Kendrick Lamar",
+      "views": 199761,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.716,
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "donald-glover",
+      "answer": "Donald Glover",
+      "tier": 1,
+      "wiki": "Donald Glover",
+      "views": 196268,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Donald_Glover_TIFF_2015.jpg/1280px-Donald_Glover_TIFF_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.707
+    },
+    {
+      "id": "juice-wrld",
+      "answer": "Juice WRLD",
+      "tier": 1,
+      "wiki": "Juice Wrld",
+      "views": 191013,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Juice_WRLD_-_Les_Ardentes_2019_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.719,
+      "credit": "Lexiou WesCudi (CC BY-SA 2.0)"
+    },
+    {
+      "id": "mac-miller",
+      "answer": "Mac Miller",
+      "tier": 1,
+      "wiki": "Mac Miller",
+      "views": 187985,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mac_Miller_%287%29_%E2%80%93_splash%21_Festival_20_%282017%29_%28cropped%29.jpg/1280px-Mac_Miller_%287%29_%E2%80%93_splash%21_Festival_20_%282017%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.709,
+      "credit": "Nicolas Völcker (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ice-t",
+      "answer": "Ice-T",
+      "tier": 1,
+      "wiki": "Ice-T",
+      "views": 179964,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Body_Count_feat._Ice-T_-_2019214172411_2019-08-02_Wacken_-_2311_-_AK8I3133_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.725,
+      "credit": "Sven Mandel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lauryn-hill",
+      "answer": "Lauryn Hill",
+      "tier": 1,
+      "wiki": "Lauryn Hill",
+      "views": 175298,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Lauryn_Hill_Kongsberg_Jazzfestival_2019_%28221758%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.875,
+      "credit": "Tore Sætre (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pitbull",
+      "answer": "Pitbull",
+      "tier": 1,
+      "wiki": "Pitbull (rapper)",
+      "views": 173113,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Pitbull_%2852703405994%29_%28cropped%29.jpg/1280px-Pitbull_%2852703405994%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.714,
+      "credit": "Zach Catanzareti Photo (CC BY 2.0)"
+    },
+    {
+      "id": "rza",
+      "answer": "RZA",
+      "tier": 2,
+      "wiki": "RZA",
+      "views": 167677,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/RZA_speaking_at_the_2018_San_Diego_Comic_Con_International_%28cropped%29.jpg/1280px-RZA_speaking_at_the_2018_San_Diego_Comic_Con_International_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.673,
+      "credit": "Gage Skidmore (CC BY-SA 2.0)"
+    },
+    {
+      "id": "dmx",
+      "answer": "DMX",
+      "tier": 1,
+      "wiki": "DMX",
+      "views": 164388,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/DMX.rapper_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Mika-photography (CC BY-SA 3.0)"
+    },
+    {
+      "id": "method-man",
+      "answer": "Method Man",
+      "tier": 2,
+      "wiki": "Method Man",
+      "views": 163671,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Methodman_at_TIFF_2025_-_2_%28cropped%29.jpg/1280px-Methodman_at_TIFF_2025_-_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.757,
+      "credit": "Danielle G. Campbell (CC BY-SA 4.0)"
+    },
+    {
+      "id": "dr-dre",
+      "answer": "Dr. Dre",
+      "tier": 1,
+      "wiki": "Dr. Dre",
+      "views": 161333,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Dr_Dre_sig.svg/1280px-Dr_Dre_sig.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.072
+    },
+    {
+      "id": "post-malone",
+      "answer": "Post Malone",
+      "tier": 1,
+      "wiki": "Post Malone",
+      "views": 155775,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Post_Malone_July_2021_%28cropped%29.jpg/1280px-Post_Malone_July_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.763,
+      "credit": "Chrisallmeid (CC BY-SA 4.0)"
+    },
+    {
+      "id": "common",
+      "answer": "Common",
+      "tier": 2,
+      "wiki": "Common (rapper)",
+      "views": 154123,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Common-byPhilipRomano.jpg/1280px-Common-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.665,
+      "credit": "PhilipRomanoPhoto (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pharrell-williams",
+      "answer": "Pharrell Williams",
+      "tier": 1,
+      "wiki": "Pharrell Williams",
+      "views": 145421,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Pharrell_Williams_2024_%2854133384149%29.jpg/1280px-Pharrell_Williams_2024_%2854133384149%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.73,
+      "credit": "Web Summit/Ramsey Cardy/Sportsfile (CC BY 2.0)"
+    },
+    {
+      "id": "tyler-the-creator",
+      "answer": "Tyler, the Creator",
+      "tier": 1,
+      "wiki": "Tyler, the Creator",
+      "views": 131877,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tyler_The_Creator_Toronto_2025_%28cropped%29.jpg/1280px-Tyler_The_Creator_Toronto_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Lygonstreet (CC BY-SA 4.0)"
+    },
+    {
+      "id": "doechii",
+      "answer": "Doechii",
+      "tier": 2,
+      "wiki": "Doechii",
+      "views": 127798,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Doechii_performs_at_the_Grammy_Museum_%28Dec_2024%3B_3%29_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.804,
+      "credit": "the CwE (CC BY 3.0)"
+    },
+    {
+      "id": "daddy-yankee",
+      "answer": "Daddy Yankee",
+      "tier": 1,
+      "wiki": "Daddy Yankee",
+      "views": 121689,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0320_-_Daddy_Yankee_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.664,
+      "credit": "Jorge Jaramillo (CC BY-SA 4.0)"
+    },
+    {
+      "id": "nas",
+      "answer": "Nas",
+      "tier": 1,
+      "wiki": "Nas",
+      "views": 121341,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nas_%2852380600682%29_%28cropped%29.jpg/1280px-Nas_%2852380600682%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.844,
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "lil-peep",
+      "answer": "Lil Peep",
+      "tier": 2,
+      "wiki": "Lil Peep",
+      "views": 119856,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Lil-Peep_PrettyPuke_Photoshoot.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.799,
+      "credit": "Photograph: Miller Rodríguez (Pretty Puke) (CC BY-SA 3.0)"
+    },
+    {
+      "id": "kid-cudi",
+      "answer": "Kid Cudi",
+      "tier": 1,
+      "wiki": "Kid Cudi",
+      "views": 115807,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Kid_Cudi_2010_2_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.635,
+      "credit": "brinsknaps (CC BY-SA 2.0)"
+    },
+    {
+      "id": "j-cole",
+      "answer": "J. Cole",
+      "tier": 1,
+      "wiki": "J. Cole",
+      "views": 113927,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_%28xu6HKf40MX0_-_2m38s%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.881,
+      "credit": "HOTSPOTATL (CC BY 3.0)"
+    },
+    {
+      "id": "future",
+      "answer": "Future",
+      "tier": 1,
+      "wiki": "Future (rapper)",
+      "views": 111375,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Future_-_Openair_Frauenfeld_2019_01_%28rectangular_crop%29.jpg/1280px-Future_-_Openair_Frauenfeld_2019_01_%28rectangular_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.666,
+      "credit": "Frank Schwichtenberg (CC BY-SA 4.0)"
+    },
+    {
+      "id": "coolio",
+      "answer": "Coolio",
+      "tier": 1,
+      "wiki": "Coolio",
+      "views": 109704,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Coolio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.991
+    },
+    {
+      "id": "lil-uzi-vert",
+      "answer": "Lil Uzi Vert",
+      "tier": 1,
+      "wiki": "Lil Uzi Vert",
+      "views": 107983,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Lil_Uzi_Vert_%282018%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.84,
+      "credit": "Icebox (CC BY 3.0)"
+    },
+    {
+      "id": "ludacris",
+      "answer": "Ludacris",
+      "tier": 1,
+      "wiki": "Ludacris",
+      "views": 106885,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ludacris_at_NAS_Pax_River_2_%28cropped%29.jpg/1280px-Ludacris_at_NAS_Pax_River_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.783
+    },
+    {
+      "id": "sidhu-moose-wala",
+      "answer": "Sidhu Moose Wala",
+      "tier": 3,
+      "wiki": "Sidhu Moose Wala",
+      "views": 106159,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Sidhu_Moose_Wala_during_the_shooting_of_his_film_Moosa_Jatt_%28cropped%29.jpg/1280px-Sidhu_Moose_Wala_during_the_shooting_of_his_film_Moosa_Jatt_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.849,
+      "credit": "Shekha Gill (CC BY-SA 4.0)"
+    },
+    {
+      "id": "nipsey-hussle",
+      "answer": "Nipsey Hussle",
+      "tier": 2,
+      "wiki": "Nipsey Hussle",
+      "views": 102442,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Soundtrack_Beat_Battle_Judging_Panel_March2011_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.745,
+      "credit": "Soundtrack Beat Battle (CC BY 2.5)"
+    },
+    {
+      "id": "wiz-khalifa",
+      "answer": "Wiz Khalifa",
+      "tier": 2,
+      "wiki": "Wiz Khalifa",
+      "views": 97560,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Wiz_Khalifa_2023.jpg/1280px-Wiz_Khalifa_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Rickmunroe01 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "t-i",
+      "answer": "T.I.",
+      "tier": 2,
+      "wiki": "T.I.",
+      "views": 96615,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/T.I._February_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.69,
+      "credit": "=MILLION DOLLAZ WORTH OF GAME (CC BY 4.0)"
+    },
+    {
+      "id": "macklemore",
+      "answer": "Macklemore",
+      "tier": 2,
+      "wiki": "Macklemore",
+      "views": 96582,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/P2N2022Macklemore_1.jpg/1280px-P2N2022Macklemore_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Selbymay (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tyga",
+      "answer": "Tyga",
+      "tier": 2,
+      "wiki": "Tyga",
+      "views": 95339,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tyga_-_Openair_Frauenfeld_2019_02.jpg/1280px-Tyga_-_Openair_Frauenfeld_2019_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.89,
+      "credit": "Frank Schwichtenberg (CC BY-SA 4.0)"
+    },
+    {
+      "id": "andre-3000",
+      "answer": "André 3000",
+      "tier": 2,
+      "wiki": "André 3000",
+      "views": 95272,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2014227233523_2014-08-15_Rock%27n%27Heim_-_Sven_-_1D_X_-_328_-_DV3P8951_mod_%28cropped%29.jpg/1280px-2014227233523_2014-08-15_Rock%27n%27Heim_-_Sven_-_1D_X_-_328_-_DV3P8951_mod_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.831,
+      "credit": "Sven Mandel (CC BY-SA 3.0)"
+    },
+    {
+      "id": "iggy-azalea",
+      "answer": "Iggy Azalea",
+      "tier": 2,
+      "wiki": "Iggy Azalea",
+      "views": 95203,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Iggy_Azalea%2C_Main_Stage_EXIT_Festival_2022_1_%28cropped2%29.jpg/1280px-Iggy_Azalea%2C_Main_Stage_EXIT_Festival_2022_1_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.668,
+      "credit": "Matija Borbelj / EXIT photo team (CC BY-SA 3.0)"
+    },
+    {
+      "id": "playboi-carti",
+      "answer": "Playboi Carti",
+      "tier": 2,
+      "wiki": "Playboi Carti",
+      "views": 94057,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg/1280px-Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.801,
+      "credit": "Wojciech Pędzich (CC BY 4.0)"
+    },
+    {
+      "id": "ghostface-killah",
+      "answer": "Ghostface Killah",
+      "tier": 3,
+      "wiki": "Ghostface Killah",
+      "views": 93296,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Ghostface_Killah_in_2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.727,
+      "credit": "Niklas Hellerstedt, Göteborg & Co (CC BY 2.0)"
+    },
+    {
+      "id": "sexyy-red",
+      "answer": "Sexyy Red",
+      "tier": 3,
+      "wiki": "Sexyy Red",
+      "views": 92685,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Sexyy_Red%2C_Dec_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.755,
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 3.0)"
+    },
+    {
+      "id": "offset",
+      "answer": "Offset",
+      "tier": 2,
+      "wiki": "Offset (rapper)",
+      "views": 91180,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Offset_August_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.724,
+      "credit": "HOTSPOTATL (CC BY 3.0)"
+    },
+    {
+      "id": "pop-smoke",
+      "answer": "Pop Smoke",
+      "tier": 2,
+      "wiki": "Pop Smoke",
+      "views": 90326,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Pop_Smoke_2020_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.719,
+      "credit": "user \"E-Trill\" at Twitter (Attribution)"
+    },
+    {
+      "id": "busta-rhymes",
+      "answer": "Busta Rhymes",
+      "tier": 2,
+      "wiki": "Busta Rhymes",
+      "views": 85994,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Busta_Rhymes_%2852380599657%29_%28cropped%29.jpg/1280px-Busta_Rhymes_%2852380599657%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.735,
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "takeoff",
+      "answer": "Takeoff",
+      "tier": 3,
+      "wiki": "Takeoff (rapper)",
+      "views": 85516,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Takeoff_performing_with_Migos_in_2017_%2836471054572%29.jpg/1280px-Takeoff_performing_with_Migos_in_2017_%2836471054572%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.739,
+      "credit": "The Come Up Show from Canada (CC BY 2.0)"
+    },
+    {
+      "id": "chief-keef",
+      "answer": "Chief Keef",
+      "tier": 3,
+      "wiki": "Chief Keef",
+      "views": 85060,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Chief_Keef_2019_performance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.8,
+      "credit": "glenjamn3 (CC BY 3.0)"
+    },
+    {
+      "id": "rick-ross",
+      "answer": "Rick Ross",
+      "tier": 2,
+      "wiki": "Rick Ross",
+      "views": 84361,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Rick_Ross_in_the_trap%21_%28cropped%29.jpg/1280px-Rick_Ross_in_the_trap%21_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.89,
+      "credit": "The 85 South Comedy Show (CC BY 3.0)"
+    },
+    {
+      "id": "latto",
+      "answer": "Latto",
+      "tier": 2,
+      "wiki": "Latto",
+      "views": 84239,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Latto_WHTA_interview_2024_05.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.8,
+      "credit": "HOTSPOTATL (CC BY 3.0)"
+    },
+    {
+      "id": "21-savage",
+      "answer": "21 Savage",
+      "tier": 2,
+      "wiki": "21 Savage",
+      "views": 83887,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/21_Savage_2018.jpg/1280px-21_Savage_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.825,
+      "credit": "Ralph Arvesen from Round Mountain, Texas (CC BY 2.0)"
+    },
+    {
+      "id": "bow-wow",
+      "answer": "Bow Wow",
+      "tier": 2,
+      "wiki": "Bow Wow (rapper)",
+      "views": 78958,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bow_Wow_%28Shad_Moss%29_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.861,
+      "credit": "Sidewalks Entertainment (CC BY 3.0)"
+    },
+    {
+      "id": "fat-joe",
+      "answer": "Fat Joe",
+      "tier": 2,
+      "wiki": "Fat Joe",
+      "views": 78703,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/FatJoeApr2011.jpg/1280px-FatJoeApr2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.721,
+      "credit": "Eva Rinaldi (CC BY-SA 2.0)"
+    },
+    {
+      "id": "lil-jon",
+      "answer": "Lil Jon",
+      "tier": 2,
+      "wiki": "Lil Jon",
+      "views": 77720,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/LilJon2024.jpg/1280px-LilJon2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Virtualsand (CC BY 4.0)"
+    },
+    {
+      "id": "mos-def",
+      "answer": "Mos Def",
+      "tier": 3,
+      "wiki": "Yasiin Bey",
+      "views": 76732,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Mos_Def_-_Ilosaarirock_2012.jpg/1280px-Mos_Def_-_Ilosaarirock_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.664,
+      "credit": "Tuomas Vitikainen (CC BY-SA 3.0)"
+    },
+    {
+      "id": "soulja-boy",
+      "answer": "Soulja Boy",
+      "tier": 2,
+      "wiki": "Soulja Boy",
+      "views": 75698,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Soulja.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.656,
+      "credit": "Bandai Namco Entertainment America (CC BY 3.0)"
+    },
+    {
+      "id": "vanilla-ice",
+      "answer": "Vanilla Ice",
+      "tier": 2,
+      "wiki": "Vanilla Ice",
+      "views": 75443,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Vanilla_Ice_2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.71,
+      "credit": "Rick Marshall (CC BY 2.0)"
+    },
+    {
+      "id": "lil-nas-x",
+      "answer": "Lil Nas X",
+      "tier": 2,
+      "wiki": "Lil Nas X",
+      "views": 75099,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lil_Nas_X_Talks_About_Gaining_His_Father%27s_Acceptance%2C_Growing_Up_in_Atlanta%2C_%26_FINDING_HIMSELF_7-32_screenshot_%28headshot%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "HOTSPOTATL (CC BY 3.0)"
+    },
+    {
+      "id": "ice-spice",
+      "answer": "Ice Spice",
+      "tier": 2,
+      "wiki": "Ice Spice",
+      "views": 75005,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Ice_Spice_at_Vetements_SS26_%28cropped%29.jpg/1280px-Ice_Spice_at_Vetements_SS26_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Tristanstlws (CC BY 4.0)"
+    },
+    {
+      "id": "fetty-wap",
+      "answer": "Fetty Wap",
+      "tier": 2,
+      "wiki": "Fetty Wap",
+      "views": 71103,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Fetty_Wap_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.684,
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 4.0)"
+    },
+    {
+      "id": "skepta",
+      "answer": "Skepta",
+      "tier": 3,
+      "wiki": "Skepta",
+      "views": 71043,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Skepta_2025_%28cropped%29.jpg/1280px-Skepta_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.711,
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "missy-elliott",
+      "answer": "Missy Elliott",
+      "tier": 2,
+      "wiki": "Missy Elliott",
+      "views": 70870,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Missy_Elliot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.775,
+      "credit": "Atlantic Records (CC BY-SA 4.0)"
+    },
+    {
+      "id": "glorilla",
+      "answer": "GloRilla",
+      "tier": 2,
+      "wiki": "GloRilla",
+      "views": 70797,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Mariah_the_Scientist_and_GloRilla_Birthday_Bash_performance_2025._02_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.646,
+      "credit": "HOTSPOTATL (CC BY 3.0)"
+    },
+    {
+      "id": "central-cee",
+      "answer": "Central Cee",
+      "tier": 2,
+      "wiki": "Central Cee",
+      "views": 69377,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Central_cee-5.jpg/1280px-Central_cee-5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "200izo (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lil-kim",
+      "answer": "Lil' Kim",
+      "tier": 2,
+      "wiki": "Lil' Kim",
+      "views": 69254,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/WEHO2022-6_%2852122368631%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.668,
+      "credit": "DVSROSS (CC BY 2.0)"
+    },
+    {
+      "id": "the-kid-laroi",
+      "answer": "The Kid Laroi",
+      "tier": 2,
+      "wiki": "The Kid Laroi",
+      "views": 69068,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/LEAD_PRESS_PC_ADAMKARGENIAN_%28cropped%29.tif/lossy-page1-500px-LEAD_PRESS_PC_ADAMKARGENIAN_%28cropped%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.711,
+      "credit": "Sony Music Entertainment (CC BY 4.0)"
+    },
+    {
+      "id": "stormzy",
+      "answer": "Stormzy",
+      "tier": 2,
+      "wiki": "Stormzy",
+      "views": 68459,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/StormzyO2270322_%2834_of_77%29_%28cropped%29.jpg/1280px-StormzyO2270322_%2834_of_77%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.752,
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "mc-hammer",
+      "answer": "MC Hammer",
+      "tier": 2,
+      "wiki": "MC Hammer",
+      "views": 68006,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/MC_Hammer_2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.666,
+      "credit": "Philip Nelson from San Antonio, TX, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "denzel-curry",
+      "answer": "Denzel Curry",
+      "tier": 3,
+      "wiki": "Denzel Curry",
+      "views": 67459,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Denzel_Curry_Boston_2025_%28cropped%29.jpg/1280px-Denzel_Curry_Boston_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.666,
+      "credit": "Lygonstreet (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lil-baby",
+      "answer": "Lil Baby",
+      "tier": 2,
+      "wiki": "Lil Baby",
+      "views": 67246,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Lil_Baby_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.682,
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 3.0)"
+    },
+    {
+      "id": "quavo",
+      "answer": "Quavo",
+      "tier": 2,
+      "wiki": "Quavo",
+      "views": 66042,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Carmelo_Anthony_Rich_Kleiman_Quavo_Jim_Mollica_Boardroom_Bose_2025_NBA_All_Star_Weekend_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.809,
+      "credit": "Tripsdubs (CC BY 4.0)"
+    },
+    {
+      "id": "wyclef-jean",
+      "answer": "Wyclef Jean",
+      "tier": 2,
+      "wiki": "Wyclef Jean",
+      "views": 64045,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Wyclef_Jean_2025_Preakness_Stakes_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Maryland GovPics (CC BY 2.0)"
+    },
+    {
+      "id": "master-p",
+      "answer": "Master P",
+      "tier": 2,
+      "wiki": "Master P",
+      "views": 63121,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Master_p-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.998,
+      "credit": "Mikamote (CC BY-SA 3.0)"
+    },
+    {
+      "id": "jack-harlow",
+      "answer": "Jack Harlow",
+      "tier": 2,
+      "wiki": "Jack Harlow",
+      "views": 62884,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Glasto2023_%28365_of_468%29_%2853008938551%29_%28cropped%29.jpg/1280px-Glasto2023_%28365_of_468%29_%2853008938551%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.752,
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "ja-rule",
+      "answer": "Ja Rule",
+      "tier": 2,
+      "wiki": "Ja Rule",
+      "views": 59968,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ja_Rule_in_2016.jpg/1280px-Ja_Rule_in_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.861,
+      "credit": "WebSummit (CC BY 2.0)"
+    },
+    {
+      "id": "lizzo",
+      "answer": "Lizzo",
+      "tier": 2,
+      "wiki": "Lizzo",
+      "views": 58206,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Lizzo_September_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.734,
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 3.0)"
+    },
+    {
+      "id": "gucci-mane",
+      "answer": "Gucci Mane",
+      "tier": 2,
+      "wiki": "Gucci Mane",
+      "views": 57981,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Gucci_Mane%2C_Clout_Festival_2024_%28cropped%29.jpg/1280px-Gucci_Mane%2C_Clout_Festival_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.953,
+      "credit": "Wojciech Pędzich (CC BY 4.0)"
+    },
+    {
+      "id": "saweetie",
+      "answer": "Saweetie",
+      "tier": 2,
+      "wiki": "Saweetie",
+      "views": 55628,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Saweetie_%28cropped%29.jpg/1280px-Saweetie_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.62,
+      "credit": "Amywesson (CC BY-SA 4.0)"
+    },
+    {
+      "id": "french-montana",
+      "answer": "French Montana",
+      "tier": 2,
+      "wiki": "French Montana",
+      "views": 55305,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/French_Montana_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.852,
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 4.0)"
+    },
+    {
+      "id": "big-sean",
+      "answer": "Big Sean",
+      "tier": 2,
+      "wiki": "Big Sean",
+      "views": 55162,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Big_Sean_February_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.704,
+      "credit": "JD Sports (CC BY 3.0)"
+    },
+    {
+      "id": "lil-pump",
+      "answer": "Lil Pump",
+      "tier": 2,
+      "wiki": "Lil Pump",
+      "views": 53962,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Lil_Pump_Fillmore_Auditorium_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.714,
+      "credit": "Julio Enriquez from Denver,CO, USA (CC BY 2.0)"
+    },
+    {
+      "id": "the-game",
+      "answer": "The Game",
+      "tier": 2,
+      "wiki": "The Game (rapper)",
+      "views": 53624,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/The_Game_2016.jpg/1280px-The_Game_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.656,
+      "credit": "Eric Garcetti (CC BY 2.0)"
+    },
+    {
+      "id": "q-tip",
+      "answer": "Q-Tip",
+      "tier": 3,
+      "wiki": "Q-Tip (musician)",
+      "views": 52647,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Q-Tip_at_Commonwealth_Washington%2C_D.C.%2C_in_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.722,
+      "credit": "docmonstereyes (CC BY 2.0)"
+    },
+    {
+      "id": "lil-yachty",
+      "answer": "Lil Yachty",
+      "tier": 3,
+      "wiki": "Lil Yachty",
+      "views": 52498,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Lil_Yachty_2025.jpg/1280px-Lil_Yachty_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Lygonstreet (CC BY-SA 4.0)"
+    },
+    {
+      "id": "meek-mill",
+      "answer": "Meek Mill",
+      "tier": 3,
+      "wiki": "Meek Mill",
+      "views": 52223,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Meek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.877,
+      "credit": "AlfredGoodach (CC BY-SA 4.0)"
+    },
+    {
+      "id": "anuel-aa",
+      "answer": "Anuel AA",
+      "tier": 3,
+      "wiki": "Anuel AA",
+      "views": 51023,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Anuel_AA_%2851913739287%29.jpg/1280px-Anuel_AA_%2851913739287%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.666,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "eve",
+      "answer": "Eve",
+      "tier": 3,
+      "wiki": "Eve (rapper)",
+      "views": 50206,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Eve_2011_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667
+    },
+    {
+      "id": "jeezy",
+      "answer": "Jeezy",
+      "tier": 3,
+      "wiki": "Jeezy",
+      "views": 50163,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Jeezy.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.706,
+      "credit": "Sister Circle TV (CC BY 3.0)"
+    },
+    {
+      "id": "2-chainz",
+      "answer": "2 Chainz",
+      "tier": 3,
+      "wiki": "2 Chainz",
+      "views": 49781,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2_Chainz_at_Pretty_Girls_Like_Trap_Music_Tour.jpg/1280px-2_Chainz_at_Pretty_Girls_Like_Trap_Music_Tour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.734,
+      "credit": "Erin Cazes (CC BY 2.0)"
+    },
+    {
+      "id": "trippie-redd",
+      "answer": "Trippie Redd",
+      "tier": 3,
+      "wiki": "Trippie Redd",
+      "views": 49539,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tripplie_Redd_-_Openair_Frauenfeld_2019_04.jpg/1280px-Tripplie_Redd_-_Openair_Frauenfeld_2019_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.852,
+      "credit": "Frank Schwichtenberg (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kevin-gates",
+      "answer": "Kevin Gates",
+      "tier": 3,
+      "wiki": "Kevin Gates",
+      "views": 49114,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kevin_Gates_-_Main_Pub_1_-_Photo_Credit.jpg/1280px-Kevin_Gates_-_Main_Pub_1_-_Photo_Credit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Atlantic Records (CC BY-SA 4.0)"
+    },
+    {
+      "id": "chance-the-rapper",
+      "answer": "Chance the Rapper",
+      "tier": 3,
+      "wiki": "Chance the Rapper",
+      "views": 48431,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Chance_The_Rapper_performing_at_Stir_Cove%2C_Council_Bluffs%2C_October_2026_%28close-up_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Hurstbergn (CC BY 4.0)"
+    },
+    {
+      "id": "yeat",
+      "answer": "Yeat",
+      "tier": 3,
+      "wiki": "Yeat",
+      "views": 47560,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Yeat.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.781,
+      "credit": "16.Osc (CC BY-SA 4.0)"
+    },
+    {
+      "id": "badshah",
+      "answer": "Badshah",
+      "tier": 3,
+      "wiki": "Badshah (rapper)",
+      "views": 47248,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Badshah_in_2017_at_Mirchi_Music_Awards.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.769,
+      "credit": "MIrchi Plus or its parent organizations (CC BY 3.0)"
+    },
+    {
+      "id": "swae-lee",
+      "answer": "Swae Lee",
+      "tier": 3,
+      "wiki": "Swae Lee",
+      "views": 43566,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Swae_Lee_%282019%29.png/1280px-Swae_Lee_%282019%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Icebox (CC BY 3.0)"
+    },
+    {
+      "id": "logic",
+      "answer": "Logic",
+      "tier": 3,
+      "wiki": "Logic (rapper)",
+      "views": 43042,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Logic_%2853617872408%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Tim Blackmon for Galaxy Con (CC BY 2.0)"
+    },
+    {
+      "id": "flo-rida",
+      "answer": "Flo Rida",
+      "tier": 2,
+      "wiki": "Flo Rida",
+      "views": 42967,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flo_Rida_%2855415823772%29_%28cropped%29.jpg/1280px-Flo_Rida_%2855415823772%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.712,
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America (CC BY-SA 4.0)"
+    },
+    {
+      "id": "dababy",
+      "answer": "DaBaby",
+      "tier": 3,
+      "wiki": "DaBaby",
+      "views": 40049,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/DaBaby_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.66,
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 4.0)"
+    },
+    {
+      "id": "lupe-fiasco",
+      "answer": "Lupe Fiasco",
+      "tier": 3,
+      "wiki": "Lupe Fiasco",
+      "views": 39279,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Lupe_Fiasco_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.688,
+      "credit": "MIT Comparative Media Studies/Writing (CC BY 3.0)"
+    },
+    {
+      "id": "lil-dicky",
+      "answer": "Lil Dicky",
+      "tier": 3,
+      "wiki": "Lil Dicky",
+      "views": 38786,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Lil_Dicky_%282019%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.777,
+      "credit": "Adweek (CC BY 3.0)"
+    },
+    {
+      "id": "dave",
+      "answer": "Dave",
+      "tier": 3,
+      "wiki": "Dave (rapper)",
+      "views": 38163,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Dave_Brussels_-_ING_arena_06022026.jpg/1280px-Dave_Brussels_-_ING_arena_06022026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Jasonhm121 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "gunna",
+      "answer": "Gunna",
+      "tier": 3,
+      "wiki": "Gunna (rapper)",
+      "views": 37795,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Gunna_June_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.765,
+      "credit": "HOTSPOTATL (CC BY 3.0)"
+    },
+    {
+      "id": "remy-ma",
+      "answer": "Remy Ma",
+      "tier": 3,
+      "wiki": "Remy Ma",
+      "views": 37502,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/RemyMaJul05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.694,
+      "credit": "Timothy M. Moore at https://www.flickr.com/photos/photocolog (CC BY-SA 3.0)"
+    },
+    {
+      "id": "xzibit",
+      "answer": "Xzibit",
+      "tier": 3,
+      "wiki": "Xzibit",
+      "views": 37456,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Xzibit_W.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.787,
+      "credit": "Matti Hillig (CC BY-SA 3.0)"
+    },
+    {
+      "id": "rod-wave",
+      "answer": "Rod Wave",
+      "tier": 3,
+      "wiki": "Rod Wave",
+      "views": 36429,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Beautiful_Mind_Tour_Pittsburgh%2C_PA_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.823,
+      "credit": "Michealjordan45 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "e-40",
+      "answer": "E-40",
+      "tier": 3,
+      "wiki": "E-40",
+      "views": 36274,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/E-40.jpg/1280px-E-40.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.665,
+      "credit": "Gamerscore Blog from USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "big-boi",
+      "answer": "Big Boi",
+      "tier": 3,
+      "wiki": "Big Boi",
+      "views": 36035,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Big_Boi_Outkast_2014.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.727,
+      "credit": "Ralph Arvesen (CC BY 2.0)"
+    },
+    {
+      "id": "tinie-tempah",
+      "answer": "Tinie Tempah",
+      "tier": 3,
+      "wiki": "Tinie Tempah",
+      "views": 35617,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Tinie_Tempah_at_SXSW_London_2025.jpg/1280px-Tinie_Tempah_at_SXSW_London_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Amy Martin Photography (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ty-dolla-sign",
+      "answer": "Ty Dolla Sign",
+      "tier": 3,
+      "wiki": "Ty Dolla Sign",
+      "views": 34510,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ty_Dolla_Sign_2018.jpg/1280px-Ty_Dolla_Sign_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Toglenn (CC BY-SA 4.0)"
+    },
+    {
+      "id": "cam-ron",
+      "answer": "Cam'ron",
+      "tier": 3,
+      "wiki": "Cam'ron",
+      "views": 34443,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Cam%27ron_2014_%28portrait_crop%29.JPG/1280px-Cam%27ron_2014_%28portrait_crop%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "fuseboxradio (CC BY-SA 2.0)"
+    },
+    {
+      "id": "pusha-t",
+      "answer": "Pusha T",
+      "tier": 3,
+      "wiki": "Pusha T",
+      "views": 34216,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Pusha_T_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.704,
+      "credit": "Christian Martinez, Office of Governor Glenn Youngkin. (CC BY 2.0)"
+    },
+    {
+      "id": "warren-g",
+      "answer": "Warren G",
+      "tier": 3,
+      "wiki": "Warren G",
+      "views": 34074,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Warren_G_and_Kurupt_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.734,
+      "credit": "Connie Lodge (CC BY-SA 2.0)"
+    },
+    {
+      "id": "a-boogie-wit-da-hoodie",
+      "answer": "A Boogie wit da Hoodie",
+      "tier": 3,
+      "wiki": "A Boogie wit da Hoodie",
+      "views": 33273,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/A_Boogie_wit_da_Hoodie.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.823,
+      "credit": "JD Sports (CC BY 3.0)"
+    },
+    {
+      "id": "coi-leray",
+      "answer": "Coi Leray",
+      "tier": 3,
+      "wiki": "Coi Leray",
+      "views": 33269,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Coi_Leray_Performing_on_the_Coca_Cola_Main_Stage_for_Essence_Festival_of_Culture_2026_08.jpg/1280px-Coi_Leray_Performing_on_the_Coca_Cola_Main_Stage_for_Essence_Festival_of_Culture_2026_08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Gabriel Brooks (CC BY-SA 4.0)"
+    },
+    {
+      "id": "too-short",
+      "answer": "Too Short",
+      "tier": 3,
+      "wiki": "Too Short",
+      "views": 32975,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Too_Short_2023_%28cropped%292.jpg/1280px-Too_Short_2023_%28cropped%292.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.961,
+      "credit": "Rickmunroe01 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "b-o-b",
+      "answer": "B.o.B",
+      "tier": 3,
+      "wiki": "B.o.B",
+      "views": 32263,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/B.o.B_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.788,
+      "credit": "The 85 South Comedy Show (CC BY 3.0)"
+    },
+    {
+      "id": "wale",
+      "answer": "Wale",
+      "tier": 3,
+      "wiki": "Wale (rapper)",
+      "views": 32194,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Wale_2024_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.638,
+      "credit": "Maryland GovPics (CC BY 2.0)"
+    },
+    {
+      "id": "mase",
+      "answer": "Mase",
+      "tier": 3,
+      "wiki": "Mase",
+      "views": 31784,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Mase-JuicyFest-2024-Auckland-billboard-1548_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.958
+    },
+    {
+      "id": "earl-sweatshirt",
+      "answer": "Earl Sweatshirt",
+      "tier": 3,
+      "wiki": "Earl Sweatshirt",
+      "views": 31612,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Earl_Sweatshirt_Day_N_Night_Festival.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.809,
+      "credit": "Frank Morales (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tech-n9ne",
+      "answer": "Tech N9ne",
+      "tier": 3,
+      "wiki": "Tech N9ne",
+      "views": 31611,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Tech_N9ne_Interview_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.674,
+      "credit": "BOSS TALK 101 (CC BY 3.0)"
+    },
+    {
+      "id": "nf",
+      "answer": "NF",
+      "tier": 3,
+      "wiki": "NF (rapper)",
+      "views": 30784,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NF_photo_2016.jpg/1280px-NF_photo_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Capitol CMG (Universal Music Group) (CC BY-SA 4.0)"
+    },
+    {
+      "id": "little-simz",
+      "answer": "Little Simz",
+      "tier": 4,
+      "wiki": "Little Simz",
+      "views": 30687,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/SimbiAjikawo-TIFF2025-01-Cropped.png/1280px-SimbiAjikawo-TIFF2025-01-Cropped.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.608,
+      "credit": "JoshPopov (CC BY 4.0)"
+    },
+    {
+      "id": "rakim",
+      "answer": "Rakim",
+      "tier": 4,
+      "wiki": "Rakim",
+      "views": 29808,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rakim_at_Paid_Dues_4_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.68,
+      "credit": "Flowizm (CC BY 2.0)"
+    },
+    {
+      "id": "yg",
+      "answer": "YG",
+      "tier": 4,
+      "wiki": "YG (rapper)",
+      "views": 29571,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/YG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.762,
+      "credit": "Connie Lodge (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jadakiss",
+      "answer": "Jadakiss",
+      "tier": 4,
+      "wiki": "Jadakiss",
+      "views": 28687,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Jadakiss_Tight_Crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.794
+    },
+    {
+      "id": "krs-one",
+      "answer": "KRS-One",
+      "tier": 4,
+      "wiki": "KRS-One",
+      "views": 28248,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/1520_Sedgwick_KRS1_%2C_Sen_Schumer_%26_Cindy_Campbell_%28KRS_One_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.666,
+      "credit": "Crottyajohn (CC BY 4.0)"
+    },
+    {
+      "id": "grandmaster-flash",
+      "answer": "Grandmaster Flash",
+      "tier": 4,
+      "wiki": "Grandmaster Flash",
+      "views": 28124,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.748,
+      "credit": "Victor Frankowski / Southbank Centre (CC BY 2.0)"
+    },
+    {
+      "id": "dizzee-rascal",
+      "answer": "Dizzee Rascal",
+      "tier": 4,
+      "wiki": "Dizzee Rascal",
+      "views": 27224,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/13-06-09_RaR_Dizzee_Rascal_10_%28cropped%29.jpg/1280px-13-06-09_RaR_Dizzee_Rascal_10_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.816,
+      "credit": "Achim Raschka (talk) (CC BY-SA 4.0)"
+    },
+    {
+      "id": "trina",
+      "answer": "Trina",
+      "tier": 4,
+      "wiki": "Trina",
+      "views": 26569,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Trina_Bleu_Magazine_Signing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Tiff Wilson (CC BY-SA 2.0)"
+    },
+    {
+      "id": "plies",
+      "answer": "Plies",
+      "tier": 4,
+      "wiki": "Plies (rapper)",
+      "views": 25510,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Plies_%28rapper%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.664,
+      "credit": "Hudgons at English Wikipedia (CC BY-SA 3.0)"
+    },
+    {
+      "id": "aitch",
+      "answer": "Aitch",
+      "tier": 4,
+      "wiki": "Aitch (rapper)",
+      "views": 24686,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Aitch_2018.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.803,
+      "credit": "MTV International (CC BY-SA 3.0)"
+    },
+    {
+      "id": "ken-carson",
+      "answer": "Ken Carson",
+      "tier": 4,
+      "wiki": "Ken Carson",
+      "views": 23137,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ken_Carson_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.754,
+      "credit": "Guywelch2000 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "roddy-ricch",
+      "answer": "Roddy Ricch",
+      "tier": 4,
+      "wiki": "Roddy Ricch",
+      "views": 21967,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Roddy_Ricch_2022.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.774,
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 3.0)"
+    },
+    {
+      "id": "chamillionaire",
+      "answer": "Chamillionaire",
+      "tier": 4,
+      "wiki": "Chamillionaire",
+      "views": 21182,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Chamillionaire_July_2008_%28cropped%29.jpg/1280px-Chamillionaire_July_2008_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.926,
+      "credit": "Brian Solis (CC BY 2.0)"
+    },
+    {
+      "id": "lil-tjay",
+      "answer": "Lil Tjay",
+      "tier": 4,
+      "wiki": "Lil Tjay",
+      "views": 20688,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Lil_Tjay_on_set_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.73,
+      "credit": "Layneartz19 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ski-mask-the-slump-god",
+      "answer": "Ski Mask the Slump God",
+      "tier": 4,
+      "wiki": "Ski Mask the Slump God",
+      "views": 19344,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ski_Mask_The_Slump_God_%282018%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.773,
+      "credit": "DiFronzo (CC BY-SA 2.0)"
+    },
+    {
+      "id": "moneybagg-yo",
+      "answer": "Moneybagg Yo",
+      "tier": 4,
+      "wiki": "Moneybagg Yo",
+      "views": 18686,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Moneybagg_Yo_WHTA_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.799,
+      "credit": "HOTSPOTATL (CC BY 3.0)"
+    },
+    {
+      "id": "kurtis-blow",
+      "answer": "Kurtis Blow",
+      "tier": 4,
+      "wiki": "Kurtis Blow",
+      "views": 17138,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Kurtis_Blow_im_Musiktheater_Bad_%28Hannover%2C_Germany%29%2C_2012-03-30.JPG/1280px-Kurtis_Blow_im_Musiktheater_Bad_%28Hannover%2C_Germany%29%2C_2012-03-30.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.615,
+      "credit": "Ferhat Ataman (CC BY-SA 3.0)"
+    },
+    {
+      "id": "joyner-lucas",
+      "answer": "Joyner Lucas",
+      "tier": 4,
+      "wiki": "Joyner Lucas",
+      "views": 16681,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Joyner_Lucas_MILLION_DOLLAZ_WORTH_OF_GAME_2024_03.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.732,
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 4.0)"
+    },
+    {
+      "id": "lil-tecca",
+      "answer": "Lil Tecca",
+      "tier": 4,
+      "wiki": "Lil Tecca",
+      "views": 16334,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Lil_Tecca_2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.779,
+      "credit": "LOU WOP (CC BY 3.0)"
+    },
+    {
+      "id": "russ",
+      "answer": "Russ",
+      "tier": 4,
+      "wiki": "Russ (rapper)",
+      "views": 16146,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Russ_on_stage_in_Toronto_during_the_Into_The_W%21ld_2025_Tour_%28cropped%29.jpg/1280px-Russ_on_stage_in_Toronto_during_the_Into_The_W%21ld_2025_Tour_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.869
+    },
+    {
+      "id": "desiigner",
+      "answer": "Desiigner",
+      "tier": 4,
+      "wiki": "Desiigner",
+      "views": 14618,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Desiigner_in_November_2019_%28cropped%29.jpg/1280px-Desiigner_in_November_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.898
+    },
+    {
+      "id": "flo-milli",
+      "answer": "Flo Milli",
+      "tier": 4,
+      "wiki": "Flo Milli",
+      "views": 13065,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Flo_Milli_WHTA_interview_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.799,
+      "credit": "HOTSPOTATL (CC BY 3.0)"
+    },
+    {
+      "id": "lil-mosey",
+      "answer": "Lil Mosey",
+      "tier": 4,
+      "wiki": "Lil Mosey",
+      "views": 12077,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Lil_Mosey_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.842,
+      "credit": "Cinq Music (CC BY-SA 4.0)"
+    },
+    {
+      "id": "yung-joc",
+      "answer": "Yung Joc",
+      "tier": 4,
+      "wiki": "Yung Joc",
+      "views": 11381,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Yung_Joc_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.798,
+      "credit": "Sidewalks Entertainment (CC BY 3.0)"
+    },
+    {
+      "id": "j-hus",
+      "answer": "J Hus",
+      "tier": 4,
+      "wiki": "J Hus",
+      "views": 8547,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/J_Hus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.799,
+      "credit": "MUSA LOVE L1FE (CC BY 3.0)"
+    },
+    {
+      "id": "kid-ink",
+      "answer": "Kid Ink",
+      "tier": 4,
+      "wiki": "Kid Ink",
+      "views": 6254,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kid_Ink_in_Prague_2014.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.782,
+      "credit": "Kid Ink (CC BY 3.0)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "long": {
+    "id": "mvN4oEL3D8s",
+    "url": "https://youtu.be/mvN4oEL3D8s",
+    "uploadedAt": "2026-12-18T16:42:14.509Z",
+    "privacy": "private",
+    "publishAt": "2026-12-21T16:00:00.000Z",
+    "songs": true,
+    "processed": true,
+    "thumbnail": "out/thumb.png",
+    "playlists": [
+      "Classic Quizzes: Easy to Impossible",
+      "Music Quizzes"
+    ],
+    "comment": "UgzpBWxeVcgjRaf4uK54AaABAg"
+  },
+  "shorts": {
+    "mini": {
+      "id": "yCrctib5uPQ",
+      "url": "https://youtube.com/shorts/yCrctib5uPQ",
+      "uploadedAt": "2026-12-18T16:42:25.072Z",
+      "privacy": "private",
+      "publishAt": "2026-12-21T16:00:00.000Z",
+      "songs": true,
+      "processed": true,
+      "thumbnail": "out/thumb-mini.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "choices": {
+      "id": "PtL4zAlzDsE",
+      "url": "https://youtube.com/shorts/PtL4zAlzDsE",
+      "uploadedAt": "2026-12-18T16:42:33.219Z",
+      "privacy": "private",
+      "publishAt": "2026-12-21T20:00:00.000Z",
+      "songs": true,
+      "processed": true,
+      "thumbnail": "out/thumb-choices.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    }
+  }
+}

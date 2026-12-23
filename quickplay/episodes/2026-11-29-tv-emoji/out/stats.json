@@ -1,0 +1,875 @@
+{
+  "id": "2026-11-29-tv-emoji",
+  "fetchedAt": "2026-12-23T20:00:34.111Z",
+  "from": "2026-11-29",
+  "to": "2026-12-23",
+  "long": {
+    "kind": "long",
+    "id": "OrBJumGUAXk",
+    "url": "https://youtu.be/OrBJumGUAXk",
+    "title": "TV Show Emoji Quiz | 50 Shows from Easy to Impossible",
+    "live": {
+      "views": 3,
+      "likes": 0,
+      "comments": 1
+    },
+    "through": "2026-12-21",
+    "daily": [
+      {
+        "day": "2026-11-29",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-11-30",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-01",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-02",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-03",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-04",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-05",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-06",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-07",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-08",
+        "views": 3,
+        "minutes": 3
+      },
+      {
+        "day": "2026-12-09",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-10",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-11",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-12",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-13",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-14",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-15",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-16",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-17",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-18",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-19",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-20",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-21",
+        "views": 0,
+        "minutes": 0
+      }
+    ],
+    "totals": {
+      "views": 3,
+      "engagedViews": 2,
+      "minutes": 3,
+      "avgSeconds": 47,
+      "avgPercent": 8.17,
+      "likes": 0,
+      "shares": 0,
+      "subscribers": 0
+    },
+    "traffic": [
+      {
+        "source": "YT_SEARCH",
+        "views": 2,
+        "minutes": 3
+      },
+      {
+        "source": "YT_OTHER_PAGE",
+        "views": 1,
+        "minutes": 0
+      },
+      {
+        "source": "NO_LINK_OTHER",
+        "views": 0,
+        "minutes": 0
+      }
+    ],
+    "reach": {
+      "impressions": 37,
+      "clicks": 1,
+      "ctr": 0.02702702702702703,
+      "through": "2026-12-21"
+    }
+  },
+  "short": {
+    "kind": "short",
+    "id": "VSpyo8IeHRY",
+    "url": "https://youtube.com/shorts/VSpyo8IeHRY",
+    "title": "Can you name all 7 shows from emoji? #shorts",
+    "live": {
+      "views": 25,
+      "likes": 1,
+      "comments": 0
+    },
+    "through": "2026-12-21",
+    "daily": [
+      {
+        "day": "2026-11-29",
+        "views": 10,
+        "minutes": 2
+      },
+      {
+        "day": "2026-11-30",
+        "views": 10,
+        "minutes": 3
+      },
+      {
+        "day": "2026-12-01",
+        "views": 2,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-02",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-03",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-04",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-05",
+        "views": 2,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-06",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-07",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-08",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-09",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-10",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-11",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-12",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-13",
+        "views": 1,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-14",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-15",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-16",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-17",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-18",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-19",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-20",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-21",
+        "views": 0,
+        "minutes": 0
+      }
+    ],
+    "totals": {
+      "views": 25,
+      "engagedViews": 12,
+      "minutes": 7,
+      "avgSeconds": 37,
+      "avgPercent": 61.72,
+      "likes": 1,
+      "shares": 0,
+      "subscribers": 0
+    },
+    "traffic": [
+      {
+        "source": "SHORTS",
+        "views": 17,
+        "minutes": 5
+      },
+      {
+        "source": "YT_CHANNEL",
+        "views": 6,
+        "minutes": 2
+      },
+      {
+        "source": "YT_SEARCH",
+        "views": 2,
+        "minutes": 0
+      },
+      {
+        "source": "NO_LINK_OTHER",
+        "views": 0,
+        "minutes": 0
+      }
+    ],
+    "curve": [
+      {
+        "at": 0.01,
+        "watching": 1.3333000000000002,
+        "relative": 0.6687000000000001
+      },
+      {
+        "at": 0.02,
+        "watching": 1.3333000000000002,
+        "relative": 0.64025
+      },
+      {
+        "at": 0.03,
+        "watching": 1.25,
+        "relative": 0.60185
+      },
+      {
+        "at": 0.04,
+        "watching": 1.1667,
+        "relative": 0.55365
+      },
+      {
+        "at": 0.05,
+        "watching": 1.1667,
+        "relative": 0.4964
+      },
+      {
+        "at": 0.06,
+        "watching": 0.9167000000000001,
+        "relative": 0.4349
+      },
+      {
+        "at": 0.07,
+        "watching": 1,
+        "relative": 0.3774
+      },
+      {
+        "at": 0.08,
+        "watching": 1,
+        "relative": 0.33125
+      },
+      {
+        "at": 0.09,
+        "watching": 1,
+        "relative": 0.29879999999999995
+      },
+      {
+        "at": 0.1,
+        "watching": 1.0833,
+        "relative": 0.2772
+      },
+      {
+        "at": 0.11,
+        "watching": 1,
+        "relative": 0.26170000000000004
+      },
+      {
+        "at": 0.12,
+        "watching": 1,
+        "relative": 0.2486
+      },
+      {
+        "at": 0.13,
+        "watching": 1,
+        "relative": 0.23620000000000002
+      },
+      {
+        "at": 0.14,
+        "watching": 0.9167000000000001,
+        "relative": 0.22510000000000002
+      },
+      {
+        "at": 0.15,
+        "watching": 0.9167000000000001,
+        "relative": 0.21660000000000001
+      },
+      {
+        "at": 0.16,
+        "watching": 0.9167000000000001,
+        "relative": 0.21175
+      },
+      {
+        "at": 0.17,
+        "watching": 0.9167000000000001,
+        "relative": 0.21034999999999998
+      },
+      {
+        "at": 0.18,
+        "watching": 0.9167000000000001,
+        "relative": 0.21094999999999997
+      },
+      {
+        "at": 0.19,
+        "watching": 0.9167000000000001,
+        "relative": 0.21175
+      },
+      {
+        "at": 0.2,
+        "watching": 0.8332999999999999,
+        "relative": 0.21149999999999997
+      },
+      {
+        "at": 0.21,
+        "watching": 0.9167000000000001,
+        "relative": 0.20989999999999998
+      },
+      {
+        "at": 0.22,
+        "watching": 0.6667000000000001,
+        "relative": 0.20690000000000003
+      },
+      {
+        "at": 0.23,
+        "watching": 0.6667000000000001,
+        "relative": 0.20280000000000004
+      },
+      {
+        "at": 0.24,
+        "watching": 0.6667000000000001,
+        "relative": 0.19780000000000003
+      },
+      {
+        "at": 0.25,
+        "watching": 0.6667000000000001,
+        "relative": 0.19215
+      },
+      {
+        "at": 0.26,
+        "watching": 0.6667000000000001,
+        "relative": 0.18629999999999997
+      },
+      {
+        "at": 0.27,
+        "watching": 0.6667000000000001,
+        "relative": 0.18120000000000003
+      },
+      {
+        "at": 0.28,
+        "watching": 0.6667000000000001,
+        "relative": 0.17804999999999999
+      },
+      {
+        "at": 0.29,
+        "watching": 0.6667000000000001,
+        "relative": 0.17765000000000003
+      },
+      {
+        "at": 0.3,
+        "watching": 0.5832999999999999,
+        "relative": 0.1799
+      },
+      {
+        "at": 0.31,
+        "watching": 0.5832999999999999,
+        "relative": 0.18430000000000002
+      },
+      {
+        "at": 0.32,
+        "watching": 0.5832999999999999,
+        "relative": 0.19030000000000002
+      },
+      {
+        "at": 0.33,
+        "watching": 0.5832999999999999,
+        "relative": 0.1976
+      },
+      {
+        "at": 0.34,
+        "watching": 0.5832999999999999,
+        "relative": 0.2061
+      },
+      {
+        "at": 0.35,
+        "watching": 0.5832999999999999,
+        "relative": 0.2156
+      },
+      {
+        "at": 0.36,
+        "watching": 0.5832999999999999,
+        "relative": 0.22559999999999997
+      },
+      {
+        "at": 0.37,
+        "watching": 0.5832999999999999,
+        "relative": 0.23495
+      },
+      {
+        "at": 0.38,
+        "watching": 0.5832999999999999,
+        "relative": 0.24214999999999998
+      },
+      {
+        "at": 0.39,
+        "watching": 0.5832999999999999,
+        "relative": 0.24645
+      },
+      {
+        "at": 0.4,
+        "watching": 0.5832999999999999,
+        "relative": 0.24925000000000003
+      },
+      {
+        "at": 0.41,
+        "watching": 0.5832999999999999,
+        "relative": 0.25329999999999997
+      },
+      {
+        "at": 0.42,
+        "watching": 0.5832999999999999,
+        "relative": 0.26
+      },
+      {
+        "at": 0.43,
+        "watching": 0.5832999999999999,
+        "relative": 0.26864999999999994
+      },
+      {
+        "at": 0.44,
+        "watching": 0.5832999999999999,
+        "relative": 0.27780000000000005
+      },
+      {
+        "at": 0.45,
+        "watching": 0.5832999999999999,
+        "relative": 0.2865
+      },
+      {
+        "at": 0.46,
+        "watching": 0.5832999999999999,
+        "relative": 0.29445
+      },
+      {
+        "at": 0.47,
+        "watching": 0.5832999999999999,
+        "relative": 0.30145
+      },
+      {
+        "at": 0.48,
+        "watching": 0.5832999999999999,
+        "relative": 0.30745
+      },
+      {
+        "at": 0.49,
+        "watching": 0.5832999999999999,
+        "relative": 0.3126
+      },
+      {
+        "at": 0.5,
+        "watching": 0.5832999999999999,
+        "relative": 0.317
+      },
+      {
+        "at": 0.51,
+        "watching": 0.5832999999999999,
+        "relative": 0.321
+      },
+      {
+        "at": 0.52,
+        "watching": 0.5832999999999999,
+        "relative": 0.3248
+      },
+      {
+        "at": 0.53,
+        "watching": 0.5832999999999999,
+        "relative": 0.3288
+      },
+      {
+        "at": 0.54,
+        "watching": 0.5832999999999999,
+        "relative": 0.33309999999999995
+      },
+      {
+        "at": 0.55,
+        "watching": 0.5832999999999999,
+        "relative": 0.33795000000000003
+      },
+      {
+        "at": 0.56,
+        "watching": 0.5832999999999999,
+        "relative": 0.34345000000000003
+      },
+      {
+        "at": 0.57,
+        "watching": 0.5832999999999999,
+        "relative": 0.34950000000000003
+      },
+      {
+        "at": 0.58,
+        "watching": 0.5,
+        "relative": 0.35609999999999997
+      },
+      {
+        "at": 0.59,
+        "watching": 0.5,
+        "relative": 0.36319999999999997
+      },
+      {
+        "at": 0.6,
+        "watching": 0.5,
+        "relative": 0.37060000000000004
+      },
+      {
+        "at": 0.61,
+        "watching": 0.5,
+        "relative": 0.37815
+      },
+      {
+        "at": 0.62,
+        "watching": 0.5,
+        "relative": 0.3856
+      },
+      {
+        "at": 0.63,
+        "watching": 0.5,
+        "relative": 0.39285000000000003
+      },
+      {
+        "at": 0.64,
+        "watching": 0.5,
+        "relative": 0.39965
+      },
+      {
+        "at": 0.65,
+        "watching": 0.5,
+        "relative": 0.406
+      },
+      {
+        "at": 0.66,
+        "watching": 0.5,
+        "relative": 0.41175
+      },
+      {
+        "at": 0.67,
+        "watching": 0.5,
+        "relative": 0.4168
+      },
+      {
+        "at": 0.68,
+        "watching": 0.5,
+        "relative": 0.42110000000000003
+      },
+      {
+        "at": 0.69,
+        "watching": 0.5,
+        "relative": 0.4246
+      },
+      {
+        "at": 0.7,
+        "watching": 0.5,
+        "relative": 0.4271
+      },
+      {
+        "at": 0.71,
+        "watching": 0.5,
+        "relative": 0.4286
+      },
+      {
+        "at": 0.72,
+        "watching": 0.5,
+        "relative": 0.42915000000000003
+      },
+      {
+        "at": 0.73,
+        "watching": 0.5,
+        "relative": 0.42869999999999997
+      },
+      {
+        "at": 0.74,
+        "watching": 0.5,
+        "relative": 0.42745
+      },
+      {
+        "at": 0.75,
+        "watching": 0.5,
+        "relative": 0.4254
+      },
+      {
+        "at": 0.76,
+        "watching": 0.5,
+        "relative": 0.42275
+      },
+      {
+        "at": 0.77,
+        "watching": 0.5,
+        "relative": 0.41960000000000003
+      },
+      {
+        "at": 0.78,
+        "watching": 0.5,
+        "relative": 0.416
+      },
+      {
+        "at": 0.79,
+        "watching": 0.5,
+        "relative": 0.4119
+      },
+      {
+        "at": 0.8,
+        "watching": 0.5,
+        "relative": 0.4072
+      },
+      {
+        "at": 0.81,
+        "watching": 0.5,
+        "relative": 0.40175
+      },
+      {
+        "at": 0.82,
+        "watching": 0.5,
+        "relative": 0.3956
+      },
+      {
+        "at": 0.83,
+        "watching": 0.5,
+        "relative": 0.38880000000000003
+      },
+      {
+        "at": 0.84,
+        "watching": 0.5,
+        "relative": 0.3817
+      },
+      {
+        "at": 0.85,
+        "watching": 0.5,
+        "relative": 0.37455
+      },
+      {
+        "at": 0.86,
+        "watching": 0.5,
+        "relative": 0.36765000000000003
+      },
+      {
+        "at": 0.87,
+        "watching": 0.5,
+        "relative": 0.3614
+      },
+      {
+        "at": 0.88,
+        "watching": 0.5,
+        "relative": 0.3563
+      },
+      {
+        "at": 0.89,
+        "watching": 0.4167,
+        "relative": 0.35275
+      },
+      {
+        "at": 0.9,
+        "watching": 0.4167,
+        "relative": 0.351
+      },
+      {
+        "at": 0.91,
+        "watching": 0.4167,
+        "relative": 0.3504
+      },
+      {
+        "at": 0.92,
+        "watching": 0.3333,
+        "relative": 0.35009999999999997
+      },
+      {
+        "at": 0.93,
+        "watching": 0.3333,
+        "relative": 0.34945000000000004
+      },
+      {
+        "at": 0.94,
+        "watching": 0.3333,
+        "relative": 0.34865
+      },
+      {
+        "at": 0.95,
+        "watching": 0.3333,
+        "relative": 0.348
+      },
+      {
+        "at": 0.96,
+        "watching": 0.3333,
+        "relative": 0.3477
+      },
+      {
+        "at": 0.97,
+        "watching": 0.3333,
+        "relative": 0.34765
+      },
+      {
+        "at": 0.98,
+        "watching": 0.3333,
+        "relative": 0.34775
+      },
+      {
+        "at": 0.99,
+        "watching": 0.3333,
+        "relative": 0.3478
+      },
+      {
+        "at": 1,
+        "watching": 0.3333,
+        "relative": 0.3478
+      }
+    ],
+    "marks": [
+      {
+        "label": "Q1",
+        "at": 0,
+        "watching": 1.3333000000000002
+      },
+      {
+        "label": "Q2",
+        "at": 8.466666666666667,
+        "watching": 0.9167000000000001
+      },
+      {
+        "label": "Q3",
+        "at": 16.933333333333334,
+        "watching": 0.6667000000000001
+      },
+      {
+        "label": "Q4",
+        "at": 25.4,
+        "watching": 0.5832999999999999
+      },
+      {
+        "label": "Q5",
+        "at": 33.86666666666667,
+        "watching": 0.5832999999999999
+      },
+      {
+        "label": "Q6",
+        "at": 42.333333333333336,
+        "watching": 0.5
+      },
+      {
+        "label": "Q7",
+        "at": 50.8,
+        "watching": 0.5
+      }
+    ],
+    "reach": {
+      "impressions": 38,
+      "clicks": 0,
+      "ctr": 0,
+      "through": "2026-12-21"
+    }
+  },
+  "shortToLong": 0
+}

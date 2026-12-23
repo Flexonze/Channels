@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-26-celebrities",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:30",
+    "title": "Guess the Celebrity Zoomed In | 36 Famous Faces",
+    "titleOptions": [
+      "Guess the Celebrity Zoomed In | 36 Famous Faces",
+      "Can You Name 36 Celebrities From a Close-Up?",
+      "Zoomed In Celebrity Quiz | Name the Face Before I Zoom Out"
+    ],
+    "description": "36 famous faces, and every one of them starts way too close. Name the celebrity before the picture zooms out, and you get double points.\n\nIt starts with people you'd know from one eyebrow, like Taylor Swift and The Rock, and works its way up through singers, athletes, actors and people who live on your phone. There are four levels, and a perfect score is 150.\n\nA new quiz every day on @quickplay-daily\n\nChapters\n0:00 Level 1: Easy\n3:04 Level 2: Medium\n6:24 Level 3: Hard\n8:14 Level 4: Impossible\n9:08 How did you do?\n\nCredits\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: TechCrunch (CC BY 2.0)\nQ2: Harald Krichel (CC BY-SA 4.0)\nQ4: Soccer Aid for Unicef (CC BY 3.0)\nQ5: PhilipRomano (CC BY-SA 4.0)\nQ6, Q8, Q10, Q12: Bryan Berlin (CC BY-SA 4.0)\nQ7: Erik Drost (CC BY 2.0)\nQ9: Carlos M. Vazquez II (CC BY 2.0)\nQ11: Segolene Liger (CC BY-SA 4.0)\nQ13: iHeartRadioCA (CC BY 3.0)\nQ14: Marc E. (CC BY 2.0)\nQ15: Eva Rinaldi (CC BY-SA 2.0)\nQ16: Runawaymo (CC BY-SA 4.0)\nQ17: Toglenn (CC BY-SA 3.0)\nQ18: Montclair Film (CC BY 2.0)\nQ19: Glenn Francis (CC BY-SA 4.0)\nQ20: MTV International (CC BY 3.0)\nQ21: Colleen Sturtevant (CC BY-SA 4.0)\nQ22, Q34: Junta de Andalucía (CC BY-SA 2.0)\nQ23: SIGMA (CC BY 3.0)\nQ24: GabboT (CC BY-SA 2.0)\nQ25: Toglenn (CC BY-SA 4.0)\nQ26: Gage Skidmore (CC BY-SA 3.0)\nQ27: NickRewind (CC BY 3.0)\nQ28: 티비텐 (CC BY 4.0)\nQ29: Bollywood Hungama (CC BY 3.0)\nQ30: Chin Yu Chu (CC BY-SA 2.0)\nQ31: 티비텐 (CC BY 3.0)\nQ32: Frank Schwichtenberg (CC BY-SA 4.0)\nQ33: TV10 (CC BY 3.0)\nQ35: Web Summit (CC BY 4.0)\nQ36: Raph_PH (CC BY 4.0)",
+    "tags": [
+      "guess the celebrity",
+      "celebrity quiz",
+      "zoomed in quiz",
+      "guess the celebrity zoomed in",
+      "guess the famous person",
+      "famous faces quiz",
+      "celebrity close up",
+      "name the celebrity",
+      "picture quiz",
+      "guess who",
+      "celebrity trivia",
+      "quiz",
+      "trivia"
+    ],
+    "thumbnail": "out/thumb.png",
+    "ai": true,
+    "comment": "What did you score out of 150? And which face took you way too long?"
+  },
+  "shorts": [
+    {
+      "kind": "mini",
+      "file": "out/short-mini.mp4",
+      "duration": "0:48",
+      "title": "Guess the celebrity before it zooms out #shorts",
+      "description": "Five famous faces, way too close up. How early can you get them?\n#guessthecelebrity #celebrityquiz #quiz\n\nFull quiz: \"Guess the Celebrity Zoomed In | 36 Famous Faces\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Carlos M. Vazquez II (CC BY 2.0)\nQ2: Erik Drost (CC BY 2.0)\nQ3: Harald Krichel (CC BY-SA 4.0)\nQ4: Toglenn (CC BY-SA 4.0)\nQ5: Montclair Film (CC BY 2.0)",
+      "tags": [
+        "guess the celebrity",
+        "celebrity quiz",
+        "zoomed in quiz",
+        "guess the celebrity zoomed in",
+        "guess the famous person",
+        "famous faces quiz",
+        "celebrity close up",
+        "name the celebrity",
+        "picture quiz",
+        "guess who",
+        "celebrity trivia",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-mini.png",
+      "ai": true
+    },
+    {
+      "kind": "real-or-fake",
+      "file": "out/short-real-or-fake.mp4",
+      "duration": "0:40",
+      "title": "Real or fake? 5 celebrities, 5 names #shorts",
+      "description": "I'll give you a face and a name. Is it really them?\n#celebrityquiz #realorfake #quiz\n\nFull quiz: \"Guess the Celebrity Zoomed In | 36 Famous Faces\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: iHeartRadioCA (CC BY 3.0)\nQ2: MTV International (CC BY 3.0)\nQ4: Bryan Berlin (CC BY-SA 4.0)\nQ5: Eva Rinaldi (CC BY-SA 2.0)",
+      "tags": [
+        "guess the celebrity",
+        "celebrity quiz",
+        "zoomed in quiz",
+        "guess the celebrity zoomed in",
+        "guess the famous person",
+        "famous faces quiz",
+        "celebrity close up",
+        "name the celebrity",
+        "picture quiz",
+        "guess who",
+        "celebrity trivia",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-real-or-fake.png",
+      "ai": true
+    },
+    {
+      "kind": "choices",
+      "file": "out/short-choices.mp4",
+      "duration": "0:44",
+      "title": "Guess the celebrity: A, B, C or D? #shorts",
+      "description": "Five famous faces, four choices each.\n#guessthecelebrity #quiz #trivia\n\nFull quiz: \"Guess the Celebrity Zoomed In | 36 Famous Faces\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Soccer Aid for Unicef (CC BY 3.0)\nQ2: PhilipRomano (CC BY-SA 4.0)\nQ3: Bryan Berlin (CC BY-SA 4.0)\nQ4: SIGMA (CC BY 3.0)\nQ5: Gage Skidmore (CC BY-SA 3.0)",
+      "tags": [
+        "guess the celebrity",
+        "celebrity quiz",
+        "zoomed in quiz",
+        "guess the celebrity zoomed in",
+        "guess the famous person",
+        "famous faces quiz",
+        "celebrity close up",
+        "name the celebrity",
+        "picture quiz",
+        "guess who",
+        "celebrity trivia",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-choices.png",
+      "ai": true
+    }
+  ]
+}

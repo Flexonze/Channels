@@ -1,0 +1,63 @@
+{
+  "id": "2026-11-29-tv-emoji",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:35",
+    "title": "TV Show Emoji Quiz | 50 Shows from Easy to Impossible",
+    "titleOptions": [
+      "TV Show Emoji Quiz | 50 Shows from Easy to Impossible",
+      "Guess the TV Show from Emoji | 50 Shows from Easy to Impossible",
+      "Can You Name 50 TV Shows from Emoji? Easy to Impossible"
+    ],
+    "description": "Fifty TV shows told only in emoji, from sitcoms everyone has seen to dramas only superfans will catch. Each puzzle stays on screen for a few seconds, and every level is harder than the last. Keep score and see how many you get.\n\nChapters\n0:00 Level 1: Easy\n2:26 Level 2: Medium\n5:06 Level 3: Hard\n7:25 Level 4: Impossible\n9:07 How did you do?\n\nCredits\nMusic: \"Wallpaper\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nEmoji: Microsoft Fluent Emoji (MIT). Titles belong to their owners.",
+    "tags": [
+      "tv show quiz",
+      "emoji quiz",
+      "guess the tv show",
+      "guess the show from emoji",
+      "tv quiz",
+      "emoji challenge",
+      "tv trivia",
+      "sitcom quiz",
+      "quiz",
+      "trivia",
+      "easy to impossible",
+      "breaking bad",
+      "friends",
+      "the office"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 50 TV shows did you get? Tell us your score."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:59",
+    "title": "Can you name all 7 shows from emoji? #shorts",
+    "description": "Name every TV show from its emoji before the timer runs out. #quiz #emoji #tvshows\n\nMusic: \"Wallpaper\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nEmoji: Microsoft Fluent Emoji (MIT). Titles belong to their owners.",
+    "tags": [
+      "tv show quiz",
+      "emoji quiz",
+      "guess the tv show",
+      "guess the show from emoji",
+      "tv quiz",
+      "emoji challenge",
+      "tv trivia",
+      "sitcom quiz",
+      "quiz",
+      "trivia",
+      "easy to impossible",
+      "breaking bad",
+      "friends",
+      "the office"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "long": {
+    "id": "uspnvbLGR2c",
+    "url": "https://youtu.be/uspnvbLGR2c",
+    "uploadedAt": "2026-12-16T20:47:41.600Z",
+    "privacy": "private",
+    "publishAt": "2026-12-17T16:00:00.000Z",
+    "processed": true,
+    "thumbnail": "out/thumb.png",
+    "playlists": [
+      "Real or Fake Quizzes",
+      "Art and Culture Quizzes"
+    ],
+    "comment": "Ugz_QZQGJEFfB6MyYPp4AaABAg"
+  },
+  "shorts": {
+    "mini": {
+      "id": "E-L449e5H_M",
+      "url": "https://youtube.com/shorts/E-L449e5H_M",
+      "uploadedAt": "2026-12-16T20:47:48.184Z",
+      "privacy": "private",
+      "publishAt": "2026-12-17T16:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-mini.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "choices": {
+      "id": "dEUb0VlE-1s",
+      "url": "https://youtube.com/shorts/dEUb0VlE-1s",
+      "uploadedAt": "2026-12-16T20:47:54.506Z",
+      "privacy": "private",
+      "publishAt": "2026-12-17T20:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-choices.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "missing-letters": {
+      "id": "gcPhvJ0-dM4",
+      "url": "https://youtube.com/shorts/gcPhvJ0-dM4",
+      "uploadedAt": "2026-12-16T20:48:01.319Z",
+      "privacy": "private",
+      "publishAt": "2026-12-18T00:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-missing-letters.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    }
+  }
+}

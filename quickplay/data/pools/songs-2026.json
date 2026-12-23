@@ -1,0 +1,966 @@
+{
+  "source": "deezer",
+  "from": [
+    "Billboard Year-End Hot 100 singles of 2026",
+    "List of Billboard Hot 100 top-ten singles in 2026",
+    "List of Billboard Hot 100 number ones of 2026"
+  ],
+  "built": "2026-12-22",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Fix a tier that is clearly off with qp pool-edit.",
+  "items": [
+    {
+      "id": "flower-in-a-hurricane",
+      "answer": "Flower in a Hurricane",
+      "tier": 2,
+      "wiki": "Flower in a Hurricane",
+      "views": 208453,
+      "key": "4343840832",
+      "artist": "Justice"
+    },
+    {
+      "id": "choosin-texas",
+      "answer": "Choosin' Texas",
+      "tier": 1,
+      "wiki": "Choosin' Texas",
+      "views": 180321,
+      "key": "3602074142",
+      "artist": "Ella Langley"
+    },
+    {
+      "id": "stop-the-wedding",
+      "answer": "Stop the Wedding!",
+      "tier": 2,
+      "wiki": "Stop the Wedding!",
+      "views": 130024,
+      "key": "4209416002",
+      "artist": "Ashe"
+    },
+    {
+      "id": "nicole-kidman",
+      "answer": "Nicole Kidman",
+      "tier": 1,
+      "wiki": "Nicole Kidman (song)",
+      "views": 100986,
+      "key": "4250696681",
+      "artist": "ADÉLA"
+    },
+    {
+      "id": "pink-clouding",
+      "answer": "Pink Clouding",
+      "tier": 3,
+      "wiki": "The Life of a Showgirl",
+      "views": 92986,
+      "key": "4304169632",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "patient-zero",
+      "answer": "Patient Zero",
+      "tier": 1,
+      "wiki": "Patient Zero (song)",
+      "views": 59774,
+      "key": "4304169612",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "housewife",
+      "answer": "Housewife",
+      "tier": 1,
+      "wiki": "Housewife (Tate McRae song)",
+      "views": 54401,
+      "key": "4350411742",
+      "artist": "Tate McRae"
+    },
+    {
+      "id": "expectations",
+      "answer": "Expectations",
+      "tier": 2,
+      "wiki": "Expectations (Olivia Rodrigo song)",
+      "views": 53398,
+      "key": "4348981142",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "id": "dracula",
+      "answer": "Dracula",
+      "tier": 1,
+      "wiki": "Dracula (song)",
+      "views": 50725,
+      "key": "3818963601",
+      "artist": "Tame Impala"
+    },
+    {
+      "id": "where-is-my-husband",
+      "answer": "Where Is My Husband!",
+      "tier": 1,
+      "wiki": "Where Is My Husband!",
+      "views": 39257,
+      "key": "3548216281",
+      "artist": "RAYE"
+    },
+    {
+      "id": "i-knew-it-i-knew-you",
+      "answer": "I Knew It, I Knew You",
+      "tier": 1,
+      "wiki": "I Knew It, I Knew You",
+      "views": 38336,
+      "key": "4058916481",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "ready-steady-go",
+      "answer": "Ready, Steady, Go!",
+      "tier": 3,
+      "wiki": "Kiss All the Time. Disco, Occasionally",
+      "views": 34826,
+      "key": "3881984651",
+      "artist": "Harry Styles"
+    },
+    {
+      "id": "boston",
+      "answer": "Boston",
+      "tier": 1,
+      "wiki": "Boston (Stella Lefty song)",
+      "views": 34357,
+      "key": "3895241341",
+      "artist": "STELLA LEFTY"
+    },
+    {
+      "id": "the-fate-of-ophelia",
+      "answer": "The Fate of Ophelia",
+      "tier": 1,
+      "wiki": "The Fate of Ophelia",
+      "views": 34020,
+      "key": "3579685431",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "the-cure",
+      "answer": "The Cure",
+      "tier": 1,
+      "wiki": "The Cure (Olivia Rodrigo song)",
+      "views": 32009,
+      "key": "4078104981",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "id": "rein-me-in",
+      "answer": "Rein Me In",
+      "tier": 2,
+      "wiki": "Rein Me In",
+      "views": 31603,
+      "key": "3416737961",
+      "artist": "Sam Fender"
+    },
+    {
+      "id": "my-body-isn-t-ready",
+      "answer": "My Body Isn't Ready",
+      "tier": 2,
+      "wiki": "My Body Isn't Ready",
+      "views": 31123,
+      "key": "4092422631",
+      "artist": "sombr"
+    },
+    {
+      "id": "hate-that-i-made-you-love-me",
+      "answer": "Hate That I Made You Love Me",
+      "tier": 1,
+      "wiki": "Hate That I Made You Love Me",
+      "views": 29620,
+      "key": "4045817471",
+      "artist": "Ariana Grande"
+    },
+    {
+      "id": "man-i-need",
+      "answer": "Man I Need",
+      "tier": 1,
+      "wiki": "Man I Need",
+      "views": 25478,
+      "key": "3503857201",
+      "artist": "Olivia Dean"
+    },
+    {
+      "id": "stupid-song",
+      "answer": "Stupid Song",
+      "tier": 1,
+      "wiki": "Stupid Song",
+      "views": 24317,
+      "key": "4078104881",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "id": "bby-wow",
+      "answer": "Bby Wow",
+      "tier": 2,
+      "wiki": "Bby Wow",
+      "views": 24048,
+      "key": "4208859922",
+      "artist": "KAROL G"
+    },
+    {
+      "id": "drop-dead",
+      "answer": "Drop Dead",
+      "tier": 1,
+      "wiki": "Drop Dead",
+      "views": 22546,
+      "key": "3965376601",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "id": "movin-to-the-sun",
+      "answer": "Movin' to the Sun",
+      "tier": 3,
+      "wiki": "Movin' to the Sun",
+      "views": 22267,
+      "key": "4019797791",
+      "artist": "HUGEL"
+    },
+    {
+      "id": "ordinary",
+      "answer": "Ordinary",
+      "tier": 1,
+      "wiki": "Ordinary (Alex Warren song)",
+      "views": 21761,
+      "key": "3210709941",
+      "artist": "Alex Warren"
+    },
+    {
+      "id": "dai-dai",
+      "answer": "Dai Dai",
+      "tier": 1,
+      "wiki": "Dai Dai",
+      "views": 20684,
+      "key": "4015341011",
+      "artist": "Shakira"
+    },
+    {
+      "id": "loser",
+      "answer": "Loser",
+      "tier": 3,
+      "wiki": "Loser (Tame Impala song)",
+      "views": 19026,
+      "key": "3602329332",
+      "artist": "Tame Impala"
+    },
+    {
+      "id": "last-thing-you-need",
+      "answer": "Last Thing You Need",
+      "tier": 3,
+      "wiki": "Last Thing You Need",
+      "views": 18871,
+      "key": "4343840852",
+      "artist": "Morgan Wallen"
+    },
+    {
+      "id": "midnight-sun",
+      "answer": "Midnight Sun",
+      "tier": 1,
+      "wiki": "Midnight Sun (Zara Larsson song)",
+      "views": 18831,
+      "key": "3401554271",
+      "artist": "Zara Larsson"
+    },
+    {
+      "id": "cleveland",
+      "answer": "Cleveland!",
+      "tier": 2,
+      "wiki": "Cleveland!",
+      "views": 17442,
+      "key": "4304169622",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "opalite",
+      "answer": "Opalite",
+      "tier": 1,
+      "wiki": "Opalite (song)",
+      "views": 16946,
+      "key": "3579685451",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "so-easy-to-fall-in-love",
+      "answer": "So Easy (To Fall in Love)",
+      "tier": 1,
+      "wiki": "So Easy (To Fall in Love)",
+      "views": 16148,
+      "key": "3562948071",
+      "artist": "Olivia Dean"
+    },
+    {
+      "id": "i-just-might",
+      "answer": "I Just Might",
+      "tier": 1,
+      "wiki": "I Just Might",
+      "views": 15754,
+      "key": "3763842212",
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "petal",
+      "answer": "Petal",
+      "tier": 2,
+      "wiki": "Petal (song)",
+      "views": 15692,
+      "key": "4182547602",
+      "artist": "Ariana Grande"
+    },
+    {
+      "id": "great-expectation",
+      "answer": "Great Expectation",
+      "tier": 2,
+      "wiki": "Great Expectation (song)",
+      "views": 15131,
+      "key": "4115963491",
+      "artist": "SIENNA SPIRO"
+    },
+    {
+      "id": "self-aware",
+      "answer": "Self Aware",
+      "tier": 3,
+      "wiki": "Self Aware",
+      "views": 14998,
+      "key": "3848530521",
+      "artist": "Temper City"
+    },
+    {
+      "id": "babydoll",
+      "answer": "Babydoll",
+      "tier": 2,
+      "wiki": "Babydoll (Dominic Fike song)",
+      "views": 14545,
+      "key": "564326662",
+      "artist": "Dominic Fike"
+    },
+    {
+      "id": "back-to-friends",
+      "answer": "Back to Friends",
+      "tier": 1,
+      "wiki": "Back to Friends",
+      "views": 13870,
+      "key": "3151351511",
+      "artist": "sombr"
+    },
+    {
+      "id": "risk-it-all",
+      "answer": "Risk It All",
+      "tier": 1,
+      "wiki": "Risk It All (Bruno Mars song)",
+      "views": 13716,
+      "key": "3867905081",
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "love-sensation",
+      "answer": "Love Sensation",
+      "tier": 3,
+      "wiki": "Love Sensation (Madonna song)",
+      "views": 13492,
+      "key": "3988410741",
+      "artist": "Madonna"
+    },
+    {
+      "id": "janice-stfu",
+      "answer": "Janice STFU",
+      "tier": 2,
+      "wiki": "Janice STFU",
+      "views": 13112,
+      "key": "4022917771",
+      "artist": "Drake"
+    },
+    {
+      "id": "die-on-this-hill",
+      "answer": "Die on This Hill",
+      "tier": 1,
+      "wiki": "Die on This Hill",
+      "views": 12990,
+      "key": "3584616411",
+      "artist": "SIENNA SPIRO"
+    },
+    {
+      "id": "be-her",
+      "answer": "Be Her",
+      "tier": 1,
+      "wiki": "Be Her",
+      "views": 12573,
+      "key": "3834003271",
+      "artist": "Ella Langley"
+    },
+    {
+      "id": "lies",
+      "answer": "Lies",
+      "tier": 2,
+      "wiki": "Lies (Zach Bryan song)",
+      "views": 11422,
+      "key": "4348885352",
+      "artist": "Zach Bryan"
+    },
+    {
+      "id": "mr-know-it-all",
+      "answer": "Mr. Know It All",
+      "tier": 2,
+      "wiki": "Mr. Know It All (Teddy Swims song)",
+      "views": 10703,
+      "key": "3931143901",
+      "artist": "Teddy Swims"
+    },
+    {
+      "id": "dtmf",
+      "answer": "DTMF",
+      "tier": 1,
+      "wiki": "DTMF (song)",
+      "views": 9843,
+      "key": "3171003131",
+      "artist": "Bad Bunny"
+    },
+    {
+      "id": "elizabeth-taylor",
+      "answer": "Elizabeth Taylor",
+      "tier": 2,
+      "wiki": "Elizabeth Taylor (song)",
+      "views": 8691,
+      "key": "3579685441",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "loving-life-again",
+      "answer": "Loving Life Again",
+      "tier": 2,
+      "wiki": "Loving Life Again",
+      "views": 8373,
+      "key": "3904211281",
+      "artist": "Ella Langley"
+    },
+    {
+      "id": "dead-fresh",
+      "answer": "Dead Fresh",
+      "tier": 3,
+      "wiki": "Dead Fresh",
+      "views": 8162,
+      "key": "4158680742",
+      "artist": "Lil Baby"
+    },
+    {
+      "id": "american-girls",
+      "answer": "American Girls",
+      "tier": 1,
+      "wiki": "American Girls (Harry Styles song)",
+      "views": 7938,
+      "key": "3881984641",
+      "artist": "Harry Styles"
+    },
+    {
+      "id": "the-great-divide",
+      "answer": "The Great Divide",
+      "tier": 2,
+      "wiki": "The Great Divide (Noah Kahan song)",
+      "views": 7736,
+      "key": "3811429572",
+      "artist": "Noah Kahan"
+    },
+    {
+      "id": "aperture",
+      "answer": "Aperture",
+      "tier": 1,
+      "wiki": "Aperture (song)",
+      "views": 7693,
+      "key": "3791401032",
+      "artist": "Harry Styles"
+    },
+    {
+      "id": "e85",
+      "answer": "E85",
+      "tier": 2,
+      "wiki": "E85 (song)",
+      "views": 7654,
+      "key": "3812245442",
+      "artist": "Don Toliver"
+    },
+    {
+      "id": "i-can-t-love-you-anymore",
+      "answer": "I Can't Love You Anymore",
+      "tier": 2,
+      "wiki": "I Can't Love You Anymore (Ella Langley and Morgan Wallen song)",
+      "views": 7285,
+      "key": "3978161521",
+      "artist": "Ella Langley"
+    },
+    {
+      "id": "a-couple-minutes",
+      "answer": "A Couple Minutes",
+      "tier": 3,
+      "wiki": "A Couple Minutes",
+      "views": 6765,
+      "key": "3562948141",
+      "artist": "Olivia Dean"
+    },
+    {
+      "id": "let-em-know",
+      "answer": "Let 'Em Know",
+      "tier": 3,
+      "wiki": "Let 'Em Know",
+      "views": 6691,
+      "key": "3781530412",
+      "artist": "T.I."
+    },
+    {
+      "id": "honeybee",
+      "answer": "Honeybee",
+      "tier": 2,
+      "wiki": "Honeybee (song)",
+      "views": 6564,
+      "key": "4078104901",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "id": "solar-eclipse",
+      "answer": "Solar Eclipse",
+      "tier": 3,
+      "wiki": "Solar Eclipse (Drake song)",
+      "views": 6258,
+      "key": "4321519892",
+      "artist": "Drake"
+    },
+    {
+      "id": "daisies",
+      "answer": "Daisies",
+      "tier": 1,
+      "wiki": "Daisies (Justin Bieber song)",
+      "views": 6251,
+      "key": "3454558661",
+      "artist": "Justin Bieber"
+    },
+    {
+      "id": "earrings",
+      "answer": "Earrings",
+      "tier": 2,
+      "wiki": "Earrings (song)",
+      "views": 6231,
+      "key": "2732302771",
+      "artist": "Malcolm Todd"
+    },
+    {
+      "id": "tit-for-tat",
+      "answer": "Tit for Tat",
+      "tier": 2,
+      "wiki": "Tit for Tat (Tate McRae song)",
+      "views": 5903,
+      "key": "3569857331",
+      "artist": "Tate McRae"
+    },
+    {
+      "id": "spend-dat",
+      "answer": "Spend Dat",
+      "tier": 3,
+      "wiki": "Spend Dat",
+      "views": 5879,
+      "key": "3966979401",
+      "artist": "Yung Miami"
+    },
+    {
+      "id": "orbiter",
+      "answer": "Orbiter",
+      "tier": 3,
+      "wiki": "Orbiter (song)",
+      "views": 5838,
+      "key": "3979667931",
+      "artist": "Noah Kahan"
+    },
+    {
+      "id": "yukon",
+      "answer": "Yukon",
+      "tier": 2,
+      "wiki": "Yukon (song)",
+      "views": 5596,
+      "key": "3454558671",
+      "artist": "Justin Bieber"
+    },
+    {
+      "id": "hit-the-wall",
+      "answer": "Hit the Wall",
+      "tier": 2,
+      "wiki": "Hit the Wall",
+      "views": 5279,
+      "key": "4154987102",
+      "artist": "Gracie Abrams"
+    },
+    {
+      "id": "been-by-now",
+      "answer": "Been By Now",
+      "tier": 2,
+      "wiki": "Been By Now",
+      "views": 5148,
+      "key": "4167204822",
+      "artist": "Morgan Wallen"
+    },
+    {
+      "id": "babylon",
+      "answer": "Babylon",
+      "tier": 3,
+      "wiki": "Babylon (Taylor Swift song)",
+      "views": 5028,
+      "key": "4304169642",
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "nuevayol",
+      "answer": "Nuevayol",
+      "tier": 3,
+      "wiki": "Nuevayol",
+      "views": 4642,
+      "key": "3171002981",
+      "artist": "Bad Bunny"
+    },
+    {
+      "id": "mutt",
+      "answer": "Mutt",
+      "tier": 2,
+      "wiki": "Mutt (Leon Thomas song)",
+      "views": 4569,
+      "key": "2929833161",
+      "artist": "Leon Thomas"
+    },
+    {
+      "id": "freakin-out",
+      "answer": "Freakin' Out",
+      "tier": 3,
+      "wiki": "Freakin' Out (Dexter and the Moonrocks song)",
+      "views": 4557,
+      "key": "3880025181",
+      "artist": "Dexter and The Moonrocks"
+    },
+    {
+      "id": "what-you-saying",
+      "answer": "What You Saying",
+      "tier": 3,
+      "wiki": "What You Saying",
+      "views": 4478,
+      "key": "3734606262",
+      "artist": "Lil Uzi Vert"
+    },
+    {
+      "id": "fever-dream",
+      "answer": "Fever Dream",
+      "tier": 2,
+      "wiki": "Fever Dream (song)",
+      "views": 4451,
+      "key": "3869647201",
+      "artist": "Alex Warren"
+    },
+    {
+      "id": "when-did-you-get-hot",
+      "answer": "When Did You Get Hot?",
+      "tier": 2,
+      "wiki": "When Did You Get Hot?",
+      "views": 4219,
+      "key": "3529873551",
+      "artist": "Sabrina Carpenter"
+    },
+    {
+      "id": "what-you-need",
+      "answer": "What You Need",
+      "tier": 3,
+      "wiki": "What You Need (Tems song)",
+      "views": 4085,
+      "key": "3661467392",
+      "artist": "Tems"
+    },
+    {
+      "id": "baile-inolvidable",
+      "answer": "Baile Inolvidable",
+      "tier": 3,
+      "wiki": "Baile Inolvidable",
+      "views": 3703,
+      "key": "3171003001",
+      "artist": "Bad Bunny"
+    },
+    {
+      "id": "body",
+      "answer": "Body",
+      "tier": 3,
+      "wiki": "Body (Don Toliver song)",
+      "views": 3486,
+      "key": "3812245452",
+      "artist": "Don Toliver"
+    },
+    {
+      "id": "ran-to-atlanta",
+      "answer": "Ran to Atlanta",
+      "tier": 3,
+      "wiki": "Ran to Atlanta",
+      "views": 3148,
+      "key": "4022917781",
+      "artist": "Drake"
+    },
+    {
+      "id": "iloveitiloveitiloveit",
+      "answer": "Iloveitiloveitiloveit",
+      "tier": 2,
+      "wiki": "Iloveitiloveitiloveit",
+      "views": 2593,
+      "key": "3763687462",
+      "artist": "Bella Kay"
+    },
+    {
+      "id": "hell-at-night",
+      "answer": "Hell at Night",
+      "tier": 3,
+      "wiki": "Hell at Night",
+      "views": 2560,
+      "key": "3472732981",
+      "artist": "BigXthaPlug"
+    },
+    {
+      "id": "2-hard-4-the-radio",
+      "answer": "2 Hard 4 the Radio",
+      "tier": 3,
+      "wiki": "2 Hard 4 the Radio",
+      "views": 2544,
+      "key": "4022917861",
+      "artist": "Drake"
+    },
+    {
+      "id": "it-depends",
+      "answer": "It Depends",
+      "tier": 3,
+      "wiki": "It Depends",
+      "views": 2483,
+      "key": "3473370681",
+      "artist": "Chris Brown"
+    },
+    {
+      "id": "dandelion",
+      "answer": "Dandelion",
+      "tier": 3,
+      "wiki": "Dandelion (Ella Langley song)",
+      "views": 2402,
+      "key": "3945147701",
+      "artist": "Ella Langley"
+    },
+    {
+      "id": "pop-dat-thang",
+      "answer": "Pop Dat Thang",
+      "tier": 3,
+      "wiki": "Pop Dat Thang",
+      "views": 2400,
+      "key": "3789424042",
+      "artist": "DaBaby"
+    },
+    {
+      "id": "beautiful-things",
+      "answer": "Beautiful Things",
+      "tier": 3,
+      "wiki": "Beautiful Things (Megan Moroney song)",
+      "views": 2348,
+      "key": "3612077412",
+      "artist": "Megan Moroney"
+    },
+    {
+      "id": "i-run",
+      "answer": "I Run",
+      "tier": 3,
+      "wiki": "I Run",
+      "views": 2260,
+      "key": "3670988772",
+      "artist": "HAVEN."
+    },
+    {
+      "id": "doors",
+      "answer": "Doors",
+      "tier": 3,
+      "wiki": "Doors (song)",
+      "views": 2227,
+      "key": "3974113431",
+      "artist": "Noah Kahan"
+    },
+    {
+      "id": "free-your-mind",
+      "answer": "Free Your Mind",
+      "tier": 3,
+      "wiki": "Free Your Mind (Prospa and Cloonee song)",
+      "views": 2222,
+      "key": "3892792631",
+      "artist": "Prospa"
+    },
+    {
+      "id": "white-keys",
+      "answer": "White Keys",
+      "tier": 3,
+      "wiki": "White Keys",
+      "views": 2150,
+      "key": "3651959272",
+      "artist": "Dominic Fike"
+    },
+    {
+      "id": "don-t-we",
+      "answer": "Don't We",
+      "tier": 3,
+      "wiki": "Don't We",
+      "views": 1841,
+      "key": "3366677031",
+      "artist": "Morgan Wallen"
+    },
+    {
+      "id": "make-them-pay",
+      "answer": "Make Them Pay",
+      "tier": 3,
+      "wiki": "Make Them Pay",
+      "views": 1820,
+      "key": "4022917801",
+      "artist": "Drake"
+    },
+    {
+      "id": "rethink-some-things",
+      "answer": "Rethink Some Things",
+      "tier": 4,
+      "wiki": "Rethink Some Things",
+      "views": 1811,
+      "key": "3899622791",
+      "artist": "Luke Combs"
+    },
+    {
+      "id": "national-treasures",
+      "answer": "National Treasures",
+      "tier": 4,
+      "wiki": "National Treasures (song)",
+      "views": 1693,
+      "key": "4022917821",
+      "artist": "Drake"
+    },
+    {
+      "id": "fdo",
+      "answer": "FDO",
+      "tier": 4,
+      "wiki": "FDO (song)",
+      "views": 1611,
+      "key": "3709277472",
+      "artist": "Pooh Shiesty"
+    },
+    {
+      "id": "the-fall",
+      "answer": "The Fall",
+      "tier": 4,
+      "wiki": "The Fall (Cody Johnson song)",
+      "views": 1558,
+      "key": "2999575431",
+      "artist": "Cody Johnson"
+    },
+    {
+      "id": "i-got-better",
+      "answer": "I Got Better",
+      "tier": 4,
+      "wiki": "I Got Better",
+      "views": 1469,
+      "key": "3366676191",
+      "artist": "Morgan Wallen"
+    },
+    {
+      "id": "whisper-my-name",
+      "answer": "Whisper My Name",
+      "tier": 4,
+      "wiki": "Whisper My Name (Drake song)",
+      "views": 1367,
+      "key": "4022917761",
+      "artist": "Drake"
+    },
+    {
+      "id": "be-by-you",
+      "answer": "Be By You",
+      "tier": 3,
+      "wiki": "Be By You",
+      "views": 1298,
+      "key": "3838327301",
+      "artist": "Luke Combs"
+    },
+    {
+      "id": "20-cigarettes",
+      "answer": "20 Cigarettes",
+      "tier": 4,
+      "wiki": "20 Cigarettes (song)",
+      "views": 1214,
+      "key": "3366676291",
+      "artist": "Morgan Wallen"
+    },
+    {
+      "id": "sleepless-in-a-hotel-room",
+      "answer": "Sleepless in a Hotel Room",
+      "tier": 3,
+      "wiki": "Sleepless in a Hotel Room",
+      "views": 1194,
+      "key": "3726350952",
+      "artist": "Luke Combs"
+    },
+    {
+      "id": "brunette",
+      "answer": "Brunette",
+      "tier": 4,
+      "wiki": "Brunette (song)",
+      "views": 1167,
+      "key": "3329748031",
+      "artist": "Tucker Wetmore"
+    },
+    {
+      "id": "better-me-for-you-brown-eyes",
+      "answer": "Better Me for You (Brown Eyes)",
+      "tier": 4,
+      "wiki": "Better Me for You (Brown Eyes)",
+      "views": 1151,
+      "key": "3092229871",
+      "artist": "Max McNown"
+    },
+    {
+      "id": "don-t-tell-on-me",
+      "answer": "Don't Tell on Me",
+      "tier": 4,
+      "wiki": "Don't Tell on Me",
+      "views": 1086,
+      "key": "3856038511",
+      "artist": "Jason Aldean"
+    },
+    {
+      "id": "motion-party",
+      "answer": "Motion Party",
+      "tier": 4,
+      "wiki": "Motion Party",
+      "views": 1065,
+      "key": "3879836431",
+      "artist": "BossMan Dlow"
+    },
+    {
+      "id": "days-like-these",
+      "answer": "Days Like These",
+      "tier": 4,
+      "wiki": "Days Like These (Luke Combs song)",
+      "views": 1013,
+      "key": "3899622721",
+      "artist": "Luke Combs"
+    },
+    {
+      "id": "i-ain-t-comin-back",
+      "answer": "I Ain't Comin' Back",
+      "tier": 4,
+      "wiki": "I Ain't Comin' Back",
+      "views": 1003,
+      "key": "3326163551",
+      "artist": "Morgan Wallen"
+    },
+    {
+      "id": "change-my-mind",
+      "answer": "Change My Mind",
+      "tier": 4,
+      "wiki": "Change My Mind (Riley Green song)",
+      "views": 984,
+      "key": "3018433121",
+      "artist": "Riley Green"
+    },
+    {
+      "id": "make-them-cry",
+      "answer": "Make Them Cry",
+      "tier": 4,
+      "wiki": "Make Them Cry",
+      "views": 875,
+      "key": "4022917741",
+      "artist": "Drake"
+    }
+  ]
+}

@@ -1,0 +1,1810 @@
+{
+  "source": "deezer",
+  "from": [
+    "List of Spotify streaming records"
+  ],
+  "built": "2026-12-15",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "gangnam-style",
+      "answer": "Gangnam Style",
+      "tier": 1,
+      "wiki": "Gangnam Style",
+      "views": 53240,
+      "key": "60726278",
+      "artist": "Psy"
+    },
+    {
+      "id": "gangsta-s-paradise",
+      "answer": "Gangsta's Paradise",
+      "tier": 1,
+      "wiki": "Gangsta's Paradise",
+      "views": 47148,
+      "key": "1584416372",
+      "artist": "Coolio"
+    },
+    {
+      "id": "not-like-us",
+      "answer": "Not Like Us",
+      "tier": 1,
+      "wiki": "Not Like Us",
+      "views": 37805,
+      "key": "2783963122",
+      "artist": "Kendrick Lamar"
+    },
+    {
+      "id": "low",
+      "answer": "Low",
+      "tier": 1,
+      "wiki": "Low (Flo Rida song)",
+      "views": 29629,
+      "key": "717358",
+      "artist": "Flo Rida"
+    },
+    {
+      "id": "lose-yourself",
+      "answer": "Lose Yourself",
+      "tier": 1,
+      "wiki": "Lose Yourself",
+      "views": 28484,
+      "key": "1109731",
+      "artist": "Eminem"
+    },
+    {
+      "id": "empire-state-of-mind",
+      "answer": "Empire State of Mind",
+      "tier": 1,
+      "wiki": "Empire State of Mind",
+      "views": 23970,
+      "key": "90533119",
+      "artist": "JAŸ-Z"
+    },
+    {
+      "id": "california-love",
+      "answer": "California Love",
+      "tier": 1,
+      "wiki": "California Love",
+      "views": 21880,
+      "key": "87960517",
+      "artist": "2Pac"
+    },
+    {
+      "id": "ice-ice-baby",
+      "answer": "Ice Ice Baby",
+      "tier": 1,
+      "wiki": "Ice Ice Baby",
+      "views": 21850,
+      "key": "2397026",
+      "artist": "Vanilla Ice"
+    },
+    {
+      "id": "it-wasn-t-me",
+      "answer": "It Wasn't Me",
+      "tier": 1,
+      "wiki": "It Wasn't Me",
+      "views": 21637,
+      "key": "620264642",
+      "artist": "Shaggy"
+    },
+    {
+      "id": "old-town-road",
+      "answer": "Old Town Road",
+      "tier": 1,
+      "wiki": "Old Town Road",
+      "views": 21404,
+      "key": "699056262",
+      "artist": "Lil Nas X"
+    },
+    {
+      "id": "this-is-america",
+      "answer": "This Is America",
+      "tier": 1,
+      "wiki": "This Is America",
+      "views": 20266,
+      "key": "496157642",
+      "artist": "Childish Gambino"
+    },
+    {
+      "id": "let-s-get-it-started",
+      "answer": "Let's Get It Started",
+      "tier": 1,
+      "wiki": "Let's Get It Started",
+      "views": 19875,
+      "key": "2435238",
+      "artist": "The Black Eyed Peas"
+    },
+    {
+      "id": "clint-eastwood",
+      "answer": "Clint Eastwood",
+      "tier": 1,
+      "wiki": "Clint Eastwood (song)",
+      "views": 19521,
+      "key": "3100444",
+      "artist": "Gorillaz"
+    },
+    {
+      "id": "u-can-t-touch-this",
+      "answer": "U Can't Touch This",
+      "tier": 1,
+      "wiki": "U Can't Touch This",
+      "views": 19294,
+      "key": "3136389",
+      "artist": "MC Hammer"
+    },
+    {
+      "id": "jump-around",
+      "answer": "Jump Around",
+      "tier": 1,
+      "wiki": "Jump Around",
+      "views": 18856,
+      "key": "1584589772",
+      "artist": "House Of Pain"
+    },
+    {
+      "id": "in-da-club",
+      "answer": "In da Club",
+      "tier": 1,
+      "wiki": "In da Club",
+      "views": 17290,
+      "key": "145429536",
+      "artist": "50 Cent"
+    },
+    {
+      "id": "ms-jackson",
+      "answer": "Ms. Jackson",
+      "tier": 1,
+      "wiki": "Ms. Jackson",
+      "views": 15530,
+      "key": "963042",
+      "artist": "OutKast"
+    },
+    {
+      "id": "the-real-slim-shady",
+      "answer": "The Real Slim Shady",
+      "tier": 1,
+      "wiki": "The Real Slim Shady",
+      "views": 15307,
+      "key": "1109737",
+      "artist": "Eminem"
+    },
+    {
+      "id": "it-was-a-good-day",
+      "answer": "It Was a Good Day",
+      "tier": 1,
+      "wiki": "It Was a Good Day",
+      "views": 14944,
+      "key": "3099876",
+      "artist": "Ice Cube"
+    },
+    {
+      "id": "love-the-way-you-lie",
+      "answer": "Love the Way You Lie",
+      "tier": 1,
+      "wiki": "Love the Way You Lie",
+      "views": 14600,
+      "key": "6461440",
+      "artist": "Eminem"
+    },
+    {
+      "id": "all-of-the-lights",
+      "answer": "All of the Lights",
+      "tier": 1,
+      "wiki": "All of the Lights",
+      "views": 14578,
+      "key": "7667061",
+      "artist": "Kanye West"
+    },
+    {
+      "id": "lollipop",
+      "answer": "Lollipop",
+      "tier": 1,
+      "wiki": "Lollipop (Lil Wayne song)",
+      "views": 14315,
+      "key": "884266",
+      "artist": "Lil Wayne"
+    },
+    {
+      "id": "without-me",
+      "answer": "Without Me",
+      "tier": 1,
+      "wiki": "Without Me (Eminem song)",
+      "views": 13843,
+      "key": "916424",
+      "artist": "Eminem"
+    },
+    {
+      "id": "stronger",
+      "answer": "Stronger",
+      "tier": 1,
+      "wiki": "Stronger (Kanye West song)",
+      "views": 13135,
+      "key": "630827242",
+      "artist": "Kanye West"
+    },
+    {
+      "id": "still-d-r-e",
+      "answer": "Still D.R.E.",
+      "tier": 1,
+      "wiki": "Still D.R.E.",
+      "views": 13126,
+      "key": "128743581",
+      "artist": "Dr. Dre"
+    },
+    {
+      "id": "99-problems",
+      "answer": "99 Problems",
+      "tier": 1,
+      "wiki": "99 Problems",
+      "views": 12514,
+      "key": "7646476",
+      "artist": "JAŸ-Z"
+    },
+    {
+      "id": "regulate",
+      "answer": "Regulate",
+      "tier": 1,
+      "wiki": "Regulate (song)",
+      "views": 11749,
+      "key": "953902",
+      "artist": "Warren G"
+    },
+    {
+      "id": "through-the-wire",
+      "answer": "Through the Wire",
+      "tier": 1,
+      "wiki": "Through the Wire",
+      "views": 11633,
+      "key": "528869611",
+      "artist": "Kanye West"
+    },
+    {
+      "id": "gold-digger",
+      "answer": "Gold Digger",
+      "tier": 1,
+      "wiki": "Gold Digger (Kanye West song)",
+      "views": 11539,
+      "key": "1184309",
+      "artist": "Kanye West"
+    },
+    {
+      "id": "can-t-hold-us",
+      "answer": "Can't Hold Us",
+      "tier": 1,
+      "wiki": "Can't Hold Us",
+      "views": 11516,
+      "key": "61424044",
+      "artist": "Macklemore"
+    },
+    {
+      "id": "luther",
+      "answer": "Luther",
+      "tier": 1,
+      "wiki": "Luther (song)",
+      "views": 11376,
+      "key": "3106586641",
+      "artist": "Kendrick Lamar"
+    },
+    {
+      "id": "sunflower",
+      "answer": "Sunflower",
+      "tier": 1,
+      "wiki": "Sunflower (Post Malone and Swae Lee song)",
+      "views": 11171,
+      "key": "602456552",
+      "artist": "Post Malone"
+    },
+    {
+      "id": "o-p-p",
+      "answer": "O.P.P.",
+      "tier": 1,
+      "wiki": "O.P.P. (song)",
+      "views": 11053,
+      "key": "1584432772",
+      "artist": "Naughty By Nature"
+    },
+    {
+      "id": "anaconda",
+      "answer": "Anaconda",
+      "tier": 1,
+      "wiki": "Anaconda (song)",
+      "views": 11046,
+      "key": "91543346",
+      "artist": "Nicki Minaj"
+    },
+    {
+      "id": "hypnotize",
+      "answer": "Hypnotize",
+      "tier": 1,
+      "wiki": "Hypnotize (The Notorious B.I.G. song)",
+      "views": 10752,
+      "key": "3616651",
+      "artist": "The Notorious B.I.G."
+    },
+    {
+      "id": "rap-god",
+      "answer": "Rap God",
+      "tier": 1,
+      "wiki": "Rap God",
+      "views": 10476,
+      "key": "72160314",
+      "artist": "Eminem"
+    },
+    {
+      "id": "my-name-is",
+      "answer": "My Name Is",
+      "tier": 1,
+      "wiki": "My Name Is",
+      "views": 10469,
+      "key": "1109729",
+      "artist": "Eminem"
+    },
+    {
+      "id": "hotline-bling",
+      "answer": "Hotline Bling",
+      "tier": 1,
+      "wiki": "Hotline Bling",
+      "views": 10264,
+      "key": "124603286",
+      "artist": "Drake"
+    },
+    {
+      "id": "thrift-shop",
+      "answer": "Thrift Shop",
+      "tier": 1,
+      "wiki": "Thrift Shop",
+      "views": 10216,
+      "key": "61424045",
+      "artist": "Macklemore & Ryan Lewis"
+    },
+    {
+      "id": "fight-the-power",
+      "answer": "Fight the Power",
+      "tier": 1,
+      "wiki": "Fight the Power (Public Enemy song)",
+      "views": 9965,
+      "key": "2120901",
+      "artist": "Public Enemy"
+    },
+    {
+      "id": "hot-in-herre",
+      "answer": "Hot in Herre",
+      "tier": 1,
+      "wiki": "Hot in Herre",
+      "views": 9470,
+      "key": "2447436",
+      "artist": "Nelly"
+    },
+    {
+      "id": "day-n-nite",
+      "answer": "Day 'n' Nite",
+      "tier": 1,
+      "wiki": "Day 'n' Nite",
+      "views": 9462,
+      "key": "929199652",
+      "artist": "Kid Cudi"
+    },
+    {
+      "id": "mo-money-mo-problems",
+      "answer": "Mo Money Mo Problems",
+      "tier": 1,
+      "wiki": "Mo Money Mo Problems",
+      "views": 9400,
+      "key": "1256900902",
+      "artist": "The Notorious B.I.G."
+    },
+    {
+      "id": "the-humpty-dance",
+      "answer": "The Humpty Dance",
+      "tier": 1,
+      "wiki": "The Humpty Dance",
+      "views": 9262,
+      "key": "1584428782",
+      "artist": "Digital Underground"
+    },
+    {
+      "id": "bodak-yellow",
+      "answer": "Bodak Yellow",
+      "tier": 1,
+      "wiki": "Bodak Yellow",
+      "views": 9169,
+      "key": "373063001",
+      "artist": "Cardi B"
+    },
+    {
+      "id": "get-low",
+      "answer": "Get Low",
+      "tier": 1,
+      "wiki": "Get Low (Lil Jon & the East Side Boyz song)",
+      "views": 9153,
+      "key": "2591105",
+      "artist": "Lil Jon & The East Side Boyz"
+    },
+    {
+      "id": "party-up",
+      "answer": "Party Up",
+      "tier": 1,
+      "wiki": "Party Up (Up in Here)",
+      "views": 9148,
+      "key": "553801682",
+      "artist": "DMX"
+    },
+    {
+      "id": "big-pimpin",
+      "answer": "Big Pimpin'",
+      "tier": 1,
+      "wiki": "Big Pimpin'",
+      "views": 9148,
+      "key": "3947651011",
+      "artist": "JAŸ-Z"
+    },
+    {
+      "id": "sicko-mode",
+      "answer": "Sicko Mode",
+      "tier": 1,
+      "wiki": "Sicko Mode",
+      "views": 9044,
+      "key": "536421002",
+      "artist": "Travis Scott"
+    },
+    {
+      "id": "funky-cold-medina",
+      "answer": "Funky Cold Medina",
+      "tier": 1,
+      "wiki": "Funky Cold Medina",
+      "views": 8870,
+      "key": "84364037",
+      "artist": "Tone-Loc"
+    },
+    {
+      "id": "black-and-yellow",
+      "answer": "Black and Yellow",
+      "tier": 1,
+      "wiki": "Black and Yellow",
+      "views": 8864,
+      "key": "8035981",
+      "artist": "Wiz Khalifa"
+    },
+    {
+      "id": "boom-boom-pow",
+      "answer": "Boom Boom Pow",
+      "tier": 1,
+      "wiki": "Boom Boom Pow",
+      "views": 8725,
+      "key": "7706034",
+      "artist": "The Black Eyed Peas"
+    },
+    {
+      "id": "how-do-u-want-it",
+      "answer": "How Do U Want It",
+      "tier": 1,
+      "wiki": "How Do U Want It",
+      "views": 8658,
+      "key": "1510293652",
+      "artist": "2Pac"
+    },
+    {
+      "id": "slow-jamz",
+      "answer": "Slow Jamz",
+      "tier": 1,
+      "wiki": "Slow Jamz",
+      "views": 8606,
+      "key": "528869541",
+      "artist": "Twista"
+    },
+    {
+      "id": "god-s-plan",
+      "answer": "God's Plan",
+      "tier": 1,
+      "wiki": "God's Plan (song)",
+      "views": 8395,
+      "key": "533609232",
+      "artist": "Drake"
+    },
+    {
+      "id": "drop-it-like-it-s-hot",
+      "answer": "Drop It Like It's Hot",
+      "tier": 1,
+      "wiki": "Drop It Like It's Hot",
+      "views": 8374,
+      "key": "429125352",
+      "artist": "Snoop Dogg"
+    },
+    {
+      "id": "push-it",
+      "answer": "Push It",
+      "tier": 1,
+      "wiki": "Push It (Salt-n-Pepa song)",
+      "views": 8258,
+      "key": "537989342",
+      "artist": "Salt-N-Pepa"
+    },
+    {
+      "id": "candy-shop",
+      "answer": "Candy Shop",
+      "tier": 1,
+      "wiki": "Candy Shop",
+      "views": 8231,
+      "key": "145429544",
+      "artist": "50 Cent"
+    },
+    {
+      "id": "fancy",
+      "answer": "Fancy",
+      "tier": 1,
+      "wiki": "Fancy (Iggy Azalea song)",
+      "views": 8163,
+      "key": "77485391",
+      "artist": "Iggy Azalea"
+    },
+    {
+      "id": "tha-crossroads",
+      "answer": "Tha Crossroads",
+      "tier": 1,
+      "wiki": "Tha Crossroads",
+      "views": 8023,
+      "key": "134651738",
+      "artist": "Bone Thugs-N-Harmony"
+    },
+    {
+      "id": "nuthin-but-a-g-thang",
+      "answer": "Nuthin' but a G Thang",
+      "tier": 2,
+      "wiki": "Nuthin' but a 'G' Thang",
+      "views": 7923,
+      "key": "2132919007",
+      "artist": "Dr. Dre"
+    },
+    {
+      "id": "big-poppa",
+      "answer": "Big Poppa",
+      "tier": 2,
+      "wiki": "Big Poppa",
+      "views": 7848,
+      "key": "3616650",
+      "artist": "The Notorious B.I.G."
+    },
+    {
+      "id": "jump",
+      "answer": "Jump",
+      "tier": 2,
+      "wiki": "Jump (Kris Kross song)",
+      "views": 7840,
+      "key": "1056838",
+      "artist": "Kris Kross"
+    },
+    {
+      "id": "the-next-episode",
+      "answer": "The Next Episode",
+      "tier": 2,
+      "wiki": "The Next Episode",
+      "views": 7587,
+      "key": "128743595",
+      "artist": "Dr. Dre"
+    },
+    {
+      "id": "live-your-life",
+      "answer": "Live Your Life",
+      "tier": 2,
+      "wiki": "Live Your Life (T.I. song)",
+      "views": 7527,
+      "key": "383741911",
+      "artist": "T.I."
+    },
+    {
+      "id": "power",
+      "answer": "Power",
+      "tier": 2,
+      "wiki": "Power (Kanye West song)",
+      "views": 7490,
+      "key": "7667059",
+      "artist": "Kanye West"
+    },
+    {
+      "id": "dear-mama",
+      "answer": "Dear Mama",
+      "tier": 2,
+      "wiki": "Dear Mama",
+      "views": 7452,
+      "key": "12901264",
+      "artist": "2Pac"
+    },
+    {
+      "id": "mind-playing-tricks-on-me",
+      "answer": "Mind Playing Tricks on Me",
+      "tier": 2,
+      "wiki": "Mind Playing Tricks on Me",
+      "views": 7379,
+      "key": "3357435491",
+      "artist": "Geto Boys"
+    },
+    {
+      "id": "nothin-on-you",
+      "answer": "Nothin' on You",
+      "tier": 2,
+      "wiki": "Nothin' on You",
+      "views": 7371,
+      "key": "5979884",
+      "artist": "B.o.B"
+    },
+    {
+      "id": "men-in-black",
+      "answer": "Men in Black",
+      "tier": 2,
+      "wiki": "Men in Black (song)",
+      "views": 7364,
+      "key": "626417",
+      "artist": "Will Smith"
+    },
+    {
+      "id": "lucid-dreams",
+      "answer": "Lucid Dreams",
+      "tier": 2,
+      "wiki": "Lucid Dreams (Juice Wrld song)",
+      "views": 7332,
+      "key": "601837422",
+      "artist": "Juice WRLD"
+    },
+    {
+      "id": "bad-and-boujee",
+      "answer": "Bad and Boujee",
+      "tier": 2,
+      "wiki": "Bad and Boujee",
+      "views": 7107,
+      "key": "1693337757",
+      "artist": "Migos"
+    },
+    {
+      "id": "i-like-it",
+      "answer": "I Like It",
+      "tier": 2,
+      "wiki": "I Like It (Cardi B, Bad Bunny and J Balvin song)",
+      "views": 7020,
+      "key": "482986842",
+      "artist": "Cardi B"
+    },
+    {
+      "id": "forgot-about-dre",
+      "answer": "Forgot About Dre",
+      "tier": 2,
+      "wiki": "Forgot About Dre",
+      "views": 6978,
+      "key": "128743593",
+      "artist": "Dr. Dre"
+    },
+    {
+      "id": "intergalactic",
+      "answer": "Intergalactic",
+      "tier": 2,
+      "wiki": "Intergalactic (song)",
+      "views": 6962,
+      "key": "4013664",
+      "artist": "Beastie Boys"
+    },
+    {
+      "id": "gettin-jiggy-wit-it",
+      "answer": "Gettin' Jiggy wit It",
+      "tier": 2,
+      "wiki": "Gettin' Jiggy wit It",
+      "views": 6927,
+      "key": "626418",
+      "artist": "Will Smith"
+    },
+    {
+      "id": "heartless",
+      "answer": "Heartless",
+      "tier": 2,
+      "wiki": "Heartless (Kanye West song)",
+      "views": 6888,
+      "key": "130412300",
+      "artist": "Kanye West"
+    },
+    {
+      "id": "all-the-stars",
+      "answer": "All The Stars",
+      "tier": 2,
+      "wiki": "All the Stars",
+      "views": 6760,
+      "key": "456965032",
+      "artist": "Kendrick Lamar"
+    },
+    {
+      "id": "bound-2",
+      "answer": "Bound 2",
+      "tier": 2,
+      "wiki": "Bound 2",
+      "views": 6554,
+      "key": "68350113",
+      "artist": "Kanye West"
+    },
+    {
+      "id": "black-beatles",
+      "answer": "Black Beatles",
+      "tier": 2,
+      "wiki": "Black Beatles",
+      "views": 6522,
+      "key": "130105294",
+      "artist": "Rae Sremmurd"
+    },
+    {
+      "id": "get-ur-freak-on",
+      "answer": "Get Ur Freak On",
+      "tier": 2,
+      "wiki": "Get Ur Freak On",
+      "views": 6450,
+      "key": "671140",
+      "artist": "Missy Elliott"
+    },
+    {
+      "id": "the-way-you-move",
+      "answer": "The Way You Move",
+      "tier": 2,
+      "wiki": "The Way You Move",
+      "views": 6396,
+      "key": "628247",
+      "artist": "OutKast"
+    },
+    {
+      "id": "work-it",
+      "answer": "Work It",
+      "tier": 2,
+      "wiki": "Work It (Missy Elliott song)",
+      "views": 6377,
+      "key": "663571",
+      "artist": "Missy Elliott"
+    },
+    {
+      "id": "trap-queen",
+      "answer": "Trap Queen",
+      "tier": 2,
+      "wiki": "Trap Queen",
+      "views": 6291,
+      "key": "91934728",
+      "artist": "Fetty Wap"
+    },
+    {
+      "id": "get-busy",
+      "answer": "Get Busy",
+      "tier": 2,
+      "wiki": "Get Busy",
+      "views": 6260,
+      "key": "364292561",
+      "artist": "Sean Paul"
+    },
+    {
+      "id": "industry-baby",
+      "answer": "Industry Baby",
+      "tier": 2,
+      "wiki": "Industry Baby",
+      "views": 6190,
+      "key": "1439691952",
+      "artist": "Lil Nas X"
+    },
+    {
+      "id": "can-t-tell-me-nothing",
+      "answer": "Can't Tell Me Nothing",
+      "tier": 2,
+      "wiki": "Can't Tell Me Nothing",
+      "views": 6082,
+      "key": "630827272",
+      "artist": "Kanye West"
+    },
+    {
+      "id": "best-i-ever-had",
+      "answer": "Best I Ever Had",
+      "tier": 2,
+      "wiki": "Best I Ever Had",
+      "views": 6041,
+      "key": "633377802",
+      "artist": "Drake"
+    },
+    {
+      "id": "gin-and-juice",
+      "answer": "Gin and Juice",
+      "tier": 2,
+      "wiki": "Gin and Juice",
+      "views": 6004,
+      "key": "2182691847",
+      "artist": "Snoop Dogg"
+    },
+    {
+      "id": "jesus-walks",
+      "answer": "Jesus Walks",
+      "tier": 2,
+      "wiki": "Jesus Walks",
+      "views": 5920,
+      "key": "528869491",
+      "artist": "Kanye West"
+    },
+    {
+      "id": "kiss-me-thru-the-phone",
+      "answer": "Kiss Me Thru the Phone",
+      "tier": 2,
+      "wiki": "Kiss Me thru the Phone",
+      "views": 5815,
+      "key": "2675175",
+      "artist": "Soulja Boy Tell'em"
+    },
+    {
+      "id": "i-wish",
+      "answer": "I Wish",
+      "tier": 2,
+      "wiki": "I Wish (Skee-Lo song)",
+      "views": 5783,
+      "key": "73219987",
+      "artist": "Skee-Lo"
+    },
+    {
+      "id": "just-lose-it",
+      "answer": "Just Lose It",
+      "tier": 2,
+      "wiki": "Just Lose It",
+      "views": 5776,
+      "key": "1109743",
+      "artist": "Eminem"
+    },
+    {
+      "id": "run-this-town",
+      "answer": "Run This Town",
+      "tier": 2,
+      "wiki": "Run This Town",
+      "views": 5772,
+      "key": "90533115",
+      "artist": "JAŸ-Z"
+    },
+    {
+      "id": "alright",
+      "answer": "Alright",
+      "tier": 2,
+      "wiki": "Alright (Kendrick Lamar song)",
+      "views": 5761,
+      "key": "97206068",
+      "artist": "Kendrick Lamar"
+    },
+    {
+      "id": "ride-wit-me",
+      "answer": "Ride wit Me",
+      "tier": 2,
+      "wiki": "Ride wit Me",
+      "views": 5648,
+      "key": "429125392",
+      "artist": "Nelly"
+    },
+    {
+      "id": "insane-in-the-brain",
+      "answer": "Insane in the Brain",
+      "tier": 2,
+      "wiki": "Insane in the Brain",
+      "views": 5626,
+      "key": "1015862",
+      "artist": "Cypress Hill"
+    },
+    {
+      "id": "wild-wild-west",
+      "answer": "Wild Wild West",
+      "tier": 2,
+      "wiki": "Wild Wild West (Will Smith song)",
+      "views": 5624,
+      "key": "626503",
+      "artist": "Will Smith"
+    },
+    {
+      "id": "because-i-got-high",
+      "answer": "Because I Got High",
+      "tier": 2,
+      "wiki": "Because I Got High",
+      "views": 5437,
+      "key": "139102115",
+      "artist": "Afroman"
+    },
+    {
+      "id": "bedrock",
+      "answer": "BedRock",
+      "tier": 2,
+      "wiki": "BedRock",
+      "views": 5423,
+      "key": "5060034",
+      "artist": "Young Money"
+    },
+    {
+      "id": "in-my-feelings",
+      "answer": "In My Feelings",
+      "tier": 2,
+      "wiki": "In My Feelings",
+      "views": 5406,
+      "key": "533609392",
+      "artist": "Drake"
+    },
+    {
+      "id": "a-milli",
+      "answer": "A Milli",
+      "tier": 2,
+      "wiki": "A Milli",
+      "views": 5395,
+      "key": "2124739",
+      "artist": "Lil Wayne"
+    },
+    {
+      "id": "not-afraid",
+      "answer": "Not Afraid",
+      "tier": 2,
+      "wiki": "Not Afraid",
+      "views": 5374,
+      "key": "6461432",
+      "artist": "Eminem"
+    },
+    {
+      "id": "unforgettable",
+      "answer": "Unforgettable",
+      "tier": 2,
+      "wiki": "Unforgettable (French Montana song)",
+      "views": 5367,
+      "key": "382428781",
+      "artist": "French Montana"
+    },
+    {
+      "id": "u-n-i-t-y",
+      "answer": "U.N.I.T.Y.",
+      "tier": 2,
+      "wiki": "U.N.I.T.Y.",
+      "views": 5349,
+      "key": "978410002",
+      "artist": "Queen Latifah"
+    },
+    {
+      "id": "tv-off",
+      "answer": "TV Off",
+      "tier": 2,
+      "wiki": "TV Off",
+      "views": 5293,
+      "key": "3106586681",
+      "artist": "Kendrick Lamar"
+    },
+    {
+      "id": "lean-back",
+      "answer": "Lean Back",
+      "tier": 2,
+      "wiki": "Lean Back",
+      "views": 5239,
+      "key": "2530363",
+      "artist": "Terror Squad"
+    },
+    {
+      "id": "21-questions",
+      "answer": "21 Questions",
+      "tier": 2,
+      "wiki": "21 Questions",
+      "views": 5196,
+      "key": "145429538",
+      "artist": "50 Cent"
+    },
+    {
+      "id": "humble",
+      "answer": "Humble",
+      "tier": 2,
+      "wiki": "Humble (song)",
+      "views": 5140,
+      "key": "350171311",
+      "artist": "Kendrick Lamar"
+    },
+    {
+      "id": "hate-it-or-love-it",
+      "answer": "Hate It or Love It",
+      "tier": 2,
+      "wiki": "Hate It or Love It",
+      "views": 5082,
+      "key": "4586924",
+      "artist": "The Game"
+    },
+    {
+      "id": "ayo-technology",
+      "answer": "Ayo Technology",
+      "tier": 2,
+      "wiki": "Ayo Technology",
+      "views": 5065,
+      "key": "145429556",
+      "artist": "50 Cent"
+    },
+    {
+      "id": "good-life",
+      "answer": "Good Life",
+      "tier": 2,
+      "wiki": "Good Life (Kanye West song)",
+      "views": 5046,
+      "key": "630827262",
+      "artist": "Kanye West"
+    },
+    {
+      "id": "nice-for-what",
+      "answer": "Nice for What",
+      "tier": 2,
+      "wiki": "Nice for What",
+      "views": 5032,
+      "key": "533609342",
+      "artist": "Drake"
+    },
+    {
+      "id": "rockstar",
+      "answer": "Rockstar",
+      "tier": 2,
+      "wiki": "Rockstar (Post Malone song)",
+      "views": 5021,
+      "key": "491446942",
+      "artist": "Post Malone"
+    },
+    {
+      "id": "young-wild-free",
+      "answer": "Young, Wild & Free",
+      "tier": 2,
+      "wiki": "Young, Wild & Free",
+      "views": 4924,
+      "key": "14954267",
+      "artist": "Snoop Dogg"
+    },
+    {
+      "id": "bust-a-move",
+      "answer": "Bust a Move",
+      "tier": 2,
+      "wiki": "Bust a Move (song)",
+      "views": 4838,
+      "key": "120302496",
+      "artist": "Young MC"
+    },
+    {
+      "id": "mama-said-knock-you-out",
+      "answer": "Mama Said Knock You Out",
+      "tier": 2,
+      "wiki": "Mama Said Knock You Out (song)",
+      "views": 4830,
+      "key": "920886",
+      "artist": "LL COOL J"
+    },
+    {
+      "id": "the-box",
+      "answer": "The Box",
+      "tier": 2,
+      "wiki": "The Box (Roddy Ricch song)",
+      "views": 4682,
+      "key": "825986992",
+      "artist": "Roddy Ricch"
+    },
+    {
+      "id": "squabble-up",
+      "answer": "Squabble Up",
+      "tier": 2,
+      "wiki": "Squabble Up",
+      "views": 4642,
+      "key": "3106586631",
+      "artist": "Kendrick Lamar"
+    },
+    {
+      "id": "lose-control",
+      "answer": "Lose Control",
+      "tier": 2,
+      "wiki": "Lose Control (Missy Elliott song)",
+      "views": 4566,
+      "key": "662589",
+      "artist": "Missy Elliott"
+    },
+    {
+      "id": "swimming-pools",
+      "answer": "Swimming Pools",
+      "tier": 3,
+      "wiki": "Swimming Pools (Drank)",
+      "views": 4539,
+      "key": "619875652",
+      "artist": "Kendrick Lamar"
+    },
+    {
+      "id": "put-on",
+      "answer": "Put On",
+      "tier": 3,
+      "wiki": "Put On",
+      "views": 4293,
+      "key": "1031050962",
+      "artist": "Jeezy"
+    },
+    {
+      "id": "flava-in-ya-ear",
+      "answer": "Flava in Ya Ear",
+      "tier": 3,
+      "wiki": "Flava in Ya Ear",
+      "views": 4283,
+      "key": "59966641",
+      "artist": "Craig Mack"
+    },
+    {
+      "id": "i-m-the-one",
+      "answer": "I'm the One",
+      "tier": 3,
+      "wiki": "I'm the One (DJ Khaled song)",
+      "views": 4226,
+      "key": "375689871",
+      "artist": "DJ Khaled"
+    },
+    {
+      "id": "don-t-phunk-with-my-heart",
+      "answer": "Don't Phunk with My Heart",
+      "tier": 3,
+      "wiki": "Don't Phunk with My Heart",
+      "views": 4152,
+      "key": "7375557",
+      "artist": "The Black Eyed Peas"
+    },
+    {
+      "id": "mercy",
+      "answer": "Mercy",
+      "tier": 3,
+      "wiki": "Mercy (Kanye West song)",
+      "views": 4059,
+      "key": "17919329",
+      "artist": "Kanye West"
+    },
+    {
+      "id": "stand-up",
+      "answer": "Stand Up",
+      "tier": 3,
+      "wiki": "Stand Up (Ludacris song)",
+      "views": 4055,
+      "key": "2231801",
+      "artist": "Ludacris"
+    },
+    {
+      "id": "savage",
+      "answer": "Savage",
+      "tier": 3,
+      "wiki": "Savage (Megan Thee Stallion song)",
+      "views": 3914,
+      "key": "897666672",
+      "artist": "Megan Thee Stallion"
+    },
+    {
+      "id": "holy-grail",
+      "answer": "Holy Grail",
+      "tier": 3,
+      "wiki": "Holy Grail (Jay-Z song)",
+      "views": 3890,
+      "key": "4126731201",
+      "artist": "JAŸ-Z"
+    },
+    {
+      "id": "way-2-sexy",
+      "answer": "Way 2 Sexy",
+      "tier": 3,
+      "wiki": "Way 2 Sexy",
+      "views": 3866,
+      "key": "1484144862",
+      "artist": "Drake"
+    },
+    {
+      "id": "i-need-a-doctor",
+      "answer": "I Need a Doctor",
+      "tier": 3,
+      "wiki": "I Need a Doctor",
+      "views": 3852,
+      "key": "9806802",
+      "artist": "Dr. Dre"
+    },
+    {
+      "id": "barbie-world",
+      "answer": "Barbie World",
+      "tier": 3,
+      "wiki": "Barbie World",
+      "views": 3776,
+      "key": "2373296485",
+      "artist": "Nicki Minaj"
+    },
+    {
+      "id": "goosebumps",
+      "answer": "Goosebumps",
+      "tier": 3,
+      "wiki": "Goosebumps (Travis Scott song)",
+      "views": 3742,
+      "key": "132201196",
+      "artist": "Travis Scott"
+    },
+    {
+      "id": "no-role-modelz",
+      "answer": "No Role Modelz",
+      "tier": 3,
+      "wiki": "No Role Modelz",
+      "views": 3694,
+      "key": "1591188152",
+      "artist": "J. Cole"
+    },
+    {
+      "id": "no-hands",
+      "answer": "No Hands",
+      "tier": 3,
+      "wiki": "No Hands",
+      "views": 3597,
+      "key": "7303329",
+      "artist": "Waka Flocka Flame"
+    },
+    {
+      "id": "check-yo-self",
+      "answer": "Check Yo Self",
+      "tier": 3,
+      "wiki": "Check Yo Self",
+      "views": 3483,
+      "key": "3099868",
+      "artist": "Ice Cube"
+    },
+    {
+      "id": "up",
+      "answer": "Up",
+      "tier": 3,
+      "wiki": "Up (Cardi B song)",
+      "views": 3478,
+      "key": "1233406072",
+      "artist": "Cardi B"
+    },
+    {
+      "id": "dior",
+      "answer": "Dior",
+      "tier": 3,
+      "wiki": "Dior (Pop Smoke song)",
+      "views": 3474,
+      "key": "3529770711",
+      "artist": "Pop Smoke"
+    },
+    {
+      "id": "slow-motion",
+      "answer": "Slow Motion",
+      "tier": 3,
+      "wiki": "Slow Motion (Juvenile song)",
+      "views": 3447,
+      "key": "2330772",
+      "artist": "Juvenile"
+    },
+    {
+      "id": "me-myself-i",
+      "answer": "Me, Myself & I",
+      "tier": 3,
+      "wiki": "Me, Myself & I (G-Eazy and Bebe Rexha song)",
+      "views": 3422,
+      "key": "114395812",
+      "artist": "G-Eazy"
+    },
+    {
+      "id": "touch-it",
+      "answer": "Touch It",
+      "tier": 3,
+      "wiki": "Touch It (Busta Rhymes song)",
+      "views": 3401,
+      "key": "2514781",
+      "artist": "Busta Rhymes"
+    },
+    {
+      "id": "black-widow",
+      "answer": "Black Widow",
+      "tier": 3,
+      "wiki": "Black Widow (Iggy Azalea song)",
+      "views": 3355,
+      "key": "77410136",
+      "artist": "Iggy Azalea"
+    },
+    {
+      "id": "hip-hop-hooray",
+      "answer": "Hip Hop Hooray",
+      "tier": 3,
+      "wiki": "Hip Hop Hooray",
+      "views": 3349,
+      "key": "1584431742",
+      "artist": "Naughty By Nature"
+    },
+    {
+      "id": "the-show-goes-on",
+      "answer": "The Show Goes On",
+      "tier": 3,
+      "wiki": "The Show Goes On (song)",
+      "views": 3318,
+      "key": "10133204",
+      "artist": "Lupe Fiasco"
+    },
+    {
+      "id": "truth-hurts",
+      "answer": "Truth Hurts",
+      "tier": 3,
+      "wiki": "Truth Hurts (song)",
+      "views": 3286,
+      "key": "674416352",
+      "artist": "Lizzo"
+    },
+    {
+      "id": "right-thurr",
+      "answer": "Right Thurr",
+      "tier": 3,
+      "wiki": "Right Thurr",
+      "views": 3283,
+      "key": "3112414",
+      "artist": "Chingy"
+    },
+    {
+      "id": "your-love",
+      "answer": "Your Love",
+      "tier": 3,
+      "wiki": "Your Love (Nicki Minaj song)",
+      "views": 3199,
+      "key": "7653927",
+      "artist": "Nicki Minaj"
+    },
+    {
+      "id": "whatever-you-like",
+      "answer": "Whatever You Like",
+      "tier": 3,
+      "wiki": "Whatever You Like",
+      "views": 3125,
+      "key": "383742081",
+      "artist": "T.I."
+    },
+    {
+      "id": "just-the-two-of-us",
+      "answer": "Just the Two of Us",
+      "tier": 3,
+      "wiki": "Just the Two of Us (Will Smith song)",
+      "views": 3107,
+      "key": "626423",
+      "artist": "Will Smith"
+    },
+    {
+      "id": "see-you-again",
+      "answer": "See You Again",
+      "tier": 3,
+      "wiki": "See You Again (Tyler, the Creator song)",
+      "views": 3053,
+      "key": "384157591",
+      "artist": "Tyler, The Creator"
+    },
+    {
+      "id": "me-myself-and-i",
+      "answer": "Me Myself and I",
+      "tier": 3,
+      "wiki": "Me Myself and I (De La Soul song)",
+      "views": 2996,
+      "key": "2048503687",
+      "artist": "De La Soul"
+    },
+    {
+      "id": "lovers-and-friends",
+      "answer": "Lovers and Friends",
+      "tier": 3,
+      "wiki": "Lovers and Friends (song)",
+      "views": 2981,
+      "key": "10215873",
+      "artist": "Lil Jon & The East Side Boyz"
+    },
+    {
+      "id": "put-your-hands-where-my-eyes-could-see",
+      "answer": "Put Your Hands Where My Eyes Could See",
+      "tier": 3,
+      "wiki": "Put Your Hands Where My Eyes Could See",
+      "views": 2947,
+      "key": "3660310",
+      "artist": "Busta Rhymes"
+    },
+    {
+      "id": "time-of-our-lives",
+      "answer": "Time of Our Lives",
+      "tier": 3,
+      "wiki": "Time of Our Lives (Pitbull and Ne-Yo song)",
+      "views": 2928,
+      "key": "89597767",
+      "artist": "Ne-Yo"
+    },
+    {
+      "id": "right-above-it",
+      "answer": "Right Above It",
+      "tier": 3,
+      "wiki": "Right Above It",
+      "views": 2914,
+      "key": "7442932",
+      "artist": "Lil Wayne"
+    },
+    {
+      "id": "laugh-now-cry-later",
+      "answer": "Laugh Now Cry Later",
+      "tier": 3,
+      "wiki": "Laugh Now Cry Later",
+      "views": 2897,
+      "key": "1050306812",
+      "artist": "Drake"
+    },
+    {
+      "id": "like-you",
+      "answer": "Like You",
+      "tier": 3,
+      "wiki": "Like You (Bow Wow song)",
+      "views": 2796,
+      "key": "571541",
+      "artist": "Bow Wow"
+    },
+    {
+      "id": "started-from-the-bottom",
+      "answer": "Started from the Bottom",
+      "tier": 3,
+      "wiki": "Started from the Bottom",
+      "views": 2796,
+      "key": "70697359",
+      "artist": "Drake"
+    },
+    {
+      "id": "party-like-a-rockstar",
+      "answer": "Party Like a Rockstar",
+      "tier": 3,
+      "wiki": "Party Like a Rockstar",
+      "views": 2785,
+      "key": "924410",
+      "artist": "Shop Boyz"
+    },
+    {
+      "id": "sticky",
+      "answer": "Sticky",
+      "tier": 3,
+      "wiki": "Sticky (Tyler, the Creator song)",
+      "views": 2731,
+      "key": "3064010361",
+      "artist": "Tyler, The Creator"
+    },
+    {
+      "id": "swagga-like-us",
+      "answer": "Swagga Like Us",
+      "tier": 3,
+      "wiki": "Swagga Like Us",
+      "views": 2727,
+      "key": "383741991",
+      "artist": "T.I."
+    },
+    {
+      "id": "how-i-could-just-kill-a-man",
+      "answer": "How I Could Just Kill a Man",
+      "tier": 3,
+      "wiki": "How I Could Just Kill a Man",
+      "views": 2726,
+      "key": "85912299",
+      "artist": "Cypress Hill"
+    },
+    {
+      "id": "magic-stick",
+      "answer": "Magic Stick",
+      "tier": 3,
+      "wiki": "Magic Stick",
+      "views": 2715,
+      "key": "3892038",
+      "artist": "Lil' Kim"
+    },
+    {
+      "id": "purple-pills",
+      "answer": "Purple Pills",
+      "tier": 3,
+      "wiki": "Purple Pills",
+      "views": 2713,
+      "key": "1126602",
+      "artist": "D12"
+    },
+    {
+      "id": "sucker-for-pain",
+      "answer": "Sucker for Pain",
+      "tier": 3,
+      "wiki": "Sucker for Pain",
+      "views": 2677,
+      "key": "127247963",
+      "artist": "Lil Wayne"
+    },
+    {
+      "id": "summertime",
+      "answer": "Summertime",
+      "tier": 3,
+      "wiki": "Summertime (DJ Jazzy Jeff & the Fresh Prince song)",
+      "views": 2641,
+      "key": "831351",
+      "artist": "DJ Jazzy Jeff & The Fresh Prince"
+    },
+    {
+      "id": "funkdafied",
+      "answer": "Funkdafied",
+      "tier": 3,
+      "wiki": "Funkdafied",
+      "views": 2619,
+      "key": "1026800",
+      "artist": "Da Brat"
+    },
+    {
+      "id": "a-lot",
+      "answer": "A Lot",
+      "tier": 3,
+      "wiki": "A Lot",
+      "views": 2619,
+      "key": "607697962",
+      "artist": "21 Savage"
+    },
+    {
+      "id": "superstar",
+      "answer": "Superstar",
+      "tier": 4,
+      "wiki": "Superstar (Lupe Fiasco song)",
+      "views": 2617,
+      "key": "663451",
+      "artist": "Lupe Fiasco"
+    },
+    {
+      "id": "moment-4-life",
+      "answer": "Moment 4 Life",
+      "tier": 4,
+      "wiki": "Moment 4 Life",
+      "views": 2603,
+      "key": "7653922",
+      "artist": "Nicki Minaj"
+    },
+    {
+      "id": "just-a-lil-bit",
+      "answer": "Just a Lil Bit",
+      "tier": 4,
+      "wiki": "Just a Lil Bit",
+      "views": 2600,
+      "key": "145429546",
+      "artist": "50 Cent"
+    },
+    {
+      "id": "raise-up",
+      "answer": "Raise Up",
+      "tier": 4,
+      "wiki": "Raise Up",
+      "views": 2594,
+      "key": "13189305",
+      "artist": "Petey Pablo"
+    },
+    {
+      "id": "i-m-on-one",
+      "answer": "I'm on One",
+      "tier": 4,
+      "wiki": "I'm on One",
+      "views": 2529,
+      "key": "12687711",
+      "artist": "DJ Khaled"
+    },
+    {
+      "id": "woo-hah-got-you-all-in-check",
+      "answer": "Woo Hah!! Got You All in Check",
+      "tier": 4,
+      "wiki": "Woo-Hah!! Got You All in Check",
+      "views": 2523,
+      "key": "3589948",
+      "artist": "Busta Rhymes"
+    },
+    {
+      "id": "dead-and-gone",
+      "answer": "Dead and Gone",
+      "tier": 4,
+      "wiki": "Dead and Gone",
+      "views": 2495,
+      "key": "383742181",
+      "artist": "T.I."
+    },
+    {
+      "id": "passin-me-by",
+      "answer": "Passin' Me By",
+      "tier": 4,
+      "wiki": "Passin' Me By",
+      "views": 2454,
+      "key": "84107655",
+      "artist": "The Pharcyde"
+    },
+    {
+      "id": "wait-for-u",
+      "answer": "Wait for U",
+      "tier": 4,
+      "wiki": "Wait for U",
+      "views": 2430,
+      "key": "1733245187",
+      "artist": "Future"
+    },
+    {
+      "id": "kick-push",
+      "answer": "Kick, Push",
+      "tier": 4,
+      "wiki": "Kick, Push",
+      "views": 2427,
+      "key": "713829",
+      "artist": "Lupe Fiasco"
+    },
+    {
+      "id": "it-s-goin-down",
+      "answer": "It's Goin' Down",
+      "tier": 4,
+      "wiki": "It's Goin' Down (Yung Joc song)",
+      "views": 2372,
+      "key": "3658177",
+      "artist": "Yung Joc"
+    },
+    {
+      "id": "please-me",
+      "answer": "Please Me",
+      "tier": 4,
+      "wiki": "Please Me",
+      "views": 2372,
+      "key": "633351172",
+      "artist": "Cardi B"
+    },
+    {
+      "id": "players",
+      "answer": "Players",
+      "tier": 4,
+      "wiki": "Players (Coi Leray song)",
+      "views": 2353,
+      "key": "2032141427",
+      "artist": "Coi Leray"
+    },
+    {
+      "id": "overnight-celebrity",
+      "answer": "Overnight Celebrity",
+      "tier": 4,
+      "wiki": "Overnight Celebrity",
+      "views": 2351,
+      "key": "661914",
+      "artist": "Twista"
+    },
+    {
+      "id": "still-fly",
+      "answer": "Still Fly",
+      "tier": 4,
+      "wiki": "Still Fly",
+      "views": 2349,
+      "key": "2317149",
+      "artist": "Big Tymers"
+    },
+    {
+      "id": "fantastic-voyage",
+      "answer": "Fantastic Voyage",
+      "tier": 4,
+      "wiki": "Fantastic Voyage (Coolio song)",
+      "views": 2316,
+      "key": "1584428922",
+      "artist": "Coolio"
+    },
+    {
+      "id": "whats-poppin",
+      "answer": "Whats Poppin",
+      "tier": 4,
+      "wiki": "Whats Poppin",
+      "views": 2295,
+      "key": "855687392",
+      "artist": "Jack Harlow"
+    },
+    {
+      "id": "air-force-ones",
+      "answer": "Air Force Ones",
+      "tier": 4,
+      "wiki": "Air Force Ones (song)",
+      "views": 2291,
+      "key": "2447440",
+      "artist": "Nelly"
+    },
+    {
+      "id": "gone-till-november",
+      "answer": "Gone till November",
+      "tier": 4,
+      "wiki": "Gone till November",
+      "views": 2288,
+      "key": "605288",
+      "artist": "Wyclef Jean"
+    },
+    {
+      "id": "just-wanna-rock",
+      "answer": "Just Wanna Rock",
+      "tier": 4,
+      "wiki": "Just Wanna Rock",
+      "views": 2284,
+      "key": "1965920237",
+      "artist": "Lil Uzi Vert"
+    },
+    {
+      "id": "3005",
+      "answer": "3005",
+      "tier": 4,
+      "wiki": "3005 (song)",
+      "views": 2284,
+      "key": "3025964301",
+      "artist": "Childish Gambino"
+    },
+    {
+      "id": "family-ties",
+      "answer": "Family Ties",
+      "tier": 4,
+      "wiki": "Family Ties (song)",
+      "views": 2279,
+      "key": "1476644212",
+      "artist": "Baby Keem"
+    },
+    {
+      "id": "what-you-know",
+      "answer": "What You Know",
+      "tier": 4,
+      "wiki": "What You Know (T.I. song)",
+      "views": 2212,
+      "key": "383740951",
+      "artist": "T.I."
+    },
+    {
+      "id": "aston-martin-music",
+      "answer": "Aston Martin Music",
+      "tier": 4,
+      "wiki": "Aston Martin Music",
+      "views": 2164,
+      "key": "6817187",
+      "artist": "Rick Ross"
+    },
+    {
+      "id": "excuse-me-miss",
+      "answer": "Excuse Me Miss",
+      "tier": 4,
+      "wiki": "Excuse Me Miss",
+      "views": 2149,
+      "key": "6169796",
+      "artist": "JAŸ-Z"
+    },
+    {
+      "id": "one-call-away",
+      "answer": "One Call Away",
+      "tier": 4,
+      "wiki": "One Call Away (Chingy song)",
+      "views": 2114,
+      "key": "3112419",
+      "artist": "Chingy"
+    },
+    {
+      "id": "i-cry",
+      "answer": "I Cry",
+      "tier": 4,
+      "wiki": "I Cry (Flo Rida song)",
+      "views": 2111,
+      "key": "65232776",
+      "artist": "Flo Rida"
+    },
+    {
+      "id": "we-fly-high",
+      "answer": "We Fly High",
+      "tier": 4,
+      "wiki": "We Fly High",
+      "views": 2102,
+      "key": "66023308",
+      "artist": "Jim Jones"
+    },
+    {
+      "id": "this-is-why-i-m-hot",
+      "answer": "This Is Why I'm Hot",
+      "tier": 4,
+      "wiki": "This Is Why I'm Hot",
+      "views": 2055,
+      "key": "3154364",
+      "artist": "Mims"
+    },
+    {
+      "id": "hot-boyz",
+      "answer": "Hot Boyz",
+      "tier": 4,
+      "wiki": "Hot Boyz (song)",
+      "views": 2040,
+      "key": "2803679",
+      "artist": "Missy Elliott"
+    },
+    {
+      "id": "highest-in-the-room",
+      "answer": "Highest in the Room",
+      "tier": 4,
+      "wiki": "Highest in the Room",
+      "views": 2034,
+      "key": "767583072",
+      "artist": "Travis Scott"
+    },
+    {
+      "id": "gimme-some-more",
+      "answer": "Gimme Some More",
+      "tier": 4,
+      "wiki": "Gimme Some More",
+      "views": 2032,
+      "key": "71684844",
+      "artist": "Busta Rhymes"
+    }
+  ]
+}

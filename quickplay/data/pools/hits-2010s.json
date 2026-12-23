@@ -1,0 +1,2011 @@
+{
+  "source": "deezer",
+  "from": [
+    "Billboard Year-End Hot 100 singles of 2015",
+    "List of Spotify streaming records"
+  ],
+  "built": "2026-11-30",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "sexy-and-i-know-it",
+      "answer": "Sexy and I Know It",
+      "tier": 1,
+      "wiki": "Sexy and I Know It",
+      "views": 53718,
+      "key": "12660660",
+      "year": 2012,
+      "artist": "LMFAO"
+    },
+    {
+      "id": "pumped-up-kicks",
+      "answer": "Pumped Up Kicks",
+      "tier": 1,
+      "wiki": "Pumped Up Kicks",
+      "views": 50180,
+      "key": "15546830",
+      "year": 2011,
+      "artist": "Foster The People"
+    },
+    {
+      "id": "somebody-that-i-used-to-know",
+      "answer": "Somebody That I Used to Know",
+      "tier": 1,
+      "wiki": "Somebody That I Used to Know",
+      "views": 44498,
+      "key": "4173612762",
+      "year": 2012,
+      "artist": "ARTBAT"
+    },
+    {
+      "id": "call-me-maybe",
+      "answer": "Call Me Maybe",
+      "tier": 1,
+      "wiki": "Call Me Maybe",
+      "views": 30468,
+      "key": "66499245",
+      "year": 2012,
+      "artist": "Carly Rae Jepsen"
+    },
+    {
+      "id": "party-rock-anthem",
+      "answer": "Party Rock Anthem",
+      "tier": 1,
+      "wiki": "Party Rock Anthem",
+      "views": 28835,
+      "key": "2494401221",
+      "year": 2011,
+      "artist": "LMFAO"
+    },
+    {
+      "id": "blurred-lines",
+      "answer": "Blurred Lines",
+      "tier": 1,
+      "wiki": "Blurred Lines",
+      "views": 28125,
+      "key": "70335406",
+      "year": 2013,
+      "artist": "Robin Thicke"
+    },
+    {
+      "id": "wrecking-ball",
+      "answer": "Wrecking Ball",
+      "tier": 1,
+      "wiki": "Wrecking Ball (Miley Cyrus song)",
+      "views": 26372,
+      "key": "71137166",
+      "year": 2013,
+      "artist": "Miley Cyrus"
+    },
+    {
+      "id": "uptown-funk",
+      "answer": "Uptown Funk",
+      "tier": 1,
+      "wiki": "Uptown Funk",
+      "views": 25772,
+      "key": "92734438",
+      "year": 2015,
+      "artist": "Mark Ronson"
+    },
+    {
+      "id": "despacito",
+      "answer": "Despacito",
+      "tier": 1,
+      "wiki": "Despacito",
+      "views": 25554,
+      "key": "623698142",
+      "year": 2017,
+      "artist": "Luis Fonsi"
+    },
+    {
+      "id": "empire-state-of-mind",
+      "answer": "Empire State of Mind",
+      "tier": 1,
+      "wiki": "Empire State of Mind",
+      "views": 24511,
+      "key": "90533119",
+      "year": 2010,
+      "artist": "JAŸ-Z"
+    },
+    {
+      "id": "we-are-young",
+      "answer": "We Are Young",
+      "tier": 1,
+      "wiki": "We Are Young",
+      "views": 23953,
+      "key": "16501728",
+      "year": 2012,
+      "artist": "fun."
+    },
+    {
+      "id": "take-me-to-church",
+      "answer": "Take Me to Church",
+      "tier": 1,
+      "wiki": "Take Me to Church",
+      "views": 23016,
+      "key": "72690686",
+      "year": 2015,
+      "artist": "Hozier"
+    },
+    {
+      "id": "see-you-again",
+      "answer": "See You Again",
+      "tier": 1,
+      "wiki": "See You Again",
+      "views": 22845,
+      "key": "95813354",
+      "year": 2015,
+      "artist": "Wiz Khalifa"
+    },
+    {
+      "id": "old-town-road",
+      "answer": "Old Town Road",
+      "tier": 1,
+      "wiki": "Old Town Road",
+      "views": 22391,
+      "key": "699056262",
+      "year": 2019,
+      "artist": "Lil Nas X"
+    },
+    {
+      "id": "happy",
+      "answer": "Happy",
+      "tier": 1,
+      "wiki": "Happy (Pharrell Williams song)",
+      "views": 21279,
+      "key": "701326562",
+      "year": 2014,
+      "artist": "Pharrell Williams"
+    },
+    {
+      "id": "just-give-me-a-reason",
+      "answer": "Just Give Me a Reason",
+      "tier": 1,
+      "wiki": "Just Give Me a Reason",
+      "views": 20949,
+      "key": "60200391",
+      "year": 2013,
+      "artist": "P!nk"
+    },
+    {
+      "id": "tik-tok",
+      "answer": "Tik Tok",
+      "tier": 1,
+      "wiki": "Tik Tok (song)",
+      "views": 19141,
+      "key": "4764905",
+      "year": 2010,
+      "artist": "Ke$ha"
+    },
+    {
+      "id": "bad-romance",
+      "answer": "Bad Romance",
+      "tier": 1,
+      "wiki": "Bad Romance",
+      "views": 18625,
+      "key": "4601933",
+      "year": 2010,
+      "artist": "Lady Gaga"
+    },
+    {
+      "id": "wake-me-up",
+      "answer": "Wake Me Up",
+      "tier": 1,
+      "wiki": "Wake Me Up (Avicii song)",
+      "views": 18488,
+      "key": "70266756",
+      "year": 2013,
+      "artist": "Avicii"
+    },
+    {
+      "id": "get-lucky",
+      "answer": "Get Lucky",
+      "tier": 1,
+      "wiki": "Get Lucky (Daft Punk song)",
+      "views": 18126,
+      "key": "66609426",
+      "year": 2013,
+      "artist": "Daft Punk"
+    },
+    {
+      "id": "shallow",
+      "answer": "Shallow",
+      "tier": 1,
+      "wiki": "Shallow (Lady Gaga and Bradley Cooper song)",
+      "views": 17539,
+      "key": "561856742",
+      "year": 2019,
+      "artist": "Lady Gaga"
+    },
+    {
+      "id": "rolling-in-the-deep",
+      "answer": "Rolling in the Deep",
+      "tier": 1,
+      "wiki": "Rolling in the Deep",
+      "views": 17208,
+      "key": "8086126",
+      "year": 2011,
+      "artist": "Adele"
+    },
+    {
+      "id": "fireflies",
+      "answer": "Fireflies",
+      "tier": 1,
+      "wiki": "Fireflies (Owl City song)",
+      "views": 16505,
+      "key": "4188437",
+      "year": 2010,
+      "artist": "Owl City"
+    },
+    {
+      "id": "titanium",
+      "answer": "Titanium",
+      "tier": 1,
+      "wiki": "Titanium (David Guetta song)",
+      "views": 16399,
+      "key": "62847142",
+      "year": 2012,
+      "artist": "David Guetta"
+    },
+    {
+      "id": "shape-of-you",
+      "answer": "Shape of You",
+      "tier": 1,
+      "wiki": "Shape of You",
+      "views": 15940,
+      "key": "139470659",
+      "year": 2017,
+      "artist": "Ed Sheeran"
+    },
+    {
+      "id": "i-love-it",
+      "answer": "I Love It",
+      "tier": 1,
+      "wiki": "I Love It (Icona Pop song)",
+      "views": 15750,
+      "key": "54420921",
+      "year": 2013,
+      "artist": "Icona Pop"
+    },
+    {
+      "id": "cake-by-the-ocean",
+      "answer": "Cake by the Ocean",
+      "tier": 1,
+      "wiki": "Cake by the Ocean",
+      "views": 15587,
+      "key": "136341758",
+      "year": 2016,
+      "artist": "DNCE"
+    },
+    {
+      "id": "bad-blood",
+      "answer": "Bad Blood",
+      "tier": 1,
+      "wiki": "Bad Blood (Taylor Swift song)",
+      "views": 15513,
+      "key": "372049961",
+      "year": 2015,
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "on-the-floor",
+      "answer": "On the Floor",
+      "tier": 1,
+      "wiki": "On the Floor",
+      "views": 15153,
+      "key": "8930372",
+      "year": 2011,
+      "artist": "Jennifer Lopez"
+    },
+    {
+      "id": "radioactive",
+      "answer": "Radioactive",
+      "tier": 1,
+      "wiki": "Radioactive (Imagine Dragons song)",
+      "views": 15138,
+      "key": "74506420",
+      "year": 2013,
+      "artist": "Imagine Dragons"
+    },
+    {
+      "id": "we-found-love",
+      "answer": "We Found Love",
+      "tier": 1,
+      "wiki": "We Found Love",
+      "views": 14995,
+      "key": "14525574",
+      "year": 2012,
+      "artist": "Rihanna"
+    },
+    {
+      "id": "love-the-way-you-lie",
+      "answer": "Love the Way You Lie",
+      "tier": 1,
+      "wiki": "Love the Way You Lie",
+      "views": 14911,
+      "key": "6461440",
+      "year": 2010,
+      "artist": "Eminem"
+    },
+    {
+      "id": "blank-space",
+      "answer": "Blank Space",
+      "tier": 1,
+      "wiki": "Blank Space",
+      "views": 14680,
+      "key": "602092412",
+      "year": 2015,
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "shake-it-off",
+      "answer": "Shake It Off",
+      "tier": 1,
+      "wiki": "Shake It Off",
+      "views": 14462,
+      "key": "602092492",
+      "year": 2014,
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "telephone",
+      "answer": "Telephone",
+      "tier": 1,
+      "wiki": "Telephone (song)",
+      "views": 14103,
+      "key": "734508702",
+      "year": 2010,
+      "artist": "Lady Gaga"
+    },
+    {
+      "id": "let-it-go",
+      "answer": "Let It Go",
+      "tier": 1,
+      "wiki": "Let It Go",
+      "views": 14053,
+      "key": "72371930",
+      "year": 2014,
+      "artist": "Idina Menzel"
+    },
+    {
+      "id": "shut-up-and-dance",
+      "answer": "Shut Up and Dance",
+      "tier": 1,
+      "wiki": "Shut Up and Dance (Walk the Moon song)",
+      "views": 13851,
+      "key": "90326361",
+      "year": 2015,
+      "artist": "WALK THE MOON"
+    },
+    {
+      "id": "bad-guy",
+      "answer": "Bad Guy",
+      "tier": 1,
+      "wiki": "Bad Guy (Billie Eilish song)",
+      "views": 12992,
+      "key": "655095912",
+      "year": 2019,
+      "artist": "Billie Eilish"
+    },
+    {
+      "id": "moves-like-jagger",
+      "answer": "Moves like Jagger",
+      "tier": 1,
+      "wiki": "Moves like Jagger",
+      "views": 12926,
+      "key": "107369616",
+      "year": 2011,
+      "artist": "Maroon 5"
+    },
+    {
+      "id": "california-gurls",
+      "answer": "California Gurls",
+      "tier": 1,
+      "wiki": "California Gurls",
+      "views": 12848,
+      "key": "17135110",
+      "year": 2010,
+      "artist": "Katy Perry"
+    },
+    {
+      "id": "firework",
+      "answer": "Firework",
+      "tier": 1,
+      "wiki": "Firework (song)",
+      "views": 12741,
+      "key": "17135111",
+      "year": 2011,
+      "artist": "Katy Perry"
+    },
+    {
+      "id": "just-the-way-you-are",
+      "answer": "Just the Way You Are",
+      "tier": 1,
+      "wiki": "Just the Way You Are (Bruno Mars song)",
+      "views": 12667,
+      "key": "7216935",
+      "year": 2010,
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "someone-you-loved",
+      "answer": "Someone You Loved",
+      "tier": 1,
+      "wiki": "Someone You Loved",
+      "views": 12631,
+      "key": "582143242",
+      "year": 2019,
+      "artist": "Lewis Capaldi"
+    },
+    {
+      "id": "born-this-way",
+      "answer": "Born This Way",
+      "tier": 1,
+      "wiki": "Born This Way (song)",
+      "views": 12408,
+      "key": "1414907302",
+      "year": 2011,
+      "artist": "Lady Gaga"
+    },
+    {
+      "id": "can-t-hold-us",
+      "answer": "Can't Hold Us",
+      "tier": 1,
+      "wiki": "Can't Hold Us",
+      "views": 12396,
+      "key": "61424044",
+      "year": 2013,
+      "artist": "Macklemore"
+    },
+    {
+      "id": "what-makes-you-beautiful",
+      "answer": "What Makes You Beautiful",
+      "tier": 1,
+      "wiki": "What Makes You Beautiful",
+      "views": 12386,
+      "key": "16667911",
+      "year": 2012,
+      "artist": "One Direction"
+    },
+    {
+      "id": "hey-soul-sister",
+      "answer": "Hey, Soul Sister",
+      "tier": 1,
+      "wiki": "Hey, Soul Sister",
+      "views": 12175,
+      "key": "563683852",
+      "year": 2010,
+      "artist": "Train"
+    },
+    {
+      "id": "i-took-a-pill-in-ibiza",
+      "answer": "I Took a Pill in Ibiza",
+      "tier": 1,
+      "wiki": "I Took a Pill in Ibiza",
+      "views": 12082,
+      "key": "124550860",
+      "year": 2016,
+      "artist": "Mike Posner"
+    },
+    {
+      "id": "thrift-shop",
+      "answer": "Thrift Shop",
+      "tier": 1,
+      "wiki": "Thrift Shop",
+      "views": 12074,
+      "key": "61424045",
+      "year": 2013,
+      "artist": "Macklemore & Ryan Lewis"
+    },
+    {
+      "id": "thank-u-next",
+      "answer": "Thank U, Next",
+      "tier": 1,
+      "wiki": "Thank U, Next (song)",
+      "views": 11761,
+      "key": "629899852",
+      "year": 2019,
+      "artist": "Ariana Grande"
+    },
+    {
+      "id": "dark-horse",
+      "answer": "Dark Horse",
+      "tier": 1,
+      "wiki": "Dark Horse (Katy Perry song)",
+      "views": 11426,
+      "key": "71645436",
+      "year": 2014,
+      "artist": "Katy Perry"
+    },
+    {
+      "id": "sorry",
+      "answer": "Sorry",
+      "tier": 1,
+      "wiki": "Sorry (Justin Bieber song)",
+      "views": 11294,
+      "key": "112662366",
+      "year": 2016,
+      "artist": "Justin Bieber"
+    },
+    {
+      "id": "can-t-stop-the-feeling",
+      "answer": "Can't Stop the Feeling!",
+      "tier": 1,
+      "wiki": "Can't Stop the Feeling!",
+      "views": 11263,
+      "key": "132635830",
+      "year": 2016,
+      "artist": "Justin Timberlake"
+    },
+    {
+      "id": "believer",
+      "answer": "Believer",
+      "tier": 1,
+      "wiki": "Believer (Imagine Dragons song)",
+      "views": 11236,
+      "key": "528330441",
+      "year": 2017,
+      "artist": "Imagine Dragons"
+    },
+    {
+      "id": "last-friday-night-t-g-i-f",
+      "answer": "Last Friday Night (T.G.I.F.)",
+      "tier": 1,
+      "wiki": "Last Friday Night (T.G.I.F.)",
+      "views": 11077,
+      "key": "17135109",
+      "year": 2011,
+      "artist": "Katy Perry"
+    },
+    {
+      "id": "mirrors",
+      "answer": "Mirrors",
+      "tier": 1,
+      "wiki": "Mirrors (Justin Timberlake song)",
+      "views": 11043,
+      "key": "65356224",
+      "year": 2013,
+      "artist": "Justin Timberlake"
+    },
+    {
+      "id": "perfect",
+      "answer": "Perfect",
+      "tier": 1,
+      "wiki": "Perfect (Ed Sheeran song)",
+      "views": 11025,
+      "key": "142986206",
+      "year": 2018,
+      "artist": "Ed Sheeran"
+    },
+    {
+      "id": "roar",
+      "answer": "Roar",
+      "tier": 1,
+      "wiki": "Roar (song)",
+      "views": 10986,
+      "key": "71645431",
+      "year": 2013,
+      "artist": "Katy Perry"
+    },
+    {
+      "id": "someone-like-you",
+      "answer": "Someone Like You",
+      "tier": 1,
+      "wiki": "Someone like You (Adele song)",
+      "views": 10767,
+      "key": "8086136",
+      "year": 2011,
+      "artist": "Adele"
+    },
+    {
+      "id": "girls-like-you",
+      "answer": "Girls Like You",
+      "tier": 1,
+      "wiki": "Girls Like You",
+      "views": 10759,
+      "key": "498130042",
+      "year": 2018,
+      "artist": "Maroon 5"
+    },
+    {
+      "id": "love-me-like-you-do",
+      "answer": "Love Me Like You Do",
+      "tier": 2,
+      "wiki": "Love Me like You Do",
+      "views": 10717,
+      "key": "457299922",
+      "year": 2015,
+      "artist": "Ellie Goulding"
+    },
+    {
+      "id": "cheap-thrills",
+      "answer": "Cheap Thrills",
+      "tier": 2,
+      "wiki": "Cheap Thrills (song)",
+      "views": 10569,
+      "key": "118986142",
+      "year": 2016,
+      "artist": "Sia"
+    },
+    {
+      "id": "sunflower",
+      "answer": "Sunflower",
+      "tier": 2,
+      "wiki": "Sunflower (Post Malone and Swae Lee song)",
+      "views": 10430,
+      "key": "602456552",
+      "year": 2019,
+      "artist": "Post Malone"
+    },
+    {
+      "id": "counting-stars",
+      "answer": "Counting Stars",
+      "tier": 2,
+      "wiki": "Counting Stars",
+      "views": 10399,
+      "key": "65759979",
+      "year": 2014,
+      "artist": "OneRepublic"
+    },
+    {
+      "id": "7-years",
+      "answer": "7 Years",
+      "tier": 2,
+      "wiki": "7 Years (Lukas Graham song)",
+      "views": 10144,
+      "key": "121239412",
+      "year": 2016,
+      "artist": "Lukas Graham"
+    },
+    {
+      "id": "havana",
+      "answer": "Havana",
+      "tier": 2,
+      "wiki": "Havana (Camila Cabello song)",
+      "views": 10066,
+      "key": "447098092",
+      "year": 2018,
+      "artist": "Camila Cabello"
+    },
+    {
+      "id": "bang-bang",
+      "answer": "Bang Bang",
+      "tier": 2,
+      "wiki": "Bang Bang (Jessie J, Ariana Grande and Nicki Minaj song)",
+      "views": 9946,
+      "key": "81609384",
+      "year": 2014,
+      "artist": "Jessie J"
+    },
+    {
+      "id": "all-about-that-bass",
+      "answer": "All About That Bass",
+      "tier": 2,
+      "wiki": "All About That Bass",
+      "views": 9824,
+      "key": "113420702",
+      "year": 2014,
+      "artist": "Meghan Trainor"
+    },
+    {
+      "id": "this-is-what-you-came-for",
+      "answer": "This Is What You Came For",
+      "tier": 2,
+      "wiki": "This Is What You Came For",
+      "views": 9807,
+      "key": "123883254",
+      "year": 2016,
+      "artist": "Calvin Harris"
+    },
+    {
+      "id": "turn-down-for-what",
+      "answer": "Turn Down for What",
+      "tier": 2,
+      "wiki": "Turn Down for What",
+      "views": 9741,
+      "key": "73707710",
+      "year": 2014,
+      "artist": "DJ Snake"
+    },
+    {
+      "id": "need-you-now",
+      "answer": "Need You Now",
+      "tier": 2,
+      "wiki": "Need You Now (Lady Antebellum song)",
+      "views": 9735,
+      "key": "13475493",
+      "year": 2010,
+      "artist": "Lady A"
+    },
+    {
+      "id": "senorita",
+      "answer": "Señorita",
+      "tier": 2,
+      "wiki": "Señorita (Shawn Mendes and Camila Cabello song)",
+      "views": 9616,
+      "key": "698905582",
+      "year": 2019,
+      "artist": "Shawn Mendes"
+    },
+    {
+      "id": "say-something",
+      "answer": "Say Something",
+      "tier": 2,
+      "wiki": "Say Something (A Great Big World song)",
+      "views": 9529,
+      "key": "72299954",
+      "year": 2014,
+      "artist": "A Great Big World"
+    },
+    {
+      "id": "hotline-bling",
+      "answer": "Hotline Bling",
+      "tier": 2,
+      "wiki": "Hotline Bling",
+      "views": 9412,
+      "key": "124603286",
+      "year": 2015,
+      "artist": "Drake"
+    },
+    {
+      "id": "all-of-me",
+      "answer": "All of Me",
+      "tier": 2,
+      "wiki": "All of Me (John Legend song)",
+      "views": 9403,
+      "key": "70079770",
+      "year": 2014,
+      "artist": "John Legend"
+    },
+    {
+      "id": "love-yourself",
+      "answer": "Love Yourself",
+      "tier": 2,
+      "wiki": "Love Yourself",
+      "views": 9276,
+      "key": "112662368",
+      "year": 2016,
+      "artist": "Justin Bieber"
+    },
+    {
+      "id": "scream-shout",
+      "answer": "Scream & Shout",
+      "tier": 2,
+      "wiki": "Scream & Shout",
+      "views": 9199,
+      "key": "72787794",
+      "year": 2013,
+      "artist": "will.i.am"
+    },
+    {
+      "id": "elastic-heart",
+      "answer": "Elastic Heart",
+      "tier": 2,
+      "wiki": "Elastic Heart",
+      "views": 9168,
+      "key": "79587594",
+      "year": 2015,
+      "artist": "Sia"
+    },
+    {
+      "id": "teenage-dream",
+      "answer": "Teenage Dream",
+      "tier": 2,
+      "wiki": "Teenage Dream (Katy Perry song)",
+      "views": 9167,
+      "key": "17135108",
+      "year": 2010,
+      "artist": "Katy Perry"
+    },
+    {
+      "id": "e-t",
+      "answer": "E.T.",
+      "tier": 2,
+      "wiki": "E.T. (song)",
+      "views": 9118,
+      "key": "17135115",
+      "year": 2011,
+      "artist": "Katy Perry"
+    },
+    {
+      "id": "7-rings",
+      "answer": "7 Rings",
+      "tier": 2,
+      "wiki": "7 Rings",
+      "views": 9115,
+      "key": "629899842",
+      "year": 2019,
+      "artist": "Ariana Grande"
+    },
+    {
+      "id": "stressed-out",
+      "answer": "Stressed Out",
+      "tier": 2,
+      "wiki": "Stressed Out",
+      "views": 9091,
+      "key": "99976952",
+      "year": 2016,
+      "artist": "Twenty One Pilots"
+    },
+    {
+      "id": "high-hopes",
+      "answer": "High Hopes",
+      "tier": 2,
+      "wiki": "High Hopes (Panic! at the Disco song)",
+      "views": 9062,
+      "key": "516351532",
+      "year": 2019,
+      "artist": "Panic! At The Disco"
+    },
+    {
+      "id": "fancy",
+      "answer": "Fancy",
+      "tier": 2,
+      "wiki": "Fancy (Iggy Azalea song)",
+      "views": 8966,
+      "key": "77485391",
+      "year": 2014,
+      "artist": "Iggy Azalea"
+    },
+    {
+      "id": "bodak-yellow",
+      "answer": "Bodak Yellow",
+      "tier": 2,
+      "wiki": "Bodak Yellow",
+      "views": 8797,
+      "key": "373063001",
+      "year": 2017,
+      "artist": "Cardi B"
+    },
+    {
+      "id": "24k-magic",
+      "answer": "24K Magic",
+      "tier": 2,
+      "wiki": "24K Magic (song)",
+      "views": 8795,
+      "key": "136336110",
+      "year": 2017,
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "one-dance",
+      "answer": "One Dance",
+      "tier": 2,
+      "wiki": "One Dance",
+      "views": 8658,
+      "key": "124603270",
+      "year": 2016,
+      "artist": "Drake"
+    },
+    {
+      "id": "let-her-go",
+      "answer": "Let Her Go",
+      "tier": 2,
+      "wiki": "Let Her Go",
+      "views": 8620,
+      "key": "1744567567",
+      "year": 2014,
+      "artist": "Passenger"
+    },
+    {
+      "id": "starships",
+      "answer": "Starships",
+      "tier": 2,
+      "wiki": "Starships (song)",
+      "views": 8617,
+      "key": "28852751",
+      "year": 2012,
+      "artist": "Nicki Minaj"
+    },
+    {
+      "id": "sweet-but-psycho",
+      "answer": "Sweet but Psycho",
+      "tier": 2,
+      "wiki": "Sweet but Psycho",
+      "views": 8544,
+      "key": "539562302",
+      "year": 2019,
+      "artist": "Ava Max"
+    },
+    {
+      "id": "super-bass",
+      "answer": "Super Bass",
+      "tier": 2,
+      "wiki": "Super Bass",
+      "views": 8471,
+      "key": "412843352",
+      "year": 2011,
+      "artist": "Nicki Minaj"
+    },
+    {
+      "id": "lean-on",
+      "answer": "Lean On",
+      "tier": 2,
+      "wiki": "Lean On",
+      "views": 8282,
+      "key": "657813082",
+      "year": 2015,
+      "artist": "Major Lazer"
+    },
+    {
+      "id": "give-me-everything",
+      "answer": "Give Me Everything",
+      "tier": 2,
+      "wiki": "Give Me Everything",
+      "views": 8236,
+      "key": "10308117",
+      "year": 2011,
+      "artist": "Pitbull"
+    },
+    {
+      "id": "sicko-mode",
+      "answer": "Sicko Mode",
+      "tier": 2,
+      "wiki": "Sicko Mode",
+      "views": 8201,
+      "key": "536421002",
+      "year": 2019,
+      "artist": "Travis Scott"
+    },
+    {
+      "id": "sugar",
+      "answer": "Sugar",
+      "tier": 2,
+      "wiki": "Sugar (Maroon 5 song)",
+      "views": 8164,
+      "key": "100052800",
+      "year": 2015,
+      "artist": "Maroon 5"
+    },
+    {
+      "id": "payphone",
+      "answer": "Payphone",
+      "tier": 2,
+      "wiki": "Payphone (song)",
+      "views": 8124,
+      "key": "1394186132",
+      "year": 2012,
+      "artist": "Maroon 5"
+    },
+    {
+      "id": "redbone",
+      "answer": "Redbone",
+      "tier": 2,
+      "wiki": "Redbone (song)",
+      "views": 8118,
+      "key": "3025966451",
+      "year": 2017,
+      "artist": "Childish Gambino"
+    },
+    {
+      "id": "dynamite",
+      "answer": "Dynamite",
+      "tier": 2,
+      "wiki": "Dynamite (Taio Cruz song)",
+      "views": 8099,
+      "key": "7063920",
+      "year": 2010,
+      "artist": "Taio Cruz"
+    },
+    {
+      "id": "style",
+      "answer": "Style",
+      "tier": 2,
+      "wiki": "Style (Taylor Swift song)",
+      "views": 8090,
+      "key": "602092432",
+      "year": 2015,
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "watch-me-whip-nae-nae",
+      "answer": "Watch Me (Whip/Nae Nae)",
+      "tier": 2,
+      "wiki": "Watch Me (Whip/Nae Nae)",
+      "views": 8051,
+      "key": "100614636",
+      "year": 2015,
+      "artist": "Silentó"
+    },
+    {
+      "id": "nothin-on-you",
+      "answer": "Nothin' on You",
+      "tier": 2,
+      "wiki": "Nothin' on You",
+      "views": 7915,
+      "key": "5979884",
+      "year": 2010,
+      "artist": "B.o.B"
+    },
+    {
+      "id": "stay-with-me",
+      "answer": "Stay with Me",
+      "tier": 2,
+      "wiki": "Stay with Me (Sam Smith song)",
+      "views": 7824,
+      "key": "111780376",
+      "year": 2014,
+      "artist": "Sam Smith"
+    },
+    {
+      "id": "locked-out-of-heaven",
+      "answer": "Locked Out of Heaven",
+      "tier": 2,
+      "wiki": "Locked Out of Heaven",
+      "views": 7745,
+      "key": "62724015",
+      "year": 2013,
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "stronger-what-doesn-t-kill-you",
+      "answer": "Stronger (What Doesn't Kill You)",
+      "tier": 2,
+      "wiki": "Stronger (What Doesn't Kill You)",
+      "views": 7737,
+      "key": "14241633",
+      "year": 2012,
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "id": "can-t-feel-my-face",
+      "answer": "Can't Feel My Face",
+      "tier": 2,
+      "wiki": "Can't Feel My Face",
+      "views": 7708,
+      "key": "106506516",
+      "year": 2015,
+      "artist": "The Weeknd"
+    },
+    {
+      "id": "rude-boy",
+      "answer": "Rude Boy",
+      "tier": 2,
+      "wiki": "Rude Boy (Rihanna song)",
+      "views": 7699,
+      "key": "4711056",
+      "year": 2010,
+      "artist": "Rihanna"
+    },
+    {
+      "id": "dj-got-us-fallin-in-love",
+      "answer": "DJ Got Us Fallin' in Love",
+      "tier": 2,
+      "wiki": "DJ Got Us Fallin' in Love",
+      "views": 7660,
+      "key": "15597245",
+      "year": 2010,
+      "artist": "USHER"
+    },
+    {
+      "id": "we-can-t-stop",
+      "answer": "We Can't Stop",
+      "tier": 2,
+      "wiki": "We Can't Stop",
+      "views": 7596,
+      "key": "71137161",
+      "year": 2013,
+      "artist": "Miley Cyrus"
+    },
+    {
+      "id": "centuries",
+      "answer": "Centuries",
+      "tier": 2,
+      "wiki": "Centuries (song)",
+      "views": 7469,
+      "key": "92872156",
+      "year": 2015,
+      "artist": "Fall Out Boy"
+    },
+    {
+      "id": "god-s-plan",
+      "answer": "God's Plan",
+      "tier": 2,
+      "wiki": "God's Plan (song)",
+      "views": 7457,
+      "key": "533609232",
+      "year": 2018,
+      "artist": "Drake"
+    },
+    {
+      "id": "what-do-you-mean",
+      "answer": "What Do You Mean?",
+      "tier": 2,
+      "wiki": "What Do You Mean?",
+      "views": 7422,
+      "key": "112662364",
+      "year": 2015,
+      "artist": "Justin Bieber"
+    },
+    {
+      "id": "set-fire-to-the-rain",
+      "answer": "Set Fire to the Rain",
+      "tier": 2,
+      "wiki": "Set Fire to the Rain",
+      "views": 7377,
+      "key": "8086130",
+      "year": 2012,
+      "artist": "Adele"
+    },
+    {
+      "id": "what-s-my-name",
+      "answer": "What's My Name?",
+      "tier": 2,
+      "wiki": "What's My Name? (Rihanna song)",
+      "views": 7330,
+      "key": "13529560",
+      "year": 2011,
+      "artist": "Rihanna"
+    },
+    {
+      "id": "fight-song",
+      "answer": "Fight Song",
+      "tier": 2,
+      "wiki": "Fight Song (Rachel Platten song)",
+      "views": 7129,
+      "key": "95138146",
+      "year": 2015,
+      "artist": "Rachel Platten"
+    },
+    {
+      "id": "something-just-like-this",
+      "answer": "Something Just Like This",
+      "tier": 2,
+      "wiki": "Something Just Like This",
+      "views": 7080,
+      "key": "142706538",
+      "year": 2017,
+      "artist": "Coldplay"
+    },
+    {
+      "id": "safe-and-sound",
+      "answer": "Safe and Sound",
+      "tier": 2,
+      "wiki": "Safe and Sound (Capital Cities song)",
+      "views": 7060,
+      "key": "2976584651",
+      "year": 2013,
+      "artist": "Capital Cities"
+    },
+    {
+      "id": "problem",
+      "answer": "Problem",
+      "tier": 2,
+      "wiki": "Problem (Ariana Grande song)",
+      "views": 7025,
+      "key": "83837258",
+      "year": 2014,
+      "artist": "Ariana Grande"
+    },
+    {
+      "id": "where-have-you-been",
+      "answer": "Where Have You Been",
+      "tier": 2,
+      "wiki": "Where Have You Been",
+      "views": 6882,
+      "key": "14525573",
+      "year": 2012,
+      "artist": "Rihanna"
+    },
+    {
+      "id": "thinking-out-loud",
+      "answer": "Thinking Out Loud",
+      "tier": 2,
+      "wiki": "Thinking Out Loud",
+      "views": 6870,
+      "key": "79875064",
+      "year": 2015,
+      "artist": "Ed Sheeran"
+    },
+    {
+      "id": "bad-and-boujee",
+      "answer": "Bad and Boujee",
+      "tier": 2,
+      "wiki": "Bad and Boujee",
+      "views": 6836,
+      "key": "1693337757",
+      "year": 2017,
+      "artist": "Migos"
+    },
+    {
+      "id": "lucid-dreams",
+      "answer": "Lucid Dreams",
+      "tier": 3,
+      "wiki": "Lucid Dreams (Juice Wrld song)",
+      "views": 6760,
+      "key": "601837422",
+      "year": 2018,
+      "artist": "Juice WRLD"
+    },
+    {
+      "id": "thunder",
+      "answer": "Thunder",
+      "tier": 3,
+      "wiki": "Thunder (Imagine Dragons song)",
+      "views": 6760,
+      "key": "528330501",
+      "year": 2018,
+      "artist": "Imagine Dragons"
+    },
+    {
+      "id": "don-t-let-me-down",
+      "answer": "Don't Let Me Down",
+      "tier": 3,
+      "wiki": "Don't Let Me Down (The Chainsmokers song)",
+      "views": 6745,
+      "key": "119302924",
+      "year": 2016,
+      "artist": "The Chainsmokers"
+    },
+    {
+      "id": "i-like-it",
+      "answer": "I Like It",
+      "tier": 3,
+      "wiki": "I Like It (Cardi B, Bad Bunny and J Balvin song)",
+      "views": 6732,
+      "key": "482986842",
+      "year": 2018,
+      "artist": "Cardi B"
+    },
+    {
+      "id": "lights",
+      "answer": "Lights",
+      "tier": 3,
+      "wiki": "Lights (Ellie Goulding song)",
+      "views": 6706,
+      "key": "7667349",
+      "year": 2012,
+      "artist": "Ellie Goulding"
+    },
+    {
+      "id": "new-rules",
+      "answer": "New Rules",
+      "tier": 3,
+      "wiki": "New Rules",
+      "views": 6614,
+      "key": "366297921",
+      "year": 2018,
+      "artist": "Dua Lipa"
+    },
+    {
+      "id": "wide-awake",
+      "answer": "Wide Awake",
+      "tier": 3,
+      "wiki": "Wide Awake (Katy Perry song)",
+      "views": 6607,
+      "key": "17135122",
+      "year": 2012,
+      "artist": "Katy Perry"
+    },
+    {
+      "id": "demons",
+      "answer": "Demons",
+      "tier": 3,
+      "wiki": "Demons (Imagine Dragons song)",
+      "views": 6555,
+      "key": "73913951",
+      "year": 2014,
+      "artist": "Imagine Dragons"
+    },
+    {
+      "id": "without-me",
+      "answer": "Without Me",
+      "tier": 3,
+      "wiki": "Without Me (Halsey song)",
+      "views": 6527,
+      "key": "1088873812",
+      "year": 2019,
+      "artist": "Halsey"
+    },
+    {
+      "id": "trap-queen",
+      "answer": "Trap Queen",
+      "tier": 3,
+      "wiki": "Trap Queen",
+      "views": 6513,
+      "key": "91934728",
+      "year": 2015,
+      "artist": "Fetty Wap"
+    },
+    {
+      "id": "wildest-dreams",
+      "answer": "Wildest Dreams",
+      "tier": 3,
+      "wiki": "Wildest Dreams",
+      "views": 6468,
+      "key": "595112082",
+      "year": 2015,
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "some-nights",
+      "answer": "Some Nights",
+      "tier": 3,
+      "wiki": "Some Nights (song)",
+      "views": 6457,
+      "key": "16501727",
+      "year": 2012,
+      "artist": "fun."
+    },
+    {
+      "id": "good-feeling",
+      "answer": "Good Feeling",
+      "tier": 3,
+      "wiki": "Good Feeling (song)",
+      "views": 6258,
+      "key": "65232772",
+      "year": 2012,
+      "artist": "Flo Rida"
+    },
+    {
+      "id": "till-the-world-ends",
+      "answer": "Till the World Ends",
+      "tier": 3,
+      "wiki": "Till the World Ends",
+      "views": 6250,
+      "key": "10287259",
+      "year": 2011,
+      "artist": "Britney Spears"
+    },
+    {
+      "id": "animals",
+      "answer": "Animals",
+      "tier": 3,
+      "wiki": "Animals (Maroon 5 song)",
+      "views": 6224,
+      "key": "83124206",
+      "year": 2015,
+      "artist": "Maroon 5"
+    },
+    {
+      "id": "when-i-was-your-man",
+      "answer": "When I Was Your Man",
+      "tier": 3,
+      "wiki": "When I Was Your Man",
+      "views": 6137,
+      "key": "62724019",
+      "year": 2013,
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "heathens",
+      "answer": "Heathens",
+      "tier": 3,
+      "wiki": "Heathens (Twenty One Pilots song)",
+      "views": 6082,
+      "key": "126884459",
+      "year": 2016,
+      "artist": "Twenty One Pilots"
+    },
+    {
+      "id": "cold-water",
+      "answer": "Cold Water",
+      "tier": 3,
+      "wiki": "Cold Water (song)",
+      "views": 6078,
+      "key": "129011638",
+      "year": 2016,
+      "artist": "Major Lazer"
+    },
+    {
+      "id": "don-t-you-worry-child",
+      "answer": "Don't You Worry Child",
+      "tier": 3,
+      "wiki": "Don't You Worry Child",
+      "views": 6039,
+      "key": "60842359",
+      "year": 2013,
+      "artist": "Swedish House Mafia"
+    },
+    {
+      "id": "no-tears-left-to-cry",
+      "answer": "No Tears Left to Cry",
+      "tier": 3,
+      "wiki": "No Tears Left to Cry",
+      "views": 5857,
+      "key": "542389552",
+      "year": 2018,
+      "artist": "Ariana Grande"
+    },
+    {
+      "id": "grenade",
+      "answer": "Grenade",
+      "tier": 3,
+      "wiki": "Grenade (song)",
+      "views": 5703,
+      "key": "14616016",
+      "year": 2011,
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "suit-tie",
+      "answer": "Suit & Tie",
+      "tier": 3,
+      "wiki": "Suit & Tie",
+      "views": 5647,
+      "key": "65356217",
+      "year": 2013,
+      "artist": "Justin Timberlake"
+    },
+    {
+      "id": "harlem-shake",
+      "answer": "Harlem Shake",
+      "tier": 3,
+      "wiki": "Harlem Shake (song)",
+      "views": 5639,
+      "key": "64734097",
+      "year": 2013,
+      "artist": "Baauer"
+    },
+    {
+      "id": "ho-hey",
+      "answer": "Ho Hey",
+      "tier": 3,
+      "wiki": "Ho Hey",
+      "views": 5632,
+      "key": "2864019852",
+      "year": 2013,
+      "artist": "The Lumineers"
+    },
+    {
+      "id": "where-are-u-now",
+      "answer": "Where Are Ü Now",
+      "tier": 3,
+      "wiki": "Where Are Ü Now",
+      "views": 5569,
+      "key": "95963378",
+      "year": 2015,
+      "artist": "Jack Ü"
+    },
+    {
+      "id": "bedrock",
+      "answer": "BedRock",
+      "tier": 3,
+      "wiki": "BedRock",
+      "views": 5544,
+      "key": "5060034",
+      "year": 2010,
+      "artist": "Young Money"
+    },
+    {
+      "id": "work-from-home",
+      "answer": "Work from Home",
+      "tier": 3,
+      "wiki": "Work from Home (song)",
+      "views": 5420,
+      "key": "125513414",
+      "year": 2016,
+      "artist": "Fifth Harmony"
+    },
+    {
+      "id": "the-lazy-song",
+      "answer": "The Lazy Song",
+      "tier": 3,
+      "wiki": "The Lazy Song",
+      "views": 5411,
+      "key": "7216938",
+      "year": 2011,
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "that-s-what-i-like",
+      "answer": "That's What I Like",
+      "tier": 3,
+      "wiki": "That's What I Like (Bruno Mars song)",
+      "views": 5405,
+      "key": "136336116",
+      "year": 2017,
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "mask-off",
+      "answer": "Mask Off",
+      "tier": 3,
+      "wiki": "Mask Off",
+      "views": 5355,
+      "key": "142337683",
+      "year": 2017,
+      "artist": "Future"
+    },
+    {
+      "id": "glad-you-came",
+      "answer": "Glad You Came",
+      "tier": 3,
+      "wiki": "Glad You Came",
+      "views": 5337,
+      "key": "14348462",
+      "year": 2012,
+      "artist": "The Wanted"
+    },
+    {
+      "id": "not-afraid",
+      "answer": "Not Afraid",
+      "tier": 3,
+      "wiki": "Not Afraid",
+      "views": 5279,
+      "key": "6461432",
+      "year": 2010,
+      "artist": "Eminem"
+    },
+    {
+      "id": "unforgettable",
+      "answer": "Unforgettable",
+      "tier": 3,
+      "wiki": "Unforgettable (French Montana song)",
+      "views": 5214,
+      "key": "382428781",
+      "year": 2017,
+      "artist": "French Montana"
+    },
+    {
+      "id": "in-my-feelings",
+      "answer": "In My Feelings",
+      "tier": 3,
+      "wiki": "In My Feelings",
+      "views": 5211,
+      "key": "533609392",
+      "year": 2018,
+      "artist": "Drake"
+    },
+    {
+      "id": "humble",
+      "answer": "Humble",
+      "tier": 3,
+      "wiki": "Humble (song)",
+      "views": 5209,
+      "key": "350171311",
+      "year": 2017,
+      "artist": "Kendrick Lamar"
+    },
+    {
+      "id": "love-me-harder",
+      "answer": "Love Me Harder",
+      "tier": 3,
+      "wiki": "Love Me Harder",
+      "views": 5194,
+      "key": "1225758672",
+      "year": 2015,
+      "artist": "Ariana Grande"
+    },
+    {
+      "id": "uma-thurman",
+      "answer": "Uma Thurman",
+      "tier": 3,
+      "wiki": "Uma Thurman (song)",
+      "views": 5166,
+      "key": "92872160",
+      "year": 2015,
+      "artist": "Fall Out Boy"
+    },
+    {
+      "id": "the-edge-of-glory",
+      "answer": "The Edge of Glory",
+      "tier": 3,
+      "wiki": "The Edge of Glory",
+      "views": 5089,
+      "key": "1414907422",
+      "year": 2011,
+      "artist": "Lady Gaga"
+    },
+    {
+      "id": "one-more-night",
+      "answer": "One More Night",
+      "tier": 3,
+      "wiki": "One More Night (Maroon 5 song)",
+      "views": 5000,
+      "key": "107369614",
+      "year": 2012,
+      "artist": "Maroon 5"
+    },
+    {
+      "id": "scars-to-your-beautiful",
+      "answer": "Scars to Your Beautiful",
+      "tier": 3,
+      "wiki": "Scars to Your Beautiful",
+      "views": 5000,
+      "key": "120739016",
+      "year": 2017,
+      "artist": "Alessia Cara"
+    },
+    {
+      "id": "jealous",
+      "answer": "Jealous",
+      "tier": 3,
+      "wiki": "Jealous (Nick Jonas song)",
+      "views": 4918,
+      "key": "113416766",
+      "year": 2015,
+      "artist": "Nick Jonas"
+    },
+    {
+      "id": "sucker",
+      "answer": "Sucker",
+      "tier": 3,
+      "wiki": "Sucker (song)",
+      "views": 4894,
+      "key": "692002952",
+      "year": 2019,
+      "artist": "Jonas Brothers"
+    },
+    {
+      "id": "worth-it",
+      "answer": "Worth It",
+      "tier": 3,
+      "wiki": "Worth It (Fifth Harmony song)",
+      "views": 4877,
+      "key": "93477174",
+      "year": 2015,
+      "artist": "Fifth Harmony"
+    },
+    {
+      "id": "talking-body",
+      "answer": "Talking Body",
+      "tier": 3,
+      "wiki": "Talking Body",
+      "views": 4858,
+      "key": "1000999442",
+      "year": 2015,
+      "artist": "Tove Lo"
+    },
+    {
+      "id": "stitches",
+      "answer": "Stitches",
+      "tier": 3,
+      "wiki": "Stitches (Shawn Mendes song)",
+      "views": 4823,
+      "key": "113418500",
+      "year": 2015,
+      "artist": "Shawn Mendes"
+    },
+    {
+      "id": "xo-tour-llif3",
+      "answer": "XO Tour Llif3",
+      "tier": 3,
+      "wiki": "XO Tour Llif3",
+      "views": 4699,
+      "key": "144949268",
+      "year": 2017,
+      "artist": "Lil Uzi Vert"
+    },
+    {
+      "id": "finesse",
+      "answer": "Finesse",
+      "tier": 3,
+      "wiki": "Finesse (Bruno Mars song)",
+      "views": 4632,
+      "key": "136336124",
+      "year": 2018,
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "wild-ones",
+      "answer": "Wild Ones",
+      "tier": 3,
+      "wiki": "Wild Ones (Flo Rida song)",
+      "views": 4626,
+      "key": "15269141",
+      "year": 2012,
+      "artist": "Flo Rida"
+    },
+    {
+      "id": "nice-for-what",
+      "answer": "Nice for What",
+      "tier": 4,
+      "wiki": "Nice for What",
+      "views": 4602,
+      "key": "533609342",
+      "year": 2018,
+      "artist": "Drake"
+    },
+    {
+      "id": "boyfriend",
+      "answer": "Boyfriend",
+      "tier": 4,
+      "wiki": "Boyfriend (Justin Bieber song)",
+      "views": 4600,
+      "key": "37027901",
+      "year": 2012,
+      "artist": "Justin Bieber"
+    },
+    {
+      "id": "take-care",
+      "answer": "Take Care",
+      "tier": 4,
+      "wiki": "Take Care (song)",
+      "views": 4568,
+      "key": "17347967",
+      "year": 2012,
+      "artist": "Drake"
+    },
+    {
+      "id": "story-of-my-life",
+      "answer": "Story of My Life",
+      "tier": 4,
+      "wiki": "Story of My Life (One Direction song)",
+      "views": 4558,
+      "key": "72544949",
+      "year": 2014,
+      "artist": "One Direction"
+    },
+    {
+      "id": "whistle",
+      "answer": "Whistle",
+      "tier": 4,
+      "wiki": "Whistle (Flo Rida song)",
+      "views": 4520,
+      "key": "18232117",
+      "year": 2012,
+      "artist": "Flo Rida"
+    },
+    {
+      "id": "delicate",
+      "answer": "Delicate",
+      "tier": 4,
+      "wiki": "Delicate (Taylor Swift song)",
+      "views": 4449,
+      "key": "435491482",
+      "year": 2018,
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "rockstar",
+      "answer": "Rockstar",
+      "tier": 4,
+      "wiki": "Rockstar (Post Malone song)",
+      "views": 4435,
+      "key": "491446942",
+      "year": 2018,
+      "artist": "Post Malone"
+    },
+    {
+      "id": "billionaire",
+      "answer": "Billionaire",
+      "tier": 4,
+      "wiki": "Billionaire (song)",
+      "views": 4377,
+      "key": "6590103",
+      "year": 2010,
+      "artist": "Travie McCoy"
+    },
+    {
+      "id": "attention",
+      "answer": "Attention",
+      "tier": 4,
+      "wiki": "Attention (Charlie Puth song)",
+      "views": 4282,
+      "key": "349385251",
+      "year": 2017,
+      "artist": "Charlie Puth"
+    },
+    {
+      "id": "mercy",
+      "answer": "Mercy",
+      "tier": 4,
+      "wiki": "Mercy (Kanye West song)",
+      "views": 4244,
+      "key": "17919329",
+      "year": 2012,
+      "artist": "Kanye West"
+    },
+    {
+      "id": "meant-to-be",
+      "answer": "Meant to Be",
+      "tier": 4,
+      "wiki": "Meant to Be (Bebe Rexha song)",
+      "views": 4236,
+      "key": "391786232",
+      "year": 2018,
+      "artist": "Bebe Rexha"
+    },
+    {
+      "id": "cool-for-the-summer",
+      "answer": "Cool for the Summer",
+      "tier": 4,
+      "wiki": "Cool for the Summer",
+      "views": 4215,
+      "key": "109703218",
+      "year": 2015,
+      "artist": "Demi Lovato"
+    },
+    {
+      "id": "eastside",
+      "answer": "Eastside",
+      "tier": 4,
+      "wiki": "Eastside (song)",
+      "views": 4164,
+      "key": "525343612",
+      "year": 2019,
+      "artist": "benny blanco"
+    },
+    {
+      "id": "i-don-t-care",
+      "answer": "I Don't Care",
+      "tier": 4,
+      "wiki": "I Don't Care (Ed Sheeran and Justin Bieber song)",
+      "views": 4150,
+      "key": "678017492",
+      "year": 2019,
+      "artist": "Ed Sheeran"
+    },
+    {
+      "id": "we-r-who-we-r",
+      "answer": "We R Who We R",
+      "tier": 4,
+      "wiki": "We R Who We R",
+      "views": 4051,
+      "key": "630085482",
+      "year": 2011,
+      "artist": "Ke$ha"
+    },
+    {
+      "id": "it-will-rain",
+      "answer": "It Will Rain",
+      "tier": 4,
+      "wiki": "It Will Rain",
+      "views": 3890,
+      "key": "14499481",
+      "year": 2012,
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "photograph",
+      "answer": "Photograph",
+      "tier": 4,
+      "wiki": "Photograph (Ed Sheeran song)",
+      "views": 3883,
+      "key": "79875054",
+      "year": 2015,
+      "artist": "Ed Sheeran"
+    },
+    {
+      "id": "it-ain-t-me",
+      "answer": "It Ain't Me",
+      "tier": 4,
+      "wiki": "It Ain't Me",
+      "views": 3812,
+      "key": "142328215",
+      "year": 2017,
+      "artist": "Kygo"
+    },
+    {
+      "id": "raise-your-glass",
+      "answer": "Raise Your Glass",
+      "tier": 4,
+      "wiki": "Raise Your Glass",
+      "views": 3809,
+      "key": "15597831",
+      "year": 2011,
+      "artist": "P!nk"
+    },
+    {
+      "id": "there-s-nothing-holdin-me-back",
+      "answer": "There's Nothing Holdin' Me Back",
+      "tier": 4,
+      "wiki": "There's Nothing Holdin' Me Back",
+      "views": 3794,
+      "key": "351595631",
+      "year": 2017,
+      "artist": "Shawn Mendes"
+    },
+    {
+      "id": "needed-me",
+      "answer": "Needed Me",
+      "tier": 4,
+      "wiki": "Needed Me",
+      "views": 3732,
+      "key": "118190304",
+      "year": 2016,
+      "artist": "Rihanna"
+    },
+    {
+      "id": "am-i-wrong",
+      "answer": "Am I Wrong",
+      "tier": 4,
+      "wiki": "Am I Wrong",
+      "views": 3696,
+      "key": "74126483",
+      "year": 2014,
+      "artist": "Nico & Vinz"
+    },
+    {
+      "id": "treasure",
+      "answer": "Treasure",
+      "tier": 4,
+      "wiki": "Treasure (song)",
+      "views": 3638,
+      "key": "62724017",
+      "year": 2013,
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "send-my-love-to-your-new-lover",
+      "answer": "Send My Love (To Your New Lover)",
+      "tier": 4,
+      "wiki": "Send My Love (To Your New Lover)",
+      "views": 3602,
+      "key": "138545997",
+      "year": 2016,
+      "artist": "Adele"
+    },
+    {
+      "id": "imma-be",
+      "answer": "Imma Be",
+      "tier": 4,
+      "wiki": "Imma Be",
+      "views": 3587,
+      "key": "90780905",
+      "year": 2010,
+      "artist": "The Black Eyed Peas"
+    },
+    {
+      "id": "holy-grail",
+      "answer": "Holy Grail",
+      "tier": 4,
+      "wiki": "Holy Grail (Jay-Z song)",
+      "views": 3581,
+      "key": "4126731201",
+      "year": 2013,
+      "artist": "JAŸ-Z"
+    },
+    {
+      "id": "boo-d-up",
+      "answer": "Boo'd Up",
+      "tier": 4,
+      "wiki": "Boo'd Up",
+      "views": 3519,
+      "key": "564946502",
+      "year": 2018,
+      "artist": "Ella Mai"
+    },
+    {
+      "id": "treat-you-better",
+      "answer": "Treat You Better",
+      "tier": 4,
+      "wiki": "Treat You Better (Shawn Mendes song)",
+      "views": 3503,
+      "key": "351594981",
+      "year": 2016,
+      "artist": "Shawn Mendes"
+    },
+    {
+      "id": "your-love-is-my-drug",
+      "answer": "Your Love Is My Drug",
+      "tier": 4,
+      "wiki": "Your Love Is My Drug",
+      "views": 3497,
+      "key": "15595928",
+      "year": 2010,
+      "artist": "Ke$ha"
+    },
+    {
+      "id": "talk-dirty",
+      "answer": "Talk Dirty",
+      "tier": 4,
+      "wiki": "Talk Dirty (Jason Derulo song)",
+      "views": 3478,
+      "key": "70506861",
+      "year": 2014,
+      "artist": "Jason Derulo"
+    },
+    {
+      "id": "black-widow",
+      "answer": "Black Widow",
+      "tier": 4,
+      "wiki": "Black Widow (Iggy Azalea song)",
+      "views": 3476,
+      "key": "77410136",
+      "year": 2014,
+      "artist": "Iggy Azalea"
+    },
+    {
+      "id": "truth-hurts",
+      "answer": "Truth Hurts",
+      "tier": 4,
+      "wiki": "Truth Hurts (song)",
+      "views": 3470,
+      "key": "674416352",
+      "year": 2019,
+      "artist": "Lizzo"
+    }
+  ]
+}

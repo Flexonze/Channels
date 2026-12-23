@@ -1,0 +1,1378 @@
+{
+  "source": "wiki-image",
+  "from": [
+    "List of current heads of state and government"
+  ],
+  "built": "2026-12-01",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "donald-trump",
+      "answer": "Donald Trump",
+      "tier": 1,
+      "wiki": "Donald Trump",
+      "views": 2372791,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8
+    },
+    {
+      "id": "benjamin-netanyahu",
+      "answer": "Benjamin Netanyahu",
+      "tier": 1,
+      "wiki": "Benjamin Netanyahu",
+      "views": 1331631,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/1280px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.731,
+      "credit": "Avi Ohayon (CC BY-SA 3.0)"
+    },
+    {
+      "id": "kim-jong-un",
+      "answer": "Kim Jong Un",
+      "tier": 1,
+      "wiki": "Kim Jong Un",
+      "views": 1329646,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg/1280px-Kim_Jong-un_and_Vladimir_Putin_%282023-09-13%29_12_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Владимир Смирнов / ТАСС (CC BY 4.0)"
+    },
+    {
+      "id": "lula-da-silva",
+      "answer": "Lula da Silva",
+      "tier": 1,
+      "wiki": "Luiz Inácio Lula da Silva",
+      "views": 1134599,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28mais_estreita%29.jpg/1280px-Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28mais_estreita%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.698,
+      "credit": "Palácio do Planalto from Brasilia, Brasil (CC BY 2.0)"
+    },
+    {
+      "id": "pope-leo-xiv",
+      "answer": "Pope Leo XIV",
+      "tier": 1,
+      "wiki": "Pope Leo XIV",
+      "views": 852380,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pope_Leo_XIV_3_%283x4_cropped%29.png/1280px-Pope_Leo_XIV_3_%283x4_cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.749,
+      "credit": "Edgar Beltrán, The Pillar (CC BY-SA 4.0)"
+    },
+    {
+      "id": "king-charles-iii",
+      "answer": "King Charles III",
+      "tier": 1,
+      "wiki": "Charles III",
+      "views": 763370,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/King_Charles_III_%28July_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.709
+    },
+    {
+      "id": "vladimir-putin",
+      "answer": "Vladimir Putin",
+      "tier": 1,
+      "wiki": "Vladimir Putin",
+      "views": 638855,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.726,
+      "credit": "Kremlin.ru (CC BY 4.0)"
+    },
+    {
+      "id": "andy-burnham",
+      "answer": "Andy Burnham",
+      "tier": 1,
+      "wiki": "Andy Burnham",
+      "views": 634446,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg/1280px-Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.751,
+      "credit": "Prime Minister's Office (OGL 3)"
+    },
+    {
+      "id": "xi-jinping",
+      "answer": "Xi Jinping",
+      "tier": 1,
+      "wiki": "Xi Jinping",
+      "views": 509691,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg/1280px-Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Simon Dawson / No 10 Downing Street (CC BY 4.0)"
+    },
+    {
+      "id": "emmanuel-macron",
+      "answer": "Emmanuel Macron",
+      "tier": 1,
+      "wiki": "Emmanuel Macron",
+      "views": 415892,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/1280px-Emmanuel_Macron_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.723
+    },
+    {
+      "id": "nayib-bukele",
+      "answer": "Nayib Bukele",
+      "tier": 1,
+      "wiki": "Nayib Bukele",
+      "views": 415717,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Presidente_Nayib_Bukele_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749,
+      "credit": "AndreX (CC BY-SA 4.0)"
+    },
+    {
+      "id": "narendra-modi",
+      "answer": "Narendra Modi",
+      "tier": 1,
+      "wiki": "Narendra Modi",
+      "views": 378534,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.801,
+      "credit": "Prime Minister's Office (GODL-India)"
+    },
+    {
+      "id": "mark-carney",
+      "answer": "Mark Carney",
+      "tier": 1,
+      "wiki": "Mark Carney",
+      "views": 315856,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg/1280px-Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "volodymyr-zelenskyy",
+      "answer": "Volodymyr Zelenskyy",
+      "tier": 1,
+      "wiki": "Volodymyr Zelenskyy",
+      "views": 310018,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/1280px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.772,
+      "credit": "Press Service of the President of Ukraine (CC BY 4.0)"
+    },
+    {
+      "id": "king-vajiralongkorn",
+      "answer": "King Vajiralongkorn",
+      "tier": 1,
+      "wiki": "Vajiralongkorn",
+      "views": 285838,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/King_Rama_X_official_%28cropped%29.png/1280px-King_Rama_X_official_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.775,
+      "credit": "The Public Relations Department (กรมประชาสัมพันธ์) (CC BY 3.0 th)"
+    },
+    {
+      "id": "mohammed-bin-salman",
+      "answer": "Mohammed bin Salman",
+      "tier": 1,
+      "wiki": "Mohammed bin Salman",
+      "views": 278720,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9_%D9%84%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%B3%D9%84%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF_%28%D9%85%D9%82%D8%B5%D9%88%D8%B5%D8%A9%29.jpg/1280px-%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9_%D9%84%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%B3%D9%84%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF_%28%D9%85%D9%82%D8%B5%D9%88%D8%B5%D8%A9%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "وكالة الأنباء السعودية (CC BY-SA 4.0)"
+    },
+    {
+      "id": "donald-tusk",
+      "answer": "Donald Tusk",
+      "tier": 1,
+      "wiki": "Donald Tusk",
+      "views": 251568,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Donald_Tusk_2025_%282%29.jpg/1280px-Donald_Tusk_2025_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.751,
+      "credit": "Gov.pl (CC BY 3.0 pl)"
+    },
+    {
+      "id": "isaac-herzog",
+      "answer": "Isaac Herzog",
+      "tier": 1,
+      "wiki": "Isaac Herzog",
+      "views": 231310,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Isaac_Herzog%2C_July_2021_%28D1233-049%29.JPG/1280px-Isaac_Herzog%2C_July_2021_%28D1233-049%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Avi Ohayon (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pedro-sanchez",
+      "answer": "Pedro Sánchez",
+      "tier": 1,
+      "wiki": "Pedro Sánchez",
+      "views": 228174,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Pedro_S%C3%A1nchez_2026_Portrait_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.768,
+      "credit": "Pool Moncloa/ Carlos Spottorno de las Morenas (Attribution)"
+    },
+    {
+      "id": "claudia-sheinbaum",
+      "answer": "Claudia Sheinbaum",
+      "tier": 1,
+      "wiki": "Claudia Sheinbaum",
+      "views": 222861,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Claudia_Sheinbaum_%282025%29_%28cropped%29.jpg/1280px-Claudia_Sheinbaum_%282025%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.749,
+      "credit": "Eneas (CC BY 4.0)"
+    },
+    {
+      "id": "giorgia-meloni",
+      "answer": "Giorgia Meloni",
+      "tier": 1,
+      "wiki": "Giorgia Meloni",
+      "views": 205812,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.759,
+      "credit": "Governo Italiano (CC BY 3.0 it)"
+    },
+    {
+      "id": "ibrahim-traore",
+      "answer": "Ibrahim Traoré",
+      "tier": 1,
+      "wiki": "Ibrahim Traoré",
+      "views": 200116,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ibrahim_Traor%C3%A9_portrait.jpg/1280px-Ibrahim_Traor%C3%A9_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.794
+    },
+    {
+      "id": "mojtaba-khamenei",
+      "answer": "Mojtaba Khamenei",
+      "tier": 1,
+      "wiki": "Mojtaba Khamenei",
+      "views": 198537,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Portrait_of_Mojtaba_Khamenei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.707,
+      "credit": "khamenei.ir (CC BY 4.0)"
+    },
+    {
+      "id": "javier-milei",
+      "answer": "Javier Milei",
+      "tier": 1,
+      "wiki": "Javier Milei",
+      "views": 193144,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Javier_Milei_in_pull-aside_meeting_at_the_United_Nations_Headquarters_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749
+    },
+    {
+      "id": "king-salman",
+      "answer": "King Salman",
+      "tier": 1,
+      "wiki": "Salman of Saudi Arabia",
+      "views": 191807,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Salman_of_Saudi_Arabia_-_2020_%2849563590728%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.669
+    },
+    {
+      "id": "keiko-fujimori",
+      "answer": "Keiko Fujimori",
+      "tier": 1,
+      "wiki": "Keiko Fujimori",
+      "views": 181693,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Presidenta_Keiko_Fujimori.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.754
+    },
+    {
+      "id": "mohammed-bin-rashid",
+      "answer": "Mohammed bin Rashid",
+      "tier": 1,
+      "wiki": "Mohammed bin Rashid Al Maktoum",
+      "views": 177889,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mohammed_bin_Rashid_Al_Maktoum_%2815-02-2021%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.825,
+      "credit": "http://www.president.gov.ua/ (CC BY 4.0)"
+    },
+    {
+      "id": "karol-nawrocki",
+      "answer": "Karol Nawrocki",
+      "tier": 1,
+      "wiki": "Karol Nawrocki",
+      "views": 176112,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Karol_Nawrocki_i_Roberta_Metsola_%282026%29_%28cropped3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Daina LE LARDIC (European Parliament)"
+    },
+    {
+      "id": "mohamed-bin-zayed",
+      "answer": "Mohamed bin Zayed",
+      "tier": 1,
+      "wiki": "Mohamed bin Zayed Al Nahyan",
+      "views": 171212,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mohamed_bin_Zayed_Al_Nahyan_-_2024_%28cropped%29.jpg/1280px-Mohamed_bin_Zayed_Al_Nahyan_-_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.778,
+      "credit": "Press Service of the President of the Republic of Azerbaijan (CC BY 4.0)"
+    },
+    {
+      "id": "ursula-von-der-leyen",
+      "answer": "Ursula von der Leyen",
+      "tier": 1,
+      "wiki": "Ursula von der Leyen",
+      "views": 168884,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ursula_von_der_Leyen_2024.jpg/1280px-Ursula_von_der_Leyen_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "European People's Party (CC BY 2.0)"
+    },
+    {
+      "id": "emperor-naruhito",
+      "answer": "Emperor Naruhito",
+      "tier": 1,
+      "wiki": "Naruhito",
+      "views": 164681,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Emperor_Naruhito_20250611_%2854582524056%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.766
+    },
+    {
+      "id": "bongbong-marcos",
+      "answer": "Bongbong Marcos",
+      "tier": 1,
+      "wiki": "Bongbong Marcos",
+      "views": 157622,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Portrait_of_President_Ferdinand_R._Marcos%2C_Jr_%28cropped2%29.jpg/1280px-Portrait_of_President_Ferdinand_R._Marcos%2C_Jr_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.761
+    },
+    {
+      "id": "droupadi-murmu",
+      "answer": "Droupadi Murmu",
+      "tier": 1,
+      "wiki": "Droupadi Murmu",
+      "views": 154630,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Official_Portrait_of_the_President_of_India_Droupadi_Murmu_%28cropped%29.jpg/1280px-Official_Portrait_of_the_President_of_India_Droupadi_Murmu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.825,
+      "credit": "President's Secretariat (GODL-India)"
+    },
+    {
+      "id": "sanae-takaichi",
+      "answer": "Sanae Takaichi",
+      "tier": 1,
+      "wiki": "Sanae Takaichi",
+      "views": 152788,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Official_portrait_of_Sanae_Takaichi%2C_Prime_Minister_of_Japan_%28HD%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.774,
+      "credit": "Immediate source: MOFA/Japanese Embassy to South Africa, pro (CC BY 4.0)"
+    },
+    {
+      "id": "king-felipe-vi",
+      "answer": "King Felipe VI",
+      "tier": 1,
+      "wiki": "Felipe VI",
+      "views": 146563,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg/1280px-Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.747,
+      "credit": "Saeima (CC BY-SA 2.0)"
+    },
+    {
+      "id": "prabowo-subianto",
+      "answer": "Prabowo Subianto",
+      "tier": 1,
+      "wiki": "Prabowo Subianto",
+      "views": 143668,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Prabowo_Subianto_2024_official_portrait.jpg/1280px-Prabowo_Subianto_2024_official_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.793
+    },
+    {
+      "id": "ahmed-al-sharaa",
+      "answer": "Ahmed al-Sharaa",
+      "tier": 1,
+      "wiki": "Ahmed al-Sharaa",
+      "views": 138164,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ahmed_al-Sharaa%2C_President_of_Syria%2C_in_March_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.747,
+      "credit": "Original photo by Foreign, Commonwealth & Development Office (CC BY 4.0)"
+    },
+    {
+      "id": "paul-biya",
+      "answer": "Paul Biya",
+      "tier": 1,
+      "wiki": "Paul Biya",
+      "views": 137818,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Paul_Biya_in_December_14th%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.778
+    },
+    {
+      "id": "recep-tayyip-erdogan",
+      "answer": "Recep Tayyip Erdoğan",
+      "tier": 1,
+      "wiki": "Recep Tayyip Erdoğan",
+      "views": 129202,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg/1280px-Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.773,
+      "credit": "Rory Arnold (CC BY 2.0)"
+    },
+    {
+      "id": "anthony-albanese",
+      "answer": "Anthony Albanese",
+      "tier": 1,
+      "wiki": "Anthony Albanese",
+      "views": 126538,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anthony_Albanese_portrait_%28re-crop%29.jpg/1280px-Anthony_Albanese_portrait_%28re-crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Australian Government (CC BY 4.0)"
+    },
+    {
+      "id": "friedrich-merz",
+      "answer": "Friedrich Merz",
+      "tier": 1,
+      "wiki": "Friedrich Merz",
+      "views": 117804,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg/1280px-2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.716,
+      "credit": "Steffen Prößdorf (CC BY-SA 4.0)"
+    },
+    {
+      "id": "sultan-hassanal-bolkiah",
+      "answer": "Sultan Hassanal Bolkiah",
+      "tier": 1,
+      "wiki": "Hassanal Bolkiah",
+      "views": 117136,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sultan_Hassanal_Bolkiah_-_53857993945.jpg/1280px-Sultan_Hassanal_Bolkiah_-_53857993945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Chin Yu Chu / Pangalau (CC BY-SA 2.0)"
+    },
+    {
+      "id": "abelardo-de-la-espriella",
+      "answer": "Abelardo de la Espriella",
+      "tier": 2,
+      "wiki": "Abelardo de la Espriella",
+      "views": 111466,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_%28cropped%29.jpg/1280px-Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.749
+    },
+    {
+      "id": "hibatullah-akhundzada",
+      "answer": "Hibatullah Akhundzada",
+      "tier": 2,
+      "wiki": "Hibatullah Akhundzada",
+      "views": 109798,
+      "image": "https://upload.wikimedia.org/wikipedia/en/3/3a/Hibatullah_Akhundzada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.978
+    },
+    {
+      "id": "iliana-iotova",
+      "answer": "Iliana Iotova",
+      "tier": 2,
+      "wiki": "Iliana Iotova",
+      "views": 103429,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/President_Iliyana_Yotova_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.753,
+      "credit": "Unknown authorUnknown author (CC BY 2.5 bg)"
+    },
+    {
+      "id": "edi-rama",
+      "answer": "Edi Rama",
+      "tier": 2,
+      "wiki": "Edi Rama",
+      "views": 102608,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Edi_Rama_2026_%28cropped%29.jpg/1280px-Edi_Rama_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.765,
+      "credit": "© European Union 2026 (Attribution)"
+    },
+    {
+      "id": "christopher-luxon",
+      "answer": "Christopher Luxon",
+      "tier": 2,
+      "wiki": "Christopher Luxon",
+      "views": 101068,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/LUXON%2C_Christopher_-_Botany_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749,
+      "credit": "New Zealand National Party (CC BY-SA 4.0)"
+    },
+    {
+      "id": "rob-jetten",
+      "answer": "Rob Jetten",
+      "tier": 2,
+      "wiki": "Rob Jetten",
+      "views": 100946,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Prime_Minister_Keir_Starmer_with_Prime_Minister_Rob_Jetten_while_attending_NATO_Summit_in_T%C3%BCrkiye_%28Jetten_Crop_3x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Number 10 (OGL 3)"
+    },
+    {
+      "id": "sultan-haitham-of-oman",
+      "answer": "Sultan Haitham of Oman",
+      "tier": 2,
+      "wiki": "Haitham bin Tariq",
+      "views": 99286,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sultan_Haitham_bin_Tariq_%28cropped%29.jpg/1280px-Sultan_Haitham_bin_Tariq_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.766,
+      "credit": "Foreign Ministry of Oman (OGL-om 1.0)"
+    },
+    {
+      "id": "king-haakon-viii",
+      "answer": "King Haakon VIII",
+      "tier": 2,
+      "wiki": "Haakon VIII",
+      "views": 98454,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/King_Haakon_VIII_arrives_Stortinget_03_%281x3_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.8,
+      "credit": "Birgit Fostervold (CC BY-SA 4.0)"
+    },
+    {
+      "id": "peter-magyar",
+      "answer": "Péter Magyar",
+      "tier": 2,
+      "wiki": "Péter Magyar",
+      "views": 95822,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/P%C3%A9ter_Magyar_at_EC%2C_May_2026.jpg/1280px-P%C3%A9ter_Magyar_at_EC%2C_May_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.739,
+      "credit": "Xavier Lejeune / European Commission (CC BY 4.0)"
+    },
+    {
+      "id": "delcy-rodriguez",
+      "answer": "Delcy Rodríguez",
+      "tier": 2,
+      "wiki": "Delcy Rodríguez",
+      "views": 94484,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.793
+    },
+    {
+      "id": "abdel-fattah-el-sisi",
+      "answer": "Abdel Fattah el-Sisi",
+      "tier": 2,
+      "wiki": "Abdel Fattah el-Sisi",
+      "views": 94436,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/AbdelFattah_Elsisi_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.794,
+      "credit": "Ministry of Communications and Information Technology in Egy (CC BY 4.0)"
+    },
+    {
+      "id": "lee-jae-myung",
+      "answer": "Lee Jae Myung",
+      "tier": 2,
+      "wiki": "Lee Jae Myung",
+      "views": 90583,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/President_Lee_Jae_Myung_20260306.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Republic of Korea/플리커 / 대한민국 청와대 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "paul-kagame",
+      "answer": "Paul Kagame",
+      "tier": 2,
+      "wiki": "Paul Kagame",
+      "views": 88524,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Paul_Kagame_2024_%28cropped%29.jpg/1280px-Paul_Kagame_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.76,
+      "credit": "Saeima (CC BY-SA 2.0)"
+    },
+    {
+      "id": "cyril-ramaphosa",
+      "answer": "Cyril Ramaphosa",
+      "tier": 2,
+      "wiki": "Cyril Ramaphosa",
+      "views": 85420,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Cyril_Ramaphosa_in_2026.jpg/1280px-Cyril_Ramaphosa_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.74,
+      "credit": "Lula Oficial (CC BY-SA 4.0)"
+    },
+    {
+      "id": "king-carl-xvi-gustaf",
+      "answer": "King Carl XVI Gustaf",
+      "tier": 2,
+      "wiki": "Carl XVI Gustaf",
+      "views": 82485,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/06.11.2025_%E2%80%93_Recep%C3%A7%C3%A3o_Oficial_dos_Chefes_de_Delega%C3%A7%C3%A3o_da_C%C3%BApula_do_Clima_%2854906269035%29_%28Carlos_XVI_Gustavo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.744,
+      "credit": "Lula Oficial (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ilham-aliyev",
+      "answer": "Ilham Aliyev",
+      "tier": 2,
+      "wiki": "Ilham Aliyev",
+      "views": 82259,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Ilham_Aliyev%2C_December_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.772,
+      "credit": "Press Service of the President of the Republic of Azerbaijan (CC BY 4.0)"
+    },
+    {
+      "id": "balen-shah",
+      "answer": "Balen Shah",
+      "tier": 2,
+      "wiki": "Balen Shah",
+      "views": 79991,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Prime_Minister_of_Nepal_Balen_Shah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.699,
+      "credit": "Prime Minister's Office (GODL-India)"
+    },
+    {
+      "id": "mahmoud-abbas",
+      "answer": "Mahmoud Abbas",
+      "tier": 2,
+      "wiki": "Mahmoud Abbas",
+      "views": 79717,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Mahmoud_Abbas_2026-01-22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.725,
+      "credit": "kremlin.ru (CC BY 4.0)"
+    },
+    {
+      "id": "alexander-lukashenko",
+      "answer": "Alexander Lukashenko",
+      "tier": 2,
+      "wiki": "Alexander Lukashenko",
+      "views": 79598,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Meeting_of_the_Supreme_State_Council_of_the_Union_State_-_February_2026_-_4_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751,
+      "credit": "kremlin.ru (CC BY 4.0)"
+    },
+    {
+      "id": "king-abdullah-ii",
+      "answer": "King Abdullah II",
+      "tier": 2,
+      "wiki": "Abdullah II",
+      "views": 79148,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Abdullah_II_portrait_crop_3_at_10_Downing_Street_June_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751,
+      "credit": "Number 10 (OGL 3)"
+    },
+    {
+      "id": "king-willem-alexander",
+      "answer": "King Willem-Alexander",
+      "tier": 2,
+      "wiki": "Willem-Alexander of the Netherlands",
+      "views": 78612,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/King_Willem-Alexander_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "European Union (Attribution)"
+    },
+    {
+      "id": "king-mohammed-vi",
+      "answer": "King Mohammed VI",
+      "tier": 2,
+      "wiki": "Mohammed VI of Morocco",
+      "views": 77631,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Pedro_S%C3%A1nchez_se_re%C3%BAne_con_el_rey_de_Marruecos%2C_Mohamed_VI_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.797,
+      "credit": "Pool Moncloa/Borja Puig de la Bellacasa (Attribution)"
+    },
+    {
+      "id": "king-frederik-x",
+      "answer": "King Frederik X",
+      "tier": 2,
+      "wiki": "Frederik X",
+      "views": 76934,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/King_Frederik_X_in_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.761,
+      "credit": "Finnish Government (CC BY 2.0)"
+    },
+    {
+      "id": "lawrence-wong",
+      "answer": "Lawrence Wong",
+      "tier": 2,
+      "wiki": "Lawrence Wong",
+      "views": 75894,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Prime_Minister_of_Singapore_Lawrence_Wong_250530-D-PM193-4275_%282025%29.jpg/1280px-Prime_Minister_of_Singapore_Lawrence_Wong_250530-D-PM193-4275_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.752
+    },
+    {
+      "id": "miguel-diaz-canel",
+      "answer": "Miguel Díaz-Canel",
+      "tier": 2,
+      "wiki": "Miguel Díaz-Canel",
+      "views": 74990,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.753,
+      "credit": "El divo de placetas (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pedro-alliana",
+      "answer": "Pedro Alliana",
+      "tier": 2,
+      "wiki": "Pedro Alliana",
+      "views": 74663,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Pedro_Alliana_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.766
+    },
+    {
+      "id": "emir-tamim-of-qatar",
+      "answer": "Emir Tamim of Qatar",
+      "tier": 2,
+      "wiki": "Tamim bin Hamad Al Thani",
+      "views": 73816,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Emir_of_Qatar_on_February_19%2C_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.808,
+      "credit": "Khamenei.ir (CC BY 4.0)"
+    },
+    {
+      "id": "bola-tinubu",
+      "answer": "Bola Tinubu",
+      "tier": 2,
+      "wiki": "Bola Tinubu",
+      "views": 73520,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/1280px-Bola_Tinubu_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Nosa Asemota (CC BY-SA 4.0)"
+    },
+    {
+      "id": "masoud-pezeshkian",
+      "answer": "Masoud Pezeshkian",
+      "tier": 2,
+      "wiki": "Masoud Pezeshkian",
+      "views": 72190,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Masoud_Pezeshkian_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.747,
+      "credit": "khamenei.ir (CC BY 4.0)"
+    },
+    {
+      "id": "lai-ching-te",
+      "answer": "Lai Ching-te",
+      "tier": 2,
+      "wiki": "Lai Ching-te",
+      "views": 72150,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%E8%B3%B4%E6%B8%85%E5%BE%B7%E7%B8%BD%E7%B5%B1_%28cropped_2%29.jpg/1280px-%E8%B3%B4%E6%B8%85%E5%BE%B7%E7%B8%BD%E7%B5%B1_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.714,
+      "credit": "總統府 (Attribution)"
+    },
+    {
+      "id": "sebastien-lecornu",
+      "answer": "Sébastien Lecornu",
+      "tier": 2,
+      "wiki": "Sébastien Lecornu",
+      "views": 71811,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Portrait_officiel_de_S%C3%A9bastien_Lecornu_-_Ministre_des_Arm%C3%A9es_%28cropped%29.jpg/1280px-Portrait_officiel_de_S%C3%A9bastien_Lecornu_-_Ministre_des_Arm%C3%A9es_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "© Patrice Normand/Leextra via opale (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jose-antonio-kast",
+      "answer": "José Antonio Kast",
+      "tier": 2,
+      "wiki": "José Antonio Kast",
+      "views": 69868,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Retrato_Presidente_Jos%C3%A9_Antonio_Kast.png/1280px-Retrato_Presidente_Jos%C3%A9_Antonio_Kast.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.76,
+      "credit": "Unknown authorUnknown author (CC BY 3.0 cl)"
+    },
+    {
+      "id": "yoweri-museveni",
+      "answer": "Yoweri Museveni",
+      "tier": 2,
+      "wiki": "Yoweri Museveni",
+      "views": 69125,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Museveni_July_2012_%283x4_cropped%29.jpg/1280px-Museveni_July_2012_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "DFID - UK Department for International Development (CC BY-SA 2.0)"
+    },
+    {
+      "id": "asif-ali-zardari",
+      "answer": "Asif Ali Zardari",
+      "tier": 2,
+      "wiki": "Asif Ali Zardari",
+      "views": 68661,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Asif_Ali_Zardari_-_2024_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749,
+      "credit": "Press Service of the President of the Republic of Azerbaijan (CC BY 4.0)"
+    },
+    {
+      "id": "teodoro-obiang",
+      "answer": "Teodoro Obiang",
+      "tier": 2,
+      "wiki": "Teodoro Obiang Nguema Mbasogo",
+      "views": 68303,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/2026_Teodoro_Obiang_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.744
+    },
+    {
+      "id": "tarique-rahman",
+      "answer": "Tarique Rahman",
+      "tier": 2,
+      "wiki": "Tarique Rahman",
+      "views": 66742,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Tarique_Rahman_in_October_2026_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.778,
+      "credit": "Cabinet Secretariat (CC BY 4.0)"
+    },
+    {
+      "id": "min-aung-hlaing",
+      "answer": "Min Aung Hlaing",
+      "tier": 2,
+      "wiki": "Min Aung Hlaing",
+      "views": 65742,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/President_Min_Aung_Hlaing_2026_%28cropped%29.jpg/1280px-President_Min_Aung_Hlaing_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Zawzawaungthwin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "shehbaz-sharif",
+      "answer": "Shehbaz Sharif",
+      "tier": 2,
+      "wiki": "Shehbaz Sharif",
+      "views": 64760,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Economic_Cooperation_Organization_July_2025_-_1751655083_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Press Service of the President of the Republic of Azerbaijan (CC BY 4.0)"
+    },
+    {
+      "id": "abiy-ahmed",
+      "answer": "Abiy Ahmed",
+      "tier": 2,
+      "wiki": "Abiy Ahmed",
+      "views": 62856,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Prime_Minister_of_Ethiopia_Abiy_Ahmed_Ali_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.783
+    },
+    {
+      "id": "king-philippe",
+      "answer": "King Philippe",
+      "tier": 2,
+      "wiki": "Philippe of Belgium",
+      "views": 62285,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/King_Philippe_of_Belgium_%28January_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.696,
+      "credit": "Laurie DIEFFEMBACQ (European Parliament)"
+    },
+    {
+      "id": "isaias-afwerki",
+      "answer": "Isaias Afwerki",
+      "tier": 2,
+      "wiki": "Isaias Afwerki",
+      "views": 60744,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Isaias_Afwerki_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.714,
+      "credit": "Quirinale (Francesco Ammendola and Paolo Giandotti) (Attribution)"
+    },
+    {
+      "id": "king-mswati-iii",
+      "answer": "King Mswati III",
+      "tier": 2,
+      "wiki": "Mswati III",
+      "views": 58463,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Mswati_III_20261010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.817,
+      "credit": "總統府 (CC BY 4.0)"
+    },
+    {
+      "id": "prince-albert-ii",
+      "answer": "Prince Albert II",
+      "tier": 3,
+      "wiki": "Albert II of Monaco",
+      "views": 57806,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Albert_II_-_08.06.2025_-_Encontro_com_Sua_Alteza_o_Pr%C3%ADncipe_de_M%C3%B4naco%2C_Alberto_II_%2854574973880%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Lula Oficial (CC BY-SA 2.0)"
+    },
+    {
+      "id": "alexander-stubb",
+      "answer": "Alexander Stubb",
+      "tier": 3,
+      "wiki": "Alexander Stubb",
+      "views": 57548,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Finnish_President_Alexander_Stubb_arrives_to_the_South_Portico_of_the_White_House_for_a_meeting_with_President_Donald_Trump_%2854732037329%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749
+    },
+    {
+      "id": "anwar-ibrahim",
+      "answer": "Anwar Ibrahim",
+      "tier": 3,
+      "wiki": "Anwar Ibrahim",
+      "views": 56958,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Anwar_Ibrahim_in_June_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751,
+      "credit": "Cabinet Public Relations Office of the Cabinet Secretariat (CC BY 4.0)"
+    },
+    {
+      "id": "daniel-ortega",
+      "answer": "Daniel Ortega",
+      "tier": 3,
+      "wiki": "Daniel Ortega",
+      "views": 56128,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Daniel_Ortega_on_July_20%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.791,
+      "credit": "State Duma of the Russian Federation (CC BY 4.0)"
+    },
+    {
+      "id": "li-qiang",
+      "answer": "Li Qiang",
+      "tier": 3,
+      "wiki": "Li Qiang",
+      "views": 53932,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Li_Qiang%2C_Premier_of_the_People%27s_Republic_of_China_on_October_27%2C_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.774,
+      "credit": "European Union (Attribution)"
+    },
+    {
+      "id": "tharman-shanmugaratnam",
+      "answer": "Tharman Shanmugaratnam",
+      "tier": 3,
+      "wiki": "Tharman Shanmugaratnam",
+      "views": 52165,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tharman_Shanmugaratnam_Official_photo_2023.tif/lossy-page1-1280px-Tharman_Shanmugaratnam_Official_photo_2023.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.72,
+      "credit": "Mohd Fyrol Anwar Aziz Marican, Lim Sin Thai (CC BY-SA 4.0)"
+    },
+    {
+      "id": "king-jigme-khesar-of-bhutan",
+      "answer": "King Jigme Khesar of Bhutan",
+      "tier": 3,
+      "wiki": "Jigme Khesar Namgyel Wangchuck",
+      "views": 52053,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Prime_Minister_of_Bharat_Shri_Narendra_Damodardas_Modi_with_Jigme_Khesar_Namgyel_Wangchuck_and_Jetsun_Pema_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.798,
+      "credit": "Prime Minister's Office (GODL-India)"
+    },
+    {
+      "id": "serdar-berdimuhamedow",
+      "answer": "Serdar Berdimuhamedow",
+      "tier": 3,
+      "wiki": "Serdar Berdimuhamedow",
+      "views": 50905,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Serdar_Berdimuhamedov_on_December_20%2C_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.774,
+      "credit": "Cabinet Public Relations Office of the Cabinet Secretariat (CC BY 4.0)"
+    },
+    {
+      "id": "mette-frederiksen",
+      "answer": "Mette Frederiksen",
+      "tier": 3,
+      "wiki": "Mette Frederiksen",
+      "views": 50018,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Mette_Frederiksen_by_Christian_Ursilva_%282026%29.jpg/1280px-Mette_Frederiksen_by_Christian_Ursilva_%282026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Christian Ursilva (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ulf-kristersson",
+      "answer": "Ulf Kristersson",
+      "tier": 3,
+      "wiki": "Ulf Kristersson",
+      "views": 49245,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Ulf_Kristersson_June_2025_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Lowe Lilliehorn (CC BY 4.0)"
+    },
+    {
+      "id": "frank-walter-steinmeier",
+      "answer": "Frank-Walter Steinmeier",
+      "tier": 3,
+      "wiki": "Frank-Walter Steinmeier",
+      "views": 49220,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Frank-Walter_Steinmeier_2026.jpeg/1280px-Frank-Walter_Steinmeier_2026.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.707,
+      "credit": "The President's Office, Maldives (CC BY 4.0)"
+    },
+    {
+      "id": "sergio-mattarella",
+      "answer": "Sergio Mattarella",
+      "tier": 3,
+      "wiki": "Sergio Mattarella",
+      "views": 48940,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Sergio_Mattarella_Presidente_della_Repubblica_Italiana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.799,
+      "credit": "Official Photo (Attribution)"
+    },
+    {
+      "id": "rumen-radev",
+      "answer": "Rumen Radev",
+      "tier": 3,
+      "wiki": "Rumen Radev",
+      "views": 48423,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Official_portrait_of_Rumen_Radev_%282026%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.747,
+      "credit": "Government of Bulgaria (CC BY 4.0)"
+    },
+    {
+      "id": "gurbanguly-berdimuhamedow",
+      "answer": "Gurbanguly Berdimuhamedow",
+      "tier": 3,
+      "wiki": "Gurbanguly Berdimuhamedow",
+      "views": 48419,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%D0%93%D1%83%D1%80%D0%B1%D0%B0%D0%BD%D0%B3%D1%83%D0%BB%D1%8B_%D0%91%D0%B5%D1%80%D0%B4%D1%8B%D0%BC%D1%83%D1%85%D0%B0%D0%BC%D0%BC%D0%B5%D0%B4%D0%BE%D0%B2_-_02_%2827-09-2025%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.746,
+      "credit": "Пресс-служба Президента Республики Татарстан (CC BY 4.0)"
+    },
+    {
+      "id": "to-lam",
+      "answer": "Tô Lâm",
+      "tier": 3,
+      "wiki": "Tô Lâm",
+      "views": 47375,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/T%C3%B4_L%C3%A2m_20260519_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.757,
+      "credit": "Ministry of Defence (India) (GODL-India)"
+    },
+    {
+      "id": "emmerson-mnangagwa",
+      "answer": "Emmerson Mnangagwa",
+      "tier": 3,
+      "wiki": "Emmerson Mnangagwa",
+      "views": 44925,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Emmerson_Mnangagwa_at_US-Africa_Business_Summit%2C_2023_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751
+    },
+    {
+      "id": "micheal-martin",
+      "answer": "Micheál Martin",
+      "tier": 3,
+      "wiki": "Micheál Martin",
+      "views": 44658,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Official_Photograph_of_Taoiseach_Miche%C3%A1l_Martin_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.665
+    },
+    {
+      "id": "catherine-connolly",
+      "answer": "Catherine Connolly",
+      "tier": 3,
+      "wiki": "Catherine Connolly",
+      "views": 44121,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Official_Photograph_of_President_Catherine_Connolly_%28cropped%29.jpg/1280px-Official_Photograph_of_President_Catherine_Connolly_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.73
+    },
+    {
+      "id": "mikhail-mishustin",
+      "answer": "Mikhail Mishustin",
+      "tier": 3,
+      "wiki": "Mikhail Mishustin",
+      "views": 42024,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mikhail_Mishustin_%282026-02-25%29.jpg/1280px-Mikhail_Mishustin_%282026-02-25%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "duma.gov.ru (CC BY 4.0)"
+    },
+    {
+      "id": "kyriakos-mitsotakis",
+      "answer": "Kyriakos Mitsotakis",
+      "tier": 3,
+      "wiki": "Kyriakos Mitsotakis",
+      "views": 41900,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kyriakos_Mitsotakis_2026.jpg/1280px-Kyriakos_Mitsotakis_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.759,
+      "credit": "Yorgos Karahalis (CC BY 4.0)"
+    },
+    {
+      "id": "felix-tshisekedi",
+      "answer": "Félix Tshisekedi",
+      "tier": 3,
+      "wiki": "Félix Tshisekedi",
+      "views": 41739,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Felix_Tshisekedi%2C_President_of_the_Democratic_Republic_of_the_Congo_%2855078564106%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.773
+    },
+    {
+      "id": "antonio-costa",
+      "answer": "António Costa",
+      "tier": 3,
+      "wiki": "António Costa",
+      "views": 41260,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Antonio_Costa_Portrait_2024_%28cropped%29.jpg/1280px-Antonio_Costa_Portrait_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Frédéric Sierakowski - European Council (Attribution)"
+    },
+    {
+      "id": "rashad-al-alimi",
+      "answer": "Rashad al-Alimi",
+      "tier": 3,
+      "wiki": "Rashad al-Alimi",
+      "views": 41232,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Rashad_al-Alimi_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.881,
+      "credit": "Ali mamon (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kassym-jomart-tokayev",
+      "answer": "Kassym-Jomart Tokayev",
+      "tier": 3,
+      "wiki": "Kassym-Jomart Tokayev",
+      "views": 39870,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/President_Masato_Kanda_meets_with_Kazakhstan_President_Kassym-Jomart_Tokayev_%28cropped%29.jpg/1280px-President_Masato_Kanda_meets_with_Kazakhstan_President_Kassym-Jomart_Tokayev_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Masato Kanda (CC BY 4.0)"
+    },
+    {
+      "id": "king-norodom-sihamoni",
+      "answer": "King Norodom Sihamoni",
+      "tier": 3,
+      "wiki": "Norodom Sihamoni",
+      "views": 39710,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Ceremonial_Reception_of_the_King_of_Cambodia%2C_Norodom_Sihamoni_on_May_30%2C_2023_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.748,
+      "credit": "Prime Minister's Office (GODL-India)"
+    },
+    {
+      "id": "william-ruto",
+      "answer": "William Ruto",
+      "tier": 3,
+      "wiki": "William Ruto",
+      "views": 39115,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/President_Ruto_Potrait_2022_%28cropped%29.jpg/1280px-President_Ruto_Potrait_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.811
+    },
+    {
+      "id": "prince-hans-adam-ii",
+      "answer": "Prince Hans-Adam II",
+      "tier": 3,
+      "wiki": "Hans-Adam II of Liechtenstein",
+      "views": 38852,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Hans-Adam_II_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.716,
+      "credit": "Roland Korner (Attribution)"
+    },
+    {
+      "id": "anutin-charnvirakul",
+      "answer": "Anutin Charnvirakul",
+      "tier": 3,
+      "wiki": "Anutin Charnvirakul",
+      "views": 38817,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Anutin_Charnvirakul_September_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.668,
+      "credit": "Jonathan Mazin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "shavkat-mirziyoyev",
+      "answer": "Shavkat Mirziyoyev",
+      "tier": 3,
+      "wiki": "Shavkat Mirziyoyev",
+      "views": 37307,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Vladimir_Putin_and_Shavkat_Mirziyoyev_%282025-05-09%29_%28Shavkat_Mirziyoyev_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749,
+      "credit": "Official website of the President of Russia (CC BY 4.0)"
+    },
+    {
+      "id": "daniel-noboa",
+      "answer": "Daniel Noboa",
+      "tier": 3,
+      "wiki": "Daniel Noboa",
+      "views": 37214,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Noboa_en_24_mayo_de_2026.jpg/1280px-Noboa_en_24_mayo_de_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.726
+    },
+    {
+      "id": "andrej-babis",
+      "answer": "Andrej Babiš",
+      "tier": 3,
+      "wiki": "Andrej Babiš",
+      "views": 36617,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cumbre_de_Madrid_8_de_Febrero_-_Andrej_Babi%C5%A1_%283x4_cropped%29.jpg/1280px-Cumbre_de_Madrid_8_de_Febrero_-_Andrej_Babi%C5%A1_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.749
+    },
+    {
+      "id": "nicusor-dan",
+      "answer": "Nicușor Dan",
+      "tier": 3,
+      "wiki": "Nicușor Dan",
+      "views": 36190,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Nicusor_Dan_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75
+    },
+    {
+      "id": "yamandu-orsi",
+      "answer": "Yamandú Orsi",
+      "tier": 3,
+      "wiki": "Yamandú Orsi",
+      "views": 35691,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Yamand%C3%BA_Orsi_2025.jpg/1280px-Yamand%C3%BA_Orsi_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.697
+    },
+    {
+      "id": "king-hamad-of-bahrain",
+      "answer": "King Hamad of Bahrain",
+      "tier": 3,
+      "wiki": "Hamad bin Isa Al Khalifa",
+      "views": 33441,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Bilateral_Meeting_with_King_Hamad_bin_Isa_Al_Khalifa_-_54551307222_%28cropped%29.jpg/1280px-Bilateral_Meeting_with_King_Hamad_bin_Isa_Al_Khalifa_-_54551307222_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8
+    },
+    {
+      "id": "jonas-gahr-st-re",
+      "answer": "Jonas Gahr Støre",
+      "tier": 4,
+      "wiki": "Jonas Gahr Støre",
+      "views": 33351,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jonas_Gahr_St%C3%B8re_under_%C3%A5pningen_av_det_nye_regjeringskvartalet_130426_%28cropped%29.jpg/1280px-Jonas_Gahr_St%C3%B8re_under_%C3%A5pningen_av_det_nye_regjeringskvartalet_130426_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Torbjørn Kjosvold/SMK (CC BY 4.0)"
+    },
+    {
+      "id": "xanana-gusmao",
+      "answer": "Xanana Gusmão",
+      "tier": 4,
+      "wiki": "Xanana Gusmão",
+      "views": 32692,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/PM_Kishida_meeting_with_PM_Gusm%C3%A3o_of_Timor-Leste_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.688,
+      "credit": "首相官邸ホームページ (CC BY 4.0)"
+    },
+    {
+      "id": "ibrahim-iskandar",
+      "answer": "Ibrahim Iskandar",
+      "tier": 4,
+      "wiki": "Ibrahim Iskandar of Johor",
+      "views": 32538,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/King_Ibrahim_of_Malaysia_August_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Mikhail Tereshchenko (CC BY 4.0)"
+    },
+    {
+      "id": "irfaan-ali",
+      "answer": "Irfaan Ali",
+      "tier": 4,
+      "wiki": "Irfaan Ali",
+      "views": 32532,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Irfaan_Ali_%282026-10-29%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.774,
+      "credit": "Foreign, Commonwealth & Development Office (CC BY 4.0)"
+    },
+    {
+      "id": "kristrun-frostadottir",
+      "answer": "Kristrún Frostadóttir",
+      "tier": 4,
+      "wiki": "Kristrún Frostadóttir",
+      "views": 32467,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/NYCW_2026_-_Kristr%C3%BAn_Frostad%C3%B3ttir_09_%28cropped%29.jpg/1280px-NYCW_2026_-_Kristr%C3%BAn_Frostad%C3%B3ttir_09_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.625,
+      "credit": "Xuthoria (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bart-de-wever",
+      "answer": "Bart De Wever",
+      "tier": 4,
+      "wiki": "Bart De Wever",
+      "views": 31906,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Bart_De_Wever%2C_2025.06.26_%2802%29.jpg/1280px-Bart_De_Wever%2C_2025.06.26_%2802%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.666,
+      "credit": "European Union (Attribution)"
+    },
+    {
+      "id": "laura-fernandez",
+      "answer": "Laura Fernández",
+      "tier": 4,
+      "wiki": "Laura Fernández",
+      "views": 31809,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Laura_Fern%C3%A1ndez_March_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.746
+    },
+    {
+      "id": "nikol-pashinyan",
+      "answer": "Nikol Pashinyan",
+      "tier": 4,
+      "wiki": "Nikol Pashinyan",
+      "views": 31681,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/K%C3%A4tlemine_Armeenia_peaminister_Pashinyan%27iga_%28552477480461%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Stenbocki maja (CC BY 4.0)"
+    },
+    {
+      "id": "mirza-fakhrul-islam-alamgir",
+      "answer": "Mirza Fakhrul Islam Alamgir",
+      "tier": 4,
+      "wiki": "Mirza Fakhrul Islam Alamgir",
+      "views": 31173,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mirza_Fakhrul_Islam_Alamgir_at_Hazrat_Shahjalal_International_Airport%2C_2026-08-26_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749
+    },
+    {
+      "id": "abdel-fattah-al-burhan",
+      "answer": "Abdel Fattah al-Burhan",
+      "tier": 4,
+      "wiki": "Abdel Fattah al-Burhan",
+      "views": 31107,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Abdel_Fattah_al-Burhan_in_April_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Press Service of the President of the Republic of Azerbaijan (CC BY 4.0)"
+    },
+    {
+      "id": "anura-kumara-dissanayake",
+      "answer": "Anura Kumara Dissanayake",
+      "tier": 4,
+      "wiki": "Anura Kumara Dissanayake",
+      "views": 30373,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dissanayake_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751,
+      "credit": "Prime Minister's Office (GODL-India)"
+    },
+    {
+      "id": "robert-fico",
+      "answer": "Robert Fico",
+      "tier": 4,
+      "wiki": "Robert Fico",
+      "views": 30370,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Robert_Fico_in_2026.02.11_%28P-068857-00-12%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Europäische Kommission - Audiovisueller Dienst, CE - Service (CC BY 4.0)"
+    },
+    {
+      "id": "luis-abinader",
+      "answer": "Luis Abinader",
+      "tier": 4,
+      "wiki": "Luis Abinader",
+      "views": 30092,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sergio_Mattarella_e_Luis_Rodolfo_Abinader_al_Quirinale_2024_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.759,
+      "credit": "Presidenza della Repubblica (Attribution)"
+    },
+    {
+      "id": "samia-suluhu-hassan",
+      "answer": "Samia Suluhu Hassan",
+      "tier": 4,
+      "wiki": "Samia Suluhu Hassan",
+      "views": 30043,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Samia_Suluhu_at_the_XXIX_St_Petersburg_International_Economic_Forum_-_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.678,
+      "credit": "Kremlin.ru (CC BY 4.0)"
+    },
+    {
+      "id": "mia-mottley",
+      "answer": "Mia Mottley",
+      "tier": 4,
+      "wiki": "Mia Mottley",
+      "views": 29612,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Foreign_Secretary_Yvette_Cooper_meets_with_Barbados_Prime_Minister_-_5535661749_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749,
+      "credit": "Foreign, Commonwealth & Development Office (CC BY 4.0)"
+    },
+    {
+      "id": "salva-kiir",
+      "answer": "Salva Kiir",
+      "tier": 4,
+      "wiki": "Salva Kiir",
+      "views": 29417,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Salva_Kiir_at_the_Kremlin_%282026-10-30%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.774,
+      "credit": "Presidential Press and Information Office of Russia (CC BY 4.0)"
+    },
+    {
+      "id": "emomali-rahmon",
+      "answer": "Emomali Rahmon",
+      "tier": 4,
+      "wiki": "Emomali Rahmon",
+      "views": 29156,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Emomali_Rahmon_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749,
+      "credit": "Masato Kanda (CC BY 4.0)"
+    },
+    {
+      "id": "hassan-sheikh-mohamud",
+      "answer": "Hassan Sheikh Mohamud",
+      "tier": 4,
+      "wiki": "Hassan Sheikh Mohamud",
+      "views": 29147,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/His_Excellency_President_Hassan_Sheikh_Mohamud_%283x4_cropped%29.jpg/1280px-His_Excellency_President_Hassan_Sheikh_Mohamud_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.747
+    },
+    {
+      "id": "hun-sen",
+      "answer": "Hun Sen",
+      "tier": 4,
+      "wiki": "Hun Sen",
+      "views": 28024,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Hun_Sen_July_2019.jpg/1280px-Hun_Sen_July_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.664,
+      "credit": "World Trade Organization from Switzerland (proccession made  (CC BY-SA 2.0)"
+    },
+    {
+      "id": "petr-pavel",
+      "answer": "Petr Pavel",
+      "tier": 4,
+      "wiki": "Petr Pavel",
+      "views": 28005,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Petr_Pavel.jpg/1280px-Petr_Pavel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.7,
+      "credit": "Jana Jabůrková, Jiří Turek (J3T) (CC BY-SA 4.0)"
+    },
+    {
+      "id": "john-mahama",
+      "answer": "John Mahama",
+      "tier": 4,
+      "wiki": "John Mahama",
+      "views": 27953,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/John_Mahama_in_South_Korea_2026.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.793,
+      "credit": "Republic of Korea (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ulle-madise",
+      "answer": "Ülle Madise",
+      "tier": 4,
+      "wiki": "Ülle Madise",
+      "views": 27771,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Visit_of_%C3%9Clle_Madise_to_Latvia%2C_13_October_2026_-_03_%28cropped%29.jpg/1280px-Visit_of_%C3%9Clle_Madise_to_Latvia%2C_13_October_2026_-_03_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.693,
+      "credit": "Saeima (CC BY-SA 4.0)"
+    }
+  ]
+}

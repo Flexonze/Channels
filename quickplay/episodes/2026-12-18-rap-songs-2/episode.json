@@ -1,0 +1,3817 @@
+{
+  "id": "2026-12-18-rap-songs-2",
+  "date": "2026-12-18",
+  "format": "rap-songs",
+  "mode": "choices",
+  "style": "retro",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the rap",
+    "highlight": "song"
+  },
+  "noun": "rap songs",
+  "prompt": [
+    "what",
+    "song*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 14,
+      "seconds": 6
+    },
+    {
+      "key": "medium",
+      "count": 14,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 8,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 4,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "old-town-road",
+      "answer": "Old Town Road",
+      "byline": "Lil Nas X",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/old-town-road.mp3",
+        "start": 8.25,
+        "seconds": 6,
+        "artist": "Lil Nas X",
+        "art": "ep/audio/old-town-road.jpg",
+        "checked": true
+      },
+      "options": [
+        "Old Town Road",
+        "Drop It Like It's Hot",
+        "This Is America",
+        "Not Like Us"
+      ],
+      "line": "Old Town Road. And the first time around, he put it out all by himself.",
+      "fact": "Lil Nas X first released it on his own, without a label.",
+      "factSource": "https://en.wikipedia.org/wiki/Old_Town_Road"
+    },
+    {
+      "id": "gangsta-s-paradise",
+      "answer": "Gangsta's Paradise",
+      "byline": "Coolio",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/gangsta-s-paradise.mp3",
+        "start": 12,
+        "seconds": 6,
+        "artist": "Coolio",
+        "art": "ep/audio/gangsta-s-paradise.jpg",
+        "checked": true
+      },
+      "options": [
+        "Luther",
+        "Through the Wire",
+        "Stronger",
+        "Gangsta's Paradise"
+      ],
+      "line": "Gangsta's Paradise. Stevie Wonder gets a writing credit, because it's built on one of his songs.",
+      "fact": "It's built on Stevie Wonder's Pastime Paradise, so he has a writing credit.",
+      "factSource": "https://en.wikipedia.org/wiki/Gangsta%27s_Paradise"
+    },
+    {
+      "id": "ice-ice-baby",
+      "answer": "Ice Ice Baby",
+      "byline": "Vanilla Ice",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/ice-ice-baby.mp3",
+        "start": 22.75,
+        "seconds": 6,
+        "artist": "Vanilla Ice",
+        "art": "ep/audio/ice-ice-baby.jpg",
+        "checked": true
+      },
+      "options": [
+        "Hotline Bling",
+        "This Is America",
+        "Ice Ice Baby",
+        "Rap God"
+      ],
+      "line": "Ice Ice Baby. That bassline belongs to Queen and David Bowie, and they didn't get paid until it was already a hit.",
+      "fact": "The bassline is from Under Pressure, by Queen and David Bowie.",
+      "factSource": "https://en.wikipedia.org/wiki/Ice_Ice_Baby"
+    },
+    {
+      "id": "lose-yourself",
+      "answer": "Lose Yourself",
+      "byline": "Eminem",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/lose-yourself.mp3",
+        "start": 8,
+        "seconds": 6,
+        "artist": "Eminem",
+        "art": "ep/audio/lose-yourself.jpg",
+        "checked": true
+      },
+      "options": [
+        "Ice Ice Baby",
+        "In da Club",
+        "Lose Yourself",
+        "Regulate"
+      ],
+      "line": "Lose Yourself. It sat at number one for twelve weeks.",
+      "fact": "It was number one in the US for twelve weeks in a row.",
+      "factSource": "https://en.wikipedia.org/wiki/Lose_Yourself"
+    },
+    {
+      "id": "in-da-club",
+      "answer": "In da Club",
+      "byline": "50 Cent",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/in-da-club.mp3",
+        "start": 10.5,
+        "seconds": 6,
+        "artist": "50 Cent",
+        "art": "ep/audio/in-da-club.jpg",
+        "checked": true
+      },
+      "options": [
+        "Love the Way You Lie",
+        "In da Club",
+        "Drop It Like It's Hot",
+        "My Name Is"
+      ],
+      "line": "In da Club. That was 50 Cent's first number one.",
+      "fact": "It was 50 Cent's first number one.",
+      "factSource": "https://en.wikipedia.org/wiki/In_da_Club"
+    },
+    {
+      "id": "hotline-bling",
+      "answer": "Hotline Bling",
+      "byline": "Drake",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hotline-bling.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Drake",
+        "art": "ep/audio/hotline-bling.jpg",
+        "checked": true
+      },
+      "options": [
+        "Love the Way You Lie",
+        "Hotline Bling",
+        "This Is America",
+        "God's Plan"
+      ],
+      "line": "Hotline Bling. You're picturing the dancing, aren't you?"
+    },
+    {
+      "id": "not-like-us",
+      "answer": "Not Like Us",
+      "byline": "Kendrick Lamar",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/not-like-us.mp3",
+        "start": 2.5,
+        "seconds": 6,
+        "artist": "Kendrick Lamar",
+        "art": "ep/audio/not-like-us.jpg",
+        "checked": true
+      },
+      "options": [
+        "Not Like Us",
+        "Fight the Power",
+        "Big Pimpin'",
+        "California Love"
+      ],
+      "line": "Not Like Us. It came out less than twenty hours after his last song about Drake. Twenty hours.",
+      "fact": "It came out less than 20 hours after his previous diss track.",
+      "factSource": "https://en.wikipedia.org/wiki/Not_Like_Us"
+    },
+    {
+      "id": "u-can-t-touch-this",
+      "answer": "U Can't Touch This",
+      "byline": "MC Hammer",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/u-can-t-touch-this.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "MC Hammer",
+        "art": "ep/audio/u-can-t-touch-this.jpg",
+        "checked": true
+      },
+      "options": [
+        "Clint Eastwood",
+        "In da Club",
+        "The Humpty Dance",
+        "U Can't Touch This"
+      ],
+      "line": "{U|You} Can't Touch This. And that riff? That's Rick James.",
+      "fact": "The riff is from Rick James's Super Freak.",
+      "factSource": "https://en.wikipedia.org/wiki/U_Can%27t_Touch_This"
+    },
+    {
+      "id": "low",
+      "answer": "Low",
+      "byline": "Flo Rida",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/low.mp3",
+        "start": 23,
+        "seconds": 6,
+        "artist": "Flo Rida",
+        "art": "ep/audio/low.jpg",
+        "checked": true
+      },
+      "options": [
+        "Empire State of Mind",
+        "Through the Wire",
+        "Big Pimpin'",
+        "Low"
+      ],
+      "line": "Low. The most downloaded song of the two thousands.",
+      "fact": "It was the most downloaded single of the 2000s.",
+      "factSource": "https://en.wikipedia.org/wiki/Low_(Flo_Rida_song)"
+    },
+    {
+      "id": "thrift-shop",
+      "answer": "Thrift Shop",
+      "byline": "Macklemore & Ryan Lewis",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/thrift-shop.mp3",
+        "start": 20,
+        "seconds": 6,
+        "artist": "Macklemore & Ryan Lewis",
+        "art": "ep/audio/thrift-shop.jpg",
+        "checked": true
+      },
+      "options": [
+        "Thrift Shop",
+        "This Is America",
+        "Gangsta's Paradise",
+        "Push It"
+      ],
+      "line": "Thrift Shop. It's a song about saving money, and it sold over six million copies.",
+      "fact": "It's about saving money, and it sold over 6 million copies in the US.",
+      "factSource": "https://en.wikipedia.org/wiki/Thrift_Shop"
+    },
+    {
+      "id": "empire-state-of-mind",
+      "answer": "Empire State of Mind",
+      "byline": "JAY-Z",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/empire-state-of-mind.mp3",
+        "start": 2.7,
+        "seconds": 6,
+        "artist": "JAŸ-Z",
+        "art": "ep/audio/empire-state-of-mind.jpg",
+        "checked": true
+      },
+      "options": [
+        "Empire State of Mind",
+        "Funky Cold Medina",
+        "Big Pimpin'",
+        "99 Problems"
+      ],
+      "line": "Empire State of Mind. It started out as two songwriters' love letter to their hometown.",
+      "fact": "It started as two songwriters' tribute to their hometown, New York.",
+      "factSource": "https://en.wikipedia.org/wiki/Empire_State_of_Mind"
+    },
+    {
+      "id": "the-real-slim-shady",
+      "answer": "The Real Slim Shady",
+      "byline": "Eminem",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/the-real-slim-shady.mp3",
+        "start": 3,
+        "seconds": 6,
+        "artist": "Eminem",
+        "art": "ep/audio/the-real-slim-shady.jpg",
+        "checked": true
+      },
+      "options": [
+        "The Real Slim Shady",
+        "In da Club",
+        "Rap God",
+        "Candy Shop"
+      ],
+      "line": "The Real Slim Shady. You may now sit back down."
+    },
+    {
+      "id": "sunflower",
+      "answer": "Sunflower",
+      "byline": "Post Malone",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/sunflower.mp3",
+        "start": 17.9,
+        "seconds": 6,
+        "artist": "Post Malone",
+        "art": "ep/audio/sunflower.jpg",
+        "checked": true
+      },
+      "options": [
+        "Gold Digger",
+        "Lose Yourself",
+        "Sunflower",
+        "Thrift Shop"
+      ],
+      "line": "Sunflower. From the Spider-Man movie.",
+      "fact": "It's from Spider-Man: Into the Spider-Verse.",
+      "factSource": "https://en.wikipedia.org/wiki/Sunflower_(Post_Malone_and_Swae_Lee_song)"
+    },
+    {
+      "id": "gold-digger",
+      "answer": "Gold Digger",
+      "byline": "Kanye West",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/gold-digger.mp3",
+        "start": 11.75,
+        "seconds": 6,
+        "artist": "Kanye West",
+        "art": "ep/audio/gold-digger.jpg",
+        "checked": true
+      },
+      "options": [
+        "Funky Cold Medina",
+        "Gold Digger",
+        "Slow Jamz",
+        "Not Like Us"
+      ],
+      "line": "Gold Digger. Which was supposed to be another rapper's song.",
+      "fact": "It was meant for the rapper Shawnna's first album.",
+      "factSource": "https://en.wikipedia.org/wiki/Gold_Digger_(Kanye_West_song)"
+    },
+    {
+      "id": "stronger",
+      "answer": "Stronger",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/stronger.mp3",
+        "start": 4.5,
+        "seconds": 5,
+        "artist": "Kanye West",
+        "art": "ep/audio/stronger.jpg",
+        "checked": true
+      },
+      "byline": "Kanye West",
+      "options": [
+        "Thrift Shop",
+        "Candy Shop",
+        "Stronger",
+        "It Was a Good Day"
+      ],
+      "line": "Stronger. The robots are Daft Punk, and yes, they liked it.",
+      "fact": "Daft Punk said they approved of the sample.",
+      "factSource": "https://en.wikipedia.org/wiki/Stronger_(Kanye_West_song)"
+    },
+    {
+      "id": "sicko-mode",
+      "answer": "Sicko Mode",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/sicko-mode.mp3",
+        "start": 17,
+        "seconds": 5,
+        "artist": "Travis Scott",
+        "art": "ep/audio/sicko-mode.jpg",
+        "checked": true
+      },
+      "byline": "Travis Scott",
+      "options": [
+        "Gangsta's Paradise",
+        "Gangnam Style",
+        "Low",
+        "Sicko Mode"
+      ],
+      "line": "Sicko Mode. Thirty weeks in the top ten.",
+      "fact": "It was the first hip-hop song to spend 30 weeks in the US top ten.",
+      "factSource": "https://en.wikipedia.org/wiki/Sicko_Mode"
+    },
+    {
+      "id": "black-and-yellow",
+      "answer": "Black and Yellow",
+      "byline": "Wiz Khalifa",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/black-and-yellow.mp3",
+        "start": 9,
+        "seconds": 5,
+        "artist": "Wiz Khalifa",
+        "art": "ep/audio/black-and-yellow.jpg",
+        "checked": true
+      },
+      "options": [
+        "Drop It Like It's Hot",
+        "Black and Yellow",
+        "Old Town Road",
+        "Day 'n' Nite"
+      ],
+      "line": "Black and Yellow. It's about Pittsburgh. And also his car.",
+      "fact": "It's about Pittsburgh, and his yellow car with black stripes.",
+      "factSource": "https://en.wikipedia.org/wiki/Black_and_Yellow"
+    },
+    {
+      "id": "drop-it-like-it-s-hot",
+      "answer": "Drop It Like It's Hot",
+      "byline": "Snoop Dogg",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/drop-it-like-it-s-hot.mp3",
+        "start": 3,
+        "seconds": 5,
+        "artist": "Snoop Dogg",
+        "art": "ep/audio/drop-it-like-it-s-hot.jpg",
+        "checked": true
+      },
+      "options": [
+        "California Love",
+        "Hypnotize",
+        "Drop It Like It's Hot",
+        "Love the Way You Lie"
+      ],
+      "line": "Drop It Like It's Hot. Believe it or not, Snoop's first number one.",
+      "fact": "It was Snoop Dogg's first US number one.",
+      "factSource": "https://en.wikipedia.org/wiki/Drop_It_Like_It%27s_Hot"
+    },
+    {
+      "id": "hot-in-herre",
+      "answer": "Hot in Herre",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hot-in-herre.mp3",
+        "start": 1.5,
+        "seconds": 5,
+        "artist": "Nelly",
+        "art": "ep/audio/hot-in-herre.jpg",
+        "checked": true
+      },
+      "byline": "Nelly",
+      "options": [
+        "Push It",
+        "99 Problems",
+        "Drop It Like It's Hot",
+        "Hot in Herre"
+      ],
+      "line": "{Hot in Herre|Hot in here}. With two R's, for some reason."
+    },
+    {
+      "id": "gettin-jiggy-wit-it",
+      "answer": "Gettin' Jiggy wit It",
+      "byline": "Will Smith",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/gettin-jiggy-wit-it.mp3",
+        "start": 23.9,
+        "seconds": 5,
+        "artist": "Will Smith",
+        "art": "ep/audio/gettin-jiggy-wit-it.jpg",
+        "checked": true
+      },
+      "options": [
+        "Gettin' Jiggy wit It",
+        "Not Afraid",
+        "Bad and Boujee",
+        "Dear Mama"
+      ],
+      "line": "{Gettin' Jiggy wit It|Getting jiggy with it}. Will Smith."
+    },
+    {
+      "id": "california-love",
+      "answer": "California Love",
+      "byline": "2Pac",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/california-love.mp3",
+        "start": 1.5,
+        "seconds": 5,
+        "artist": "2Pac",
+        "art": "ep/audio/california-love.jpg",
+        "checked": true
+      },
+      "options": [
+        "My Name Is",
+        "Stronger",
+        "Let's Get It Started",
+        "California Love"
+      ],
+      "line": "California Love. His first single after he got out of prison.",
+      "fact": "It was 2Pac's first single after his release from prison in 1995.",
+      "factSource": "https://en.wikipedia.org/wiki/California_Love"
+    },
+    {
+      "id": "love-the-way-you-lie",
+      "answer": "Love the Way You Lie",
+      "byline": "Eminem",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/love-the-way-you-lie.mp3",
+        "start": 7,
+        "seconds": 5,
+        "artist": "Eminem",
+        "art": "ep/audio/love-the-way-you-lie.jpg",
+        "checked": true
+      },
+      "options": [
+        "Get Low",
+        "Love the Way You Lie",
+        "Fight the Power",
+        "This Is America"
+      ],
+      "line": "Love the Way You Lie. He picked Rihanna for it himself.",
+      "fact": "Eminem chose Rihanna to sing the chorus.",
+      "factSource": "https://en.wikipedia.org/wiki/Love_the_Way_You_Lie"
+    },
+    {
+      "id": "candy-shop",
+      "answer": "Candy Shop",
+      "byline": "50 Cent",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/candy-shop.mp3",
+        "start": 19.6,
+        "seconds": 5,
+        "artist": "50 Cent",
+        "art": "ep/audio/candy-shop.jpg",
+        "checked": true
+      },
+      "options": [
+        "Love the Way You Lie",
+        "O.P.P.",
+        "Candy Shop",
+        "Clint Eastwood"
+      ],
+      "line": "Candy Shop. 50 Cent again."
+    },
+    {
+      "id": "bad-and-boujee",
+      "answer": "Bad and Boujee",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/bad-and-boujee.mp3",
+        "start": 16.25,
+        "seconds": 5,
+        "artist": "Migos",
+        "art": "ep/audio/bad-and-boujee.jpg",
+        "checked": true
+      },
+      "byline": "Migos",
+      "options": [
+        "Lucid Dreams",
+        "Big Poppa",
+        "Mama Said Knock You Out",
+        "Bad and Boujee"
+      ],
+      "line": "{Bad and Boujee|Bad and Boo-zhee}. Rain drop, drop top. That one.",
+      "fact": "The line rain drop, drop top turned it into a meme.",
+      "factSource": "https://en.wikipedia.org/wiki/Bad_and_Boujee"
+    },
+    {
+      "id": "rockstar",
+      "answer": "Rockstar",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/rockstar.mp3",
+        "start": 13.25,
+        "seconds": 5,
+        "artist": "Post Malone",
+        "art": "ep/audio/rockstar.jpg",
+        "checked": true
+      },
+      "byline": "Post Malone",
+      "options": [
+        "Power",
+        "Rockstar",
+        "Lean Back",
+        "Mama Said Knock You Out"
+      ],
+      "line": "Rockstar. Post Malone."
+    },
+    {
+      "id": "god-s-plan",
+      "answer": "God's Plan",
+      "byline": "Drake",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/god-s-plan.mp3",
+        "start": 17.5,
+        "seconds": 5,
+        "artist": "Drake",
+        "art": "ep/audio/god-s-plan.jpg",
+        "checked": true
+      },
+      "options": [
+        "Hotline Bling",
+        "How Do U Want It",
+        "U Can't Touch This",
+        "God's Plan"
+      ],
+      "line": "God's Plan. It went straight in at number one.",
+      "fact": "It debuted at number one in the US.",
+      "factSource": "https://en.wikipedia.org/wiki/God%27s_Plan_(song)"
+    },
+    {
+      "id": "hypnotize",
+      "answer": "Hypnotize",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hypnotize.mp3",
+        "start": 18,
+        "seconds": 5,
+        "artist": "The Notorious B.I.G.",
+        "art": "ep/audio/hypnotize.jpg",
+        "checked": true
+      },
+      "byline": "The Notorious B.I.G.",
+      "options": [
+        "Hypnotize",
+        "Rap God",
+        "Without Me",
+        "It Was a Good Day"
+      ],
+      "line": "Hypnotize. It came out five days before he was killed.",
+      "fact": "It came out five days before he was murdered.",
+      "factSource": "https://en.wikipedia.org/wiki/Hypnotize_(The_Notorious_B.I.G._song)"
+    },
+    {
+      "id": "men-in-black",
+      "answer": "Men in Black",
+      "byline": "Will Smith",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/men-in-black.mp3",
+        "start": 2,
+        "seconds": 5,
+        "artist": "Will Smith",
+        "art": "ep/audio/men-in-black.jpg",
+        "checked": true
+      },
+      "options": [
+        "Run This Town",
+        "Men in Black",
+        "Wild Wild West",
+        "Nothin' on You"
+      ],
+      "line": "Men in Black. In the video, he's dancing with an alien.",
+      "fact": "In the video, Will Smith dances with an alien.",
+      "factSource": "https://en.wikipedia.org/wiki/Men_in_Black_(song)"
+    },
+    {
+      "id": "humble",
+      "answer": "Humble",
+      "byline": "Kendrick Lamar",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/humble.mp3",
+        "start": 4.25,
+        "seconds": 5,
+        "artist": "Kendrick Lamar",
+        "art": "ep/audio/humble.jpg",
+        "checked": true
+      },
+      "options": [
+        "Ride wit Me",
+        "Nothin' on You",
+        "Humble",
+        "Hate It or Love It"
+      ],
+      "line": "Humble. Sit down."
+    },
+    {
+      "id": "this-is-america",
+      "answer": "This Is America",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/this-is-america.mp3",
+        "start": 3.5,
+        "seconds": 5,
+        "artist": "Childish Gambino",
+        "art": "ep/audio/this-is-america.jpg",
+        "checked": true
+      },
+      "byline": "Childish Gambino",
+      "options": [
+        "Tha Crossroads",
+        "Fight the Power",
+        "Clint Eastwood",
+        "This Is America"
+      ],
+      "line": "This Is America. He dropped it while he was hosting Saturday Night Live.",
+      "fact": "It came out while he was hosting Saturday Night Live.",
+      "factSource": "https://en.wikipedia.org/wiki/This_Is_America"
+    },
+    {
+      "id": "can-t-hold-us",
+      "answer": "Can't Hold Us",
+      "byline": "Macklemore",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/can-t-hold-us.mp3",
+        "start": 4.5,
+        "seconds": 5,
+        "artist": "Macklemore",
+        "art": "ep/audio/can-t-hold-us.jpg",
+        "checked": true
+      },
+      "options": [
+        "Clint Eastwood",
+        "Can't Hold Us",
+        "Ice Ice Baby",
+        "Regulate"
+      ],
+      "line": "Can't Hold Us. It took almost two years to get to number one.",
+      "fact": "It came out in 2011 and reached number one in May 2013.",
+      "factSource": "https://en.wikipedia.org/wiki/Can%27t_Hold_Us"
+    },
+    {
+      "id": "ms-jackson",
+      "answer": "Ms. Jackson",
+      "byline": "OutKast",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/ms-jackson.mp3",
+        "start": 11.5,
+        "seconds": 5,
+        "artist": "OutKast",
+        "art": "ep/audio/ms-jackson.jpg",
+        "checked": true
+      },
+      "options": [
+        "Anaconda",
+        "My Name Is",
+        "Hypnotize",
+        "Ms. Jackson"
+      ],
+      "line": "{Ms.|Miss} Jackson. It won them a Grammy.",
+      "fact": "It won the Grammy for best rap performance by a duo or group.",
+      "factSource": "https://en.wikipedia.org/wiki/Ms._Jackson"
+    },
+    {
+      "id": "it-was-a-good-day",
+      "answer": "It Was a Good Day",
+      "byline": "Ice Cube",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/it-was-a-good-day.mp3",
+        "start": 5.25,
+        "seconds": 5,
+        "artist": "Ice Cube",
+        "art": "ep/audio/it-was-a-good-day.jpg",
+        "checked": true
+      },
+      "options": [
+        "California Love",
+        "Party Up",
+        "99 Problems",
+        "It Was a Good Day"
+      ],
+      "line": "It Was a Good Day. The Lakers won, and there wasn't any smog. That was the good day.",
+      "fact": "The good day includes a Lakers win and no smog in Los Angeles.",
+      "factSource": "https://en.wikipedia.org/wiki/It_Was_a_Good_Day"
+    },
+    {
+      "id": "because-i-got-high",
+      "answer": "Because I Got High",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/because-i-got-high.mp3",
+        "start": 10.25,
+        "seconds": 5,
+        "artist": "Afroman",
+        "art": "ep/audio/because-i-got-high.jpg",
+        "checked": true
+      },
+      "byline": "Afroman",
+      "options": [
+        "Because I Got High",
+        "BedRock",
+        "Nothin' on You",
+        "Men in Black"
+      ],
+      "line": "Because I Got High. He wrote it in a few minutes. You can kind of tell.",
+      "fact": "It was written in only a few minutes.",
+      "factSource": "https://en.wikipedia.org/wiki/Because_I_Got_High"
+    },
+    {
+      "id": "fancy",
+      "answer": "Fancy",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/fancy.mp3",
+        "start": 19,
+        "seconds": 5,
+        "artist": "Iggy Azalea",
+        "art": "ep/audio/fancy.jpg",
+        "checked": true
+      },
+      "byline": "Iggy Azalea",
+      "options": [
+        "Sicko Mode",
+        "Fancy",
+        "Thrift Shop",
+        "The Humpty Dance"
+      ],
+      "line": "Fancy. She's Australian, by the way.",
+      "fact": "Iggy Azalea is Australian.",
+      "factSource": "https://en.wikipedia.org/wiki/Fancy_(Iggy_Azalea_song)"
+    },
+    {
+      "id": "lollipop",
+      "answer": "Lollipop",
+      "byline": "Lil Wayne",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/lollipop.mp3",
+        "start": 4,
+        "seconds": 5,
+        "artist": "Lil Wayne",
+        "art": "ep/audio/lollipop.jpg",
+        "checked": true
+      },
+      "options": [
+        "Jump Around",
+        "Fight the Power",
+        "Candy Shop",
+        "Lollipop"
+      ],
+      "line": "Lollipop. Lil Wayne."
+    },
+    {
+      "id": "gin-and-juice",
+      "answer": "Gin and Juice",
+      "byline": "Snoop Dogg",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/gin-and-juice.mp3",
+        "start": 4.25,
+        "seconds": 4,
+        "artist": "Snoop Dogg",
+        "art": "ep/audio/gin-and-juice.jpg",
+        "checked": true
+      },
+      "options": [
+        "Industry Baby",
+        "Squabble Up",
+        "Just Lose It",
+        "Gin and Juice"
+      ],
+      "line": "Gin and Juice. The video makes fun of Home Alone.",
+      "fact": "The video features a parody of Home Alone.",
+      "factSource": "https://en.wikipedia.org/wiki/Gin_and_Juice"
+    },
+    {
+      "id": "black-beatles",
+      "answer": "Black Beatles",
+      "byline": "Rae Sremmurd",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/black-beatles.mp3",
+        "start": 19.75,
+        "seconds": 4,
+        "artist": "Rae Sremmurd",
+        "art": "ep/audio/black-beatles.jpg",
+        "checked": true
+      },
+      "options": [
+        "Black Beatles",
+        "Big Poppa",
+        "Lose Control",
+        "Humble"
+      ],
+      "line": "Black Beatles. Remember the Mannequin Challenge? That was the song.",
+      "fact": "It took off because of the Mannequin Challenge.",
+      "factSource": "https://en.wikipedia.org/wiki/Black_Beatles"
+    },
+    {
+      "id": "get-ur-freak-on",
+      "answer": "Get Ur Freak On",
+      "byline": "Missy Elliott",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/get-ur-freak-on.mp3",
+        "start": 23.5,
+        "seconds": 4,
+        "artist": "Missy Elliott",
+        "art": "ep/audio/get-ur-freak-on.jpg",
+        "checked": true
+      },
+      "options": [
+        "U.N.I.T.Y.",
+        "Insane in the Brain",
+        "All The Stars",
+        "Get Ur Freak On"
+      ],
+      "line": "{Get Ur|Get your} Freak On. That melody is from Punjab, in India.",
+      "fact": "The melody is a Punjabi one, played on a tumbi.",
+      "factSource": "https://en.wikipedia.org/wiki/Get_Ur_Freak_On"
+    },
+    {
+      "id": "unforgettable",
+      "answer": "Unforgettable",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/unforgettable.mp3",
+        "start": 13.5,
+        "seconds": 4,
+        "artist": "French Montana",
+        "art": "ep/audio/unforgettable.jpg",
+        "checked": true
+      },
+      "byline": "French Montana",
+      "options": [
+        "Bound 2",
+        "Unforgettable",
+        "Intergalactic",
+        "A Milli"
+      ],
+      "line": "And the last one is Unforgettable. Almost two billion views on that video.",
+      "fact": "Its video has over 1.8 billion views.",
+      "factSource": "https://en.wikipedia.org/wiki/Unforgettable_(French_Montana_song)"
+    }
+  ],
+  "teaser": [
+    15,
+    14,
+    28
+  ],
+  "status": "uploaded",
+  "spares": {},
+  "log": [
+    "2026-12-16T20:02:57.366Z created with 40 questions",
+    "2026-12-16T20:05:32.692Z composed by hand: 40 questions",
+    "2026-12-16T20:06:24.108Z composed by hand: 40 questions",
+    "2026-12-16T20:09:14.570Z composed by hand: 40 questions",
+    "2026-12-16T20:10:42.621Z composed by hand: 40 questions",
+    "2026-12-16T20:16:16.398Z voice: long 9:02",
+    "2026-12-16T20:19:03.231Z voice: long 9:02",
+    "2026-12-16T20:42:22.655Z rendered",
+    "2026-12-16T20:46:22.812Z packaged",
+    "2026-12-16T20:50:17.603Z uploaded long: https://youtu.be/c57nqxba60s",
+    "2026-12-16T20:50:25.016Z uploaded short mini: https://youtube.com/shorts/JUIeB_W_21I",
+    "2026-12-16T20:50:31.701Z uploaded short missing-letters: https://youtube.com/shorts/0dUMAwfs2VQ",
+    "2026-12-16T20:51:43.070Z uploaded"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 6,
+      "items": [
+        {
+          "q": 25
+        },
+        {
+          "q": 2
+        },
+        {
+          "q": 0
+        },
+        {
+          "q": 27
+        },
+        {
+          "q": 4
+        }
+      ]
+    },
+    {
+      "kind": "missing-letters",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 3
+        },
+        {
+          "q": 13
+        },
+        {
+          "q": 12
+        },
+        {
+          "q": 9
+        },
+        {
+          "q": 14
+        },
+        {
+          "q": 22
+        }
+      ]
+    }
+  ],
+  "host": {
+    "intro": "Forty rap songs, and I'll even give you the options. How hard can it be?",
+    "level:2": "Okay, that was the radio stuff. Two points each now.",
+    "level:3": "Three points each. Listen close.",
+    "level:4": "Last four. Five points each. You've got this.",
+    "outro": "And that's all forty. A perfect score was 86. So, what'd you get? Tell me in the comments.",
+    "subscribe": "There's a new quiz every day, so subscribe, and I'll see you at the next one.",
+    "mini:answer:0": "God's Plan. Drake.",
+    "mini:answer:1": "Ice Ice Baby. Too easy.",
+    "mini:answer:2": "Old Town Road.",
+    "mini:answer:3": "Men in Black. Will Smith.",
+    "mini:answer:4": "And that's In da Club. Did you get all five?",
+    "missing-letters:answer:0": "Lose Yourself. Eminem.",
+    "missing-letters:answer:1": "Gold Digger.",
+    "missing-letters:answer:2": "That's Sunflower.",
+    "missing-letters:answer:3": "Thrift Shop.",
+    "missing-letters:answer:4": "Stronger.",
+    "missing-letters:answer:5": "And that's Candy Shop. How many did you get?"
+  },
+  "copy": {
+    "titles": [
+      "Guess the Rap Song: A, B, C or D? | 40 Hip-Hop Hits",
+      "40 Rap Songs, Four Choices Each. How Many Can You Get?",
+      "Rap Song Quiz: Pick the Right Title | 40 Songs"
+    ],
+    "title": "Guess the Rap Song: A, B, C or D? | 40 Hip-Hop Hits",
+    "description": "40 rap songs, a few seconds of each, and four titles to choose from. Pick one before the timer runs out.\n\nIt goes from Ice Ice Baby to Not Like Us over four levels, and the clips get shorter as you go. After most answers you hear something about the song, like who it was written for or whose bassline that is.",
+    "tags": [
+      "guess the rap song",
+      "rap quiz",
+      "hip hop quiz",
+      "guess the song",
+      "music quiz",
+      "rap songs",
+      "90s rap",
+      "2000s rap",
+      "eminem",
+      "drake",
+      "quiz",
+      "trivia",
+      "song quiz"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Guess the rap song: A, B, C or D? #shorts",
+        "description": "Five rap hits, four choices each.\n#rapquiz #musicquiz #quiz"
+      },
+      "missing-letters": {
+        "title": "Guess the rap song with most letters missing #shorts",
+        "description": "Six rap hits, and most of the letters are gone.\n#rapquiz #wordgame #quiz"
+      }
+    },
+    "pinnedComment": "What did you score out of 86? And which one did you get in the first second?"
+  },
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/5eb39592811cafdf.wav",
+        "frames": 136,
+        "text": "Forty rap songs, and I'll even give you the options. How hard can it be?",
+        "turn": 72,
+        "words": [
+          [
+            "Forty",
+            0
+          ],
+          [
+            "rap",
+            7
+          ],
+          [
+            "songs,",
+            17
+          ],
+          [
+            "and",
+            39
+          ],
+          [
+            "I'll",
+            47
+          ],
+          [
+            "even",
+            58
+          ],
+          [
+            "give",
+            62
+          ],
+          [
+            "you",
+            67
+          ],
+          [
+            "the",
+            68
+          ],
+          [
+            "options.",
+            72
+          ],
+          [
+            "How",
+            99
+          ],
+          [
+            "hard",
+            104
+          ],
+          [
+            "can",
+            112
+          ],
+          [
+            "it",
+            117
+          ],
+          [
+            "be?",
+            121
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/fcc4651b0e549f5e.wav",
+        "frames": 99,
+        "text": "Okay, that was the radio stuff. Two points each now.",
+        "turn": 65,
+        "words": [
+          [
+            "Okay,",
+            0
+          ],
+          [
+            "that",
+            21
+          ],
+          [
+            "was",
+            25
+          ],
+          [
+            "the",
+            29
+          ],
+          [
+            "radio",
+            33
+          ],
+          [
+            "stuff.",
+            43
+          ],
+          [
+            "Two",
+            65
+          ],
+          [
+            "points",
+            70
+          ],
+          [
+            "each",
+            77
+          ],
+          [
+            "now.",
+            85
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/85d38f2174659282.wav",
+        "frames": 68,
+        "text": "Three points each. Listen close.",
+        "turn": 38,
+        "words": [
+          [
+            "Three",
+            0
+          ],
+          [
+            "points",
+            5
+          ],
+          [
+            "each.",
+            13
+          ],
+          [
+            "Listen",
+            38
+          ],
+          [
+            "close.",
+            47
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/c0a03e7964061005.wav",
+        "frames": 103,
+        "text": "Last four. Five points each. You've got this.",
+        "turn": 32,
+        "words": [
+          [
+            "Last",
+            0
+          ],
+          [
+            "four.",
+            8
+          ],
+          [
+            "Five",
+            32
+          ],
+          [
+            "points",
+            38
+          ],
+          [
+            "each.",
+            47
+          ],
+          [
+            "You've",
+            72
+          ],
+          [
+            "got",
+            79
+          ],
+          [
+            "this.",
+            85
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/ac476666d707c3d3.wav",
+        "frames": 132,
+        "text": "Old Town Road. And the first time around, he put it out all by himself.",
+        "turn": 39,
+        "words": [
+          [
+            "Old",
+            0
+          ],
+          [
+            "Town",
+            6
+          ],
+          [
+            "Road.",
+            15
+          ],
+          [
+            "And",
+            39
+          ],
+          [
+            "the",
+            47
+          ],
+          [
+            "first",
+            50
+          ],
+          [
+            "time",
+            58
+          ],
+          [
+            "around,",
+            64
+          ],
+          [
+            "he",
+            82
+          ],
+          [
+            "put",
+            86
+          ],
+          [
+            "it",
+            92
+          ],
+          [
+            "out",
+            95
+          ],
+          [
+            "all",
+            100
+          ],
+          [
+            "by",
+            109
+          ],
+          [
+            "himself.",
+            115
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/410532a88ff31c73.wav",
+        "frames": 172,
+        "text": "Gangsta's Paradise. Stevie Wonder gets a writing credit, because it's built on one of his songs.",
+        "turn": 49,
+        "words": [
+          [
+            "Gangsta's",
+            0
+          ],
+          [
+            "Paradise.",
+            19
+          ],
+          [
+            "Stevie",
+            49
+          ],
+          [
+            "Wonder",
+            64
+          ],
+          [
+            "gets",
+            76
+          ],
+          [
+            "a",
+            84
+          ],
+          [
+            "writing",
+            88
+          ],
+          [
+            "credit,",
+            95
+          ],
+          [
+            "because",
+            106
+          ],
+          [
+            "it's",
+            119
+          ],
+          [
+            "built",
+            126
+          ],
+          [
+            "on",
+            132
+          ],
+          [
+            "one",
+            139
+          ],
+          [
+            "of",
+            143
+          ],
+          [
+            "his",
+            147
+          ],
+          [
+            "songs.",
+            151
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/53db7d9ba2fcf936.wav",
+        "frames": 225,
+        "text": "Ice Ice Baby. That bassline belongs to Queen and David Bowie, and they didn't get paid until it was already a hit.",
+        "turn": 54,
+        "words": [
+          [
+            "Ice",
+            0
+          ],
+          [
+            "Ice",
+            11
+          ],
+          [
+            "Baby.",
+            22
+          ],
+          [
+            "That",
+            54
+          ],
+          [
+            "bassline",
+            62
+          ],
+          [
+            "belongs",
+            73
+          ],
+          [
+            "to",
+            86
+          ],
+          [
+            "Queen",
+            92
+          ],
+          [
+            "and",
+            103
+          ],
+          [
+            "David",
+            111
+          ],
+          [
+            "Bowie,",
+            121
+          ],
+          [
+            "and",
+            142
+          ],
+          [
+            "they",
+            149
+          ],
+          [
+            "didn't",
+            154
+          ],
+          [
+            "get",
+            162
+          ],
+          [
+            "paid",
+            165
+          ],
+          [
+            "until",
+            175
+          ],
+          [
+            "it",
+            183
+          ],
+          [
+            "was",
+            187
+          ],
+          [
+            "already",
+            190
+          ],
+          [
+            "a",
+            205
+          ],
+          [
+            "hit.",
+            211
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/98cf578b1c0393b4.wav",
+        "frames": 114,
+        "text": "Lose Yourself. It sat at number one for twelve weeks.",
+        "turn": 39,
+        "words": [
+          [
+            "Lose",
+            0
+          ],
+          [
+            "Yourself.",
+            10
+          ],
+          [
+            "It",
+            39
+          ],
+          [
+            "sat",
+            44
+          ],
+          [
+            "at",
+            51
+          ],
+          [
+            "number",
+            55
+          ],
+          [
+            "one",
+            61
+          ],
+          [
+            "for",
+            73
+          ],
+          [
+            "twelve",
+            80
+          ],
+          [
+            "weeks.",
+            93
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/94b4c40fc6a54261.wav",
+        "frames": 106,
+        "text": "In da Club. That was 50 Cent's first number one.",
+        "turn": 38,
+        "words": [
+          [
+            "In",
+            0
+          ],
+          [
+            "da",
+            6
+          ],
+          [
+            "Club.",
+            11
+          ],
+          [
+            "That",
+            38
+          ],
+          [
+            "was",
+            47
+          ],
+          [
+            "50",
+            52
+          ],
+          [
+            "Cent's",
+            61
+          ],
+          [
+            "first",
+            68
+          ],
+          [
+            "number",
+            80
+          ],
+          [
+            "one.",
+            91
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/e8b95465b2ec52ee.wav",
+        "frames": 102,
+        "text": "Hotline Bling. You're picturing the dancing, aren't you?",
+        "turn": 38,
+        "words": [
+          [
+            "Hotline",
+            0
+          ],
+          [
+            "Bling.",
+            12
+          ],
+          [
+            "You're",
+            38
+          ],
+          [
+            "picturing",
+            46
+          ],
+          [
+            "the",
+            58
+          ],
+          [
+            "dancing,",
+            61
+          ],
+          [
+            "aren't",
+            85
+          ],
+          [
+            "you?",
+            92
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/2f19813c10ab6053.wav",
+        "frames": 206,
+        "text": "Not Like Us. It came out less than twenty hours after his last song about Drake. Twenty hours.",
+        "turn": 39,
+        "words": [
+          [
+            "Not",
+            0
+          ],
+          [
+            "Like",
+            8
+          ],
+          [
+            "Us.",
+            17
+          ],
+          [
+            "It",
+            39
+          ],
+          [
+            "came",
+            44
+          ],
+          [
+            "out",
+            51
+          ],
+          [
+            "less",
+            55
+          ],
+          [
+            "than",
+            61
+          ],
+          [
+            "twenty",
+            67
+          ],
+          [
+            "hours",
+            81
+          ],
+          [
+            "after",
+            95
+          ],
+          [
+            "his",
+            107
+          ],
+          [
+            "last",
+            112
+          ],
+          [
+            "song",
+            122
+          ],
+          [
+            "about",
+            129
+          ],
+          [
+            "Drake.",
+            135
+          ],
+          [
+            "Twenty",
+            163
+          ],
+          [
+            "hours.",
+            175
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/b59d9532a64a2487.wav",
+        "frames": 115,
+        "text": "{U|You} Can't Touch This. And that riff? That's Rick James.",
+        "turn": 43,
+        "words": [
+          [
+            "U",
+            3
+          ],
+          [
+            "Can't",
+            4
+          ],
+          [
+            "Touch",
+            13
+          ],
+          [
+            "This.",
+            20
+          ],
+          [
+            "And",
+            43
+          ],
+          [
+            "that",
+            48
+          ],
+          [
+            "riff?",
+            52
+          ],
+          [
+            "That's",
+            76
+          ],
+          [
+            "Rick",
+            86
+          ],
+          [
+            "James.",
+            90
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/c9b3cfa833055f84.wav",
+        "frames": 98,
+        "text": "Low. The most downloaded song of the two thousands.",
+        "turn": 26,
+        "words": [
+          [
+            "Low.",
+            0
+          ],
+          [
+            "The",
+            26
+          ],
+          [
+            "most",
+            31
+          ],
+          [
+            "downloaded",
+            37
+          ],
+          [
+            "song",
+            50
+          ],
+          [
+            "of",
+            62
+          ],
+          [
+            "the",
+            67
+          ],
+          [
+            "two",
+            70
+          ],
+          [
+            "thousands.",
+            76
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/94f0c5ded1ad6e0d.wav",
+        "frames": 162,
+        "text": "Thrift Shop. It's a song about saving money, and it sold over six million copies.",
+        "turn": 31,
+        "words": [
+          [
+            "Thrift",
+            0
+          ],
+          [
+            "Shop.",
+            8
+          ],
+          [
+            "It's",
+            31
+          ],
+          [
+            "a",
+            40
+          ],
+          [
+            "song",
+            41
+          ],
+          [
+            "about",
+            48
+          ],
+          [
+            "saving",
+            55
+          ],
+          [
+            "money,",
+            65
+          ],
+          [
+            "and",
+            86
+          ],
+          [
+            "it",
+            88
+          ],
+          [
+            "sold",
+            91
+          ],
+          [
+            "over",
+            98
+          ],
+          [
+            "six",
+            106
+          ],
+          [
+            "million",
+            119
+          ],
+          [
+            "copies.",
+            135
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/6116423a62d92cf4.wav",
+        "frames": 165,
+        "text": "Empire State of Mind. It started out as two songwriters' love letter to their hometown.",
+        "turn": 55,
+        "words": [
+          [
+            "Empire",
+            0
+          ],
+          [
+            "State",
+            12
+          ],
+          [
+            "of",
+            23
+          ],
+          [
+            "Mind.",
+            29
+          ],
+          [
+            "It",
+            55
+          ],
+          [
+            "started",
+            62
+          ],
+          [
+            "out",
+            71
+          ],
+          [
+            "as",
+            79
+          ],
+          [
+            "two",
+            86
+          ],
+          [
+            "songwriters'",
+            94
+          ],
+          [
+            "love",
+            120
+          ],
+          [
+            "letter",
+            124
+          ],
+          [
+            "to",
+            133
+          ],
+          [
+            "their",
+            139
+          ],
+          [
+            "hometown.",
+            143
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/72d8625f11cf29e0.wav",
+        "frames": 107,
+        "text": "The Real Slim Shady. You may now sit back down.",
+        "turn": 55,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Real",
+            5
+          ],
+          [
+            "Slim",
+            17
+          ],
+          [
+            "Shady.",
+            27
+          ],
+          [
+            "You",
+            55
+          ],
+          [
+            "may",
+            65
+          ],
+          [
+            "now",
+            69
+          ],
+          [
+            "sit",
+            76
+          ],
+          [
+            "back",
+            85
+          ],
+          [
+            "down.",
+            92
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/0bf2c1ad22de12f7.wav",
+        "frames": 77,
+        "text": "Sunflower. From the Spider-Man movie.",
+        "turn": 19,
+        "words": [
+          [
+            "Sunflower.",
+            0
+          ],
+          [
+            "From",
+            19
+          ],
+          [
+            "the",
+            40
+          ],
+          [
+            "Spider-Man",
+            44
+          ],
+          [
+            "movie.",
+            59
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/7cc52e089687ce21.wav",
+        "frames": 110,
+        "text": "Gold Digger. Which was supposed to be another rapper's song.",
+        "turn": 33,
+        "words": [
+          [
+            "Gold",
+            0
+          ],
+          [
+            "Digger.",
+            9
+          ],
+          [
+            "Which",
+            33
+          ],
+          [
+            "was",
+            44
+          ],
+          [
+            "supposed",
+            49
+          ],
+          [
+            "to",
+            56
+          ],
+          [
+            "be",
+            65
+          ],
+          [
+            "another",
+            68
+          ],
+          [
+            "rapper's",
+            78
+          ],
+          [
+            "song.",
+            95
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/c531c359f1832c76.wav",
+        "frames": 140,
+        "text": "Stronger. The robots are Daft Punk, and yes, they liked it.",
+        "turn": 35,
+        "words": [
+          [
+            "Stronger.",
+            0
+          ],
+          [
+            "The",
+            35
+          ],
+          [
+            "robots",
+            38
+          ],
+          [
+            "are",
+            49
+          ],
+          [
+            "Daft",
+            57
+          ],
+          [
+            "Punk,",
+            68
+          ],
+          [
+            "and",
+            87
+          ],
+          [
+            "yes,",
+            95
+          ],
+          [
+            "they",
+            115
+          ],
+          [
+            "liked",
+            119
+          ],
+          [
+            "it.",
+            127
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/a10abe649ef2ab97.wav",
+        "frames": 95,
+        "text": "Sicko Mode. Thirty weeks in the top ten.",
+        "turn": 42,
+        "words": [
+          [
+            "Sicko",
+            0
+          ],
+          [
+            "Mode.",
+            16
+          ],
+          [
+            "Thirty",
+            42
+          ],
+          [
+            "weeks",
+            52
+          ],
+          [
+            "in",
+            61
+          ],
+          [
+            "the",
+            67
+          ],
+          [
+            "top",
+            70
+          ],
+          [
+            "ten.",
+            77
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/71fb51962478cbd4.wav",
+        "frames": 123,
+        "text": "Black and Yellow. It's about Pittsburgh. And also his car.",
+        "turn": 44,
+        "words": [
+          [
+            "Black",
+            0
+          ],
+          [
+            "and",
+            9
+          ],
+          [
+            "Yellow.",
+            18
+          ],
+          [
+            "It's",
+            44
+          ],
+          [
+            "about",
+            48
+          ],
+          [
+            "Pittsburgh.",
+            52
+          ],
+          [
+            "And",
+            63
+          ],
+          [
+            "also",
+            86
+          ],
+          [
+            "his",
+            103
+          ],
+          [
+            "car.",
+            106
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/1d6b5da4a75c2c5b.wav",
+        "frames": 134,
+        "text": "Drop It Like It's Hot. Believe it or not, Snoop's first number one.",
+        "turn": 26,
+        "words": [
+          [
+            "Drop",
+            0
+          ],
+          [
+            "It",
+            9
+          ],
+          [
+            "Like",
+            14
+          ],
+          [
+            "It's",
+            19
+          ],
+          [
+            "Hot.",
+            26
+          ],
+          [
+            "Believe",
+            48
+          ],
+          [
+            "it",
+            59
+          ],
+          [
+            "or",
+            65
+          ],
+          [
+            "not,",
+            68
+          ],
+          [
+            "Snoop's",
+            85
+          ],
+          [
+            "first",
+            98
+          ],
+          [
+            "number",
+            107
+          ],
+          [
+            "one.",
+            118
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/3289c6b193dcb1dd.wav",
+        "frames": 111,
+        "text": "{Hot in Herre|Hot in here}. With two R's, for some reason.",
+        "turn": 22,
+        "words": [
+          [
+            "Hot",
+            0
+          ],
+          [
+            "in",
+            9
+          ],
+          [
+            "Herre.",
+            14
+          ],
+          [
+            "With",
+            22
+          ],
+          [
+            "two",
+            47
+          ],
+          [
+            "R's,",
+            56
+          ],
+          [
+            "for",
+            66
+          ],
+          [
+            "some",
+            84
+          ],
+          [
+            "reason.",
+            92
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/7c3e9b565ffbcc47.wav",
+        "frames": 72,
+        "text": "{Gettin' Jiggy wit It|Getting jiggy with it}. Will Smith.",
+        "turn": 31,
+        "words": [
+          [
+            "Gettin'",
+            0
+          ],
+          [
+            "Jiggy",
+            9
+          ],
+          [
+            "wit",
+            23
+          ],
+          [
+            "It.",
+            31
+          ],
+          [
+            "Will",
+            41
+          ],
+          [
+            "Smith.",
+            55
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/81da1222f1205f0d.wav",
+        "frames": 116,
+        "text": "California Love. His first single after he got out of prison.",
+        "turn": 46,
+        "words": [
+          [
+            "California",
+            0
+          ],
+          [
+            "Love.",
+            15
+          ],
+          [
+            "His",
+            46
+          ],
+          [
+            "first",
+            52
+          ],
+          [
+            "single",
+            59
+          ],
+          [
+            "after",
+            71
+          ],
+          [
+            "he",
+            80
+          ],
+          [
+            "got",
+            86
+          ],
+          [
+            "out",
+            91
+          ],
+          [
+            "of",
+            97
+          ],
+          [
+            "prison.",
+            99
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/6d7eec4e82a8748a.wav",
+        "frames": 106,
+        "text": "Love the Way You Lie. He picked Rihanna for it himself.",
+        "turn": 25,
+        "words": [
+          [
+            "Love",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "Way",
+            15
+          ],
+          [
+            "You",
+            20
+          ],
+          [
+            "Lie.",
+            25
+          ],
+          [
+            "He",
+            50
+          ],
+          [
+            "picked",
+            57
+          ],
+          [
+            "Rihanna",
+            63
+          ],
+          [
+            "for",
+            76
+          ],
+          [
+            "it",
+            83
+          ],
+          [
+            "himself.",
+            87
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/035a7bf29773bbd9.wav",
+        "frames": 70,
+        "text": "Candy Shop. 50 Cent again.",
+        "turn": 37,
+        "words": [
+          [
+            "Candy",
+            0
+          ],
+          [
+            "Shop.",
+            8
+          ],
+          [
+            "50",
+            37
+          ],
+          [
+            "Cent",
+            45
+          ],
+          [
+            "again.",
+            53
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/1739bdd1a77e6a7b.wav",
+        "frames": 139,
+        "text": "{Bad and Boujee|Bad and Boo-zhee}. Rain drop, drop top. That one.",
+        "turn": 57,
+        "words": [
+          [
+            "Bad",
+            0
+          ],
+          [
+            "and",
+            11
+          ],
+          [
+            "Boujee.",
+            25
+          ],
+          [
+            "Rain",
+            57
+          ],
+          [
+            "drop,",
+            66
+          ],
+          [
+            "drop",
+            86
+          ],
+          [
+            "top.",
+            94
+          ],
+          [
+            "That",
+            119
+          ],
+          [
+            "one.",
+            125
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/651a71097bb55b8c.wav",
+        "frames": 62,
+        "text": "Rockstar. Post Malone.",
+        "turn": 29,
+        "words": [
+          [
+            "Rockstar.",
+            0
+          ],
+          [
+            "Post",
+            29
+          ],
+          [
+            "Malone.",
+            40
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/cfec0b6c8f273a2d.wav",
+        "frames": 106,
+        "text": "God's Plan. It went straight in at number one.",
+        "turn": 40,
+        "words": [
+          [
+            "God's",
+            0
+          ],
+          [
+            "Plan.",
+            13
+          ],
+          [
+            "It",
+            40
+          ],
+          [
+            "went",
+            45
+          ],
+          [
+            "straight",
+            49
+          ],
+          [
+            "in",
+            63
+          ],
+          [
+            "at",
+            72
+          ],
+          [
+            "number",
+            78
+          ],
+          [
+            "one.",
+            88
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/be9d036a711960e5.wav",
+        "frames": 116,
+        "text": "Hypnotize. It came out five days before he was killed.",
+        "turn": 33,
+        "words": [
+          [
+            "Hypnotize.",
+            0
+          ],
+          [
+            "It",
+            33
+          ],
+          [
+            "came",
+            44
+          ],
+          [
+            "out",
+            49
+          ],
+          [
+            "five",
+            55
+          ],
+          [
+            "days",
+            67
+          ],
+          [
+            "before",
+            77
+          ],
+          [
+            "he",
+            88
+          ],
+          [
+            "was",
+            94
+          ],
+          [
+            "killed.",
+            98
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/3f39b688ff6eb881.wav",
+        "frames": 116,
+        "text": "Men in Black. In the video, he's dancing with an alien.",
+        "turn": 35,
+        "words": [
+          [
+            "Men",
+            0
+          ],
+          [
+            "in",
+            7
+          ],
+          [
+            "Black.",
+            11
+          ],
+          [
+            "In",
+            35
+          ],
+          [
+            "the",
+            44
+          ],
+          [
+            "video,",
+            47
+          ],
+          [
+            "he's",
+            66
+          ],
+          [
+            "dancing",
+            74
+          ],
+          [
+            "with",
+            83
+          ],
+          [
+            "an",
+            89
+          ],
+          [
+            "alien.",
+            92
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/f68d75f8d3827523.wav",
+        "frames": 48,
+        "text": "Humble. Sit down.",
+        "turn": 24,
+        "words": [
+          [
+            "Humble.",
+            0
+          ],
+          [
+            "Sit",
+            24
+          ],
+          [
+            "down.",
+            32
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/17a18f283c9b6e36.wav",
+        "frames": 126,
+        "text": "This Is America. He dropped it while he was hosting Saturday Night Live.",
+        "turn": 46,
+        "words": [
+          [
+            "This",
+            0
+          ],
+          [
+            "Is",
+            10
+          ],
+          [
+            "America.",
+            16
+          ],
+          [
+            "He",
+            46
+          ],
+          [
+            "dropped",
+            53
+          ],
+          [
+            "it",
+            61
+          ],
+          [
+            "while",
+            67
+          ],
+          [
+            "he",
+            71
+          ],
+          [
+            "was",
+            76
+          ],
+          [
+            "hosting",
+            80
+          ],
+          [
+            "Saturday",
+            89
+          ],
+          [
+            "Night",
+            101
+          ],
+          [
+            "Live.",
+            109
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/1ecdfeefa8d1d1ae.wav",
+        "frames": 123,
+        "text": "Can't Hold Us. It took almost two years to get to number one.",
+        "turn": 16,
+        "words": [
+          [
+            "Can't",
+            0
+          ],
+          [
+            "Hold",
+            10
+          ],
+          [
+            "Us.",
+            16
+          ],
+          [
+            "It",
+            41
+          ],
+          [
+            "took",
+            44
+          ],
+          [
+            "almost",
+            49
+          ],
+          [
+            "two",
+            58
+          ],
+          [
+            "years",
+            71
+          ],
+          [
+            "to",
+            85
+          ],
+          [
+            "get",
+            92
+          ],
+          [
+            "to",
+            95
+          ],
+          [
+            "number",
+            99
+          ],
+          [
+            "one.",
+            105
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/be52debf2a558379.wav",
+        "frames": 77,
+        "text": "{Ms.|Miss} Jackson. It won them a Grammy.",
+        "turn": 35,
+        "words": [
+          [
+            "Ms.",
+            0
+          ],
+          [
+            "Jackson.",
+            7
+          ],
+          [
+            "It",
+            35
+          ],
+          [
+            "won",
+            42
+          ],
+          [
+            "them",
+            49
+          ],
+          [
+            "a",
+            55
+          ],
+          [
+            "Grammy.",
+            57
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/71c70d723b974e70.wav",
+        "frames": 166,
+        "text": "It Was a Good Day. The Lakers won, and there wasn't any smog. That was the good day.",
+        "turn": 46,
+        "words": [
+          [
+            "It",
+            0
+          ],
+          [
+            "Was",
+            4
+          ],
+          [
+            "a",
+            8
+          ],
+          [
+            "Good",
+            11
+          ],
+          [
+            "Day.",
+            20
+          ],
+          [
+            "The",
+            46
+          ],
+          [
+            "Lakers",
+            49
+          ],
+          [
+            "won,",
+            58
+          ],
+          [
+            "and",
+            69
+          ],
+          [
+            "there",
+            82
+          ],
+          [
+            "wasn't",
+            88
+          ],
+          [
+            "any",
+            98
+          ],
+          [
+            "smog.",
+            103
+          ],
+          [
+            "That",
+            131
+          ],
+          [
+            "was",
+            139
+          ],
+          [
+            "the",
+            143
+          ],
+          [
+            "good",
+            147
+          ],
+          [
+            "day.",
+            152
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/ab920b24224db387.wav",
+        "frames": 141,
+        "text": "Because I Got High. He wrote it in a few minutes. You can kind of tell.",
+        "turn": 50,
+        "words": [
+          [
+            "Because",
+            0
+          ],
+          [
+            "I",
+            9
+          ],
+          [
+            "Got",
+            16
+          ],
+          [
+            "High.",
+            20
+          ],
+          [
+            "He",
+            50
+          ],
+          [
+            "wrote",
+            55
+          ],
+          [
+            "it",
+            61
+          ],
+          [
+            "in",
+            65
+          ],
+          [
+            "a",
+            68
+          ],
+          [
+            "few",
+            71
+          ],
+          [
+            "minutes.",
+            76
+          ],
+          [
+            "You",
+            101
+          ],
+          [
+            "can",
+            106
+          ],
+          [
+            "kind",
+            110
+          ],
+          [
+            "of",
+            121
+          ],
+          [
+            "tell.",
+            124
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/41f3333aa143b17c.wav",
+        "frames": 72,
+        "text": "Fancy. She's Australian, by the way.",
+        "turn": 28,
+        "words": [
+          [
+            "Fancy.",
+            0
+          ],
+          [
+            "She's",
+            28
+          ],
+          [
+            "Australian,",
+            39
+          ],
+          [
+            "by",
+            55
+          ],
+          [
+            "the",
+            58
+          ],
+          [
+            "way.",
+            61
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/9d22e557412ab1bc.wav",
+        "frames": 65,
+        "text": "Lollipop. Lil Wayne.",
+        "turn": 32,
+        "words": [
+          [
+            "Lollipop.",
+            0
+          ],
+          [
+            "Lil",
+            32
+          ],
+          [
+            "Wayne.",
+            46
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/b04b86912a7868c9.wav",
+        "frames": 104,
+        "text": "Gin and Juice. The video makes fun of Home Alone.",
+        "turn": 48,
+        "words": [
+          [
+            "Gin",
+            0
+          ],
+          [
+            "and",
+            10
+          ],
+          [
+            "Juice.",
+            18
+          ],
+          [
+            "The",
+            48
+          ],
+          [
+            "video",
+            52
+          ],
+          [
+            "makes",
+            59
+          ],
+          [
+            "fun",
+            67
+          ],
+          [
+            "of",
+            75
+          ],
+          [
+            "Home",
+            79
+          ],
+          [
+            "Alone.",
+            85
+          ]
+        ]
+      },
+      "answer:37": {
+        "src": "ep/voice/2b551c36e4ec234f.wav",
+        "frames": 134,
+        "text": "Black Beatles. Remember the Mannequin Challenge? That was the song.",
+        "turn": 44,
+        "words": [
+          [
+            "Black",
+            0
+          ],
+          [
+            "Beatles.",
+            10
+          ],
+          [
+            "Remember",
+            44
+          ],
+          [
+            "the",
+            52
+          ],
+          [
+            "Mannequin",
+            58
+          ],
+          [
+            "Challenge?",
+            73
+          ],
+          [
+            "That",
+            101
+          ],
+          [
+            "was",
+            109
+          ],
+          [
+            "the",
+            113
+          ],
+          [
+            "song.",
+            117
+          ]
+        ]
+      },
+      "answer:38": {
+        "src": "ep/voice/8845a0b0085b77a5.wav",
+        "frames": 132,
+        "text": "{Get Ur|Get your} Freak On. That melody is from Punjab, in India.",
+        "turn": 24,
+        "words": [
+          [
+            "Get",
+            0
+          ],
+          [
+            "Ur",
+            11
+          ],
+          [
+            "Freak",
+            14
+          ],
+          [
+            "On.",
+            24
+          ],
+          [
+            "That",
+            53
+          ],
+          [
+            "melody",
+            59
+          ],
+          [
+            "is",
+            68
+          ],
+          [
+            "from",
+            77
+          ],
+          [
+            "Punjab,",
+            82
+          ],
+          [
+            "in",
+            103
+          ],
+          [
+            "India.",
+            112
+          ]
+        ]
+      },
+      "answer:39": {
+        "src": "ep/voice/00b7d83fe2f44443.wav",
+        "frames": 168,
+        "text": "And the last one is Unforgettable. Almost two billion views on that video.",
+        "turn": 83,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "the",
+            4
+          ],
+          [
+            "last",
+            8
+          ],
+          [
+            "one",
+            16
+          ],
+          [
+            "is",
+            22
+          ],
+          [
+            "Unforgettable.",
+            34
+          ],
+          [
+            "Almost",
+            83
+          ],
+          [
+            "two",
+            92
+          ],
+          [
+            "billion",
+            107
+          ],
+          [
+            "views",
+            123
+          ],
+          [
+            "on",
+            136
+          ],
+          [
+            "that",
+            145
+          ],
+          [
+            "video.",
+            149
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/14ec6131ddc1413b.wav",
+        "frames": 206,
+        "text": "And that's all forty. A perfect score was 86. So, what'd you get? Tell me in the comments.",
+        "turn": 53,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            6
+          ],
+          [
+            "all",
+            18
+          ],
+          [
+            "forty.",
+            25
+          ],
+          [
+            "A",
+            53
+          ],
+          [
+            "perfect",
+            57
+          ],
+          [
+            "score",
+            69
+          ],
+          [
+            "was",
+            80
+          ],
+          [
+            "86.",
+            89
+          ],
+          [
+            "So,",
+            127
+          ],
+          [
+            "what'd",
+            134
+          ],
+          [
+            "you",
+            151
+          ],
+          [
+            "get?",
+            153
+          ],
+          [
+            "Tell",
+            172
+          ],
+          [
+            "me",
+            178
+          ],
+          [
+            "in",
+            182
+          ],
+          [
+            "the",
+            184
+          ],
+          [
+            "comments.",
+            186
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/6ec5e6de57e67ffd.wav",
+        "frames": 137,
+        "text": "There's a new quiz every day, so subscribe, and I'll see you at the next one.",
+        "words": [
+          [
+            "There's",
+            0
+          ],
+          [
+            "a",
+            7
+          ],
+          [
+            "new",
+            9
+          ],
+          [
+            "quiz",
+            14
+          ],
+          [
+            "every",
+            21
+          ],
+          [
+            "day,",
+            35
+          ],
+          [
+            "so",
+            53
+          ],
+          [
+            "subscribe,",
+            58
+          ],
+          [
+            "and",
+            85
+          ],
+          [
+            "I'll",
+            89
+          ],
+          [
+            "see",
+            92
+          ],
+          [
+            "you",
+            99
+          ],
+          [
+            "at",
+            108
+          ],
+          [
+            "the",
+            115
+          ],
+          [
+            "next",
+            118
+          ],
+          [
+            "one.",
+            124
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/6edb1d53defa4da5.wav",
+        "frames": 120,
+        "text": "Guess the rap song. A, B, C, or D?",
+        "turn": 31,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "rap",
+            14
+          ],
+          [
+            "song.",
+            21
+          ],
+          [
+            "A,",
+            31
+          ],
+          [
+            "B,",
+            62
+          ],
+          [
+            "C,",
+            83
+          ],
+          [
+            "or",
+            104
+          ],
+          [
+            "D?",
+            106
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/b02da1f3aac64bac.wav",
+        "frames": 62,
+        "text": "God's Plan. Drake.",
+        "turn": 42,
+        "words": [
+          [
+            "God's",
+            0
+          ],
+          [
+            "Plan.",
+            14
+          ],
+          [
+            "Drake.",
+            42
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/1f5e1a1f0e5dce54.wav",
+        "frames": 83,
+        "text": "Ice Ice Baby. Too easy.",
+        "turn": 51,
+        "words": [
+          [
+            "Ice",
+            0
+          ],
+          [
+            "Ice",
+            11
+          ],
+          [
+            "Baby.",
+            20
+          ],
+          [
+            "Too",
+            51
+          ],
+          [
+            "easy.",
+            62
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/d7526ca275e736d0.wav",
+        "frames": 35,
+        "text": "Old Town Road.",
+        "words": [
+          [
+            "Old",
+            0
+          ],
+          [
+            "Town",
+            5
+          ],
+          [
+            "Road.",
+            14
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/826bbf265b6e156e.wav",
+        "frames": 63,
+        "text": "Men in Black. Will Smith.",
+        "turn": 40,
+        "words": [
+          [
+            "Men",
+            0
+          ],
+          [
+            "in",
+            7
+          ],
+          [
+            "Black.",
+            12
+          ],
+          [
+            "Will",
+            40
+          ],
+          [
+            "Smith.",
+            46
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/7a2e6b62758ee889.wav",
+        "frames": 88,
+        "text": "And that's In da Club. Did you get all five?",
+        "turn": 30,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            5
+          ],
+          [
+            "In",
+            20
+          ],
+          [
+            "da",
+            26
+          ],
+          [
+            "Club.",
+            30
+          ],
+          [
+            "Did",
+            52
+          ],
+          [
+            "you",
+            61
+          ],
+          [
+            "get",
+            64
+          ],
+          [
+            "all",
+            69
+          ],
+          [
+            "five?",
+            73
+          ]
+        ]
+      },
+      "missing-letters:hook": {
+        "src": "ep/voice/394db015532ff858.wav",
+        "frames": 89,
+        "text": "Guess the song. Most of the letters are missing.",
+        "turn": 40,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "song.",
+            16
+          ],
+          [
+            "Most",
+            40
+          ],
+          [
+            "of",
+            49
+          ],
+          [
+            "the",
+            54
+          ],
+          [
+            "letters",
+            58
+          ],
+          [
+            "are",
+            64
+          ],
+          [
+            "missing.",
+            73
+          ]
+        ]
+      },
+      "missing-letters:answer:0": {
+        "src": "ep/voice/7b55165873f88c8e.wav",
+        "frames": 63,
+        "text": "Lose Yourself. Eminem.",
+        "turn": 38,
+        "words": [
+          [
+            "Lose",
+            0
+          ],
+          [
+            "Yourself.",
+            11
+          ],
+          [
+            "Eminem.",
+            30
+          ]
+        ]
+      },
+      "missing-letters:answer:1": {
+        "src": "ep/voice/25d85e86ae3d6453.wav",
+        "frames": 29,
+        "text": "Gold Digger.",
+        "words": [
+          [
+            "Gold",
+            0
+          ],
+          [
+            "Digger.",
+            9
+          ]
+        ]
+      },
+      "missing-letters:answer:2": {
+        "src": "ep/voice/794d448e364ad30c.wav",
+        "frames": 36,
+        "text": "That's Sunflower.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Sunflower.",
+            11
+          ]
+        ]
+      },
+      "missing-letters:answer:3": {
+        "src": "ep/voice/92f65e3286908d15.wav",
+        "frames": 21,
+        "text": "Thrift Shop.",
+        "words": [
+          [
+            "Thrift",
+            0
+          ],
+          [
+            "Shop.",
+            8
+          ]
+        ]
+      },
+      "missing-letters:answer:4": {
+        "src": "ep/voice/77e529f70f45c26a.wav",
+        "frames": 26,
+        "text": "Stronger.",
+        "words": [
+          [
+            "Stronger.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:5": {
+        "src": "ep/voice/ae714a575cbda3d7.wav",
+        "frames": 81,
+        "text": "And that's Candy Shop. How many did you get?",
+        "turn": 49,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            5
+          ],
+          [
+            "Candy",
+            17
+          ],
+          [
+            "Shop.",
+            25
+          ],
+          [
+            "How",
+            49
+          ],
+          [
+            "many",
+            56
+          ],
+          [
+            "did",
+            60
+          ],
+          [
+            "you",
+            67
+          ],
+          [
+            "get?",
+            70
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 0,
+  "score": [
+    "long",
+    "short-mini",
+    "short-missing-letters"
+  ],
+  "scoreBy": "eleven-music"
+}

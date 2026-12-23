@@ -1,0 +1,12 @@
+# Everything channels share. Each channel adds its own .gitignore.
+.DS_Store
+node_modules/
+.venv/
+__pycache__/
+
+# Logins and keys live in ~/.config, never here. This is a safety net.
+client_secret*.json
+token.json
+*.key
+.env
+.env.*

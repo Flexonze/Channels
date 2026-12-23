@@ -1,0 +1,46 @@
+{
+  "replaced": [
+    "FJ1f56KIQBw",
+    "KtgCpqy930s",
+    "d0wz8MTcVHU"
+  ],
+  "long": {
+    "id": "IBMQ-5-7u14",
+    "url": "https://youtu.be/IBMQ-5-7u14",
+    "uploadedAt": "2026-12-22T21:53:54.284Z",
+    "privacy": "private",
+    "publishAt": "2026-12-28T16:00:00.000Z",
+    "processed": true,
+    "thumbnail": "out/thumb.png",
+    "playlists": [
+      "Classic Quizzes: Easy to Impossible",
+      "Flag and Geography Quizzes"
+    ]
+  },
+  "shorts": {
+    "mini": {
+      "id": "GrYYA8Mf1DM",
+      "url": "https://youtube.com/shorts/GrYYA8Mf1DM",
+      "uploadedAt": "2026-12-22T21:53:59.975Z",
+      "privacy": "private",
+      "publishAt": "2026-12-28T16:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-mini.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "choices": {
+      "id": "iNAq74_5_BE",
+      "url": "https://youtube.com/shorts/iNAq74_5_BE",
+      "uploadedAt": "2026-12-22T21:54:05.749Z",
+      "privacy": "private",
+      "publishAt": "2026-12-28T20:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-choices.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    }
+  }
+}

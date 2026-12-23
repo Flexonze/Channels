@@ -1,0 +1,6889 @@
+{
+ "Blinding Lights|The Weeknd": {
+  "id": 908604612,
+  "title": "Blinding Lights",
+  "artist": "The Weeknd",
+  "rank": 984833
+ },
+ "Shape of You|Ed Sheeran": {
+  "id": 139470659,
+  "title": "Shape of You",
+  "artist": "Ed Sheeran",
+  "rank": 968208
+ },
+ "Tik Tok|Kesha": {
+  "id": 4764905,
+  "title": "TiK ToK",
+  "artist": "Ke$ha",
+  "rank": 922475
+ },
+ "Need You Now|Lady Antebellum": {
+  "id": 13475493,
+  "title": "Need You Now",
+  "artist": "Lady A",
+  "rank": 424382
+ },
+ "Hey, Soul Sister|Train": {
+  "id": 563683852,
+  "title": "Hey, Soul Sister",
+  "artist": "Train",
+  "rank": 864767
+ },
+ "California Gurls|Katy Perry": {
+  "id": 17135110,
+  "title": "California Gurls",
+  "artist": "Katy Perry",
+  "rank": 898180
+ },
+ "OMG|Usher": null,
+ "Airplanes|B.o.B": null,
+ "Love the Way You Lie|Eminem": {
+  "id": 6461440,
+  "title": "Love The Way You Lie",
+  "artist": "Eminem",
+  "rank": 963021
+ },
+ "Bad Romance|Lady Gaga": {
+  "id": 4601933,
+  "title": "Bad Romance",
+  "artist": "Lady Gaga",
+  "rank": 935033
+ },
+ "Dynamite|Taio Cruz": {
+  "id": 7063920,
+  "title": "Dynamite",
+  "artist": "Taio Cruz",
+  "rank": 808083
+ },
+ "Break Your Heart|Taio Cruz": {
+  "id": 7063921,
+  "title": "Break Your Heart",
+  "artist": "Taio Cruz",
+  "rank": 825207
+ },
+ "Nothin' on You|B.o.B": {
+  "id": 5979884,
+  "title": "Nothin' on You (feat. Bruno Mars)",
+  "artist": "B.o.B",
+  "rank": 773273
+ },
+ "BedRock|Young Money": {
+  "id": 5060034,
+  "title": "BedRock",
+  "artist": "Young Money",
+  "rank": 585323
+ },
+ "In My Head|Jason Derulo": {
+  "id": 5708719,
+  "title": "In My Head (feat. Nicki Minaj)",
+  "artist": "Jason Derulo",
+  "rank": 500807
+ },
+ "Rude Boy|Rihanna": {
+  "id": 4711056,
+  "title": "Rude Boy",
+  "artist": "Rihanna",
+  "rank": 639048
+ },
+ "Telephone|Lady Gaga": {
+  "id": 734508702,
+  "title": "Telephone",
+  "artist": "Lady Gaga",
+  "rank": 619685
+ },
+ "Teenage Dream|Katy Perry": {
+  "id": 17135108,
+  "title": "Teenage Dream",
+  "artist": "Katy Perry",
+  "rank": 817900
+ },
+ "Just the Way You Are|Bruno Mars": {
+  "id": 7216935,
+  "title": "Just the Way You Are",
+  "artist": "Bruno Mars",
+  "rank": 511717
+ },
+ "Cooler Than Me|Mike Posner": {
+  "id": 5786444,
+  "title": "Cooler Than Me",
+  "artist": "Mike Posner",
+  "rank": 822742
+ },
+ "Imma Be|The Black Eyed Peas": {
+  "id": 90780905,
+  "title": "Imma Be",
+  "artist": "The Black Eyed Peas",
+  "rank": 397998
+ },
+ "Empire State of Mind|Jay-Z": {
+  "id": 90533119,
+  "title": "Empire State Of Mind",
+  "artist": "JAŸ-Z",
+  "rank": 947001
+ },
+ "DJ Got Us Fallin' in Love|Usher": {
+  "id": 15597245,
+  "title": "DJ Got Us Fallin' In Love (feat. Pitbull)",
+  "artist": "USHER",
+  "rank": 874916
+ },
+ "Billionaire|Travie McCoy": {
+  "id": 6590103,
+  "title": "Billionaire (feat. Bruno Mars)",
+  "artist": "Travie McCoy",
+  "rank": 689616
+ },
+ "Not Afraid|Eminem": {
+  "id": 6461432,
+  "title": "Not Afraid",
+  "artist": "Eminem",
+  "rank": 867317
+ },
+ "Replay|Iyaz": null,
+ "Breakeven|The Script": null,
+ "Your Love Is My Drug|Kesha": {
+  "id": 15595928,
+  "title": "Your Love Is My Drug",
+  "artist": "Ke$ha",
+  "rank": 694426
+ },
+ "Fireflies|Owl City": {
+  "id": 4188437,
+  "title": "Fireflies",
+  "artist": "Owl City",
+  "rank": 870208
+ },
+ "Rolling in the Deep|Adele": {
+  "id": 8086126,
+  "title": "Rolling in the Deep",
+  "artist": "Adele",
+  "rank": 972160
+ },
+ "Party Rock Anthem|LMFAO": {
+  "id": 2494401221,
+  "title": "Party Rock Anthem",
+  "artist": "LMFAO",
+  "rank": 513904
+ },
+ "Firework|Katy Perry": {
+  "id": 17135111,
+  "title": "Firework",
+  "artist": "Katy Perry",
+  "rank": 768987
+ },
+ "E.T.|Katy Perry": {
+  "id": 17135115,
+  "title": "E.T.",
+  "artist": "Katy Perry",
+  "rank": 860276
+ },
+ "Give Me Everything|Pitbull": {
+  "id": 10308117,
+  "title": "Give Me Everything (feat. Nayer)",
+  "artist": "Pitbull",
+  "rank": 940597
+ },
+ "Grenade|Bruno Mars": {
+  "id": 14616016,
+  "title": "Grenade",
+  "artist": "Bruno Mars",
+  "rank": 772417
+ },
+ "Super Bass|Nicki Minaj": {
+  "id": 412843352,
+  "title": "Super Bass",
+  "artist": "Nicki Minaj",
+  "rank": 728185
+ },
+ "Moves like Jagger|Maroon 5": {
+  "id": 107369616,
+  "title": "Moves Like Jagger",
+  "artist": "Maroon 5",
+  "rank": 602774
+ },
+ "Just Can't Get Enough|The Black Eyed Peas": {
+  "id": 7706014,
+  "title": "Just Can’t Get Enough",
+  "artist": "The Black Eyed Peas",
+  "rank": 854672
+ },
+ "On the Floor|Jennifer Lopez": {
+  "id": 8930372,
+  "title": "On The Floor",
+  "artist": "Jennifer Lopez",
+  "rank": 966461
+ },
+ "S&M|Rihanna": null,
+ "Pumped Up Kicks|Foster the People": {
+  "id": 15546830,
+  "title": "Pumped Up Kicks",
+  "artist": "Foster The People",
+  "rank": 927750
+ },
+ "Last Friday Night (T.G.I.F.)|Katy Perry": {
+  "id": 17135109,
+  "title": "Last Friday Night (T.G.I.F.)",
+  "artist": "Katy Perry",
+  "rank": 922226
+ },
+ "Tonight (I'm Lovin' You)|Enrique Iglesias": {
+  "id": 10202491,
+  "title": "Tonight (I'm Lovin' You)",
+  "artist": "Enrique Iglesias",
+  "rank": 358117
+ },
+ "Raise Your Glass|Pink": {
+  "id": 15597831,
+  "title": "Raise Your Glass",
+  "artist": "P!nk",
+  "rank": 751775
+ },
+ "Born This Way|Lady Gaga": {
+  "id": 1414907302,
+  "title": "Born This Way",
+  "artist": "Lady Gaga",
+  "rank": 389031
+ },
+ "What's My Name?|Rihanna": {
+  "id": 13529560,
+  "title": "What's My Name?",
+  "artist": "Rihanna",
+  "rank": 847815
+ },
+ "How to Love|Lil Wayne": {
+  "id": 13623126,
+  "title": "How To Love",
+  "artist": "Lil Wayne",
+  "rank": 555276
+ },
+ "Someone Like You|Adele": {
+  "id": 8086136,
+  "title": "Someone Like You",
+  "artist": "Adele",
+  "rank": 954878
+ },
+ "Good Life|OneRepublic": null,
+ "The Lazy Song|Bruno Mars": {
+  "id": 7216938,
+  "title": "The Lazy Song",
+  "artist": "Bruno Mars",
+  "rank": 453013
+ },
+ "Till the World Ends|Britney Spears": {
+  "id": 10287259,
+  "title": "Till the World Ends",
+  "artist": "Britney Spears",
+  "rank": 744934
+ },
+ "The Show Goes On|Lupe Fiasco": {
+  "id": 10133204,
+  "title": "The Show Goes On",
+  "artist": "Lupe Fiasco",
+  "rank": 516799
+ },
+ "The Edge of Glory|Lady Gaga": {
+  "id": 1414907422,
+  "title": "The Edge Of Glory",
+  "artist": "Lady Gaga",
+  "rank": 358268
+ },
+ "We R Who We R|Kesha": {
+  "id": 630085482,
+  "title": "We R Who We R",
+  "artist": "Ke$ha",
+  "rank": 773775
+ },
+ "Somebody That I Used to Know|Gotye": {
+  "id": 4173612762,
+  "title": "Somebody That I Used To Know",
+  "artist": "ARTBAT",
+  "rank": 970155
+ },
+ "Call Me Maybe|Carly Rae Jepsen": {
+  "id": 66499245,
+  "title": "Call Me Maybe",
+  "artist": "Carly Rae Jepsen",
+  "rank": 411707
+ },
+ "We Are Young|Fun": {
+  "id": 16501728,
+  "title": "We Are Young (feat. Janelle Monáe)",
+  "artist": "fun.",
+  "rank": 897622
+ },
+ "Payphone|Maroon 5": {
+  "id": 1394186132,
+  "title": "Payphone",
+  "artist": "Maroon 5",
+  "rank": 574587
+ },
+ "Lights|Ellie Goulding": {
+  "id": 7667349,
+  "title": "Lights",
+  "artist": "Ellie Goulding",
+  "rank": 780413
+ },
+ "Glad You Came|The Wanted": {
+  "id": 14348462,
+  "title": "Glad You Came",
+  "artist": "The Wanted",
+  "rank": 687366
+ },
+ "Stronger (What Doesn't Kill You)|Kelly Clarkson": {
+  "id": 14241633,
+  "title": "Stronger (What Doesn't Kill You)",
+  "artist": "Kelly Clarkson",
+  "rank": 829326
+ },
+ "We Found Love|Rihanna": {
+  "id": 14525574,
+  "title": "We Found Love",
+  "artist": "Rihanna",
+  "rank": 983931
+ },
+ "Starships|Nicki Minaj": {
+  "id": 28852751,
+  "title": "Starships",
+  "artist": "Nicki Minaj",
+  "rank": 945969
+ },
+ "What Makes You Beautiful|One Direction": {
+  "id": 16667911,
+  "title": "What Makes You Beautiful",
+  "artist": "One Direction",
+  "rank": 850146
+ },
+ "Wild Ones|Flo Rida": {
+  "id": 15269141,
+  "title": "Wild Ones (feat. Sia)",
+  "artist": "Flo Rida",
+  "rank": 777056
+ },
+ "Set Fire to the Rain|Adele": {
+  "id": 8086130,
+  "title": "Set Fire to the Rain",
+  "artist": "Adele",
+  "rank": 972317
+ },
+ "Sexy and I Know It|LMFAO": {
+  "id": 12660660,
+  "title": "Sexy And I Know It",
+  "artist": "LMFAO",
+  "rank": 393286
+ },
+ "Some Nights|Fun": {
+  "id": 16501727,
+  "title": "Some Nights",
+  "artist": "fun.",
+  "rank": 777655
+ },
+ "Wide Awake|Katy Perry": {
+  "id": 17135122,
+  "title": "Wide Awake",
+  "artist": "Katy Perry",
+  "rank": 821717
+ },
+ "Good Feeling|Flo Rida": {
+  "id": 65232772,
+  "title": "Good Feeling",
+  "artist": "Flo Rida",
+  "rank": 817828
+ },
+ "Whistle|Flo Rida": {
+  "id": 18232117,
+  "title": "Whistle",
+  "artist": "Flo Rida",
+  "rank": 762648
+ },
+ "One More Night|Maroon 5": {
+  "id": 107369614,
+  "title": "One More Night",
+  "artist": "Maroon 5",
+  "rank": 602471
+ },
+ "Drive By|Train": null,
+ "The Motto|Drake": null,
+ "Where Have You Been|Rihanna": {
+  "id": 14525573,
+  "title": "Where Have You Been",
+  "artist": "Rihanna",
+  "rank": 935123
+ },
+ "Everybody Talks|Neon Trees": {
+  "id": 17806810,
+  "title": "Everybody Talks",
+  "artist": "Neon Trees",
+  "rank": 692314
+ },
+ "Take Care|Drake": {
+  "id": 17347967,
+  "title": "Take Care",
+  "artist": "Drake",
+  "rank": 750024
+ },
+ "Titanium|David Guetta": {
+  "id": 62847142,
+  "title": "Titanium (feat. Sia)",
+  "artist": "David Guetta",
+  "rank": 956365
+ },
+ "I Won't Give Up|Jason Mraz": {
+  "id": 17827563,
+  "title": "I Won't Give Up",
+  "artist": "Jason Mraz",
+  "rank": 660804
+ },
+ "It Will Rain|Bruno Mars": {
+  "id": 14499481,
+  "title": "It Will Rain",
+  "artist": "Bruno Mars",
+  "rank": 493940
+ },
+ "Mercy|Kanye West": {
+  "id": 17919329,
+  "title": "Mercy",
+  "artist": "Kanye West",
+  "rank": 678253
+ },
+ "Boyfriend|Justin Bieber": {
+  "id": 37027901,
+  "title": "Boyfriend",
+  "artist": "Justin Bieber",
+  "rank": 819086
+ },
+ "Too Close|Alex Clare": {
+  "id": 500090262,
+  "title": "Too Close",
+  "artist": "Alex Clare",
+  "rank": 325771
+ },
+ "Thrift Shop|Macklemore & Ryan Lewis": {
+  "id": 61424045,
+  "title": "Thrift Shop (feat. Wanz)",
+  "artist": "Macklemore & Ryan Lewis",
+  "rank": 899053
+ },
+ "Blurred Lines|Robin Thicke": {
+  "id": 70335406,
+  "title": "Blurred Lines",
+  "artist": "Robin Thicke",
+  "rank": 762883
+ },
+ "Radioactive|Imagine Dragons": {
+  "id": 74506420,
+  "title": "Radioactive",
+  "artist": "Imagine Dragons",
+  "rank": 677631
+ },
+ "Harlem Shake|Baauer": {
+  "id": 64734097,
+  "title": "Harlem Shake",
+  "artist": "Baauer",
+  "rank": 528603
+ },
+ "Can't Hold Us|Macklemore & Ryan Lewis": {
+  "id": 61424044,
+  "title": "Can't Hold Us (feat. Ray Dalton)",
+  "artist": "Macklemore",
+  "rank": 998821
+ },
+ "Mirrors|Justin Timberlake": {
+  "id": 65356224,
+  "title": "Mirrors",
+  "artist": "Justin Timberlake",
+  "rank": 858943
+ },
+ "Just Give Me a Reason|Pink": {
+  "id": 60200391,
+  "title": "Just Give Me a Reason (feat. Nate Ruess)",
+  "artist": "P!nk",
+  "rank": 986564
+ },
+ "When I Was Your Man|Bruno Mars": {
+  "id": 62724019,
+  "title": "When I Was Your Man",
+  "artist": "Bruno Mars",
+  "rank": 949124
+ },
+ "Cruise|Florida Georgia Line": {
+  "id": 62513271,
+  "title": "Cruise",
+  "artist": "Florida Georgia Line",
+  "rank": 442794
+ },
+ "Roar|Katy Perry": {
+  "id": 71645431,
+  "title": "Roar",
+  "artist": "Katy Perry",
+  "rank": 896113
+ },
+ "Locked Out of Heaven|Bruno Mars": {
+  "id": 62724015,
+  "title": "Locked out of Heaven",
+  "artist": "Bruno Mars",
+  "rank": 963294
+ },
+ "Ho Hey|The Lumineers": {
+  "id": 2864019852,
+  "title": "Ho Hey",
+  "artist": "The Lumineers",
+  "rank": 855532
+ },
+ "Stay|Rihanna": null,
+ "Get Lucky|Daft Punk": {
+  "id": 66609426,
+  "title": "Get Lucky",
+  "artist": "Daft Punk",
+  "rank": 954234
+ },
+ "Royals|Lorde": null,
+ "I Knew You Were Trouble|Taylor Swift": null,
+ "We Can't Stop|Miley Cyrus": {
+  "id": 71137161,
+  "title": "We Can't Stop",
+  "artist": "Miley Cyrus",
+  "rank": 784420
+ },
+ "Wrecking Ball|Miley Cyrus": {
+  "id": 71137166,
+  "title": "Wrecking Ball",
+  "artist": "Miley Cyrus",
+  "rank": 811098
+ },
+ "Wake Me Up|Avicii": {
+  "id": 70266756,
+  "title": "Wake Me Up",
+  "artist": "Avicii",
+  "rank": 921155
+ },
+ "Suit & Tie|Justin Timberlake": {
+  "id": 65356217,
+  "title": "Suit & Tie (feat. JAY-Z)",
+  "artist": "Justin Timberlake",
+  "rank": 657915
+ },
+ "Cups|Anna Kendrick": null,
+ "Holy Grail|Jay-Z": {
+  "id": 4126731201,
+  "title": "Holy Grail",
+  "artist": "JAŸ-Z",
+  "rank": 617056
+ },
+ "Scream & Shout|Will.i.am": {
+  "id": 72787794,
+  "title": "Scream & Shout",
+  "artist": "will.i.am",
+  "rank": 684223
+ },
+ "Clarity|Zedd": null,
+ "Sail|Awolnation": null,
+ "Don't You Worry Child|Swedish House Mafia": {
+  "id": 60842359,
+  "title": "Don't You Worry Child",
+  "artist": "Swedish House Mafia",
+  "rank": 864862
+ },
+ "Diamonds|Rihanna": null,
+ "I Love It|Icona Pop": {
+  "id": 54420921,
+  "title": "I Love It (feat. Charli XCX)",
+  "artist": "Icona Pop",
+  "rank": 898028
+ },
+ "Safe and Sound|Capital Cities": {
+  "id": 2976584651,
+  "title": "Safe and Sound",
+  "artist": "Capital Cities",
+  "rank": 841264
+ },
+ "Treasure|Bruno Mars": {
+  "id": 62724017,
+  "title": "Treasure",
+  "artist": "Bruno Mars",
+  "rank": 889830
+ },
+ "Happy|Pharrell Williams": {
+  "id": 701326562,
+  "title": "Happy",
+  "artist": "Pharrell Williams",
+  "rank": 923864
+ },
+ "Dark Horse|Katy Perry": {
+  "id": 71645436,
+  "title": "Dark Horse",
+  "artist": "Katy Perry",
+  "rank": 944277
+ },
+ "All of Me|John Legend": {
+  "id": 70079770,
+  "title": "All of Me",
+  "artist": "John Legend",
+  "rank": 947070
+ },
+ "Fancy|Iggy Azalea": {
+  "id": 77485391,
+  "title": "Fancy",
+  "artist": "Iggy Azalea",
+  "rank": 437621
+ },
+ "Counting Stars|OneRepublic": {
+  "id": 65759979,
+  "title": "Counting Stars",
+  "artist": "OneRepublic",
+  "rank": 833052
+ },
+ "Talk Dirty|Jason Derulo": {
+  "id": 70506861,
+  "title": "Talk Dirty (feat. 2 Chainz)",
+  "artist": "Jason Derulo",
+  "rank": 586810
+ },
+ "Rude|Magic!": null,
+ "All About That Bass|Meghan Trainor": {
+  "id": 113420702,
+  "title": "All About That Bass",
+  "artist": "Meghan Trainor",
+  "rank": 745479
+ },
+ "Problem|Ariana Grande": {
+  "id": 83837258,
+  "title": "Problem",
+  "artist": "Ariana Grande",
+  "rank": 481231
+ },
+ "Stay with Me|Sam Smith": {
+  "id": 111780376,
+  "title": "Stay With Me",
+  "artist": "Sam Smith",
+  "rank": 902153
+ },
+ "Timber|Pitbull": null,
+ "Pompeii|Bastille": null,
+ "Shake It Off|Taylor Swift": {
+  "id": 602092492,
+  "title": "Shake It Off",
+  "artist": "Taylor Swift",
+  "rank": 445565
+ },
+ "Am I Wrong|Nico & Vinz": {
+  "id": 74126483,
+  "title": "Am I Wrong",
+  "artist": "Nico & Vinz",
+  "rank": 767505
+ },
+ "Turn Down for What|DJ Snake": {
+  "id": 73707710,
+  "title": "Turn Down for What",
+  "artist": "DJ Snake",
+  "rank": 736233
+ },
+ "The Monster|Eminem": null,
+ "Say Something|A Great Big World": {
+  "id": 72299954,
+  "title": "Say Something",
+  "artist": "A Great Big World",
+  "rank": 821530
+ },
+ "Team|Lorde": null,
+ "Let Her Go|Passenger": {
+  "id": 1744567567,
+  "title": "Let Her Go",
+  "artist": "Passenger",
+  "rank": 434643
+ },
+ "Let It Go|Idina Menzel": {
+  "id": 72371930,
+  "title": "Let It Go",
+  "artist": "Idina Menzel",
+  "rank": 705025
+ },
+ "Demons|Imagine Dragons": {
+  "id": 73913951,
+  "title": "Demons",
+  "artist": "Imagine Dragons",
+  "rank": 695832
+ },
+ "Story of My Life|One Direction": {
+  "id": 72544949,
+  "title": "Story of My Life",
+  "artist": "One Direction",
+  "rank": 750480
+ },
+ "Chandelier|Sia": null,
+ "Black Widow|Iggy Azalea": {
+  "id": 77410136,
+  "title": "Black Widow",
+  "artist": "Iggy Azalea",
+  "rank": 406724
+ },
+ "Bang Bang|Jessie J": {
+  "id": 81609384,
+  "title": "Bang Bang",
+  "artist": "Jessie J",
+  "rank": 803883
+ },
+ "Latch|Disclosure": null,
+ "Maps|Maroon 5": {
+  "id": 100052792,
+  "title": "Maps",
+  "artist": "Maroon 5",
+  "rank": 862946
+ },
+ "Uptown Funk|Mark Ronson": {
+  "id": 92734438,
+  "title": "Uptown Funk (feat. Bruno Mars)",
+  "artist": "Mark Ronson",
+  "rank": 951385
+ },
+ "Thinking Out Loud|Ed Sheeran": {
+  "id": 79875064,
+  "title": "Thinking out Loud",
+  "artist": "Ed Sheeran",
+  "rank": 878396
+ },
+ "See You Again|Wiz Khalifa": {
+  "id": 95813354,
+  "title": "See You Again (feat. Charlie Puth)",
+  "artist": "Wiz Khalifa",
+  "rank": 862019
+ },
+ "Trap Queen|Fetty Wap": {
+  "id": 91934728,
+  "title": "Trap Queen",
+  "artist": "Fetty Wap",
+  "rank": 616370
+ },
+ "Sugar|Maroon 5": {
+  "id": 100052800,
+  "title": "Sugar",
+  "artist": "Maroon 5",
+  "rank": 820349
+ },
+ "Shut Up and Dance|Walk the Moon": {
+  "id": 90326361,
+  "title": "Shut Up and Dance",
+  "artist": "WALK THE MOON",
+  "rank": 909190
+ },
+ "Blank Space|Taylor Swift": {
+  "id": 602092412,
+  "title": "Blank Space",
+  "artist": "Taylor Swift",
+  "rank": 460898
+ },
+ "Watch Me (Whip/Nae Nae)|Silentó": {
+  "id": 100614636,
+  "title": "Watch Me (Whip / Nae Nae)",
+  "artist": "Silentó",
+  "rank": 697497
+ },
+ "Earned It|The Weeknd": null,
+ "The Hills|The Weeknd": null,
+ "Cheerleader|OMI": null,
+ "Can't Feel My Face|The Weeknd": {
+  "id": 106506516,
+  "title": "Can't Feel My Face",
+  "artist": "The Weeknd",
+  "rank": 848671
+ },
+ "Love Me Like You Do|Ellie Goulding": {
+  "id": 457299922,
+  "title": "Love Me Like You Do",
+  "artist": "Ellie Goulding",
+  "rank": 604531
+ },
+ "Take Me to Church|Hozier": {
+  "id": 72690686,
+  "title": "Take Me to Church",
+  "artist": "Hozier",
+  "rank": 550234
+ },
+ "Bad Blood|Taylor Swift": {
+  "id": 372049961,
+  "title": "Bad Blood",
+  "artist": "Taylor Swift",
+  "rank": 665323
+ },
+ "Lean On|Major Lazer": {
+  "id": 657813082,
+  "title": "Lean On",
+  "artist": "Major Lazer",
+  "rank": 611398
+ },
+ "Want to Want Me|Jason Derulo": {
+  "id": 100598482,
+  "title": "Want to Want Me",
+  "artist": "Jason Derulo",
+  "rank": 834271
+ },
+ "Where Are Ü Now|Jack Ü": {
+  "id": 95963378,
+  "title": "Where Are Ü Now (with Justin Bieber)",
+  "artist": "Jack Ü",
+  "rank": 730153
+ },
+ "Fight Song|Rachel Platten": {
+  "id": 95138146,
+  "title": "Fight Song",
+  "artist": "Rachel Platten",
+  "rank": 695411
+ },
+ "679|Fetty Wap": {
+  "id": 103014252,
+  "title": "679 (feat. Remy Boyz)",
+  "artist": "Fetty Wap",
+  "rank": 525551
+ },
+ "Lips Are Movin|Meghan Trainor": {
+  "id": 113420742,
+  "title": "Lips Are Movin",
+  "artist": "Meghan Trainor",
+  "rank": 648751
+ },
+ "Worth It|Fifth Harmony": {
+  "id": 93477174,
+  "title": "Worth It (feat. Kid Ink)",
+  "artist": "Fifth Harmony",
+  "rank": 850511
+ },
+ "Honey, I'm Good|Andy Grammer": {
+  "id": 3329747581,
+  "title": "Honey, I'm Good",
+  "artist": "Andy Grammer",
+  "rank": 415701
+ },
+ "I'm Not the Only One|Sam Smith": {
+  "id": 111780380,
+  "title": "I'm Not The Only One",
+  "artist": "Sam Smith",
+  "rank": 891200
+ },
+ "Good for You|Selena Gomez": {
+  "id": 105755646,
+  "title": "Good For You",
+  "artist": "Selena Gomez",
+  "rank": 468554
+ },
+ "Style|Taylor Swift": {
+  "id": 602092432,
+  "title": "Style",
+  "artist": "Taylor Swift",
+  "rank": 455507
+ },
+ "Hotline Bling|Drake": {
+  "id": 124603286,
+  "title": "Hotline Bling",
+  "artist": "Drake",
+  "rank": 897048
+ },
+ "Hey Mama|David Guetta": {
+  "id": 90250621,
+  "title": "Hey Mama (feat. Nicki Minaj, Bebe Rexha & Afrojack)",
+  "artist": "David Guetta",
+  "rank": 805545
+ },
+ "What Do You Mean?|Justin Bieber": {
+  "id": 112662364,
+  "title": "What Do You Mean?",
+  "artist": "Justin Bieber",
+  "rank": 863610
+ },
+ "Photograph|Ed Sheeran": {
+  "id": 79875054,
+  "title": "Photograph",
+  "artist": "Ed Sheeran",
+  "rank": 884456
+ },
+ "Hello|Adele": null,
+ "Stitches|Shawn Mendes": {
+  "id": 113418500,
+  "title": "Stitches",
+  "artist": "Shawn Mendes",
+  "rank": 872997
+ },
+ "Talking Body|Tove Lo": {
+  "id": 1000999442,
+  "title": "Talking Body",
+  "artist": "Tove Lo",
+  "rank": 502573
+ },
+ "Jealous|Nick Jonas": {
+  "id": 113416766,
+  "title": "Jealous",
+  "artist": "Nick Jonas",
+  "rank": 403892
+ },
+ "Time of Our Lives|Pitbull": {
+  "id": 89597767,
+  "title": "Time of Our Lives",
+  "artist": "Ne-Yo",
+  "rank": 790903
+ },
+ "FourFiveSeconds|Rihanna": null,
+ "Centuries|Fall Out Boy": {
+  "id": 92872156,
+  "title": "Centuries",
+  "artist": "Fall Out Boy",
+  "rank": 831238
+ },
+ "Take Your Time|Sam Hunt": {
+  "id": 87936873,
+  "title": "Take Your Time",
+  "artist": "Sam Hunt",
+  "rank": 489323
+ },
+ "Animals|Maroon 5": {
+  "id": 83124206,
+  "title": "Animals",
+  "artist": "Maroon 5",
+  "rank": 919036
+ },
+ "Elastic Heart|Sia": {
+  "id": 79587594,
+  "title": "Elastic Heart",
+  "artist": "Sia",
+  "rank": 889574
+ },
+ "Cool for the Summer|Demi Lovato": {
+  "id": 109703218,
+  "title": "Cool for the Summer",
+  "artist": "Demi Lovato",
+  "rank": 825634
+ },
+ "Renegades|X Ambassadors": {
+  "id": 102364674,
+  "title": "Renegades",
+  "artist": "X Ambassadors",
+  "rank": 835934
+ },
+ "Love Me Harder|Ariana Grande": {
+  "id": 1225758672,
+  "title": "Love Me Harder",
+  "artist": "Ariana Grande",
+  "rank": 553526
+ },
+ "Wildest Dreams|Taylor Swift": {
+  "id": 595112082,
+  "title": "Wildest Dreams",
+  "artist": "Taylor Swift",
+  "rank": 363946
+ },
+ "Uma Thurman|Fall Out Boy": {
+  "id": 92872160,
+  "title": "Uma Thurman",
+  "artist": "Fall Out Boy",
+  "rank": 584049
+ },
+ "Love Yourself|Justin Bieber": {
+  "id": 112662368,
+  "title": "Love Yourself",
+  "artist": "Justin Bieber",
+  "rank": 888127
+ },
+ "Sorry|Justin Bieber": {
+  "id": 112662366,
+  "title": "Sorry",
+  "artist": "Justin Bieber",
+  "rank": 845359
+ },
+ "One Dance|Drake": {
+  "id": 124603270,
+  "title": "One Dance",
+  "artist": "Drake",
+  "rank": 956192
+ },
+ "Work|Rihanna": null,
+ "Stressed Out|Twenty One Pilots": {
+  "id": 99976952,
+  "title": "Stressed Out",
+  "artist": "Twenty One Pilots",
+  "rank": 945468
+ },
+ "Panda|Desiigner": null,
+ "Don't Let Me Down|The Chainsmokers": {
+  "id": 119302924,
+  "title": "Don't Let Me Down",
+  "artist": "The Chainsmokers",
+  "rank": 912867
+ },
+ "Can't Stop the Feeling!|Justin Timberlake": {
+  "id": 132635830,
+  "title": "CAN'T STOP THE FEELING!",
+  "artist": "Justin Timberlake",
+  "rank": 628864
+ },
+ "Closer|The Chainsmokers": null,
+ "Cheap Thrills|Sia": {
+  "id": 118986142,
+  "title": "Cheap Thrills (feat. Sean Paul)",
+  "artist": "Sia",
+  "rank": 893834
+ },
+ "7 Years|Lukas Graham": {
+  "id": 121239412,
+  "title": "7 Years",
+  "artist": "Lukas Graham",
+  "rank": 745660
+ },
+ "Needed Me|Rihanna": {
+  "id": 118190304,
+  "title": "Needed Me",
+  "artist": "Rihanna",
+  "rank": 819945
+ },
+ "I Took a Pill in Ibiza|Mike Posner": {
+  "id": 124550860,
+  "title": "I Took A Pill In Ibiza",
+  "artist": "Mike Posner",
+  "rank": 826521
+ },
+ "Work from Home|Fifth Harmony": {
+  "id": 125513414,
+  "title": "Work from Home (feat. Ty Dolla $ign)",
+  "artist": "Fifth Harmony",
+  "rank": 794427
+ },
+ "This Is What You Came For|Calvin Harris": {
+  "id": 123883254,
+  "title": "This Is What You Came For",
+  "artist": "Calvin Harris",
+  "rank": 938929
+ },
+ "Cake by the Ocean|DNCE": {
+  "id": 136341758,
+  "title": "Cake By The Ocean",
+  "artist": "DNCE",
+  "rank": 860685
+ },
+ "Me, Myself & I|G-Eazy": {
+  "id": 114395812,
+  "title": "Me, Myself & I",
+  "artist": "G-Eazy",
+  "rank": 871504
+ },
+ "Heathens|Twenty One Pilots": {
+  "id": 126884459,
+  "title": "Heathens",
+  "artist": "Twenty One Pilots",
+  "rank": 933682
+ },
+ "Pillowtalk|Zayn": null,
+ "Cold Water|Major Lazer": {
+  "id": 129011638,
+  "title": "Cold Water",
+  "artist": "Major Lazer",
+  "rank": 363538
+ },
+ "Send My Love (To Your New Lover)|Adele": {
+  "id": 138545997,
+  "title": "Send My Love (To Your New Lover)",
+  "artist": "Adele",
+  "rank": 768542
+ },
+ "Treat You Better|Shawn Mendes": {
+  "id": 351594981,
+  "title": "Treat You Better",
+  "artist": "Shawn Mendes",
+  "rank": 948673
+ },
+ "Despacito|Luis Fonsi": {
+  "id": 623698142,
+  "title": "Despacito",
+  "artist": "Luis Fonsi",
+  "rank": 843059
+ },
+ "That's What I Like|Bruno Mars": {
+  "id": 136336116,
+  "title": "That's What I Like",
+  "artist": "Bruno Mars",
+  "rank": 878756
+ },
+ "Humble|Kendrick Lamar": {
+  "id": 350171311,
+  "title": "HUMBLE.",
+  "artist": "Kendrick Lamar",
+  "rank": 816161
+ },
+ "Something Just Like This|The Chainsmokers": {
+  "id": 142706538,
+  "title": "Something Just Like This",
+  "artist": "Coldplay",
+  "rank": 896671
+ },
+ "Bad and Boujee|Migos": {
+  "id": 1693337757,
+  "title": "Bad and Boujee",
+  "artist": "Migos",
+  "rank": 740295
+ },
+ "Believer|Imagine Dragons": {
+  "id": 528330441,
+  "title": "Believer",
+  "artist": "Imagine Dragons",
+  "rank": 946141
+ },
+ "Congratulations|Post Malone": {
+  "id": 137726987,
+  "title": "Congratulations",
+  "artist": "Post Malone",
+  "rank": 750335
+ },
+ "Say You Won't Let Go|James Arthur": {
+  "id": 131742260,
+  "title": "Say You Won't Let Go",
+  "artist": "James Arthur",
+  "rank": 859877
+ },
+ "XO Tour Llif3|Lil Uzi Vert": {
+  "id": 144949268,
+  "title": "XO Tour Llif3",
+  "artist": "Lil Uzi Vert",
+  "rank": 785689
+ },
+ "Mask Off|Future": {
+  "id": 142337683,
+  "title": "Mask Off",
+  "artist": "Future",
+  "rank": 825648
+ },
+ "Unforgettable|French Montana": {
+  "id": 382428781,
+  "title": "Unforgettable (feat. Swae Lee)",
+  "artist": "French Montana",
+  "rank": 915710
+ },
+ "24K Magic|Bruno Mars": {
+  "id": 136336110,
+  "title": "24K Magic",
+  "artist": "Bruno Mars",
+  "rank": 897807
+ },
+ "Starboy|The Weeknd": null,
+ "Location|Khalid": null,
+ "Attention|Charlie Puth": {
+  "id": 349385251,
+  "title": "Attention",
+  "artist": "Charlie Puth",
+  "rank": 896464
+ },
+ "There's Nothing Holdin' Me Back|Shawn Mendes": {
+  "id": 351595631,
+  "title": "There's Nothing Holdin' Me Back",
+  "artist": "Shawn Mendes",
+  "rank": 906259
+ },
+ "Bodak Yellow|Cardi B": {
+  "id": 373063001,
+  "title": "Bodak Yellow",
+  "artist": "Cardi B",
+  "rank": 658582
+ },
+ "Redbone|Childish Gambino": {
+  "id": 3025966451,
+  "title": "Redbone",
+  "artist": "Childish Gambino",
+  "rank": 813709
+ },
+ "I Don't Wanna Live Forever|Zayn": null,
+ "It Ain't Me|Kygo": {
+  "id": 142328215,
+  "title": "It Ain't Me",
+  "artist": "Kygo",
+  "rank": 828386
+ },
+ "Scars to Your Beautiful|Alessia Cara": {
+  "id": 120739016,
+  "title": "Scars To Your Beautiful",
+  "artist": "Alessia Cara",
+  "rank": 802849
+ },
+ "God's Plan|Drake": {
+  "id": 533609232,
+  "title": "God's Plan",
+  "artist": "Drake",
+  "rank": 937522
+ },
+ "Perfect|Ed Sheeran": {
+  "id": 142986206,
+  "title": "Perfect",
+  "artist": "Ed Sheeran",
+  "rank": 930170
+ },
+ "Meant to Be|Bebe Rexha": {
+  "id": 391786232,
+  "title": "Meant to Be (feat. Florida Georgia Line)",
+  "artist": "Bebe Rexha",
+  "rank": 631271
+ },
+ "Havana|Camila Cabello": {
+  "id": 447098092,
+  "title": "Havana (feat. Young Thug)",
+  "artist": "Camila Cabello",
+  "rank": 916460
+ },
+ "Rockstar|Post Malone": {
+  "id": 491446942,
+  "title": "rockstar",
+  "artist": "Post Malone",
+  "rank": 844530
+ },
+ "I Like It|Cardi B": {
+  "id": 482986842,
+  "title": "I Like It",
+  "artist": "Cardi B",
+  "rank": 842038
+ },
+ "The Middle|Zedd": null,
+ "In My Feelings|Drake": {
+  "id": 533609392,
+  "title": "In My Feelings",
+  "artist": "Drake",
+  "rank": 767653
+ },
+ "Girls Like You|Maroon 5": {
+  "id": 498130042,
+  "title": "Girls Like You",
+  "artist": "Maroon 5",
+  "rank": 845497
+ },
+ "Nice for What|Drake": {
+  "id": 533609342,
+  "title": "Nice For What",
+  "artist": "Drake",
+  "rank": 728660
+ },
+ "Lucid Dreams|Juice Wrld": {
+  "id": 601837422,
+  "title": "Lucid Dreams",
+  "artist": "Juice WRLD",
+  "rank": 832399
+ },
+ "Better Now|Post Malone": {
+  "id": 491446972,
+  "title": "Better Now",
+  "artist": "Post Malone",
+  "rank": 788590
+ },
+ "Finesse|Bruno Mars": {
+  "id": 136336124,
+  "title": "Finesse",
+  "artist": "Bruno Mars",
+  "rank": 705034
+ },
+ "Boo'd Up|Ella Mai": {
+  "id": 564946502,
+  "title": "Boo'd Up",
+  "artist": "Ella Mai",
+  "rank": 573950
+ },
+ "New Rules|Dua Lipa": {
+  "id": 366297921,
+  "title": "New Rules",
+  "artist": "Dua Lipa",
+  "rank": 836763
+ },
+ "Never Be the Same|Camila Cabello": {
+  "id": 447098062,
+  "title": "Never Be the Same",
+  "artist": "Camila Cabello",
+  "rank": 794813
+ },
+ "No Tears Left to Cry|Ariana Grande": {
+  "id": 542389552,
+  "title": "no tears left to cry",
+  "artist": "Ariana Grande",
+  "rank": 882692
+ },
+ "Thunder|Imagine Dragons": {
+  "id": 528330501,
+  "title": "Thunder",
+  "artist": "Imagine Dragons",
+  "rank": 854402
+ },
+ "Delicate|Taylor Swift": {
+  "id": 435491482,
+  "title": "Delicate",
+  "artist": "Taylor Swift",
+  "rank": 717369
+ },
+ "Friends|Marshmello": null,
+ "Bad at Love|Halsey": {
+  "id": 472400862,
+  "title": "Bad At Love",
+  "artist": "Halsey",
+  "rank": 700711
+ },
+ "Old Town Road|Lil Nas X": {
+  "id": 699056262,
+  "title": "Old Town Road",
+  "artist": "Lil Nas X",
+  "rank": 814298
+ },
+ "Sunflower|Post Malone": {
+  "id": 602456552,
+  "title": "Sunflower",
+  "artist": "Post Malone",
+  "rank": 946439
+ },
+ "Without Me|Halsey": {
+  "id": 1088873812,
+  "title": "Without Me",
+  "artist": "Halsey",
+  "rank": 822440
+ },
+ "Bad Guy|Billie Eilish": {
+  "id": 655095912,
+  "title": "bad guy",
+  "artist": "Billie Eilish",
+  "rank": 931287
+ },
+ "Wow|Post Malone": {
+  "id": 607452332,
+  "title": "Wow.",
+  "artist": "Post Malone",
+  "rank": 714807
+ },
+ "Happier|Marshmello": null,
+ "7 Rings|Ariana Grande": {
+  "id": 629899842,
+  "title": "7 rings",
+  "artist": "Ariana Grande",
+  "rank": 924859
+ },
+ "Talk|Khalid": null,
+ "Sicko Mode|Travis Scott": {
+  "id": 536421002,
+  "title": "SICKO MODE",
+  "artist": "Travis Scott",
+  "rank": 885294
+ },
+ "Sucker|Jonas Brothers": {
+  "id": 692002952,
+  "title": "Sucker",
+  "artist": "Jonas Brothers",
+  "rank": 691319
+ },
+ "High Hopes|Panic! at the Disco": {
+  "id": 516351532,
+  "title": "High Hopes",
+  "artist": "Panic! At The Disco",
+  "rank": 876079
+ },
+ "Thank U, Next|Ariana Grande": {
+  "id": 629899852,
+  "title": "thank u, next",
+  "artist": "Ariana Grande",
+  "rank": 879400
+ },
+ "Truth Hurts|Lizzo": {
+  "id": 674416352,
+  "title": "Truth Hurts",
+  "artist": "Lizzo",
+  "rank": 611242
+ },
+ "Dancing with a Stranger|Sam Smith": {
+  "id": 613138092,
+  "title": "Dancing With A Stranger",
+  "artist": "Sam Smith",
+  "rank": 798512
+ },
+ "Señorita|Shawn Mendes": {
+  "id": 698905582,
+  "title": "Señorita",
+  "artist": "Shawn Mendes",
+  "rank": 844854
+ },
+ "I Don't Care|Ed Sheeran": {
+  "id": 678017492,
+  "title": "I Don't Care",
+  "artist": "Ed Sheeran",
+  "rank": 809840
+ },
+ "Eastside|Benny Blanco": {
+  "id": 525343612,
+  "title": "Eastside",
+  "artist": "benny blanco",
+  "rank": 730270
+ },
+ "Shallow|Lady Gaga": {
+  "id": 561856742,
+  "title": "Shallow",
+  "artist": "Lady Gaga",
+  "rank": 968235
+ },
+ "Sweet but Psycho|Ava Max": {
+  "id": 539562302,
+  "title": "Sweet but Psycho",
+  "artist": "Ava Max",
+  "rank": 896517
+ },
+ "Middle Child|J. Cole": {
+  "id": 622457832,
+  "title": "MIDDLE CHILD",
+  "artist": "J. Cole",
+  "rank": 649806
+ },
+ "Someone You Loved|Lewis Capaldi": {
+  "id": 582143242,
+  "title": "Someone You Loved",
+  "artist": "Lewis Capaldi",
+  "rank": 961885
+ },
+ "Ransom|Lil Tecca": {
+  "id": 690610892,
+  "title": "Ransom",
+  "artist": "Lil Tecca",
+  "rank": 838157
+ },
+ "If I Can't Have You|Shawn Mendes": {
+  "id": 672264442,
+  "title": "If I Can't Have You",
+  "artist": "Shawn Mendes",
+  "rank": 541038
+ },
+ "What a Girl Wants|Christina Aguilera": {
+  "id": 15627387,
+  "title": "What a Girl Wants",
+  "artist": "Christina Aguilera",
+  "rank": 562822
+ },
+ "I Knew I Loved You|Savage Garden": {
+  "id": 117262966,
+  "title": "I Knew I Loved You",
+  "artist": "Savage Garden",
+  "rank": 572972
+ },
+ "Thank God I Found You|Mariah Carey": {
+  "id": 15178434,
+  "title": "Thank God I Found You (feat. Joe & 98°)",
+  "artist": "Mariah Carey",
+  "rank": 406302
+ },
+ "Amazed|Lonestar": null,
+ "Say My Name|Destiny's Child": {
+  "id": 580936,
+  "title": "Say My Name",
+  "artist": "Destiny's Child",
+  "rank": 960587
+ },
+ "Maria Maria|Santana": {
+  "id": 82241406,
+  "title": "Maria Maria (feat. The Product G&B)",
+  "artist": "Santana",
+  "rank": 821892
+ },
+ "Try Again|Aaliyah": {
+  "id": 3380594501,
+  "title": "Try Again",
+  "artist": "Aaliyah",
+  "rank": 770377
+ },
+ "Be with You|Enrique Iglesias": {
+  "id": 2279344,
+  "title": "Be With You",
+  "artist": "Enrique Iglesias",
+  "rank": 431893
+ },
+ "Everything You Want|Vertical Horizon": {
+  "id": 7410392,
+  "title": "Everything You Want",
+  "artist": "Vertical Horizon",
+  "rank": 476633
+ },
+ "Bent|Matchbox Twenty": {
+  "id": 3658089,
+  "title": "Bent",
+  "artist": "Matchbox Twenty",
+  "rank": 411484
+ },
+ "It's Gonna Be Me|NSYNC": {
+  "id": 632488,
+  "title": "It's Gonna Be Me",
+  "artist": "*NSYNC",
+  "rank": 631854
+ },
+ "Incomplete|Sisqo": null,
+ "Doesn't Really Matter|Janet Jackson": {
+  "id": 3169010,
+  "title": "Doesn't Really Matter",
+  "artist": "Janet Jackson",
+  "rank": 426263
+ },
+ "Music|Madonna": null,
+ "Come On Over Baby (All I Want Is You)|Christina Aguilera": {
+  "id": 15629723,
+  "title": "Come on over Baby (All I Want Is You)",
+  "artist": "Christina Aguilera",
+  "rank": 448451
+ },
+ "With Arms Wide Open|Creed": {
+  "id": 113418274,
+  "title": "With Arms Wide Open",
+  "artist": "Creed",
+  "rank": 676852
+ },
+ "Independent Women|Destiny's Child": null,
+ "It Wasn't Me|Shaggy": {
+  "id": 620264642,
+  "title": "It Wasn't Me",
+  "artist": "Shaggy",
+  "rank": 585725
+ },
+ "Ms. Jackson|OutKast": {
+  "id": 963042,
+  "title": "Ms. Jackson",
+  "artist": "OutKast",
+  "rank": 899315
+ },
+ "Stutter|Joe": null,
+ "Butterfly|Crazy Town": {
+  "id": 13144759,
+  "title": "Butterfly",
+  "artist": "Crazy Town",
+  "rank": 698768
+ },
+ "Angel|Shaggy": null,
+ "All for You|Janet Jackson": {
+  "id": 3168996,
+  "title": "All For You",
+  "artist": "Janet Jackson",
+  "rank": 691448
+ },
+ "Lady Marmalade|Christina Aguilera": {
+  "id": 1750207697,
+  "title": "Lady Marmalade",
+  "artist": "Christina Aguilera",
+  "rank": 641184
+ },
+ "U Remind Me|Usher": {
+  "id": 969347,
+  "title": "U Remind Me",
+  "artist": "USHER",
+  "rank": 799363
+ },
+ "Bootylicious|Destiny's Child": {
+  "id": 4006939,
+  "title": "Bootylicious",
+  "artist": "Destiny's Child",
+  "rank": 668216
+ },
+ "Fallin'|Alicia Keys": {
+  "id": 959183,
+  "title": "Fallin'",
+  "artist": "Alicia Keys",
+  "rank": 919463
+ },
+ "I'm Real|Jennifer Lopez": {
+  "id": 625530,
+  "title": "I'm Real (feat. Ja Rule)",
+  "artist": "Jennifer Lopez",
+  "rank": 668474
+ },
+ "Family Affair|Mary J. Blige": {
+  "id": 1161679,
+  "title": "Family Affair",
+  "artist": "Mary J. Blige",
+  "rank": 922017
+ },
+ "U Got It Bad|Usher": {
+  "id": 969349,
+  "title": "U Got It Bad",
+  "artist": "USHER",
+  "rank": 693145
+ },
+ "How You Remind Me|Nickelback": {
+  "id": 71828723,
+  "title": "How You Remind Me",
+  "artist": "Nickelback",
+  "rank": 924419
+ },
+ "Always on Time|Ja Rule": {
+  "id": 623714342,
+  "title": "Always On Time",
+  "artist": "Ja Rule",
+  "rank": 783727
+ },
+ "Ain't It Funny|Jennifer Lopez": {
+  "id": 626006,
+  "title": "Ain't It Funny",
+  "artist": "Jennifer Lopez",
+  "rank": 598319
+ },
+ "Foolish|Ashanti": null,
+ "Hot in Herre|Nelly": {
+  "id": 2447436,
+  "title": "Hot In Herre",
+  "artist": "Nelly",
+  "rank": 753015
+ },
+ "Dilemma|Nelly": null,
+ "Lose Yourself|Eminem": {
+  "id": 1109731,
+  "title": "Lose Yourself",
+  "artist": "Eminem",
+  "rank": 980436
+ },
+ "Bump, Bump, Bump|B2K": {
+  "id": 869086,
+  "title": "Bump, Bump, Bump (feat. P. Diddy)",
+  "artist": "B2K",
+  "rank": 739171
+ },
+ "All I Have|Jennifer Lopez": {
+  "id": 13145272,
+  "title": "All I Have (feat. LL Cool J)",
+  "artist": "Jennifer Lopez",
+  "rank": 638137
+ },
+ "In da Club|50 Cent": {
+  "id": 145429536,
+  "title": "In Da Club",
+  "artist": "50 Cent",
+  "rank": 547344
+ },
+ "Get Busy|Sean Paul": {
+  "id": 364292561,
+  "title": "Get Busy",
+  "artist": "Sean Paul",
+  "rank": 821572
+ },
+ "21 Questions|50 Cent": {
+  "id": 145429538,
+  "title": "21 Questions",
+  "artist": "50 Cent",
+  "rank": 464705
+ },
+ "Crazy in Love|Beyoncé": {
+  "id": 609244,
+  "title": "Crazy In Love (feat. JAŸ-Z)",
+  "artist": "Beyoncé",
+  "rank": 927130
+ },
+ "Shake Ya Tailfeather|Nelly": {
+  "id": 429125332,
+  "title": "Shake Ya Tailfeather",
+  "artist": "Murphy Lee",
+  "rank": 429099
+ },
+ "Baby Boy|Beyoncé": {
+  "id": 609381,
+  "title": "Baby Boy (feat. Sean Paul)",
+  "artist": "Beyoncé",
+  "rank": 745231
+ },
+ "Stand Up|Ludacris": {
+  "id": 2231801,
+  "title": "Stand Up",
+  "artist": "Ludacris",
+  "rank": 494137
+ },
+ "Hey Ya!|OutKast": {
+  "id": 628266,
+  "title": "Hey Ya!",
+  "artist": "OutKast",
+  "rank": 891263
+ },
+ "The Way You Move|OutKast": {
+  "id": 628247,
+  "title": "The Way You Move (feat. Sleepy Brown)",
+  "artist": "OutKast",
+  "rank": 545776
+ },
+ "Slow Jamz|Twista": {
+  "id": 528869541,
+  "title": "Slow Jamz",
+  "artist": "Twista",
+  "rank": 576178
+ },
+ "Yeah!|Usher": null,
+ "Burn|Usher": null,
+ "Confessions Part II|Usher": {
+  "id": 13783452,
+  "title": "Confessions Part II",
+  "artist": "USHER",
+  "rank": 588204
+ },
+ "Slow Motion|Juvenile": {
+  "id": 2330772,
+  "title": "Slow Motion",
+  "artist": "Juvenile",
+  "rank": 486177
+ },
+ "Lean Back|Terror Squad": {
+  "id": 2530363,
+  "title": "Lean Back",
+  "artist": "Terror Squad",
+  "rank": 725348
+ },
+ "Goodies|Ciara": null,
+ "My Boo|Usher": {
+  "id": 601626,
+  "title": "My Boo",
+  "artist": "USHER",
+  "rank": 820792
+ },
+ "Drop It Like It's Hot|Snoop Dogg": {
+  "id": 429125352,
+  "title": "Drop It Like It's Hot",
+  "artist": "Snoop Dogg",
+  "rank": 702410
+ },
+ "Let Me Love You|Mario": {
+  "id": 597166,
+  "title": "Let Me Love You",
+  "artist": "Mario",
+  "rank": 836976
+ },
+ "Candy Shop|50 Cent": {
+  "id": 145429544,
+  "title": "Candy Shop",
+  "artist": "50 Cent",
+  "rank": 752705
+ },
+ "Hollaback Girl|Gwen Stefani": {
+  "id": 2426753,
+  "title": "Hollaback Girl",
+  "artist": "Gwen Stefani",
+  "rank": 529256
+ },
+ "We Belong Together|Mariah Carey": {
+  "id": 1217611482,
+  "title": "We Belong Together",
+  "artist": "Mariah Carey",
+  "rank": 514375
+ },
+ "Gold Digger|Kanye West": {
+  "id": 1184309,
+  "title": "Gold Digger",
+  "artist": "Kanye West",
+  "rank": 806171
+ },
+ "Run It!|Chris Brown": {
+  "id": 13140203,
+  "title": "Run It!",
+  "artist": "Chris Brown",
+  "rank": 674531
+ },
+ "Don't Forget About Us|Mariah Carey": null,
+ "Laffy Taffy|D4L": {
+  "id": 3896443,
+  "title": "Laffy Taffy",
+  "artist": "D4L",
+  "rank": 476138
+ },
+ "Grillz|Nelly": null,
+ "Check on It|Beyoncé": {
+  "id": 13132317,
+  "title": "Check On It (feat. Slim Thug)",
+  "artist": "Beyoncé",
+  "rank": 634972
+ },
+ "You're Beautiful|James Blunt": {
+  "id": 784321,
+  "title": "You're Beautiful",
+  "artist": "James Blunt",
+  "rank": 544030
+ },
+ "So Sick|Ne-Yo": {
+  "id": 1575269,
+  "title": "So Sick",
+  "artist": "Ne-Yo",
+  "rank": 843360
+ },
+ "Temperature|Sean Paul": {
+  "id": 662729,
+  "title": "Temperature",
+  "artist": "Sean Paul",
+  "rank": 702394
+ },
+ "Bad Day|Daniel Powter": {
+  "id": 6685848,
+  "title": "Bad Day",
+  "artist": "Daniel Powter",
+  "rank": 828982
+ },
+ "SOS|Rihanna": null,
+ "Ridin'|Chamillionaire": null,
+ "Hips Don't Lie|Shakira": {
+  "id": 88897841,
+  "title": "Hips Don't Lie (feat. Wyclef Jean)",
+  "artist": "Shakira",
+  "rank": 888298
+ },
+ "Promiscuous|Nelly Furtado": {
+  "id": 2430338,
+  "title": "Promiscuous",
+  "artist": "Nelly Furtado",
+  "rank": 909563
+ },
+ "London Bridge|Fergie": {
+  "id": 882290,
+  "title": "London Bridge",
+  "artist": "Fergie",
+  "rank": 694323
+ },
+ "SexyBack|Justin Timberlake": {
+  "id": 15489383,
+  "title": "SexyBack (feat. Timbaland)",
+  "artist": "Justin Timberlake",
+  "rank": 889424
+ },
+ "Money Maker|Ludacris": {
+  "id": 1575902,
+  "title": "Money Maker",
+  "artist": "Ludacris",
+  "rank": 494935
+ },
+ "My Love|Justin Timberlake": {
+  "id": 15489385,
+  "title": "My Love (feat. T.I.)",
+  "artist": "Justin Timberlake",
+  "rank": 871321
+ },
+ "I Wanna Love You|Akon": {
+  "id": 979042,
+  "title": "I Wanna Love You",
+  "artist": "Akon",
+  "rank": 833507
+ },
+ "Irreplaceable|Beyoncé": null,
+ "Say It Right|Nelly Furtado": {
+  "id": 2430344,
+  "title": "Say It Right",
+  "artist": "Nelly Furtado",
+  "rank": 647528
+ },
+ "What Goes Around... Comes Around|Justin Timberlake": {
+  "id": 82299064,
+  "title": "What Goes Around...Comes Around",
+  "artist": "Justin Timberlake",
+  "rank": 746381
+ },
+ "This Is Why I'm Hot|Mims": {
+  "id": 3154364,
+  "title": "This Is Why I'm Hot",
+  "artist": "Mims",
+  "rank": 571535
+ },
+ "Glamorous|Fergie": null,
+ "Don't Matter|Akon": {
+  "id": 979050,
+  "title": "Don't Matter",
+  "artist": "Akon",
+  "rank": 742034
+ },
+ "Give It to Me|Timbaland": {
+  "id": 4685512,
+  "title": "Give It To Me",
+  "artist": "Timbaland",
+  "rank": 802754
+ },
+ "Girlfriend|Avril Lavigne": {
+  "id": 5495885,
+  "title": "Girlfriend",
+  "artist": "Avril Lavigne",
+  "rank": 785561
+ },
+ "Makes Me Wonder|Maroon 5": {
+  "id": 107369624,
+  "title": "Makes Me Wonder",
+  "artist": "Maroon 5",
+  "rank": 367587
+ },
+ "Buy U a Drank (Shawty Snappin')|T-Pain": {
+  "id": 552315,
+  "title": "Buy U a Drank (Shawty Snappin') (feat. Yung Joc)",
+  "artist": "T-Pain",
+  "rank": 676125
+ },
+ "Umbrella|Rihanna": null,
+ "Hey There Delilah|Plain White T's": {
+  "id": 921959412,
+  "title": "Hey There Delilah",
+  "artist": "Plain White T's",
+  "rank": 935259
+ },
+ "Beautiful Girls|Sean Kingston": {
+  "id": 13705276,
+  "title": "Beautiful Girls",
+  "artist": "Sean Kingston",
+  "rank": 773918
+ },
+ "Big Girls Don't Cry|Fergie": null,
+ "Crank That (Soulja Boy)|Soulja Boy": {
+  "id": 909969,
+  "title": "Crank That (Soulja Boy)",
+  "artist": "Soulja Boy Tell'em",
+  "rank": 795043
+ },
+ "Stronger|Kanye West": {
+  "id": 630827242,
+  "title": "Stronger",
+  "artist": "Kanye West",
+  "rank": 649848
+ },
+ "Kiss Kiss|Chris Brown": {
+  "id": 538352,
+  "title": "Kiss Kiss (feat. T-Pain)",
+  "artist": "Chris Brown",
+  "rank": 772541
+ },
+ "No One|Alicia Keys": {
+  "id": 2466262,
+  "title": "No One",
+  "artist": "Alicia Keys",
+  "rank": 878144
+ },
+ "Low|Flo Rida": {
+  "id": 717358,
+  "title": "Low (feat. T-Pain)",
+  "artist": "Flo Rida",
+  "rank": 828040
+ },
+ "Love in This Club|Usher": {
+  "id": 15527509,
+  "title": "Love in This Club (feat. Young Jeezy)",
+  "artist": "USHER",
+  "rank": 703391
+ },
+ "Bleeding Love|Leona Lewis": {
+  "id": 365067,
+  "title": "Bleeding Love",
+  "artist": "Leona Lewis",
+  "rank": 816491
+ },
+ "Touch My Body|Mariah Carey": {
+  "id": 1225539462,
+  "title": "Touch My Body",
+  "artist": "Mariah Carey",
+  "rank": 719335
+ },
+ "Lollipop|Lil Wayne": {
+  "id": 884266,
+  "title": "Lollipop",
+  "artist": "Lil Wayne",
+  "rank": 773075
+ },
+ "Take a Bow|Rihanna": {
+  "id": 925119,
+  "title": "Take A Bow",
+  "artist": "Rihanna",
+  "rank": 756194
+ },
+ "Viva la Vida|Coldplay": {
+  "id": 3157972,
+  "title": "Viva La Vida",
+  "artist": "Coldplay",
+  "rank": 951268
+ },
+ "I Kissed a Girl|Katy Perry": {
+  "id": 3169173,
+  "title": "I Kissed A Girl",
+  "artist": "Katy Perry",
+  "rank": 546911
+ },
+ "Disturbia|Rihanna": null,
+ "Whatever You Like|T.I.": {
+  "id": 383742081,
+  "title": "Whatever You Like",
+  "artist": "T.I.",
+  "rank": 721464
+ },
+ "So What|P!nk": null,
+ "Live Your Life|T.I.": {
+  "id": 383741911,
+  "title": "Live Your Life",
+  "artist": "T.I.",
+  "rank": 779038
+ },
+ "Womanizer|Britney Spears": {
+  "id": 82199332,
+  "title": "Womanizer",
+  "artist": "Britney Spears",
+  "rank": 911917
+ },
+ "Single Ladies (Put a Ring on It)|Beyoncé": {
+  "id": 2485118,
+  "title": "Single Ladies (Put a Ring on It)",
+  "artist": "Beyoncé",
+  "rank": 831698
+ },
+ "Just Dance|Lady Gaga": {
+  "id": 734508732,
+  "title": "Just Dance",
+  "artist": "Lady Gaga",
+  "rank": 535132
+ },
+ "My Life Would Suck Without You|Kelly Clarkson": {
+  "id": 62118994,
+  "title": "My Life Would Suck Without You",
+  "artist": "Kelly Clarkson",
+  "rank": 601836
+ },
+ "Crack a Bottle|Eminem": {
+  "id": 3729756,
+  "title": "Crack A Bottle",
+  "artist": "Eminem",
+  "rank": 622676
+ },
+ "Right Round|Flo Rida": {
+  "id": 4162078,
+  "title": "Right Round",
+  "artist": "Flo Rida",
+  "rank": 942552
+ },
+ "Poker Face|Lady Gaga": {
+  "id": 734508762,
+  "title": "Poker Face",
+  "artist": "Lady Gaga",
+  "rank": 591629
+ },
+ "Boom Boom Pow|Black Eyed Peas": {
+  "id": 7706034,
+  "title": "Boom Boom Pow",
+  "artist": "The Black Eyed Peas",
+  "rank": 447041
+ },
+ "I Gotta Feeling|Black Eyed Peas": {
+  "id": 7706035,
+  "title": "I Gotta Feeling",
+  "artist": "The Black Eyed Peas",
+  "rank": 570233
+ },
+ "Down|Jay Sean": {
+  "id": 4585472,
+  "title": "Down",
+  "artist": "Jay Sean",
+  "rank": 801386
+ },
+ "Whatcha Say|Jason Derulo": {
+  "id": 12785907,
+  "title": "Whatcha Say",
+  "artist": "Jason Derulo",
+  "rank": 521730
+ },
+ "Breathe|Faith Hill": {
+  "id": 6641040,
+  "title": "Breathe",
+  "artist": "Faith Hill",
+  "rank": 522764
+ },
+ "Smooth|Santana": null,
+ "Thong Song|Sisqo": {
+  "id": 2548870,
+  "title": "Thong Song",
+  "artist": "Sisqo",
+  "rank": 798838
+ },
+ "Kryptonite|3 Doors Down": {
+  "id": 2511224,
+  "title": "Kryptonite",
+  "artist": "3 Doors Down",
+  "rank": 781080
+ },
+ "Bye Bye Bye|NSYNC": {
+  "id": 632447,
+  "title": "Bye Bye Bye",
+  "artist": "*NSYNC",
+  "rank": 851923
+ },
+ "I Try|Macy Gray": {
+  "id": 15175385,
+  "title": "I Try",
+  "artist": "Macy Gray",
+  "rank": 746165
+ },
+ "Show Me the Meaning of Being Lonely|Backstreet Boys": {
+  "id": 13141171,
+  "title": "Show Me the Meaning of Being Lonely",
+  "artist": "Backstreet Boys",
+  "rank": 684015
+ },
+ "Absolutely (Story of a Girl)|Nine Days": {
+  "id": 624080,
+  "title": "Absolutely (Story of a Girl)",
+  "artist": "Nine Days",
+  "rank": 549052
+ },
+ "All the Small Things|Blink-182": {
+  "id": 127354207,
+  "title": "All The Small Things",
+  "artist": "blink-182",
+  "rank": 845983
+ },
+ "Jumpin', Jumpin'|Destiny's Child": {
+  "id": 580931,
+  "title": "Jumpin', Jumpin'",
+  "artist": "Destiny's Child",
+  "rank": 644176
+ },
+ "Hanging by a Moment|Lifehouse": {
+  "id": 387222571,
+  "title": "Hanging By A Moment",
+  "artist": "Lifehouse",
+  "rank": 459923
+ },
+ "Drops of Jupiter (Tell Me)|Train": {
+  "id": 68908956,
+  "title": "Drops of Jupiter (Tell Me)",
+  "artist": "Train",
+  "rank": 771319
+ },
+ "Let Me Blow Ya Mind|Eve": {
+  "id": 1089861,
+  "title": "Let Me Blow Ya Mind",
+  "artist": "Eve",
+  "rank": 749782
+ },
+ "Thank You|Dido": {
+  "id": 962173,
+  "title": "Thank You",
+  "artist": "Dido",
+  "rank": 861150
+ },
+ "It's Been Awhile|Staind": {
+  "id": 3611374,
+  "title": "It's Been Awhile",
+  "artist": "Staind",
+  "rank": 772925
+ },
+ "Drive|Incubus": null,
+ "What Would You Do?|City High": {
+  "id": 2233836,
+  "title": "What Would You Do?",
+  "artist": "City High",
+  "rank": 394268
+ },
+ "Survivor|Destiny's Child": {
+  "id": 5817089,
+  "title": "Survivor",
+  "artist": "Destiny's Child",
+  "rank": 845994
+ },
+ "Get Ur Freak On|Missy Elliott": {
+  "id": 671140,
+  "title": "Get Ur Freak On",
+  "artist": "Missy Elliott",
+  "rank": 708068
+ },
+ "I'm Like a Bird|Nelly Furtado": {
+  "id": 1110643332,
+  "title": "I'm Like A Bird",
+  "artist": "Nelly Furtado",
+  "rank": 554744
+ },
+ "Ride wit Me|Nelly": {
+  "id": 429125392,
+  "title": "Ride Wit Me",
+  "artist": "Nelly",
+  "rank": 461767
+ },
+ "Wherever You Will Go|The Calling": {
+  "id": 82292818,
+  "title": "Wherever You Will Go",
+  "artist": "The Calling",
+  "rank": 602022
+ },
+ "A Thousand Miles|Vanessa Carlton": {
+  "id": 983832,
+  "title": "A Thousand Miles",
+  "artist": "Vanessa Carlton",
+  "rank": 894479
+ },
+ "In the End|Linkin Park": {
+  "id": 649768332,
+  "title": "In The End",
+  "artist": "Tommee Profitt",
+  "rank": 724986
+ },
+ "Complicated|Avril Lavigne": {
+  "id": 15587465,
+  "title": "Complicated",
+  "artist": "Avril Lavigne",
+  "rank": 871298
+ },
+ "The Middle|Jimmy Eat World": {
+  "id": 623714212,
+  "title": "The Middle",
+  "artist": "Jimmy Eat World",
+  "rank": 766958
+ },
+ "Without Me|Eminem": {
+  "id": 916424,
+  "title": "Without Me",
+  "artist": "Eminem",
+  "rank": 961431
+ },
+ "Hero|Enrique Iglesias": {
+  "id": 2279378,
+  "title": "Hero",
+  "artist": "Enrique Iglesias",
+  "rank": 352439
+ },
+ "Get the Party Started|P!nk": null,
+ "Whenever, Wherever|Shakira": {
+  "id": 15211178,
+  "title": "Whenever, Wherever",
+  "artist": "Shakira",
+  "rank": 857423
+ },
+ "Soak Up the Sun|Sheryl Crow": {
+  "id": 104621808,
+  "title": "Soak Up The Sun",
+  "artist": "Sheryl Crow",
+  "rank": 331432
+ },
+ "Can't Get You Out of My Head|Kylie Minogue": {
+  "id": 3098100,
+  "title": "Can't Get You out of My Head",
+  "artist": "Kylie Minogue",
+  "rank": 860867
+ },
+ "Superman (It's Not Easy)|Five for Fighting": {
+  "id": 7635001,
+  "title": "Superman (It's Not Easy)",
+  "artist": "Five For Fighting",
+  "rank": 522805
+ },
+ "Cleanin' Out My Closet|Eminem": {
+  "id": 916414,
+  "title": "Cleanin' Out My Closet",
+  "artist": "Eminem",
+  "rank": 748879
+ },
+ "Beautiful|Christina Aguilera": {
+  "id": 967334,
+  "title": "Beautiful",
+  "artist": "Christina Aguilera",
+  "rank": 770022
+ },
+ "When I'm Gone|3 Doors Down": {
+  "id": 62294829,
+  "title": "When I'm Gone",
+  "artist": "3 Doors Down",
+  "rank": 626881
+ },
+ "Unwell|Matchbox Twenty": {
+  "id": 663165,
+  "title": "Unwell",
+  "artist": "Matchbox Twenty",
+  "rank": 606606
+ },
+ "Right Thurr|Chingy": {
+  "id": 3112414,
+  "title": "Right Thurr",
+  "artist": "Chingy",
+  "rank": 586167
+ },
+ "Bring Me to Life|Evanescence": {
+  "id": 80274512,
+  "title": "Bring Me To Life",
+  "artist": "Evanescence",
+  "rank": 976882
+ },
+ "Get Low|Lil Jon": {
+  "id": 2591105,
+  "title": "Get Low",
+  "artist": "Lil Jon & The East Side Boyz",
+  "rank": 761969
+ },
+ "I'm with You|Avril Lavigne": {
+  "id": 15587475,
+  "title": "I'm with You",
+  "artist": "Avril Lavigne",
+  "rank": 864257
+ },
+ "Where Is the Love?|Black Eyed Peas": {
+  "id": 1697351967,
+  "title": "Where Is The Love?",
+  "artist": "The Black Eyed Peas",
+  "rank": 875473
+ },
+ "Cry Me a River|Justin Timberlake": {
+  "id": 969494,
+  "title": "Cry Me a River",
+  "artist": "Justin Timberlake",
+  "rank": 866866
+ },
+ "Rock Your Body|Justin Timberlake": {
+  "id": 970410,
+  "title": "Rock Your Body",
+  "artist": "Justin Timberlake",
+  "rank": 836843
+ },
+ "Work It|Missy Elliott": {
+  "id": 663571,
+  "title": "Work It",
+  "artist": "Missy Elliott",
+  "rank": 653824
+ },
+ "Miss Independent|Kelly Clarkson": null,
+ "Your Body Is a Wonderland|John Mayer": {
+  "id": 13146259,
+  "title": "Your Body Is a Wonderland",
+  "artist": "John Mayer",
+  "rank": 590278
+ },
+ "P.I.M.P.|50 Cent": {
+  "id": 790492162,
+  "title": "P.I.M.P.",
+  "artist": "50 Cent",
+  "rank": 649431
+ },
+ "If I Ain't Got You|Alicia Keys": {
+  "id": 629466,
+  "title": "If I Ain't Got You",
+  "artist": "Alicia Keys",
+  "rank": 907742
+ },
+ "This Love|Maroon 5": {
+  "id": 1165301,
+  "title": "This Love",
+  "artist": "Maroon 5",
+  "rank": 839133
+ },
+ "The Reason|Hoobastank": null,
+ "Here Without You|3 Doors Down": {
+  "id": 2172900,
+  "title": "Here Without You",
+  "artist": "3 Doors Down",
+  "rank": 809355
+ },
+ "Naughty Girl|Beyoncé": {
+  "id": 13138699,
+  "title": "Naughty Girl",
+  "artist": "Beyoncé",
+  "rank": 778162
+ },
+ "My Immortal|Evanescence": {
+  "id": 80274516,
+  "title": "My Immortal",
+  "artist": "Evanescence",
+  "rank": 864072
+ },
+ "Dirt off Your Shoulder|Jay-Z": {
+  "id": 7646478,
+  "title": "Dirt Off Your Shoulder",
+  "artist": "JAŸ-Z",
+  "rank": 390483
+ },
+ "Numb|Linkin Park": {
+  "id": 14629005,
+  "title": "Numb",
+  "artist": "Linkin Park",
+  "rank": 711546
+ },
+ "She Will Be Loved|Maroon 5": {
+  "id": 1165303,
+  "title": "She Will Be Loved",
+  "artist": "Maroon 5",
+  "rank": 859170
+ },
+ "White Flag|Dido": {
+  "id": 2654326,
+  "title": "White Flag",
+  "artist": "Dido",
+  "rank": 850257
+ },
+ "Milkshake|Kelis": null,
+ "Jesus Walks|Kanye West": {
+  "id": 528869491,
+  "title": "Jesus Walks",
+  "artist": "Kanye West",
+  "rank": 576470
+ },
+ "Toxic|Britney Spears": {
+  "id": 15391618,
+  "title": "Toxic",
+  "artist": "Britney Spears",
+  "rank": 903632
+ },
+ "Since U Been Gone|Kelly Clarkson": {
+  "id": 62118993,
+  "title": "Since U Been Gone",
+  "artist": "Kelly Clarkson",
+  "rank": 761951
+ },
+ "1, 2 Step|Ciara": {
+  "id": 569213,
+  "title": "1, 2 Step (feat. Missy Elliott)",
+  "artist": "Ciara",
+  "rank": 730110
+ },
+ "Boulevard of Broken Dreams|Green Day": {
+  "id": 6611231,
+  "title": "Boulevard of Broken Dreams",
+  "artist": "Green Day",
+  "rank": 913266
+ },
+ "Don't Cha|The Pussycat Dolls": {
+  "id": 646310912,
+  "title": "Don't Cha",
+  "artist": "The Pussycat Dolls",
+  "rank": 615624
+ },
+ "Behind These Hazel Eyes|Kelly Clarkson": {
+  "id": 534078,
+  "title": "Behind These Hazel Eyes",
+  "artist": "Kelly Clarkson",
+  "rank": 611709
+ },
+ "You and Me|Lifehouse": {
+  "id": 366451791,
+  "title": "You And Me",
+  "artist": "Lifehouse",
+  "rank": 692712
+ },
+ "Lose Control|Missy Elliott": {
+  "id": 662589,
+  "title": "Lose Control (feat. Ciara & Fat Man Scoop)",
+  "artist": "Missy Elliott",
+  "rank": 575571
+ },
+ "Mr. Brightside|The Killers": {
+  "id": 71955234,
+  "title": "Mr. Brightside",
+  "artist": "The Killers",
+  "rank": 751025
+ },
+ "Pon de Replay|Rihanna": {
+  "id": 2953166,
+  "title": "Pon de Replay",
+  "artist": "Rihanna",
+  "rank": 820600
+ },
+ "Hate It or Love It|The Game": {
+  "id": 4586924,
+  "title": "Hate It Or Love It",
+  "artist": "The Game",
+  "rank": 878560
+ },
+ "Beverly Hills|Weezer": {
+  "id": 79779228,
+  "title": "Beverly Hills",
+  "artist": "Weezer",
+  "rank": 594928
+ },
+ "Switch|Will Smith": null,
+ "Rich Girl|Gwen Stefani": {
+  "id": 2426752,
+  "title": "Rich Girl",
+  "artist": "Gwen Stefani",
+  "rank": 471837
+ },
+ "My Humps|Black Eyed Peas": {
+  "id": 7375560,
+  "title": "My Humps",
+  "artist": "The Black Eyed Peas",
+  "rank": 801409
+ },
+ "Feel Good Inc.|Gorillaz": {
+  "id": 3129407,
+  "title": "Feel Good Inc.",
+  "artist": "Gorillaz",
+  "rank": 963489
+ },
+ "Sugar, We're Goin Down|Fall Out Boy": {
+  "id": 1138247,
+  "title": "Sugar, We're Goin Down",
+  "artist": "Fall Out Boy",
+  "rank": 680455
+ },
+ "Photograph|Nickelback": null,
+ "Lonely|Akon": null,
+ "Wake Me Up When September Ends|Green Day": {
+  "id": 787220,
+  "title": "Wake Me up When September Ends",
+  "artist": "Green Day",
+  "rank": 574212
+ },
+ "Holiday|Green Day": {
+  "id": 715954,
+  "title": "Holiday",
+  "artist": "Green Day",
+  "rank": 832749
+ },
+ "Speed of Sound|Coldplay": {
+  "id": 3106508,
+  "title": "Speed of Sound",
+  "artist": "Coldplay",
+  "rank": 769077
+ },
+ "Mockingbird|Eminem": null,
+ "La Tortura|Shakira": null,
+ "Unwritten|Natasha Bedingfield": {
+  "id": 1240000812,
+  "title": "Unwritten",
+  "artist": "Natasha Bedingfield",
+  "rank": 879086
+ },
+ "Crazy|Gnarls Barkley": {
+  "id": 2752209141,
+  "title": "Crazy",
+  "artist": "Gnarls Barkley",
+  "rank": 529991
+ },
+ "Be Without You|Mary J. Blige": {
+  "id": 1161682,
+  "title": "Be Without You",
+  "artist": "Mary J. Blige",
+  "rank": 693810
+ },
+ "Over My Head (Cable Car)|The Fray": {
+  "id": 7674864,
+  "title": "Over My Head (Cable Car)",
+  "artist": "The Fray",
+  "rank": 627920
+ },
+ "Buttons|The Pussycat Dolls": {
+  "id": 1659933822,
+  "title": "Buttons",
+  "artist": "The Pussycat Dolls",
+  "rank": 451403
+ },
+ "I Write Sins Not Tragedies|Panic! At The Disco": {
+  "id": 663233,
+  "title": "I Write Sins Not Tragedies",
+  "artist": "Panic! At The Disco",
+  "rank": 441214
+ },
+ "Move Along|The All-American Rejects": {
+  "id": 4146790552,
+  "title": "Move Along",
+  "artist": "The All-American Rejects",
+  "rank": 549144
+ },
+ "Dani California|Red Hot Chili Peppers": {
+  "id": 680516,
+  "title": "Dani California",
+  "artist": "Red Hot Chili Peppers",
+  "rank": 859710
+ },
+ "Unfaithful|Rihanna": null,
+ "Chasing Cars|Snow Patrol": {
+  "id": 607028642,
+  "title": "Chasing Cars",
+  "artist": "Snow Patrol",
+  "rank": 547140
+ },
+ "Everytime We Touch|Cascada": {
+  "id": 79976878,
+  "title": "Everytime We Touch",
+  "artist": "Cascada",
+  "rank": 879866
+ },
+ "Ain't No Other Man|Christina Aguilera": {
+  "id": 62417658,
+  "title": "Ain't No Other Man",
+  "artist": "Christina Aguilera",
+  "rank": 657897
+ },
+ "Dance, Dance|Fall Out Boy": {
+  "id": 1138246,
+  "title": "Dance, Dance",
+  "artist": "Fall Out Boy",
+  "rank": 762377
+ },
+ "Because of You|Kelly Clarkson": {
+  "id": 546130,
+  "title": "Because of You",
+  "artist": "Kelly Clarkson",
+  "rank": 822617
+ },
+ "Where'd You Go|Fort Minor": {
+  "id": 734267,
+  "title": "Where'd You Go (feat. Holly Brook & Jonah Matranga)",
+  "artist": "Fort Minor",
+  "rank": 609506
+ },
+ "Dirty Little Secret|The All-American Rejects": {
+  "id": 1048559972,
+  "title": "Dirty Little Secret",
+  "artist": "The All-American Rejects",
+  "rank": 621925
+ },
+ "The Sweet Escape|Gwen Stefani": {
+  "id": 7553575,
+  "title": "The Sweet Escape",
+  "artist": "Gwen Stefani",
+  "rank": 435111
+ },
+ "Before He Cheats|Carrie Underwood": {
+  "id": 90944585,
+  "title": "Before He Cheats",
+  "artist": "Carrie Underwood",
+  "rank": 664135
+ },
+ "Party Like a Rockstar|Shop Boyz": {
+  "id": 924410,
+  "title": "Party Like A Rock Star",
+  "artist": "Shop Boyz",
+  "rank": 398468
+ },
+ "Smack That|Akon": {
+  "id": 979041,
+  "title": "Smack That",
+  "artist": "Akon",
+  "rank": 860263
+ },
+ "The Way I Are|Timbaland": {
+  "id": 4685514,
+  "title": "The Way I Are",
+  "artist": "Timbaland",
+  "rank": 913752
+ },
+ "Fergalicious|Fergie": null,
+ "Cupid's Chokehold|Gym Class Heroes": null,
+ "How to Save a Life|The Fray": {
+  "id": 7674865,
+  "title": "How to Save a Life",
+  "artist": "The Fray",
+  "rank": 951475
+ },
+ "Home|Daughtry": null,
+ "U + Ur Hand|P!nk": null,
+ "Thnks fr th Mmrs|Fall Out Boy": {
+  "id": 911496,
+  "title": "Thnks fr th Mmrs",
+  "artist": "Fall Out Boy",
+  "rank": 765100
+ },
+ "Bartender|T-Pain": null,
+ "Rockstar|Nickelback": null,
+ "What I've Done|Linkin Park": {
+  "id": 676847,
+  "title": "What I've Done",
+  "artist": "Linkin Park",
+  "rank": 923059
+ },
+ "Waiting on the World to Change|John Mayer": {
+  "id": 14875475,
+  "title": "Waiting On the World to Change",
+  "artist": "John Mayer",
+  "rank": 616478
+ },
+ "Lips of an Angel|Hinder": {
+  "id": 1138329,
+  "title": "Lips Of An Angel",
+  "artist": "Hinder",
+  "rank": 580829
+ },
+ "Apologize|OneRepublic": null,
+ "No Air|Jordin Sparks": {
+  "id": 14876039,
+  "title": "No Air (feat. Chris Brown)",
+  "artist": "Jordin Sparks",
+  "rank": 721207
+ },
+ "Love Song|Sara Bareilles": {
+  "id": 13132590,
+  "title": "Love Song",
+  "artist": "Sara Bareilles",
+  "rank": 735957
+ },
+ "With You|Chris Brown": {
+  "id": 15042720,
+  "title": "With You",
+  "artist": "Chris Brown",
+  "rank": 604372
+ },
+ "Forever|Chris Brown": {
+  "id": 15590961,
+  "title": "Forever",
+  "artist": "Chris Brown",
+  "rank": 801970
+ },
+ "Don't Stop the Music|Rihanna": {
+  "id": 925108,
+  "title": "Don't Stop The Music",
+  "artist": "Rihanna",
+  "rank": 987446
+ },
+ "Pocketful of Sunshine|Natasha Bedingfield": {
+  "id": 15590338,
+  "title": "Pocketful of Sunshine",
+  "artist": "Natasha Bedingfield",
+  "rank": 643384
+ },
+ "Closer|Ne-Yo": null,
+ "Bubbly|Colbie Caillat": {
+  "id": 2602781,
+  "title": "Bubbly",
+  "artist": "Colbie Caillat",
+  "rank": 564615
+ },
+ "4 Minutes|Madonna": {
+  "id": 794020,
+  "title": "4 Minutes (feat. Justin Timberlake and Timbaland)",
+  "artist": "Madonna",
+  "rank": 905347
+ },
+ "Paralyzer|Finger Eleven": {
+  "id": 80275000,
+  "title": "Paralyzer",
+  "artist": "Finger Eleven",
+  "rank": 619358
+ },
+ "I'm Yours|Jason Mraz": {
+  "id": 2686140,
+  "title": "I'm Yours",
+  "artist": "Jason Mraz",
+  "rank": 866022
+ },
+ "See You Again|Miley Cyrus": {
+  "id": 1215683092,
+  "title": "See You Again",
+  "artist": "Miley Cyrus",
+  "rank": 587579
+ },
+ "Shake It|Metro Station": {
+  "id": 1277448,
+  "title": "Shake It",
+  "artist": "Metro Station",
+  "rank": 648626
+ },
+ "Stop and Stare|OneRepublic": {
+  "id": 912352,
+  "title": "Stop And Stare",
+  "artist": "OneRepublic",
+  "rank": 287344
+ },
+ "Paper Planes|M.I.A.": {
+  "id": 943376,
+  "title": "Paper Planes",
+  "artist": "M.I.A.",
+  "rank": 859702
+ },
+ "Hot n Cold|Katy Perry": {
+  "id": 3160142,
+  "title": "Hot N Cold",
+  "artist": "Katy Perry",
+  "rank": 861841
+ },
+ "American Boy|Estelle": {
+  "id": 1855507607,
+  "title": "American Boy",
+  "artist": "Estelle",
+  "rank": 894969
+ },
+ "A Milli|Lil Wayne": {
+  "id": 2124739,
+  "title": "A Milli",
+  "artist": "Lil Wayne",
+  "rank": 720185
+ },
+ "Our Song|Taylor Swift": {
+  "id": 3709408832,
+  "title": "Our Song",
+  "artist": "Taylor Swift",
+  "rank": 305993
+ },
+ "Teardrops on My Guitar|Taylor Swift": null,
+ "When I Grow Up|The Pussycat Dolls": {
+  "id": 619976902,
+  "title": "When I Grow Up",
+  "artist": "The Pussycat Dolls",
+  "rank": 790137
+ },
+ "Love Story|Taylor Swift": null,
+ "You Belong with Me|Taylor Swift": {
+  "id": 871665102,
+  "title": "You Belong With Me",
+  "artist": "Taylor Swift",
+  "rank": 323723
+ },
+ "Heartless|Kanye West": {
+  "id": 130412300,
+  "title": "Heartless",
+  "artist": "Kanye West",
+  "rank": 794094
+ },
+ "Gives You Hell|The All-American Rejects": {
+  "id": 3976201,
+  "title": "Gives You Hell",
+  "artist": "The All-American Rejects",
+  "rank": 678009
+ },
+ "Dead and Gone|T.I.": {
+  "id": 383742181,
+  "title": "Dead And Gone",
+  "artist": "T.I.",
+  "rank": 642498
+ },
+ "You Found Me|The Fray": {
+  "id": 2889763,
+  "title": "You Found Me",
+  "artist": "The Fray",
+  "rank": 782956
+ },
+ "Use Somebody|Kings of Leon": {
+  "id": 2924841,
+  "title": "Use Somebody",
+  "artist": "Kings Of Leon",
+  "rank": 826218
+ },
+ "Blame It|Jamie Foxx": {
+  "id": 87675725,
+  "title": "Blame It (feat. T-Pain)",
+  "artist": "Jamie Foxx",
+  "rank": 513211
+ },
+ "I Know You Want Me (Calle Ocho)|Pitbull": {
+  "id": 4216277,
+  "title": "I Know You Want Me (Calle Ocho)",
+  "artist": "Pitbull",
+  "rank": 792565
+ },
+ "Kiss Me thru the Phone|Soulja Boy": {
+  "id": 2675175,
+  "title": "Kiss Me Thru The Phone",
+  "artist": "Soulja Boy Tell'em",
+  "rank": 756235
+ },
+ "The Climb|Miley Cyrus": {
+  "id": 3068073,
+  "title": "The Climb",
+  "artist": "Miley Cyrus",
+  "rank": 496846
+ },
+ "Best I Ever Had|Drake": {
+  "id": 633377802,
+  "title": "Best I Ever Had",
+  "artist": "Drake",
+  "rank": 650312
+ },
+ "Halo|Beyoncé": null,
+ "Circus|Britney Spears": {
+  "id": 82199334,
+  "title": "Circus",
+  "artist": "Britney Spears",
+  "rank": 837137
+ },
+ "Day 'n' Nite|Kid Cudi": {
+  "id": 929199652,
+  "title": "Day 'N' Nite",
+  "artist": "Kid Cudi",
+  "rank": 696734
+ },
+ "Party in the U.S.A.|Miley Cyrus": {
+  "id": 24957851,
+  "title": "Party In The U.S.A.",
+  "artist": "Miley Cyrus",
+  "rank": 434572
+ },
+ "Don't Trust Me|3OH!3": null,
+ "Run This Town|Jay-Z": {
+  "id": 90533115,
+  "title": "Run This Town",
+  "artist": "JAŸ-Z",
+  "rank": 786242
+ },
+ "LoveGame|Lady Gaga": {
+  "id": 734508742,
+  "title": "LoveGame",
+  "artist": "Lady Gaga",
+  "rank": 476816
+ },
+ "Waking Up in Vegas|Katy Perry": null,
+ "Obsessed|Mariah Carey": {
+  "id": 3801816522,
+  "title": "Obsessed",
+  "artist": "Gucci Mane",
+  "rank": 468353
+ },
+ "Love Lockdown|Kanye West": {
+  "id": 130412304,
+  "title": "Love Lockdown",
+  "artist": "Kanye West",
+  "rank": 589241
+ },
+ "If I Were a Boy|Beyoncé": {
+  "id": 2485106,
+  "title": "If I Were a Boy",
+  "artist": "Beyoncé",
+  "rank": 504952
+ },
+ "Good Girls Go Bad|Cobra Starship": {
+  "id": 4116811,
+  "title": "Good Girls Go Bad (feat. Leighton Meester)",
+  "artist": "Cobra Starship",
+  "rank": 507385
+ },
+ "Goosebumps|Travis Scott": {
+  "id": 132201196,
+  "title": "goosebumps",
+  "artist": "Travis Scott",
+  "rank": 911034
+ },
+ "All The Stars|Kendrick Lamar": {
+  "id": 456965032,
+  "title": "All The Stars",
+  "artist": "Kendrick Lamar",
+  "rank": 676576
+ },
+ "See You Again|Tyler, The Creator": {
+  "id": 384157591,
+  "title": "See You Again (feat. Kali Uchis)",
+  "artist": "Tyler, The Creator",
+  "rank": 885558
+ },
+ "Lucid Dreams|Juice WRLD": {
+  "id": 601837422,
+  "title": "Lucid Dreams",
+  "artist": "Juice WRLD",
+  "rank": 832399
+ },
+ "No Role Modelz|J. Cole": {
+  "id": 1591188152,
+  "title": "No Role Modelz",
+  "artist": "J. Cole",
+  "rank": 798926
+ },
+ "Nonstop|Drake": null,
+ "Lucky You|Eminem": {
+  "id": 548348632,
+  "title": "Lucky You",
+  "artist": "Eminem",
+  "rank": 650171
+ },
+ "This Is America|Childish Gambino": {
+  "id": 496157642,
+  "title": "This Is America",
+  "artist": "Childish Gambino",
+  "rank": 670171
+ },
+ "Hot Boyz|Missy Elliott": {
+  "id": 2803679,
+  "title": "Hot Boyz",
+  "artist": "Missy Elliott",
+  "rank": 436932
+ },
+ "Country Grammar|Nelly": null,
+ "Ms. Jackson|Outkast": {
+  "id": 963042,
+  "title": "Ms. Jackson",
+  "artist": "OutKast",
+  "rank": 899315
+ },
+ "Purple Pills|D12": {
+  "id": 1126602,
+  "title": "Purple Pills",
+  "artist": "D12",
+  "rank": 551407
+ },
+ "Raise Up|Petey Pablo": {
+  "id": 13189305,
+  "title": "Raise Up",
+  "artist": "Petey Pablo",
+  "rank": 372911
+ },
+ "Oh Boy|Cam'ron": null,
+ "Air Force Ones|Nelly": {
+  "id": 2447440,
+  "title": "Air Force Ones",
+  "artist": "Nelly",
+  "rank": 457212
+ },
+ "Magic Stick|Lil' Kim": {
+  "id": 3892038,
+  "title": "Magic Stick",
+  "artist": "Lil' Kim",
+  "rank": 560356
+ },
+ "The Way You Move|Outkast": {
+  "id": 628247,
+  "title": "The Way You Move (feat. Sleepy Brown)",
+  "artist": "OutKast",
+  "rank": 545776
+ },
+ "One Call Away|Chingy": {
+  "id": 3112419,
+  "title": "One Call Away",
+  "artist": "Chingy",
+  "rank": 542081
+ },
+ "Tipsy|J-Kwon": null,
+ "Overnight Celebrity|Twista": {
+  "id": 661914,
+  "title": "Overnight Celebrity (feat. Miri Ben-Ari)",
+  "artist": "Twista",
+  "rank": 543729
+ },
+ "Lovers and Friends|Lil Jon": {
+  "id": 10215873,
+  "title": "Lovers And Friends",
+  "artist": "Lil Jon & The East Side Boyz",
+  "rank": 549956
+ },
+ "Just a Lil Bit|50 Cent": {
+  "id": 145429546,
+  "title": "Just A Lil Bit",
+  "artist": "50 Cent",
+  "rank": 797022
+ },
+ "Let Me Hold You|Bow Wow": {
+  "id": 571165,
+  "title": "Let Me Hold You (feat. Omarion)",
+  "artist": "Bow Wow",
+  "rank": 611483
+ },
+ "Like You|Bow Wow": {
+  "id": 571541,
+  "title": "Like You (feat. Ciara)",
+  "artist": "Bow Wow",
+  "rank": 590972
+ },
+ "Soul Survivor|Jeezy": {
+  "id": 104011124,
+  "title": "Soul Survivor",
+  "artist": "Jeezy",
+  "rank": 582566
+ },
+ "Lean wit It, Rock wit It|Dem Franchize Boyz": {
+  "id": 3117826,
+  "title": "Lean Wit It, Rock Wit It",
+  "artist": "Dem Franchize Boyz",
+  "rank": 395183
+ },
+ "What You Know|T.I.": {
+  "id": 383740951,
+  "title": "What You Know",
+  "artist": "T.I.",
+  "rank": 551341
+ },
+ "It's Goin' Down|Yung Joc": {
+  "id": 3658177,
+  "title": "It's Goin' Down (feat. Nitti)",
+  "artist": "Yung Joc",
+  "rank": 516983
+ },
+ "Shoulder Lean|Young Dro": {
+  "id": 717208,
+  "title": "Shoulder Lean (feat. T.I.)",
+  "artist": "Young Dro",
+  "rank": 359892
+ },
+ "We Fly High|Jim Jones": {
+  "id": 66023308,
+  "title": "We Fly High",
+  "artist": "Jim Jones",
+  "rank": 389936
+ },
+ "Runaway Love|Ludacris": {
+  "id": 1575918,
+  "title": "Runaway Love",
+  "artist": "Ludacris",
+  "rank": 394011
+ },
+ "Make Me Better|Fabolous": {
+  "id": 124448956,
+  "title": "Make Me Better",
+  "artist": "Fabolous",
+  "rank": 556186
+ },
+ "Shawty|Plies": null,
+ "Crank That|Soulja Boy": null,
+ "Good Life|Kanye West": {
+  "id": 630827262,
+  "title": "Good Life",
+  "artist": "Kanye West",
+  "rank": 608136
+ },
+ "Independent|Webbie": null,
+ "Put On|Jeezy": {
+  "id": 1031050962,
+  "title": "Put On",
+  "artist": "Jeezy",
+  "rank": 526788
+ },
+ "Kiss Me Thru the Phone|Soulja Boy": {
+  "id": 2675175,
+  "title": "Kiss Me Thru The Phone",
+  "artist": "Soulja Boy Tell'em",
+  "rank": 756235
+ },
+ "Boom Boom Pow|The Black Eyed Peas": {
+  "id": 7706034,
+  "title": "Boom Boom Pow",
+  "artist": "The Black Eyed Peas",
+  "rank": 447041
+ },
+ "Run This Town|JAY-Z": {
+  "id": 90533115,
+  "title": "Run This Town",
+  "artist": "JAŸ-Z",
+  "rank": 786242
+ },
+ "Forever|Drake": null,
+ "Empire State of Mind|JAY-Z": {
+  "id": 90533119,
+  "title": "Empire State Of Mind",
+  "artist": "JAŸ-Z",
+  "rank": 947001
+ },
+ "Over|Drake": null,
+ "Your Love|Nicki Minaj": {
+  "id": 7653927,
+  "title": "Your Love",
+  "artist": "Nicki Minaj",
+  "rank": 529785
+ },
+ "Right Above It|Lil Wayne": {
+  "id": 7442932,
+  "title": "Right Above It",
+  "artist": "Lil Wayne",
+  "rank": 578819
+ },
+ "No Hands|Waka Flocka Flame": {
+  "id": 7303329,
+  "title": "No Hands (feat. Roscoe Dash & Wale)",
+  "artist": "Waka Flocka Flame",
+  "rank": 769353
+ },
+ "Aston Martin Music|Rick Ross": {
+  "id": 6817187,
+  "title": "Aston Martin Music",
+  "artist": "Rick Ross",
+  "rank": 619961
+ },
+ "Black and Yellow|Wiz Khalifa": {
+  "id": 8035981,
+  "title": "Black and Yellow",
+  "artist": "Wiz Khalifa",
+  "rank": 713032
+ },
+ "Moment 4 Life|Nicki Minaj": {
+  "id": 7653922,
+  "title": "Moment 4 Life",
+  "artist": "Nicki Minaj",
+  "rank": 653052
+ },
+ "My Last|Big Sean": {
+  "id": 14539386,
+  "title": "My Last",
+  "artist": "Big Sean",
+  "rank": 413298
+ },
+ "I'm on One|DJ Khaled": {
+  "id": 12687711,
+  "title": "I'm On One",
+  "artist": "DJ Khaled",
+  "rank": 689321
+ },
+ "Headlines|Drake": null,
+ "Make Me Proud|Drake": {
+  "id": 17347974,
+  "title": "Make Me Proud",
+  "artist": "Drake",
+  "rank": 483638
+ },
+ "No Lie|2 Chainz": {
+  "id": 106344202,
+  "title": "No Lie",
+  "artist": "2 Chainz",
+  "rank": 548299
+ },
+ "Gangnam Style|PSY": {
+  "id": 60726278,
+  "title": "Gangnam Style (강남스타일)",
+  "artist": "Psy",
+  "rank": 776573
+ },
+ "I Cry|Flo Rida": {
+  "id": 65232776,
+  "title": "I Cry",
+  "artist": "Flo Rida",
+  "rank": 421256
+ },
+ "Holy Grail|JAY-Z": {
+  "id": 4126731201,
+  "title": "Holy Grail",
+  "artist": "JAŸ-Z",
+  "rank": 617056
+ },
+ "Berzerk|Eminem": null,
+ "Rap God|Eminem": {
+  "id": 72160314,
+  "title": "Rap God",
+  "artist": "Eminem",
+  "rank": 770413
+ },
+ "Anaconda|Nicki Minaj": {
+  "id": 91543346,
+  "title": "Anaconda",
+  "artist": "Nicki Minaj",
+  "rank": 675332
+ },
+ "Watch Me|Silentó": null,
+ "Don't Mind|Kent Jones": {
+  "id": 123607620,
+  "title": "Don't Mind",
+  "artist": "Kent Jones",
+  "rank": 700931
+ },
+ "Sucker for Pain|Lil Wayne": {
+  "id": 127247963,
+  "title": "Sucker for Pain (with Logic, Ty Dolla $ign & X Ambassadors)",
+  "artist": "Lil Wayne",
+  "rank": 803892
+ },
+ "Too Good|Drake": {
+  "id": 124603278,
+  "title": "Too Good",
+  "artist": "Drake",
+  "rank": 682381
+ },
+ "Broccoli|DRAM": null,
+ "Black Beatles|Rae Sremmurd": {
+  "id": 130105294,
+  "title": "Black Beatles",
+  "artist": "Rae Sremmurd",
+  "rank": 818006
+ },
+ "iSpy|KYLE": null,
+ "I'm the One|DJ Khaled": {
+  "id": 375689871,
+  "title": "I'm the One (feat. Justin Bieber, Quavo, Chance the Rapper & Lil Wayne)",
+  "artist": "DJ Khaled",
+  "rank": 723807
+ },
+ "Psycho|Post Malone": {
+  "id": 491446962,
+  "title": "Psycho",
+  "artist": "Post Malone",
+  "rank": 700711
+ },
+ "Mona Lisa|Lil Wayne": {
+  "id": 560951892,
+  "title": "Mona Lisa",
+  "artist": "Lil Wayne",
+  "rank": 539616
+ },
+ "Please Me|Cardi B": {
+  "id": 633351172,
+  "title": "Please Me",
+  "artist": "Cardi B",
+  "rank": 750983
+ },
+ "Highest in the Room|Travis Scott": {
+  "id": 767583072,
+  "title": "HIGHEST IN THE ROOM",
+  "artist": "Travis Scott",
+  "rank": 858803
+ },
+ "Roxanne|Arizona Zervas": {
+  "id": 806698322,
+  "title": "ROXANNE",
+  "artist": "Arizona Zervas",
+  "rank": 751066
+ },
+ "Not Like Us|Kendrick Lamar": {
+  "id": 2783963122,
+  "title": "Not Like Us",
+  "artist": "Kendrick Lamar",
+  "rank": 871792
+ },
+ "Luther|Kendrick Lamar": {
+  "id": 3106586641,
+  "title": "luther",
+  "artist": "Kendrick Lamar",
+  "rank": 783391
+ },
+ "Industry Baby|Lil Nas X": {
+  "id": 1439691952,
+  "title": "INDUSTRY BABY",
+  "artist": "Lil Nas X",
+  "rank": 839649
+ },
+ "Mood|24kGoldn": null,
+ "Like That|Future": {
+  "id": 2715581062,
+  "title": "Like That",
+  "artist": "Future",
+  "rank": 718595
+ },
+ "Squabble Up|Kendrick Lamar": {
+  "id": 3106586631,
+  "title": "squabble up",
+  "artist": "Kendrick Lamar",
+  "rank": 681275
+ },
+ "TV Off|Kendrick Lamar": {
+  "id": 3106586681,
+  "title": "tv off",
+  "artist": "Kendrick Lamar",
+  "rank": 760421
+ },
+ "Sticky|Tyler, The Creator": {
+  "id": 3064010361,
+  "title": "Sticky (feat. GloRilla, Sexyy Red & Lil Wayne)",
+  "artist": "Tyler, The Creator",
+  "rank": 655318
+ },
+ "Wait for U|Future": {
+  "id": 1733245187,
+  "title": "WAIT FOR U (feat. Drake & Tems)",
+  "artist": "Future",
+  "rank": 747139
+ },
+ "Me Myself and I|De La Soul": {
+  "id": 2048503687,
+  "title": "Me Myself and I",
+  "artist": "De La Soul",
+  "rank": 486645
+ },
+ "Fight the Power|Public Enemy": {
+  "id": 2120901,
+  "title": "Fight The Power",
+  "artist": "Public Enemy",
+  "rank": 475974
+ },
+ "The Humpty Dance|Digital Underground": {
+  "id": 1584428782,
+  "title": "The Humpty Dance",
+  "artist": "Digital Underground",
+  "rank": 370013
+ },
+ "Ice Ice Baby|Vanilla Ice": {
+  "id": 2397026,
+  "title": "Ice Ice Baby",
+  "artist": "Vanilla Ice",
+  "rank": 714129
+ },
+ "Around the Way Girl|LL Cool J": null,
+ "Mama Said Knock You Out|LL Cool J": {
+  "id": 920886,
+  "title": "Mama Said Knock You Out",
+  "artist": "LL COOL J",
+  "rank": 489069
+ },
+ "Summertime|DJ Jazzy Jeff & The Fresh Prince": {
+  "id": 831351,
+  "title": "Summertime",
+  "artist": "DJ Jazzy Jeff & The Fresh Prince",
+  "rank": 413738
+ },
+ "O.P.P.|Naughty By Nature": {
+  "id": 1584432772,
+  "title": "O.P.P",
+  "artist": "Naughty By Nature",
+  "rank": 546757
+ },
+ "Mind Playing Tricks on Me|Geto Boys": {
+  "id": 3357435491,
+  "title": "Mind Playing Tricks on Me",
+  "artist": "Geto Boys",
+  "rank": 589692
+ },
+ "Check the Rhime|A Tribe Called Quest": {
+  "id": 14881320,
+  "title": "Check the Rhime",
+  "artist": "A Tribe Called Quest",
+  "rank": 501023
+ },
+ "How I Could Just Kill a Man|Cypress Hill": {
+  "id": 85912299,
+  "title": "How I Could Just Kill a Man",
+  "artist": "Cypress Hill",
+  "rank": 418941
+ },
+ "Jump|Kris Kross": {
+  "id": 1056838,
+  "title": "Jump",
+  "artist": "Kris Kross",
+  "rank": 681814
+ },
+ "Tennessee|Arrested Development": null,
+ "They Reminisce Over You|Pete Rock & C.L. Smooth": null,
+ "Rump Shaker|Wreckx-N-Effect": null,
+ "Rebirth of Slick|Digable Planets": null,
+ "Informer|Snow": null,
+ "Nuthin' but a G Thang|Dr. Dre": {
+  "id": 2132919007,
+  "title": "Nuthin' But A \"G\" Thang",
+  "artist": "Dr. Dre",
+  "rank": 780181
+ },
+ "It Was a Good Day|Ice Cube": {
+  "id": 3099876,
+  "title": "It Was A Good Day",
+  "artist": "Ice Cube",
+  "rank": 814086
+ },
+ "Passin' Me By|The Pharcyde": {
+  "id": 84107655,
+  "title": "Passin' Me By",
+  "artist": "The Pharcyde",
+  "rank": 572892
+ },
+ "Slam|Onyx": null,
+ "Insane in the Brain|Cypress Hill": {
+  "id": 1015862,
+  "title": "Insane in the Brain",
+  "artist": "Cypress Hill",
+  "rank": 725501
+ },
+ "Check Yo Self|Ice Cube": {
+  "id": 3099868,
+  "title": "Check Yo Self",
+  "artist": "Ice Cube",
+  "rank": 659206
+ },
+ "Shoop|Salt-N-Pepa": null,
+ "Whatta Man|Salt-N-Pepa": null,
+ "Gin and Juice|Snoop Dogg": {
+  "id": 2182691847,
+  "title": "Gin and Juice",
+  "artist": "Snoop Dogg",
+  "rank": 684943
+ },
+ "Regulate|Warren G": {
+  "id": 953902,
+  "title": "Regulate",
+  "artist": "Warren G",
+  "rank": 605302
+ },
+ "Funkdafied|Da Brat": {
+  "id": 1026800,
+  "title": "Funkdafied",
+  "artist": "Da Brat",
+  "rank": 364320
+ },
+ "Tootsee Roll|69 Boyz": null,
+ "Flava in Ya Ear|Craig Mack": {
+  "id": 59966641,
+  "title": "Flava in Ya Ear",
+  "artist": "Craig Mack",
+  "rank": 463125
+ },
+ "Big Poppa|The Notorious B.I.G.": {
+  "id": 3616650,
+  "title": "Big Poppa",
+  "artist": "The Notorious B.I.G.",
+  "rank": 802294
+ },
+ "Dear Mama|2Pac": {
+  "id": 12901264,
+  "title": "Dear Mama",
+  "artist": "2Pac",
+  "rank": 730246
+ },
+ "Gangsta's Paradise|Coolio": {
+  "id": 1584416372,
+  "title": "Gangsta's Paradise",
+  "artist": "Coolio",
+  "rank": 968342
+ },
+ "Boombastic|Shaggy": null,
+ "Woo Hah!! Got You All in Check|Busta Rhymes": {
+  "id": 3589948,
+  "title": "Woo Hah!! Got You All in Check",
+  "artist": "Busta Rhymes",
+  "rank": 475039
+ },
+ "Tha Crossroads|Bone Thugs-N-Harmony": {
+  "id": 134651738,
+  "title": "Tha Crossroads",
+  "artist": "Bone Thugs-N-Harmony",
+  "rank": 593495
+ },
+ "California Love|2Pac": {
+  "id": 87960517,
+  "title": "California Love",
+  "artist": "2Pac",
+  "rank": 883268
+ },
+ "How Do U Want It|2Pac": {
+  "id": 1510293652,
+  "title": "How Do U Want It",
+  "artist": "2Pac",
+  "rank": 654058
+ },
+ "Hypnotize|The Notorious B.I.G.": {
+  "id": 3616651,
+  "title": "Hypnotize",
+  "artist": "The Notorious B.I.G.",
+  "rank": 809385
+ },
+ "Mo Money Mo Problems|The Notorious B.I.G.": {
+  "id": 1256900902,
+  "title": "Mo Money Mo Problems (feat. Puff Daddy & Mase)",
+  "artist": "The Notorious B.I.G.",
+  "rank": 644099
+ },
+ "Gettin' Jiggy wit It|Will Smith": {
+  "id": 626418,
+  "title": "Gettin' Jiggy Wit It",
+  "artist": "Will Smith",
+  "rank": 696814
+ },
+ "Just the Two of Us|Will Smith": {
+  "id": 626423,
+  "title": "Just The Two Of Us",
+  "artist": "Will Smith",
+  "rank": 517473
+ },
+ "Doo Wop|Ms. Lauryn Hill": null,
+ "Wild Wild West|Will Smith": {
+  "id": 626503,
+  "title": "Wild Wild West",
+  "artist": "Will Smith",
+  "rank": 573081
+ },
+ "Excuse Me Miss|JAY-Z": {
+  "id": 6169796,
+  "title": "Excuse Me Miss",
+  "artist": "JAŸ-Z",
+  "rank": 455080
+ },
+ "Let's Get It Started|The Black Eyed Peas": {
+  "id": 2435238,
+  "title": "Let's Get It Started",
+  "artist": "The Black Eyed Peas",
+  "rank": 806028
+ },
+ "99 Problems|JAY-Z": {
+  "id": 7646476,
+  "title": "99 Problems",
+  "artist": "JAŸ-Z",
+  "rank": 350988
+ },
+ "Don't Phunk with My Heart|The Black Eyed Peas": {
+  "id": 7375557,
+  "title": "Don't Phunk With My Heart",
+  "artist": "The Black Eyed Peas",
+  "rank": 719103
+ },
+ "Kick, Push|Lupe Fiasco": {
+  "id": 713829,
+  "title": "Kick, Push",
+  "artist": "Lupe Fiasco",
+  "rank": 464423
+ },
+ "Ayo Technology|50 Cent": {
+  "id": 145429556,
+  "title": "Ayo Technology",
+  "artist": "50 Cent",
+  "rank": 839605
+ },
+ "Can't Tell Me Nothing|Kanye West": {
+  "id": 630827272,
+  "title": "Can't Tell Me Nothing",
+  "artist": "Kanye West",
+  "rank": 841255
+ },
+ "Superstar|Lupe Fiasco": {
+  "id": 663451,
+  "title": "Superstar (feat. Matthew Santos)",
+  "artist": "Lupe Fiasco",
+  "rank": 679863
+ },
+ "Swagga Like Us|T.I.": {
+  "id": 383741991,
+  "title": "Swagga Like Us",
+  "artist": "T.I.",
+  "rank": 441716
+ },
+ "All of the Lights|Kanye West": {
+  "id": 7667061,
+  "title": "All Of The Lights",
+  "artist": "Kanye West",
+  "rank": 785143
+ },
+ "I Need a Doctor|Dr. Dre": {
+  "id": 9806802,
+  "title": "I Need A Doctor",
+  "artist": "Dr. Dre",
+  "rank": 712260
+ },
+ "Young, Wild & Free|Snoop Dogg": {
+  "id": 14954267,
+  "title": "Young, Wild & Free (feat. Bruno Mars)",
+  "artist": "Snoop Dogg",
+  "rank": 840193
+ },
+ "Started from the Bottom|Drake": {
+  "id": 70697359,
+  "title": "Started From the Bottom",
+  "artist": "Drake",
+  "rank": 677669
+ },
+ "Bound 2|Kanye West": {
+  "id": 68350113,
+  "title": "Bound 2",
+  "artist": "Kanye West",
+  "rank": 745187
+ },
+ "We Dem Boyz|Wiz Khalifa": {
+  "id": 82410902,
+  "title": "We Dem Boyz",
+  "artist": "Wiz Khalifa",
+  "rank": 618232
+ },
+ "Alright|Kendrick Lamar": {
+  "id": 97206068,
+  "title": "Alright",
+  "artist": "Kendrick Lamar",
+  "rank": 644741
+ },
+ "Energy|Drake": null,
+ "Glory|Common": null,
+ "All the Way Up|Fat Joe": {
+  "id": 120150030,
+  "title": "All The Way Up",
+  "artist": "Fat Joe",
+  "rank": 700594
+ },
+ "No Problem|Chance the Rapper": {
+  "id": 4456693812,
+  "title": "No Problem (feat. Lil Wayne & 2 Chainz)",
+  "artist": "Chance The Rapper",
+  "rank": 422094
+ },
+ "A Lot|21 Savage": {
+  "id": 607697962,
+  "title": "a lot",
+  "artist": "21 Savage",
+  "rank": 672295
+ },
+ "Suge|DaBaby": null,
+ "Savage|Megan Thee Stallion": {
+  "id": 897666672,
+  "title": "Savage",
+  "artist": "Megan Thee Stallion",
+  "rank": 638947
+ },
+ "The Box|Roddy Ricch": {
+  "id": 825986992,
+  "title": "The Box",
+  "artist": "Roddy Ricch",
+  "rank": 825432
+ },
+ "Laugh Now Cry Later|Drake": {
+  "id": 1050306812,
+  "title": "Laugh Now Cry Later",
+  "artist": "Drake",
+  "rank": 760169
+ },
+ "Best Friend|Saweetie": {
+  "id": 1161946042,
+  "title": "Best Friend (feat. Doja Cat)",
+  "artist": "Saweetie",
+  "rank": 625309
+ },
+ "Family Ties|Baby Keem": {
+  "id": 1476644212,
+  "title": "family ties",
+  "artist": "Baby Keem",
+  "rank": 673754
+ },
+ "Pushin P|Gunna": {
+  "id": 1620996882,
+  "title": "pushin P (feat. Young Thug)",
+  "artist": "Gunna",
+  "rank": 581393
+ },
+ "Attention|Doja Cat": {
+  "id": 2324249325,
+  "title": "Attention",
+  "artist": "Doja Cat",
+  "rank": 540755
+ },
+ "Barbie World|Nicki Minaj": {
+  "id": 2373296485,
+  "title": "Barbie World (with Aqua)",
+  "artist": "Nicki Minaj",
+  "rank": 607702
+ },
+ "Just Wanna Rock|Lil Uzi Vert": {
+  "id": 1965920237,
+  "title": "Just Wanna Rock",
+  "artist": "Lil Uzi Vert",
+  "rank": 694648
+ },
+ "Rich Flex|Drake": {
+  "id": 1999525067,
+  "title": "Rich Flex",
+  "artist": "Drake",
+  "rank": 636562
+ },
+ "Anxiety|Doechii": null,
+ "TGIF|GloRilla": null,
+ "U Can't Touch This|MC Hammer": {
+  "id": 3136389,
+  "title": "U Can't Touch This",
+  "artist": "MC Hammer",
+  "rank": 734953
+ },
+ "Baby Got Back|Sir Mix-A-Lot": null,
+ "U.N.I.T.Y.|Queen Latifah": {
+  "id": 978410002,
+  "title": "U.N.I.T.Y.",
+  "artist": "Queen Latifah",
+  "rank": 480139
+ },
+ "Fantastic Voyage|Coolio": {
+  "id": 1584428922,
+  "title": "Fantastic Voyage",
+  "artist": "Coolio",
+  "rank": 449288
+ },
+ "I Wish|Skee-Lo": {
+  "id": 73219987,
+  "title": "I Wish",
+  "artist": "Skee-Lo",
+  "rank": 651020
+ },
+ "If I Ruled the World|Nas": null,
+ "Men in Black|Will Smith": {
+  "id": 626417,
+  "title": "Men In Black",
+  "artist": "Will Smith",
+  "rank": 692393
+ },
+ "Put Your Hands Where My Eyes Could See|Busta Rhymes": {
+  "id": 3660310,
+  "title": "Put Your Hands Where My Eyes Could See (feat. Jamal)",
+  "artist": "Busta Rhymes",
+  "rank": 557878
+ },
+ "The Rain|Missy Elliott": null,
+ "Gone till November|Wyclef Jean": {
+  "id": 605288,
+  "title": "Gone Till November (feat. The New York Philharmonic Orchestra)",
+  "artist": "Wyclef Jean",
+  "rank": 406837
+ },
+ "Hard Knock Life|JAY-Z": null,
+ "My Name Is|Eminem": {
+  "id": 1109729,
+  "title": "My Name Is",
+  "artist": "Eminem",
+  "rank": 748192
+ },
+ "Gimme Some More|Busta Rhymes": {
+  "id": 71684844,
+  "title": "Gimme Some More",
+  "artist": "Busta Rhymes",
+  "rank": 507057
+ },
+ "Changes|2Pac": null,
+ "The Real Slim Shady|Eminem": {
+  "id": 1109737,
+  "title": "The Real Slim Shady",
+  "artist": "Eminem",
+  "rank": 936115
+ },
+ "The Light|Common": null,
+ "Party Up|DMX": {
+  "id": 553801682,
+  "title": "Party Up",
+  "artist": "DMX",
+  "rank": 698319
+ },
+ "Because I Got High|Afroman": {
+  "id": 139102115,
+  "title": "Because I Got High",
+  "artist": "Afroman",
+  "rank": 646565
+ },
+ "Izzo|JAY-Z": null,
+ "Just Lose It|Eminem": {
+  "id": 1109743,
+  "title": "Just Lose It",
+  "artist": "Eminem",
+  "rank": 665332
+ },
+ "Through the Wire|Kanye West": {
+  "id": 528869611,
+  "title": "Through The Wire",
+  "artist": "Kanye West",
+  "rank": 657906
+ },
+ "Touch It|Busta Rhymes": {
+  "id": 2514781,
+  "title": "Touch It",
+  "artist": "Busta Rhymes",
+  "rank": 578523
+ },
+ "Power|Kanye West": {
+  "id": 7667059,
+  "title": "POWER",
+  "artist": "Kanye West",
+  "rank": 788761
+ },
+ "Jump Around|House Of Pain": {
+  "id": 1584589772,
+  "title": "Jump Around",
+  "artist": "House Of Pain",
+  "rank": 751766
+ },
+ "Hip Hop Hooray|Naughty By Nature": {
+  "id": 1584431742,
+  "title": "Hip Hop Hooray",
+  "artist": "Naughty By Nature",
+  "rank": 586628
+ },
+ "Let's Talk About Sex|Salt-N-Pepa": null,
+ "Intergalactic|Beastie Boys": {
+  "id": 4013664,
+  "title": "Intergalactic",
+  "artist": "Beastie Boys",
+  "rank": 593779
+ },
+ "Ghetto Supastar|Pras": null,
+ "Still D.R.E.|Dr. Dre": {
+  "id": 128743581,
+  "title": "Still D.R.E.",
+  "artist": "Dr. Dre",
+  "rank": 943997
+ },
+ "Forgot About Dre|Dr. Dre": {
+  "id": 128743593,
+  "title": "Forgot About Dre",
+  "artist": "Dr. Dre",
+  "rank": 770187
+ },
+ "The Next Episode|Dr. Dre": {
+  "id": 128743595,
+  "title": "The Next Episode",
+  "artist": "Dr. Dre",
+  "rank": 900755
+ },
+ "Big Pimpin'|JAY-Z": {
+  "id": 3947651011,
+  "title": "Big Pimpin'",
+  "artist": "JAŸ-Z",
+  "rank": 650519
+ },
+ "Clint Eastwood|Gorillaz": {
+  "id": 3100444,
+  "title": "Clint Eastwood",
+  "artist": "Gorillaz",
+  "rank": 880150
+ },
+ "Still Fly|Big Tymers": {
+  "id": 2317149,
+  "title": "Still Fly",
+  "artist": "Big Tymers",
+  "rank": 436144
+ },
+ "Make It Rain|Fat Joe": {
+  "id": 890568262,
+  "title": "Make It Rain",
+  "artist": "Fat Joe",
+  "rank": 584410
+ },
+ "Push It|Salt-N-Pepa": {
+  "id": 537989342,
+  "title": "Push It",
+  "artist": "Salt-N-Pepa",
+  "rank": 569187
+ },
+ "Bust a Move|Young MC": {
+  "id": 120302496,
+  "title": "Bust A Move",
+  "artist": "Young MC",
+  "rank": 455365
+ },
+ "Funky Cold Medina|Tone-Loc": {
+  "id": 84364037,
+  "title": "Funky Cold Medina",
+  "artist": "Tone-Loc",
+  "rank": 443219
+ },
+ "Parents Just Don't Understand|DJ Jazzy Jeff & The Fresh Prince": null,
+ "Swimming Pools|Kendrick Lamar": {
+  "id": 619875652,
+  "title": "Swimming Pools",
+  "artist": "Kendrick Lamar",
+  "rank": 419553
+ },
+ "3005|Childish Gambino": {
+  "id": 3025964301,
+  "title": "3005",
+  "artist": "Childish Gambino",
+  "rank": 678100
+ },
+ "Bounce Back|Big Sean": {
+  "id": 141433451,
+  "title": "Bounce Back",
+  "artist": "Big Sean",
+  "rank": 441179
+ },
+ "Bop|DaBaby": null,
+ "Whats Poppin|Jack Harlow": {
+  "id": 855687392,
+  "title": "WHATS POPPIN",
+  "artist": "Jack Harlow",
+  "rank": 633832
+ },
+ "Dior|Pop Smoke": {
+  "id": 3529770711,
+  "title": "Dior",
+  "artist": "Pop Smoke",
+  "rank": 814451
+ },
+ "Up|Cardi B": {
+  "id": 1233406072,
+  "title": "Up",
+  "artist": "Cardi B",
+  "rank": 612827
+ },
+ "Way 2 Sexy|Drake": {
+  "id": 1484144862,
+  "title": "Way 2 Sexy",
+  "artist": "Drake",
+  "rank": 658310
+ },
+ "Vegas|Doja Cat": null,
+ "Players|Coi Leray": {
+  "id": 2032141427,
+  "title": "Players",
+  "artist": "Coi Leray",
+  "rank": 683200
+ },
+ "Darling, I|Tyler, The Creator": {
+  "id": 3064010321,
+  "title": "Darling, I (feat. Teezo Touchdown)",
+  "artist": "Tyler, The Creator",
+  "rank": 608622
+ },
+ "All I Want for Christmas Is You|Mariah Carey": {
+  "id": 62710442,
+  "title": "All I Want for Christmas Is You",
+  "artist": "Mariah Carey",
+  "rank": 986710
+ },
+ "Last Christmas|Wham!": {
+  "id": 1036586,
+  "title": "Last Christmas",
+  "artist": "Wham!",
+  "rank": 998911
+ },
+ "Rockin' Around the Christmas Tree|Brenda Lee": {
+  "id": 24136731,
+  "title": "Rockin' Around The Christmas Tree",
+  "artist": "Brenda Lee",
+  "rank": 996354
+ },
+ "Jingle Bell Rock|Bobby Helms": {
+  "id": 7810995,
+  "title": "Jingle Bell Rock",
+  "artist": "Bobby Helms",
+  "rank": 980544
+ },
+ "Feliz Navidad|José Feliciano": {
+  "id": 991049,
+  "title": "Feliz Navidad",
+  "artist": "José Feliciano",
+  "rank": 982692
+ },
+ "It's the Most Wonderful Time of the Year|Andy Williams": {
+  "id": 585967,
+  "title": "It's the Most Wonderful Time of the Year",
+  "artist": "Andy Williams",
+  "rank": 993494
+ },
+ "A Holly Jolly Christmas|Burl Ives": {
+  "id": 584448352,
+  "title": "A Holly Jolly Christmas",
+  "artist": "Burl Ives",
+  "rank": 920280
+ },
+ "The Christmas Song|Nat King Cole": {
+  "id": 4336635902,
+  "title": "The Christmas Song",
+  "artist": "The Lullabeats",
+  "rank": 402772
+ },
+ "White Christmas|Bing Crosby": {
+  "id": 788295,
+  "title": "White Christmas",
+  "artist": "Bing Crosby",
+  "rank": 833671
+ },
+ "Let It Snow! Let It Snow! Let It Snow!|Dean Martin": {
+  "id": 11757389,
+  "title": "Let It Snow Let It Snow Let It Snow",
+  "artist": "Dean Martin",
+  "rank": 996907
+ },
+ "It's Beginning to Look a Lot Like Christmas|Michael Bublé": {
+  "id": 1934770197,
+  "title": "It's Beginning to Look a Lot Like Christmas",
+  "artist": "Michael Bublé",
+  "rank": 996243
+ },
+ "Santa Tell Me|Ariana Grande": {
+  "id": 90728983,
+  "title": "Santa Tell Me",
+  "artist": "Ariana Grande",
+  "rank": 992594
+ },
+ "Mistletoe|Justin Bieber": {
+  "id": 14309710,
+  "title": "Mistletoe",
+  "artist": "Justin Bieber",
+  "rank": 996929
+ },
+ "Underneath the Tree|Kelly Clarkson": {
+  "id": 71675345,
+  "title": "Underneath the Tree",
+  "artist": "Kelly Clarkson",
+  "rank": 975986
+ },
+ "Snowman|Sia": null,
+ "Santa's Coming for Us|Sia": {
+  "id": 420827872,
+  "title": "Santa's Coming for Us",
+  "artist": "Sia",
+  "rank": 978955
+ },
+ "Candy Cane Lane|Sia": {
+  "id": 576178922,
+  "title": "Candy Cane Lane",
+  "artist": "Sia",
+  "rank": 814483
+ },
+ "Santa Baby|Eartha Kitt": {
+  "id": 960351,
+  "title": "Santa Baby (with Henri René & His Orchestra)",
+  "artist": "Eartha Kitt",
+  "rank": 849807
+ },
+ "Sleigh Ride|The Ronettes": {
+  "id": 13072996,
+  "title": "Sleigh Ride",
+  "artist": "The Ronettes",
+  "rank": 997742
+ },
+ "Frosty the Snowman|The Ronettes": {
+  "id": 13072993,
+  "title": "Frosty the Snowman",
+  "artist": "The Ronettes",
+  "rank": 714630
+ },
+ "Christmas (Baby Please Come Home)|Darlene Love": {
+  "id": 13073002,
+  "title": "Christmas (Baby Please Come Home)",
+  "artist": "Darlene Love",
+  "rank": 918339
+ },
+ "Winter Wonderland|Darlene Love": {
+  "id": 13073000,
+  "title": "Winter Wonderland",
+  "artist": "Darlene Love",
+  "rank": 544945
+ },
+ "All Alone on Christmas|Darlene Love": {
+  "id": 131743408,
+  "title": "All Alone on Christmas",
+  "artist": "Darlene Love",
+  "rank": 629012
+ },
+ "Rudolph the Red-Nosed Reindeer|Gene Autry": {
+  "id": 609537,
+  "title": "Rudolph the Red-Nosed Reindeer",
+  "artist": "Gene Autry",
+  "rank": 910281
+ },
+ "Here Comes Santa Claus|Gene Autry": null,
+ "Blue Christmas|Elvis Presley": {
+  "id": 2506202691,
+  "title": "Blue Christmas",
+  "artist": "Elvis Presley",
+  "rank": 775335
+ },
+ "Santa Claus Is Back in Town|Elvis Presley": {
+  "id": 404522112,
+  "title": "Santa Claus Is Back In Town",
+  "artist": "Elvis Presley",
+  "rank": 574586
+ },
+ "Santa Bring My Baby Back (To Me)|Elvis Presley": {
+  "id": 404522182,
+  "title": "Santa Bring My Baby Back (To Me)",
+  "artist": "Elvis Presley",
+  "rank": 387529
+ },
+ "If Every Day Was Like Christmas|Elvis Presley": {
+  "id": 1163244872,
+  "title": "If Every Day Was Like Christmas",
+  "artist": "Elvis Presley",
+  "rank": 449576
+ },
+ "O Little Town of Bethlehem|Elvis Presley": {
+  "id": 60868777,
+  "title": "O Little Town of Bethlehem",
+  "artist": "Elvis Presley",
+  "rank": 539248
+ },
+ "Wonderful Christmastime|Paul McCartney": {
+  "id": 640963102,
+  "title": "Wonderful Christmastime",
+  "artist": "Paul McCartney",
+  "rank": 962824
+ },
+ "Happy Xmas (War Is Over)|John Lennon": {
+  "id": 7163389,
+  "title": "Happy Xmas (War Is Over)",
+  "artist": "John Lennon",
+  "rank": 976771
+ },
+ "Do They Know It's Christmas?|Band Aid": {
+  "id": 2261797,
+  "title": "Do They Know It's Christmas?",
+  "artist": "Band Aid",
+  "rank": 690445
+ },
+ "Fairytale of New York|The Pogues": {
+  "id": 674162,
+  "title": "Fairytale of New York (feat. Kirsty MacColl)",
+  "artist": "The Pogues",
+  "rank": 857693
+ },
+ "Driving Home for Christmas|Chris Rea": {
+  "id": 425956912,
+  "title": "Driving Home for Christmas",
+  "artist": "Chris Rea",
+  "rank": 970806
+ },
+ "Merry Xmas Everybody|Slade": {
+  "id": 4093543081,
+  "title": "Merry Xmas Everybody",
+  "artist": "Slade",
+  "rank": 743140
+ },
+ "I Wish It Could Be Christmas Everyday|Wizzard": {
+  "id": 3167852,
+  "title": "I Wish It Could Be Christmas Everyday",
+  "artist": "Wizzard",
+  "rank": 818263
+ },
+ "Merry Christmas Everyone|Shakin' Stevens": {
+  "id": 1132604282,
+  "title": "Merry Christmas Everyone",
+  "artist": "Shakin' Stevens",
+  "rank": 971813
+ },
+ "Step into Christmas|Elton John": {
+  "id": 1124124,
+  "title": "Step Into Christmas",
+  "artist": "Elton John",
+  "rank": 915532
+ },
+ "Merry Christmas|Ed Sheeran": {
+  "id": 1568002692,
+  "title": "Merry Christmas",
+  "artist": "Ed Sheeran",
+  "rank": 988453
+ },
+ "Stay Another Day|East 17": {
+  "id": 428735552,
+  "title": "Stay Another Day",
+  "artist": "East 17",
+  "rank": 801795
+ },
+ "Stop the Cavalry|Jona Lewie": {
+  "id": 479305352,
+  "title": "Stop The Cavalry",
+  "artist": "Jona Lewie",
+  "rank": 772115
+ },
+ "Lonely This Christmas|Mud": {
+  "id": 3123854,
+  "title": "Lonely This Christmas",
+  "artist": "Mud",
+  "rank": 719913
+ },
+ "Mistletoe and Wine|Cliff Richard": {
+  "id": 3420982,
+  "title": "Mistletoe and Wine",
+  "artist": "Cliff Richard",
+  "rank": 688845
+ },
+ "Saviour's Day|Cliff Richard": {
+  "id": 3420985,
+  "title": "Saviour's Day",
+  "artist": "Cliff Richard",
+  "rank": 536200
+ },
+ "I Believe in Father Christmas|Greg Lake": {
+  "id": 3782846202,
+  "title": "I Believe In Father Christmas",
+  "artist": "Greg Lake",
+  "rank": 645836
+ },
+ "2000 Miles|Pretenders": {
+  "id": 661225,
+  "title": "2000 Miles",
+  "artist": "Pretenders",
+  "rank": 663917
+ },
+ "Walking in the Air|Aled Jones": {
+  "id": 1087657862,
+  "title": "Walking In the Air",
+  "artist": "Aled Jones",
+  "rank": 547313
+ },
+ "Christmas Time (Don't Let the Bells End)|The Darkness": {
+  "id": 720300,
+  "title": "Christmas Time (Don't Let the Bells End)",
+  "artist": "The Darkness",
+  "rank": 654431
+ },
+ "Christmas Lights|Coldplay": {
+  "id": 7857354,
+  "title": "Christmas Lights",
+  "artist": "Coldplay",
+  "rank": 972868
+ },
+ "Christmas Wrapping|The Waitresses": {
+  "id": 540501982,
+  "title": "Christmas Wrapping",
+  "artist": "The Waitresses",
+  "rank": 657181
+ },
+ "Thank God It's Christmas|Queen": {
+  "id": 4092348411,
+  "title": "Thank God It's Christmas",
+  "artist": "Queen",
+  "rank": 937875
+ },
+ "A Winter's Tale|Queen": {
+  "id": 4404025931,
+  "title": "A Winter's Tale",
+  "artist": "Queen",
+  "rank": 487318
+ },
+ "A Spaceman Came Travelling|Chris de Burgh": {
+  "id": 522700172,
+  "title": "A Spaceman Came Travelling",
+  "artist": "Chris de Burgh",
+  "rank": 613567
+ },
+ "One More Sleep|Leona Lewis": {
+  "id": 72435416,
+  "title": "One More Sleep",
+  "artist": "Leona Lewis",
+  "rank": 915587
+ },
+ "December Song (I Dreamed of Christmas)|George Michael": null,
+ "December Will Be Magic Again|Kate Bush": null,
+ "In Dulci Jubilo|Mike Oldfield": {
+  "id": 3978847,
+  "title": "In Dulci Jubilo",
+  "artist": "Mike Oldfield",
+  "rank": 515390
+ },
+ "Gaudete|Steeleye Span": {
+  "id": 1787553337,
+  "title": "Gaudete",
+  "artist": "Steeleye Span",
+  "rank": 393511
+ },
+ "Wombling Merry Christmas|The Wombles": {
+  "id": 16540795,
+  "title": "Wombling Merry Christmas",
+  "artist": "The Wombles",
+  "rank": 384043
+ },
+ "The Power of Love|Frankie Goes to Hollywood": {
+  "id": 479843892,
+  "title": "The Power Of Love",
+  "artist": "Frankie Goes To Hollywood",
+  "rank": 780778
+ },
+ "When a Child Is Born|Johnny Mathis": {
+  "id": 571386772,
+  "title": "When a Child Is Born",
+  "artist": "Johnny Mathis",
+  "rank": 643646
+ },
+ "Mary's Boy Child|Harry Belafonte": {
+  "id": 959364,
+  "title": "Mary's Boy Child",
+  "artist": "Harry Belafonte",
+  "rank": 522795
+ },
+ "Mary's Boy Child / Oh My Lord|Boney M.": {
+  "id": 571386682,
+  "title": "Mary's Boy Child / Oh My Lord",
+  "artist": "Boney M.",
+  "rank": 814405
+ },
+ "DJ Play a Christmas Song|Cher": {
+  "id": 2456430565,
+  "title": "DJ Play A Christmas Song",
+  "artist": "Cher",
+  "rank": 677166
+ },
+ "XMAS|Kylie Minogue": {
+  "id": 4185325122,
+  "title": "XMAS",
+  "artist": "Kylie Minogue",
+  "rank": 474732
+ },
+ "Shake the Snow Globe|Gwen Stefani": {
+  "id": 4366094861,
+  "title": "Shake The Snow Globe",
+  "artist": "Gwen Stefani",
+  "rank": 267648
+ },
+ "You Make It Feel Like Christmas|Gwen Stefani": {
+  "id": 412545452,
+  "title": "You Make It Feel Like Christmas",
+  "artist": "Gwen Stefani",
+  "rank": 809753
+ },
+ "One I've Been Missing|Little Mix": {
+  "id": 1172899222,
+  "title": "One I've Been Missing",
+  "artist": "Little Mix",
+  "rank": 616858
+ },
+ "Naughty List|Liam Payne": {
+  "id": 1118408102,
+  "title": "Naughty List",
+  "artist": "Liam Payne",
+  "rank": 739000
+ },
+ "The Lighthouse Keeper|Sam Smith": {
+  "id": 1140935602,
+  "title": "The Lighthouse Keeper",
+  "artist": "Sam Smith",
+  "rank": 640966
+ },
+ "Like It's Christmas|Jonas Brothers": {
+  "id": 796276052,
+  "title": "Like It's Christmas",
+  "artist": "Jonas Brothers",
+  "rank": 871968
+ },
+ "Cozy Little Christmas|Katy Perry": {
+  "id": 788650882,
+  "title": "Cozy Little Christmas",
+  "artist": "Katy Perry",
+  "rank": 770479
+ },
+ "Christmas Tree Farm|Taylor Swift": {
+  "id": 825783572,
+  "title": "Christmas Tree Farm",
+  "artist": "Taylor Swift",
+  "rank": 963051
+ },
+ "Christmas Tree|Lady Gaga": null,
+ "Santa, Can't You Hear Me|Kelly Clarkson": {
+  "id": 1519413812,
+  "title": "Santa, Can’t You Hear Me",
+  "artist": "Kelly Clarkson",
+  "rank": 908324
+ },
+ "Wrapped in Red|Kelly Clarkson": {
+  "id": 71675344,
+  "title": "Wrapped in Red",
+  "artist": "Kelly Clarkson",
+  "rank": 544596
+ },
+ "Christmas Isn't Canceled (Just You)|Kelly Clarkson": {
+  "id": 1496260512,
+  "title": "Christmas Isn't Canceled (Just You)",
+  "artist": "Kelly Clarkson",
+  "rank": 633298
+ },
+ "Under the Mistletoe|Kelly Clarkson": {
+  "id": 1123477732,
+  "title": "Under The Mistletoe",
+  "artist": "Kelly Clarkson",
+  "rank": 619643
+ },
+ "Oh Santa!|Mariah Carey": {
+  "id": 1166772522,
+  "title": "Oh Santa! (feat. Ariana Grande & Jennifer Hudson)",
+  "artist": "Mariah Carey",
+  "rank": 839702
+ },
+ "O Holy Night|Mariah Carey": {
+  "id": 62710443,
+  "title": "O Holy Night",
+  "artist": "Mariah Carey",
+  "rank": 920145
+ },
+ "Joy to the World|Mariah Carey": {
+  "id": 62710446,
+  "title": "Joy to the World",
+  "artist": "Mariah Carey",
+  "rank": 659325
+ },
+ "Hark! The Herald Angels Sing|Carrie Underwood": null,
+ "The First Noel|Carrie Underwood": {
+  "id": 825233692,
+  "title": "The First Noel",
+  "artist": "Carrie Underwood",
+  "rank": 338228
+ },
+ "Do You Hear What I Hear?|Whitney Houston": {
+  "id": 780043552,
+  "title": "Do You Hear What I Hear?",
+  "artist": "Pentatonix",
+  "rank": 596240
+ },
+ "My Only Wish (This Year)|Britney Spears": {
+  "id": 1122164292,
+  "title": "My Only Wish (This Year)",
+  "artist": "Britney Spears",
+  "rank": 814509
+ },
+ "Merry Christmas, Happy Holidays|*NSYNC": {
+  "id": 995572,
+  "title": "Merry Christmas, Happy Holidays",
+  "artist": "*NSYNC",
+  "rank": 709445
+ },
+ "8 Days of Christmas|Destiny's Child": {
+  "id": 15176710,
+  "title": "8 Days of Christmas",
+  "artist": "Destiny's Child",
+  "rank": 811282
+ },
+ "This Gift|98 Degrees": null,
+ "This One's for the Children|New Kids on the Block": {
+  "id": 2466205,
+  "title": "This One's for the Children",
+  "artist": "New Kids On The Block",
+  "rank": 314644
+ },
+ "Let It Snow|Boyz II Men": {
+  "id": 3035103851,
+  "title": "Let It Snow",
+  "artist": "Boyz II Men",
+  "rank": 517980
+ },
+ "This Christmas|Donny Hathaway": {
+  "id": 675107,
+  "title": "This Christmas",
+  "artist": "Donny Hathaway",
+  "rank": 873817
+ },
+ "What Christmas Means to Me|Stevie Wonder": {
+  "id": 540195712,
+  "title": "What Christmas Means To Me",
+  "artist": "Stevie Wonder",
+  "rank": 888156
+ },
+ "Someday at Christmas|Stevie Wonder": {
+  "id": 608694892,
+  "title": "Someday At Christmas",
+  "artist": "Stevie Wonder",
+  "rank": 583464
+ },
+ "Santa Claus Is Comin' to Town|Bruce Springsteen": {
+  "id": 571386662,
+  "title": "Santa Claus Is Comin' to Town",
+  "artist": "Bruce Springsteen",
+  "rank": 776602
+ },
+ "I Saw Mommy Kissing Santa Claus|The Jackson 5": {
+  "id": 540195752,
+  "title": "I Saw Mommy Kissing Santa Claus",
+  "artist": "Jackson 5",
+  "rank": 809529
+ },
+ "Give Love on Christmas Day|The Jackson 5": {
+  "id": 540195902,
+  "title": "Give Love On Christmas Day",
+  "artist": "Jackson 5",
+  "rank": 568626
+ },
+ "Run Rudolph Run|Chuck Berry": {
+  "id": 7372854,
+  "title": "Run Rudolph Run",
+  "artist": "Chuck Berry",
+  "rank": 821676
+ },
+ "Little Saint Nick|The Beach Boys": {
+  "id": 3253473,
+  "title": "Little Saint Nick",
+  "artist": "The Beach Boys",
+  "rank": 855114
+ },
+ "The Man with All the Toys|The Beach Boys": {
+  "id": 3253474,
+  "title": "The Man With All The Toys",
+  "artist": "The Beach Boys",
+  "rank": 569304
+ },
+ "Please Come Home for Christmas|Eagles": {
+  "id": 68099545,
+  "title": "Please Come Home for Christmas",
+  "artist": "Eagles",
+  "rank": 910590
+ },
+ "Christmas All Over Again|Tom Petty and the Heartbreakers": {
+  "id": 537895612,
+  "title": "Christmas All Over Again",
+  "artist": "Tom Petty And The Heartbreakers",
+  "rank": 643097
+ },
+ "Father Christmas|The Kinks": {
+  "id": 3803614622,
+  "title": "Father Christmas",
+  "artist": "The Kinks",
+  "rank": 564092
+ },
+ "Ding Dong, Ding Dong|George Harrison": {
+  "id": 84792541,
+  "title": "Ding Dong, Ding Dong",
+  "artist": "George Harrison",
+  "rank": 341267
+ },
+ "Christmas in Hollis|Run-D.M.C.": null,
+ "Christmas Time|Bryan Adams": {
+  "id": 1173645732,
+  "title": "Christmas Time",
+  "artist": "Bryan Adams",
+  "rank": 745303
+ },
+ "Don't Shoot Me Santa|The Killers": {
+  "id": 1149023292,
+  "title": "Don't Shoot Me Santa",
+  "artist": "The Killers",
+  "rank": 504689
+ },
+ "A Great Big Sled|The Killers": {
+  "id": 1149023282,
+  "title": "A Great Big Sled",
+  "artist": "The Killers",
+  "rank": 407386
+ },
+ "I Won't Be Home for Christmas|blink-182": {
+  "id": 1760963077,
+  "title": "I Won't Be Home For Christmas",
+  "artist": "blink-182",
+  "rank": 570390
+ },
+ "Not Another Christmas Song|blink-182": {
+  "id": 823378812,
+  "title": "Not Another Christmas Song",
+  "artist": "blink-182",
+  "rank": 411723
+ },
+ "Christmas Saves the Year|Twenty One Pilots": {
+  "id": 1170945202,
+  "title": "Christmas Saves The Year",
+  "artist": "Twenty One Pilots",
+  "rank": 650665
+ },
+ "Shake Up Christmas|Train": {
+  "id": 571386842,
+  "title": "Shake Up Christmas",
+  "artist": "Train",
+  "rank": 711652
+ },
+ "Christmas at Ground Zero|\"Weird Al\" Yankovic": null,
+ "The Night Santa Went Crazy|\"Weird Al\" Yankovic": {
+  "id": 558539,
+  "title": "The Night Santa Went Crazy",
+  "artist": "\"Weird Al\" Yankovic",
+  "rank": 299298
+ },
+ "Grandma Got Run Over by a Reindeer|Elmo & Patsy": {
+  "id": 13243104,
+  "title": "Grandma Got Run over by a Reindeer",
+  "artist": "Elmo & Patsy",
+  "rank": 504902
+ },
+ "I Want a Hippopotamus for Christmas|Gayla Peevey": null,
+ "Dominick the Donkey|Lou Monte": null,
+ "The Chipmunk Song|Alvin & The Chipmunks": null,
+ "Snoopy's Christmas|The Royal Guardsmen": {
+  "id": 15722590,
+  "title": "Snoopy's Christmas",
+  "artist": "The Royal Guardsmen",
+  "rank": 292572
+ },
+ "Nuttin' for Christmas|Art Mooney": null,
+ "All I Want for Christmas Is My Two Front Teeth|Spike Jones": {
+  "id": 3196305,
+  "title": "All I Want For Christmas (Is My Two Front Teeth)",
+  "artist": "Nat King Cole Trio",
+  "rank": 412343
+ },
+ "You're a Mean One, Mr. Grinch|Thurl Ravenscroft": {
+  "id": 1761197537,
+  "title": "You're A Mean One, Mr. Grinch",
+  "artist": "Thurl Ravenscroft",
+  "rank": 520761
+ },
+ "Christmas Time Is Here|Vince Guaraldi Trio": {
+  "id": 134403698,
+  "title": "Christmas Time Is Here",
+  "artist": "Vince Guaraldi Trio",
+  "rank": 697151
+ },
+ "Linus and Lucy|Vince Guaraldi Trio": {
+  "id": 134403694,
+  "title": "Linus And Lucy",
+  "artist": "Vince Guaraldi Trio",
+  "rank": 600260
+ },
+ "O Tannenbaum|Vince Guaraldi Trio": {
+  "id": 134403688,
+  "title": "O Tannenbaum",
+  "artist": "Vince Guaraldi Trio",
+  "rank": 715265
+ },
+ "Do You Want to Build a Snowman?|Kristen Bell": {
+  "id": 72371923,
+  "title": "Do You Want to Build a Snowman?",
+  "artist": "Kristen Bell",
+  "rank": 578965
+ },
+ "Where Are You Christmas?|Faith Hill": {
+  "id": 1763078747,
+  "title": "Where Are You Christmas",
+  "artist": "Faith Hill",
+  "rank": 550202
+ },
+ "Believe|Josh Groban": {
+  "id": 788266,
+  "title": "Believe",
+  "artist": "Josh Groban",
+  "rank": 562607
+ },
+ "Angels We Have Heard on High|Josh Groban": {
+  "id": 420324462,
+  "title": "Angels We Have Heard on High (with Brian McKnight)",
+  "artist": "Josh Groban",
+  "rank": 470921
+ },
+ "Christmas Eve / Sarajevo 12/24|Trans-Siberian Orchestra": {
+  "id": 14615458,
+  "title": "Christmas Eve / Sarajevo 12/24",
+  "artist": "Trans-Siberian Orchestra",
+  "rank": 602852
+ },
+ "Christmas Canon|Trans-Siberian Orchestra": null,
+ "Wizards in Winter|Trans-Siberian Orchestra": null,
+ "Carol of the Bells|Pentatonix": {
+  "id": 780043492,
+  "title": "Carol of the Bells",
+  "artist": "Pentatonix",
+  "rank": 712812
+ },
+ "Mary, Did You Know?|Pentatonix": {
+  "id": 110956884,
+  "title": "Mary, Did You Know?",
+  "artist": "Pentatonix",
+  "rank": 745736
+ },
+ "That's Christmas to Me|Pentatonix": {
+  "id": 110956882,
+  "title": "That's Christmas to Me",
+  "artist": "Pentatonix",
+  "rank": 682349
+ },
+ "White Winter Hymnal|Pentatonix": null,
+ "Little Drummer Boy|Pentatonix": {
+  "id": 78383477,
+  "title": "Little Drummer Boy",
+  "artist": "Pentatonix",
+  "rank": 606564
+ },
+ "Dance of the Sugar Plum Fairy|Pentatonix": {
+  "id": 780043522,
+  "title": "Dance of the Sugar Plum Fairy",
+  "artist": "Pentatonix",
+  "rank": 529131
+ },
+ "God Rest Ye Merry Gentlemen|Pentatonix": {
+  "id": 417766062,
+  "title": "God Rest Ye Merry Gentlemen",
+  "artist": "Pentatonix",
+  "rank": 774748
+ },
+ "Peace on Earth / Little Drummer Boy|Bing Crosby": {
+  "id": 810578562,
+  "title": "Peace On Earth / Little Drummer Boy",
+  "artist": "Bing Crosby",
+  "rank": 562762
+ },
+ "Silent Night|Bing Crosby": {
+  "id": 14177310,
+  "title": "Silent Night (feat. Bing Crosby)",
+  "artist": "Frank Sinatra",
+  "rank": 664322
+ },
+ "Silver Bells|Bing Crosby": {
+  "id": 2952815,
+  "title": "Silver Bells",
+  "artist": "Bing Crosby",
+  "rank": 364017
+ },
+ "I'll Be Home for Christmas|Bing Crosby": {
+  "id": 10563083,
+  "title": "I'll Be Home For Christmas",
+  "artist": "Bing Crosby",
+  "rank": 516221
+ },
+ "Mele Kalikimaka|Bing Crosby": {
+  "id": 610864102,
+  "title": "Mele Kalikimaka",
+  "artist": "Bing Crosby",
+  "rank": 483014
+ },
+ "Happy Holiday|Bing Crosby": null,
+ "Marshmallow World|Dean Martin": null,
+ "Baby, It's Cold Outside|Dean Martin": {
+  "id": 4304517,
+  "title": "Baby, It's Cold Outside",
+  "artist": "Dean Martin",
+  "rank": 685323
+ },
+ "I've Got My Love to Keep Me Warm|Dean Martin": {
+  "id": 4304512,
+  "title": "I've Got My Love To Keep Me Warm",
+  "artist": "Dean Martin",
+  "rank": 631561
+ },
+ "Jingle Bells|Frank Sinatra": {
+  "id": 110148086,
+  "title": "Jingle Bells",
+  "artist": "Frank Sinatra",
+  "rank": 958691
+ },
+ "Have Yourself a Merry Little Christmas|Frank Sinatra": {
+  "id": 3465341,
+  "title": "Have Yourself A Merry Little Christmas",
+  "artist": "Frank Sinatra",
+  "rank": 650695
+ },
+ "Mistletoe and Holly|Frank Sinatra": {
+  "id": 3465338,
+  "title": "Mistletoe And Holly",
+  "artist": "Frank Sinatra",
+  "rank": 700500
+ },
+ "The Christmas Waltz|Frank Sinatra": {
+  "id": 110148082,
+  "title": "The Christmas Waltz",
+  "artist": "Frank Sinatra",
+  "rank": 589848
+ },
+ "Deck the Halls|Nat King Cole": null,
+ "O Come, All Ye Faithful|Nat King Cole": null,
+ "Away in a Manger|Nat King Cole": null,
+ "Home for the Holidays|Perry Como": null,
+ "Merry Christmas Darling|Carpenters": {
+  "id": 542463992,
+  "title": "Merry Christmas Darling",
+  "artist": "Carpenters",
+  "rank": 571552
+ },
+ "Pretty Paper|Roy Orbison": {
+  "id": 7675285,
+  "title": "Pretty Paper",
+  "artist": "Roy Orbison",
+  "rank": 462203
+ },
+ "If We Make It Through December|Merle Haggard": null,
+ "Hard Candy Christmas|Dolly Parton": {
+  "id": 1076105,
+  "title": "Hard Candy Christmas",
+  "artist": "Dolly Parton",
+  "rank": 560636
+ },
+ "Christmas in Dixie|Alabama": {
+  "id": 3093941551,
+  "title": "Christmas In Dixie",
+  "artist": "Chris Janson",
+  "rank": 392689
+ },
+ "Same Old Lang Syne|Dan Fogelberg": null,
+ "Celebrate Me Home|Kenny Loggins": null,
+ "River|Joni Mitchell": {
+  "id": 2607674,
+  "title": "River",
+  "artist": "Joni Mitchell",
+  "rank": 669945
+ },
+ "Must Be Santa|Bob Dylan": {
+  "id": 571386782,
+  "title": "Must Be Santa",
+  "artist": "Bob Dylan",
+  "rank": 586683
+ },
+ "Merry Christmas Baby|Otis Redding": {
+  "id": 74663420,
+  "title": "Merry Christmas Baby",
+  "artist": "Otis Redding",
+  "rank": 726481
+ },
+ "Back Door Santa|Clarence Carter": {
+  "id": 3929089,
+  "title": "Back Door Santa",
+  "artist": "Clarence Carter",
+  "rank": 474206
+ },
+ "Santa Looked a Lot Like Daddy|Buck Owens": null,
+ "My Favorite Things|Julie Andrews": {
+  "id": 1217345822,
+  "title": "My Favorite Things",
+  "artist": "Julie Andrews",
+  "rank": 498151
+ },
+ "What Are You Doing New Year's Eve?|Ella Fitzgerald": {
+  "id": 548795442,
+  "title": "What Are You Doing New Year's Eve?",
+  "artist": "Ella Fitzgerald",
+  "rank": 448771
+ },
+ "The Little Boy That Santa Claus Forgot|Nat King Cole": {
+  "id": 14601332,
+  "title": "The Little Boy That Santa Claus Forgot",
+  "artist": "Nat King Cole",
+  "rank": 468355
+ },
+ "The Man with the Bag|Kay Starr": {
+  "id": 1557049542,
+  "title": "The Man with the Bag",
+  "artist": "Kay Starr",
+  "rank": 347507
+ },
+ "Don't Save It All for Christmas Day|Celine Dion": {
+  "id": 1126565302,
+  "title": "Don't Save It All for Christmas Day",
+  "artist": "Céline Dion",
+  "rank": 552891
+ },
+ "Grown-Up Christmas List|Amy Grant": null,
+ "Up on the House Top|Kimberley Locke": null,
+ "We Need a Little Christmas|Percy Faith": {
+  "id": 7390016,
+  "title": "We Need a Little Christmas",
+  "artist": "Percy Faith & His Orchestra and Chorus",
+  "rank": 321801
+ },
+ "We Wish You a Merry Christmas|Ray Conniff": null,
+ "The Twelve Days of Christmas|Bing Crosby": {
+  "id": 9906638,
+  "title": "The Twelve Days of Christmas",
+  "artist": "Bing Crosby & The Andrews Sisters",
+  "rank": 445319
+ },
+ "Greatest Time of Year|Aly & AJ": null,
+ "Christmas Through Your Eyes|Gloria Estefan": {
+  "id": 13708399,
+  "title": "Christmas Through Your Eyes",
+  "artist": "Gloria Estefan",
+  "rank": 423548
+ },
+ "Silver and Gold|Burl Ives": {
+  "id": 60725171,
+  "title": "Silver And Gold",
+  "artist": "Burl Ives",
+  "rank": 473919
+ },
+ "Christmas Vacation|Mavis Staples": null,
+ "Merry Christmas (I Don't Want to Fight Tonight)|Ramones": {
+  "id": 14635602,
+  "title": "Merry Christmas (I Don't Want to Fight Tonight)",
+  "artist": "Ramones",
+  "rank": 357900
+ },
+ "Tennessee Christmas|Amy Grant": {
+  "id": 3377215,
+  "title": "Tennessee Christmas",
+  "artist": "Amy Grant",
+  "rank": 377147
+ },
+ "Cold December Night|Michael Bublé": {
+  "id": 3498124311,
+  "title": "Cold December Night",
+  "artist": "Michael Bublé",
+  "rank": 864581
+ },
+ "Choosin' Texas|Ella Langley": {
+  "id": 3602074142,
+  "title": "Choosin' Texas",
+  "artist": "Ella Langley",
+  "rank": 978085
+ },
+ "Man I Need|Olivia Dean": {
+  "id": 3503857201,
+  "title": "Man I Need",
+  "artist": "Olivia Dean",
+  "rank": 991622
+ },
+ "I Just Might|Bruno Mars": {
+  "id": 3763842212,
+  "title": "I Just Might",
+  "artist": "Bruno Mars",
+  "rank": 962390
+ },
+ "So Easy (To Fall in Love)|Olivia Dean": {
+  "id": 3562948071,
+  "title": "So Easy (To Fall In Love)",
+  "artist": "Olivia Dean",
+  "rank": 959362
+ },
+ "The Fate of Ophelia|Taylor Swift": {
+  "id": 3579685431,
+  "title": "The Fate of Ophelia",
+  "artist": "Taylor Swift",
+  "rank": 999852
+ },
+ "Golden|Huntrix": null,
+ "Ordinary|Alex Warren": {
+  "id": 3210709941,
+  "title": "Ordinary",
+  "artist": "Alex Warren",
+  "rank": 990241
+ },
+ "Dracula|Tame Impala": {
+  "id": 3818963601,
+  "title": "Dracula (with JENNIE)",
+  "artist": "Tame Impala",
+  "rank": 982905
+ },
+ "Be Her|Ella Langley": {
+  "id": 3834003271,
+  "title": "Be Her",
+  "artist": "Ella Langley",
+  "rank": 768749
+ },
+ "Folded|Kehlani": null,
+ "Opalite|Taylor Swift": {
+  "id": 3579685451,
+  "title": "Opalite",
+  "artist": "Taylor Swift",
+  "rank": 936580
+ },
+ "Risk It All|Bruno Mars": {
+  "id": 3867905081,
+  "title": "Risk It All",
+  "artist": "Bruno Mars",
+  "rank": 933334
+ },
+ "Boston|Stella Lefty": {
+  "id": 3895241341,
+  "title": "Boston",
+  "artist": "STELLA LEFTY",
+  "rank": 873262
+ },
+ "Drop Dead|Olivia Rodrigo": {
+  "id": 3965376601,
+  "title": "drop dead",
+  "artist": "Olivia Rodrigo",
+  "rank": 976771
+ },
+ "Stateside|PinkPantheress": null,
+ "I Can't Love You Anymore|Ella Langley": {
+  "id": 3978161521,
+  "title": "I Can't Love You Anymore",
+  "artist": "Ella Langley",
+  "rank": 675895
+ },
+ "I Knew It, I Knew You|Taylor Swift": {
+  "id": 4058916481,
+  "title": "I Knew It, I Knew You",
+  "artist": "Taylor Swift",
+  "rank": 791713
+ },
+ "Midnight Sun|Zara Larsson": {
+  "id": 3401554271,
+  "title": "Midnight Sun",
+  "artist": "Zara Larsson",
+  "rank": 897244
+ },
+ "Janice STFU|Drake": {
+  "id": 4022917771,
+  "title": "Janice STFU",
+  "artist": "Drake",
+  "rank": 925292
+ },
+ "Babydoll|Dominic Fike": {
+  "id": 564326662,
+  "title": "Babydoll",
+  "artist": "Dominic Fike",
+  "rank": 985606
+ },
+ "Be By You|Luke Combs": {
+  "id": 3838327301,
+  "title": "Be By You",
+  "artist": "Luke Combs",
+  "rank": 702054
+ },
+ "Hate That I Made You Love Me|Ariana Grande": {
+  "id": 4045817471,
+  "title": "hate that i made you love me",
+  "artist": "Ariana Grande",
+  "rank": 999011
+ },
+ "Back to Friends|Sombr": {
+  "id": 3151351511,
+  "title": "back to friends",
+  "artist": "sombr",
+  "rank": 980345
+ },
+ "Earrings|Malcolm Todd": {
+  "id": 2732302771,
+  "title": "Earrings",
+  "artist": "Malcolm Todd",
+  "rank": 959265
+ },
+ "Sleepless in a Hotel Room|Luke Combs": {
+  "id": 3726350952,
+  "title": "Sleepless in a Hotel Room",
+  "artist": "Luke Combs",
+  "rank": 636755
+ },
+ "Where Is My Husband!|Raye": {
+  "id": 3548216281,
+  "title": "WHERE IS MY HUSBAND!",
+  "artist": "RAYE",
+  "rank": 991846
+ },
+ "Homewrecker|Sombr": null,
+ "E85|Don Toliver": {
+  "id": 3812245442,
+  "title": "E85",
+  "artist": "Don Toliver",
+  "rank": 790307
+ },
+ "Yukon|Justin Bieber": {
+  "id": 3454558671,
+  "title": "YUKON",
+  "artist": "Justin Bieber",
+  "rank": 766540
+ },
+ "Daisies|Justin Bieber": {
+  "id": 3454558661,
+  "title": "DAISIES",
+  "artist": "Justin Bieber",
+  "rank": 906481
+ },
+ "Die on This Hill|Sienna Spiro": {
+  "id": 3584616411,
+  "title": "Die On This Hill",
+  "artist": "SIENNA SPIRO",
+  "rank": 959880
+ },
+ "Stupid Song|Olivia Rodrigo": {
+  "id": 4078104881,
+  "title": "stupid song",
+  "artist": "Olivia Rodrigo",
+  "rank": 965662
+ },
+ "Loving Life Again|Ella Langley": {
+  "id": 3904211281,
+  "title": "Loving Life Again",
+  "artist": "Ella Langley",
+  "rank": 558345
+ },
+ "The Cure|Olivia Rodrigo": {
+  "id": 4078104981,
+  "title": "the cure",
+  "artist": "Olivia Rodrigo",
+  "rank": 950251
+ },
+ "Shabang|Drake": null,
+ "The Fall|Cody Johnson": {
+  "id": 2999575431,
+  "title": "The Fall",
+  "artist": "Cody Johnson",
+  "rank": 556060
+ },
+ "The Great Divide|Noah Kahan": {
+  "id": 3811429572,
+  "title": "The Great Divide",
+  "artist": "Noah Kahan",
+  "rank": 633779
+ },
+ "Iloveitiloveitiloveit|Bella Kay": {
+  "id": 3763687462,
+  "title": "iloveitiloveitiloveit",
+  "artist": "Bella Kay",
+  "rank": 819981
+ },
+ "Mutt|Leon Thomas": {
+  "id": 2929833161,
+  "title": "MUTT",
+  "artist": "Leon Thomas",
+  "rank": 696036
+ },
+ "Swim|BTS": null,
+ "Been By Now|Morgan Wallen": {
+  "id": 4167204822,
+  "title": "Been By Now",
+  "artist": "Morgan Wallen",
+  "rank": 681887
+ },
+ "Elizabeth Taylor|Taylor Swift": {
+  "id": 3579685441,
+  "title": "Elizabeth Taylor",
+  "artist": "Taylor Swift",
+  "rank": 851972
+ },
+ "American Girls|Harry Styles": {
+  "id": 3881984641,
+  "title": "American Girls",
+  "artist": "Harry Styles",
+  "rank": 902969
+ },
+ "Freakin' Out|Dexter and the Moonrocks": {
+  "id": 3880025181,
+  "title": "Freakin’ Out",
+  "artist": "Dexter and The Moonrocks",
+  "rank": 797125
+ },
+ "Tit for Tat|Tate McRae": {
+  "id": 3569857331,
+  "title": "TIT FOR TAT",
+  "artist": "Tate McRae",
+  "rank": 771205
+ },
+ "Pop Dat Thang|DaBaby": {
+  "id": 3789424042,
+  "title": "POP DAT THANG",
+  "artist": "DaBaby",
+  "rank": 669422
+ },
+ "It Depends|Chris Brown": {
+  "id": 3473370681,
+  "title": "It Depends (feat. Bryson Tiller)",
+  "artist": "Chris Brown",
+  "rank": 650779
+ },
+ "McArthur|Hardy": null,
+ "What You Need|Tems": {
+  "id": 3661467392,
+  "title": "What You Need",
+  "artist": "Tems",
+  "rank": 696562
+ },
+ "Body|Don Toliver": {
+  "id": 3812245452,
+  "title": "Body",
+  "artist": "Don Toliver",
+  "rank": 711803
+ },
+ "What You Saying|Lil Uzi Vert": {
+  "id": 3734606262,
+  "title": "What You Saying",
+  "artist": "Lil Uzi Vert",
+  "rank": 873086
+ },
+ "Change My Mind|Riley Green": {
+  "id": 3018433121,
+  "title": "Change My Mind",
+  "artist": "Riley Green",
+  "rank": 453965
+ },
+ "Don't We|Morgan Wallen": {
+  "id": 3366677031,
+  "title": "Don't We",
+  "artist": "Morgan Wallen",
+  "rank": 454330
+ },
+ "Spend Dat|Yung Miami": {
+  "id": 3966979401,
+  "title": "Spend Dat",
+  "artist": "Yung Miami",
+  "rank": 559010
+ },
+ "DTMF|Bad Bunny": {
+  "id": 3171003131,
+  "title": "DtMF",
+  "artist": "Bad Bunny",
+  "rank": 981279
+ },
+ "Fever Dream|Alex Warren": {
+  "id": 3869647201,
+  "title": "FEVER DREAM",
+  "artist": "Alex Warren",
+  "rank": 964848
+ },
+ "Beautiful Things|Megan Moroney": {
+  "id": 3612077412,
+  "title": "Beautiful Things",
+  "artist": "Megan Moroney",
+  "rank": 367057
+ },
+ "Raindance|Dave": null,
+ "20 Cigarettes|Morgan Wallen": {
+  "id": 3366676291,
+  "title": "20 Cigarettes",
+  "artist": "Morgan Wallen",
+  "rank": 422583
+ },
+ "I Got Better|Morgan Wallen": {
+  "id": 3366676191,
+  "title": "I Got Better",
+  "artist": "Morgan Wallen",
+  "rank": 505449
+ },
+ "Orbiter|Noah Kahan": {
+  "id": 3979667931,
+  "title": "Orbiter",
+  "artist": "Noah Kahan",
+  "rank": 889678
+ },
+ "Ran to Atlanta|Drake": {
+  "id": 4022917781,
+  "title": "Ran To Atlanta",
+  "artist": "Drake",
+  "rank": 663402
+ },
+ "When Did You Get Hot?|Sabrina Carpenter": {
+  "id": 3529873551,
+  "title": "When Did You Get Hot?",
+  "artist": "Sabrina Carpenter",
+  "rank": 726846
+ },
+ "Rethink Some Things|Luke Combs": {
+  "id": 3899622791,
+  "title": "Rethink Some Things",
+  "artist": "Luke Combs",
+  "rank": 608224
+ },
+ "Days Like These|Luke Combs": {
+  "id": 3899622721,
+  "title": "Days Like These",
+  "artist": "Luke Combs",
+  "rank": 491512
+ },
+ "Self Aware|Temper City": {
+  "id": 3848530521,
+  "title": "Self Aware",
+  "artist": "Temper City",
+  "rank": 981001
+ },
+ "Amen|Shaboozey": null,
+ "I Ain't Comin' Back|Morgan Wallen": {
+  "id": 3326163551,
+  "title": "I Ain't Comin' Back",
+  "artist": "Morgan Wallen",
+  "rank": 567265
+ },
+ "Let 'Em Know|T.I.": {
+  "id": 3781530412,
+  "title": "LET 'EM KNOW",
+  "artist": "T.I.",
+  "rank": 600053
+ },
+ "Doors|Noah Kahan": {
+  "id": 3974113431,
+  "title": "Doors",
+  "artist": "Noah Kahan",
+  "rank": 715897
+ },
+ "Rein Me In|Sam Fender": {
+  "id": 3416737961,
+  "title": "Rein Me In",
+  "artist": "Sam Fender",
+  "rank": 868046
+ },
+ "Better Me for You (Brown Eyes)|Max McNown": {
+  "id": 3092229871,
+  "title": "Better Me For You (Brown Eyes)",
+  "artist": "Max McNown",
+  "rank": 600590
+ },
+ "Dandelion|Ella Langley": {
+  "id": 3945147701,
+  "title": "Dandelion",
+  "artist": "Ella Langley",
+  "rank": 589301
+ },
+ "Brunette|Tucker Wetmore": {
+  "id": 3329748031,
+  "title": "Brunette",
+  "artist": "Tucker Wetmore",
+  "rank": 499795
+ },
+ "Motion Party|BossMan Dlow": {
+  "id": 3879836431,
+  "title": "Motion Party",
+  "artist": "BossMan Dlow",
+  "rank": 477089
+ },
+ "Hit the Wall|Gracie Abrams": {
+  "id": 4154987102,
+  "title": "Hit the Wall",
+  "artist": "Gracie Abrams",
+  "rank": 783928
+ },
+ "Mr. Know It All|Teddy Swims": {
+  "id": 3931143901,
+  "title": "Mr. Know It All",
+  "artist": "Teddy Swims",
+  "rank": 990265
+ },
+ "Aperture|Harry Styles": {
+  "id": 3791401032,
+  "title": "Aperture",
+  "artist": "Harry Styles",
+  "rank": 779705
+ },
+ "FDO|Pooh Shiesty": {
+  "id": 3709277472,
+  "title": "FDO",
+  "artist": "Pooh Shiesty",
+  "rank": 488482
+ },
+ "White Keys|Dominic Fike": {
+  "id": 3651959272,
+  "title": "WHITE KEYS",
+  "artist": "Dominic Fike",
+  "rank": 861181
+ },
+ "Dai Dai|Shakira": {
+  "id": 4015341011,
+  "title": "Dai Dai",
+  "artist": "Shakira",
+  "rank": 990618
+ },
+ "A Couple Minutes|Olivia Dean": {
+  "id": 3562948141,
+  "title": "A Couple Minutes",
+  "artist": "Olivia Dean",
+  "rank": 864761
+ },
+ "Dead Fresh|Lil Baby": {
+  "id": 4158680742,
+  "title": "Dead Fresh",
+  "artist": "Lil Baby",
+  "rank": 608212
+ },
+ "National Treasures|Drake": {
+  "id": 4022917821,
+  "title": "National Treasures",
+  "artist": "Drake",
+  "rank": 786323
+ },
+ "2 Hard 4 the Radio|Drake": {
+  "id": 4022917861,
+  "title": "2 Hard 4 The Radio",
+  "artist": "Drake",
+  "rank": 611016
+ },
+ "Hell at Night|BigXthaPlug": {
+  "id": 3472732981,
+  "title": "Hell At Night (feat. Ella Langley)",
+  "artist": "BigXthaPlug",
+  "rank": 583113
+ },
+ "WGFT|Gunna": null,
+ "Whisper My Name|Drake": {
+  "id": 4022917761,
+  "title": "Whisper My Name",
+  "artist": "Drake",
+  "rank": 686777
+ },
+ "Don't Tell on Me|Jason Aldean": {
+  "id": 3856038511,
+  "title": "Don’t Tell On Me",
+  "artist": "Jason Aldean",
+  "rank": 460914
+ },
+ "Baile Inolvidable|Bad Bunny": {
+  "id": 3171003001,
+  "title": "BAILE INoLVIDABLE",
+  "artist": "Bad Bunny",
+  "rank": 971935
+ },
+ "Nuevayol|Bad Bunny": {
+  "id": 3171002981,
+  "title": "NUEVAYoL",
+  "artist": "Bad Bunny",
+  "rank": 977729
+ },
+ "Make Them Cry|Drake": {
+  "id": 4022917741,
+  "title": "Make Them Cry",
+  "artist": "Drake",
+  "rank": 579748
+ },
+ "Dust|Drake": null,
+ "Make Them Pay|Drake": {
+  "id": 4022917801,
+  "title": "Make Them Pay",
+  "artist": "Drake",
+  "rank": 554201
+ },
+ "Honeybee|Olivia Rodrigo": {
+  "id": 4078104901,
+  "title": "honeybee",
+  "artist": "Olivia Rodrigo",
+  "rank": 926507
+ },
+ "Petal|Ariana Grande": {
+  "id": 4182547602,
+  "title": "petal",
+  "artist": "Ariana Grande",
+  "rank": 862376
+ },
+ "Bby Wow|Karol G": {
+  "id": 4208859922,
+  "title": "BbY WOW",
+  "artist": "KAROL G",
+  "rank": 974722
+ },
+ "Last Thing You Need|Morgan Wallen": {
+  "id": 4343840852,
+  "title": "Last Thing You Need",
+  "artist": "Morgan Wallen",
+  "rank": 736683
+ },
+ "Patient Zero|Taylor Swift": {
+  "id": 4304169612,
+  "title": "Patient Zero",
+  "artist": "Taylor Swift",
+  "rank": 999450
+ },
+ "Cleveland!|Taylor Swift": {
+  "id": 4304169622,
+  "title": "Cleveland!",
+  "artist": "Taylor Swift",
+  "rank": 736991
+ },
+ "Babylon|Taylor Swift": {
+  "id": 4304169642,
+  "title": "Babylon",
+  "artist": "Taylor Swift",
+  "rank": 735548
+ },
+ "Pink Clouding|Taylor Swift": {
+  "id": 4304169632,
+  "title": "Pink Clouding",
+  "artist": "Taylor Swift",
+  "rank": 682927
+ },
+ "Solar Eclipse|Drake": {
+  "id": 4321519892,
+  "title": "Solar Eclipse",
+  "artist": "Drake",
+  "rank": 680942
+ },
+ "Nicole Kidman|Adéla": {
+  "id": 4250696681,
+  "title": "Nicole Kidman",
+  "artist": "ADÉLA",
+  "rank": 990767
+ },
+ "Housewife|Tate McRae": {
+  "id": 4350411742,
+  "title": "Housewife",
+  "artist": "Tate McRae",
+  "rank": 998094
+ },
+ "Expectations|Olivia Rodrigo": {
+  "id": 4348981142,
+  "title": "expectations",
+  "artist": "Olivia Rodrigo",
+  "rank": 855683
+ },
+ "Lies|Zach Bryan": {
+  "id": 4348885352,
+  "title": "Lies (feat. Lana Del Rey)",
+  "artist": "Zach Bryan",
+  "rank": 821229
+ },
+ "I Run|Haven": {
+  "id": 3670988772,
+  "title": "I Run",
+  "artist": "HAVEN.",
+  "rank": 853512
+ },
+ "Ready, Steady, Go!|Harry Styles": {
+  "id": 3881984651,
+  "title": "Ready, Steady, Go!",
+  "artist": "Harry Styles",
+  "rank": 716698
+ },
+ "Free Your Mind|Prospa": {
+  "id": 3892792631,
+  "title": "Free Your Mind",
+  "artist": "Prospa",
+  "rank": 876980
+ },
+ "Talk to You|Anotr": null,
+ "Movin' to the Sun|Hugel": {
+  "id": 4019797791,
+  "title": "Movin' To The Sun",
+  "artist": "HUGEL",
+  "rank": 971093
+ },
+ "Great Expectation|Sienna Spiro": {
+  "id": 4115963491,
+  "title": "Great Expectation",
+  "artist": "SIENNA SPIRO",
+  "rank": 978558
+ },
+ "Love Sensation|Madonna": {
+  "id": 3988410741,
+  "title": "Love Sensation",
+  "artist": "Madonna",
+  "rank": 620415
+ },
+ "Loser|Tame Impala": {
+  "id": 3602329332,
+  "title": "Loser",
+  "artist": "Tame Impala",
+  "rank": 973111
+ },
+ "Stop the Wedding!|Ashe": {
+  "id": 4209416002,
+  "title": "Stop The Wedding!",
+  "artist": "Ashe",
+  "rank": 979999
+ },
+ "My Body Isn't Ready|Sombr": {
+  "id": 4092422631,
+  "title": "My Body Isn't Ready",
+  "artist": "sombr",
+  "rank": 966893
+ },
+ "Flower in a Hurricane|Justice": {
+  "id": 4343840832,
+  "title": "Flower In A Hurricane",
+  "artist": "Justice",
+  "rank": 920697
+ },
+ "Hold On|Wilson Phillips": {
+  "id": 3090950,
+  "title": "Hold On",
+  "artist": "Wilson Phillips",
+  "rank": 558173
+ },
+ "It Must Have Been Love|Roxette": {
+  "id": 3098301,
+  "title": "It Must Have Been Love",
+  "artist": "Roxette",
+  "rank": 861281
+ },
+ "Joyride|Roxette": null,
+ "Nothing Compares 2 U|Sinéad O'Connor": {
+  "id": 1787569267,
+  "title": "Nothing Compares 2 U",
+  "artist": "Sinéad O'Connor",
+  "rank": 831988
+ },
+ "Poison|Bell Biv DeVoe": {
+  "id": 765887552,
+  "title": "Poison",
+  "artist": "Bell Biv DeVoe",
+  "rank": 659079
+ },
+ "Vogue|Madonna": null,
+ "Ray of Light|Madonna": {
+  "id": 778704,
+  "title": "Ray of Light",
+  "artist": "Madonna",
+  "rank": 580288
+ },
+ "Blaze of Glory|Jon Bon Jovi": {
+  "id": 1104054,
+  "title": "Blaze Of Glory",
+  "artist": "Jon Bon Jovi",
+  "rank": 660901
+ },
+ "The Power|Snap!": null,
+ "Rhythm Is a Dancer|Snap!": {
+  "id": 3785942552,
+  "title": "Rhythm Is a Dancer",
+  "artist": "SNAP!",
+  "rank": 825702
+ },
+ "Step by Step|New Kids on the Block": {
+  "id": 1065849,
+  "title": "Step by Step",
+  "artist": "New Kids On The Block",
+  "rank": 579559
+ },
+ "2 Legit 2 Quit|MC Hammer": null,
+ "Enjoy the Silence|Depeche Mode": {
+  "id": 68515055,
+  "title": "Enjoy the Silence",
+  "artist": "Depeche Mode",
+  "rank": 963501
+ },
+ "King of Wishful Thinking|Go West": null,
+ "Epic|Faith No More": {
+  "id": 3590156,
+  "title": "Epic",
+  "artist": "Faith No More",
+  "rank": 655174
+ },
+ "Groove Is in the Heart|Deee-Lite": {
+  "id": 75070408,
+  "title": "Groove Is in the Heart",
+  "artist": "Deee-Lite",
+  "rank": 705416
+ },
+ "Unbelievable|EMF": null,
+ "Freedom! '90|George Michael": {
+  "id": 10392088,
+  "title": "Freedom! '90",
+  "artist": "George Michael",
+  "rank": 792096
+ },
+ "Fastlove|George Michael": {
+  "id": 1837587107,
+  "title": "Fastlove",
+  "artist": "George Michael",
+  "rank": 450595
+ },
+ "(Everything I Do) I Do It for You|Bryan Adams": {
+  "id": 457273802,
+  "title": "(Everything I Do) I Do It For You",
+  "artist": "Bryan Adams",
+  "rank": 431208
+ },
+ "I Wanna Sex You Up|Color Me Badd": {
+  "id": 846226,
+  "title": "I Wanna Sex You Up",
+  "artist": "Color Me Badd",
+  "rank": 561408
+ },
+ "All 4 Love|Color Me Badd": null,
+ "Gonna Make You Sweat|C+C Music Factory": null,
+ "More Than Words|Extreme": {
+  "id": 1579730,
+  "title": "More Than Words",
+  "artist": "Extreme",
+  "rank": 652747
+ },
+ "Right Here, Right Now|Jesus Jones": {
+  "id": 3109370,
+  "title": "Right Here Right Now",
+  "artist": "Jesus Jones",
+  "rank": 409668
+ },
+ "Good Vibrations|Marky Mark and the Funky Bunch": {
+  "id": 720608682,
+  "title": "Good Vibrations",
+  "artist": "Marky Mark And The Funky Bunch",
+  "rank": 479574
+ },
+ "Losing My Religion|R.E.M.": {
+  "id": 136334560,
+  "title": "Losing My Religion",
+  "artist": "R.E.M.",
+  "rank": 973013
+ },
+ "Shiny Happy People|R.E.M.": {
+  "id": 136339500,
+  "title": "Shiny Happy People",
+  "artist": "R.E.M.",
+  "rank": 810913
+ },
+ "It Ain't Over 'til It's Over|Lenny Kravitz": {
+  "id": 3151232,
+  "title": "It Ain't Over 'Til It's Over",
+  "artist": "Lenny Kravitz",
+  "rank": 817667
+ },
+ "Fly Away|Lenny Kravitz": {
+  "id": 3129589,
+  "title": "Fly Away",
+  "artist": "Lenny Kravitz",
+  "rank": 636885
+ },
+ "Boom! Shake the Room|DJ Jazzy Jeff & The Fresh Prince": {
+  "id": 546827,
+  "title": "Boom! Shake the Room",
+  "artist": "DJ Jazzy Jeff & The Fresh Prince",
+  "rank": 406383
+ },
+ "Wind of Change|Scorpions": {
+  "id": 927900,
+  "title": "Wind Of Change",
+  "artist": "Scorpions",
+  "rank": 916862
+ },
+ "I Touch Myself|Divinyls": {
+  "id": 3152715,
+  "title": "I Touch Myself",
+  "artist": "Divinyls",
+  "rank": 592392
+ },
+ "Something to Talk About|Bonnie Raitt": {
+  "id": 3151932,
+  "title": "Something To Talk About",
+  "artist": "Bonnie Raitt",
+  "rank": 356915
+ },
+ "I Can't Make You Love Me|Bonnie Raitt": {
+  "id": 3151933,
+  "title": "I Can't Make You Love Me",
+  "artist": "Bonnie Raitt",
+  "rank": 557280
+ },
+ "Crazy|Seal": null,
+ "Kiss from a Rose|Seal": {
+  "id": 730428,
+  "title": "Kiss from a Rose",
+  "artist": "Seal",
+  "rank": 815689
+ },
+ "O.P.P.|Naughty by Nature": {
+  "id": 1584432772,
+  "title": "O.P.P",
+  "artist": "Naughty By Nature",
+  "rank": 512739
+ },
+ "Hip Hop Hooray|Naughty by Nature": {
+  "id": 1584431742,
+  "title": "Hip Hop Hooray",
+  "artist": "Naughty By Nature",
+  "rank": 617081
+ },
+ "Baby Baby|Amy Grant": {
+  "id": 3145500,
+  "title": "Baby, Baby",
+  "artist": "Amy Grant",
+  "rank": 384710
+ },
+ "I've Been Thinking About You|Londonbeat": {
+  "id": 992292,
+  "title": "I've Been Thinking About You",
+  "artist": "Londonbeat",
+  "rank": 651752
+ },
+ "The One and Only|Chesney Hawkes": {
+  "id": 1787674467,
+  "title": "The One and Only",
+  "artist": "Chesney Hawkes",
+  "rank": 517162
+ },
+ "Rush Rush|Paula Abdul": {
+  "id": 3311534,
+  "title": "Rush Rush",
+  "artist": "Paula Abdul",
+  "rank": 511584
+ },
+ "End of the Road|Boyz II Men": {
+  "id": 2426056,
+  "title": "End Of The Road",
+  "artist": "Boyz II Men",
+  "rank": 758114
+ },
+ "I'll Make Love to You|Boyz II Men": {
+  "id": 7314701,
+  "title": "I'll Make Love To You",
+  "artist": "Boyz II Men",
+  "rank": 578748
+ },
+ "Baby Got Back|Sir Mix-a-Lot": null,
+ "Save the Best for Last|Vanessa Williams": {
+  "id": 1121716,
+  "title": "Save The Best For Last",
+  "artist": "Vanessa Williams",
+  "rank": 528185
+ },
+ "Colors of the Wind|Vanessa Williams": null,
+ "Tears in Heaven|Eric Clapton": {
+  "id": 1933842237,
+  "title": "Tears in Heaven",
+  "artist": "Eric Clapton",
+  "rank": 762286
+ },
+ "Change the World|Eric Clapton": {
+  "id": 1940201257,
+  "title": "Change the World",
+  "artist": "Eric Clapton",
+  "rank": 645046
+ },
+ "My Lovin' (You're Never Gonna Get It)|En Vogue": {
+  "id": 772247,
+  "title": "My Lovin' (You're Never Gonna Get It)",
+  "artist": "En Vogue",
+  "rank": 560089
+ },
+ "Don't Let Go (Love)|En Vogue": {
+  "id": 772257,
+  "title": "Don't Let Go (Love)",
+  "artist": "En Vogue",
+  "rank": 652161
+ },
+ "Under the Bridge|Red Hot Chili Peppers": {
+  "id": 785176,
+  "title": "Under the Bridge",
+  "artist": "Red Hot Chili Peppers",
+  "rank": 951375
+ },
+ "Scar Tissue|Red Hot Chili Peppers": {
+  "id": 725254,
+  "title": "Scar Tissue",
+  "artist": "Red Hot Chili Peppers",
+  "rank": 914445
+ },
+ "I Love Your Smile|Shanice": {
+  "id": 7331640,
+  "title": "I Love Your Smile",
+  "artist": "Shanice",
+  "rank": 464078
+ },
+ "To Be with You|Mr. Big": {
+  "id": 394510092,
+  "title": "To Be With You",
+  "artist": "Mr. Big",
+  "rank": 532500
+ },
+ "I'm Too Sexy|Right Said Fred": {
+  "id": 2625962812,
+  "title": "I'm Too Sexy",
+  "artist": "Right Said Fred",
+  "rank": 559935
+ },
+ "Black or White|Michael Jackson": {
+  "id": 15593566,
+  "title": "Black or White",
+  "artist": "Michael Jackson",
+  "rank": 891451
+ },
+ "You Are Not Alone|Michael Jackson": {
+  "id": 8164649,
+  "title": "You Are Not Alone",
+  "artist": "Michael Jackson",
+  "rank": 812446
+ },
+ "Achy Breaky Heart|Billy Ray Cyrus": {
+  "id": 921154,
+  "title": "Achy Breaky Heart",
+  "artist": "Billy Ray Cyrus",
+  "rank": 599568
+ },
+ "November Rain|Guns N' Roses": {
+  "id": 1999223997,
+  "title": "November Rain",
+  "artist": "Guns N' Roses",
+  "rank": 688275
+ },
+ "Life Is a Highway|Tom Cochrane": {
+  "id": 3182179,
+  "title": "Life Is A Highway",
+  "artist": "Tom Cochrane",
+  "rank": 574904
+ },
+ "Finally|CeCe Peniston": {
+  "id": 712071792,
+  "title": "Finally",
+  "artist": "CeCe Peniston",
+  "rank": 471906
+ },
+ "Jump Around|House of Pain": {
+  "id": 1584589772,
+  "title": "Jump Around",
+  "artist": "House Of Pain",
+  "rank": 751766
+ },
+ "Smells Like Teen Spirit|Nirvana": {
+  "id": 605632792,
+  "title": "Smells Like Teen Spirit",
+  "artist": "Shaka Ponk",
+  "rank": 761584
+ },
+ "Heart-Shaped Box|Nirvana": {
+  "id": 70466227,
+  "title": "Heart-Shaped Box",
+  "artist": "Nirvana",
+  "rank": 792382
+ },
+ "Damn I Wish I Was Your Lover|Sophie B. Hawkins": {
+  "id": 13160625,
+  "title": "Damn I Wish I Was Your Lover",
+  "artist": "Sophie B. Hawkins",
+  "rank": 472006
+ },
+ "As I Lay Me Down|Sophie B. Hawkins": {
+  "id": 609209,
+  "title": "As I Lay Me Down",
+  "artist": "Sophie B. Hawkins",
+  "rank": 403845
+ },
+ "Mr. Wendal|Arrested Development": {
+  "id": 7821160,
+  "title": "Mr. Wendal",
+  "artist": "Arrested Development",
+  "rank": 330490
+ },
+ "Stay|Shakespears Sister": {
+  "id": 432716472,
+  "title": "Stay",
+  "artist": "Shakespears Sister",
+  "rank": 516368
+ },
+ "I Can't Dance|Genesis": {
+  "id": 14637544,
+  "title": "I Can't Dance",
+  "artist": "Genesis",
+  "rank": 821581
+ },
+ "One|U2": null,
+ "Mysterious Ways|U2": {
+  "id": 14343287,
+  "title": "Mysterious Ways",
+  "artist": "U2",
+  "rank": 618387
+ },
+ "Friday I'm in Love|The Cure": {
+  "id": 409670382,
+  "title": "Friday I'm in Love",
+  "artist": "The Cure",
+  "rank": 458896
+ },
+ "Would I Lie to You?|Charles & Eddie": {
+  "id": 1806786907,
+  "title": "Would I Lie To You?",
+  "artist": "Charles & Eddie",
+  "rank": 771612
+ },
+ "Real Love|Mary J. Blige": {
+  "id": 2112268,
+  "title": "Real Love",
+  "artist": "Mary J. Blige",
+  "rank": 565726
+ },
+ "Just Another Day|Jon Secada": {
+  "id": 3359659,
+  "title": "Just Another Day",
+  "artist": "Jon Secada",
+  "rank": 632433
+ },
+ "Let's Get Rocked|Def Leppard": {
+  "id": 449185002,
+  "title": "Let's Get Rocked",
+  "artist": "Def Leppard",
+  "rank": 516577
+ },
+ "I Will Always Love You|Whitney Houston": {
+  "id": 7675403,
+  "title": "I Will Always Love You",
+  "artist": "Whitney Houston",
+  "rank": 852352
+ },
+ "I Have Nothing|Whitney Houston": {
+  "id": 7675404,
+  "title": "I Have Nothing",
+  "artist": "Whitney Houston",
+  "rank": 827825
+ },
+ "Whoomp! (There It Is)|Tag Team": null,
+ "Can't Help Falling in Love|UB40": null,
+ "That's the Way Love Goes|Janet Jackson": {
+  "id": 3501645,
+  "title": "That's The Way Love Goes",
+  "artist": "Janet Jackson",
+  "rank": 659246
+ },
+ "Together Again|Janet Jackson": {
+  "id": 1939641407,
+  "title": "Together Again",
+  "artist": "Janet Jackson",
+  "rank": 666033
+ },
+ "Weak|SWV": null,
+ "Dreamlover|Mariah Carey": {
+  "id": 2442224765,
+  "title": "Dreamlover",
+  "artist": "Mariah Carey",
+  "rank": 385140
+ },
+ "Rump Shaker|Wreckx-n-Effect": null,
+ "Show Me Love|Robin S.": {
+  "id": 6628158,
+  "title": "Show Me Love",
+  "artist": "Robin S",
+  "rank": 815517
+ },
+ "Runaway Train|Soul Asylum": {
+  "id": 857997,
+  "title": "Runaway Train",
+  "artist": "Soul Asylum",
+  "rank": 455981
+ },
+ "The River of Dreams|Billy Joel": {
+  "id": 831291,
+  "title": "The River of Dreams",
+  "artist": "Billy Joel",
+  "rank": 596876
+ },
+ "Two Princes|Spin Doctors": {
+  "id": 831294,
+  "title": "Two Princes",
+  "artist": "Spin Doctors",
+  "rank": 813515
+ },
+ "Ordinary World|Duran Duran": {
+  "id": 3130430,
+  "title": "Ordinary World",
+  "artist": "Duran Duran",
+  "rank": 825395
+ },
+ "Come Undone|Duran Duran": {
+  "id": 3166606,
+  "title": "Come Undone",
+  "artist": "Duran Duran",
+  "rank": 690789
+ },
+ "I'd Do Anything for Love|Meat Loaf": null,
+ "What's Up?|4 Non Blondes": {
+  "id": 2184743,
+  "title": "What's Up?",
+  "artist": "4 Non Blondes",
+  "rank": 969168
+ },
+ "All That She Wants|Ace of Base": {
+  "id": 94676692,
+  "title": "All That She Wants",
+  "artist": "Ace of Base",
+  "rank": 841076
+ },
+ "The Sign|Ace of Base": {
+  "id": 93851026,
+  "title": "The Sign",
+  "artist": "Ace of Base",
+  "rank": 768803
+ },
+ "Cryin'|Aerosmith": null,
+ "I Don't Want to Miss a Thing|Aerosmith": {
+  "id": 624823,
+  "title": "I Don't Want To Miss A Thing",
+  "artist": "Aerosmith",
+  "rank": 904734
+ },
+ "Sweat (A La La La La Long)|Inner Circle": {
+  "id": 2557399742,
+  "title": "Sweat (A La La La La Long)",
+  "artist": "Inner Circle",
+  "rank": 728768
+ },
+ "What Is Love|Haddaway": {
+  "id": 3786149242,
+  "title": "What Is Love",
+  "artist": "Haddaway",
+  "rank": 907443
+ },
+ "Fields of Gold|Sting": {
+  "id": 2525867,
+  "title": "Fields Of Gold",
+  "artist": "Sting",
+  "rank": 779655
+ },
+ "Hey Jealousy|Gin Blossoms": {
+  "id": 2448344,
+  "title": "Hey Jealousy",
+  "artist": "Gin Blossoms",
+  "rank": 380989
+ },
+ "No Rain|Blind Melon": {
+  "id": 3364368,
+  "title": "No Rain",
+  "artist": "Blind Melon",
+  "rank": 655015
+ },
+ "I Swear|All-4-One": {
+  "id": 4086654,
+  "title": "I Swear",
+  "artist": "All-4-One",
+  "rank": 641790
+ },
+ "The Power of Love|Celine Dion": {
+  "id": 70627953,
+  "title": "The Power of Love",
+  "artist": "Céline Dion",
+  "rank": 808526
+ },
+ "My Heart Will Go On|Celine Dion": {
+  "id": 14552280,
+  "title": "My Heart Will Go On",
+  "artist": "Céline Dion",
+  "rank": 852618
+ },
+ "Stay (I Missed You)|Lisa Loeb": {
+  "id": 393731742,
+  "title": "Stay (I Missed You)",
+  "artist": "Lisa Loeb",
+  "rank": 442322
+ },
+ "Breathe Again|Toni Braxton": {
+  "id": 1047761,
+  "title": "Breathe Again",
+  "artist": "Toni Braxton",
+  "rank": 548128
+ },
+ "Un-Break My Heart|Toni Braxton": {
+  "id": 67163992,
+  "title": "Un-Break My Heart",
+  "artist": "Toni Braxton",
+  "rank": 764848
+ },
+ "Whatta Man|Salt-n-Pepa": null,
+ "Shoop|Salt-n-Pepa": null,
+ "Can You Feel the Love Tonight|Elton John": {
+  "id": 81105460,
+  "title": "Can You Feel the Love Tonight",
+  "artist": "Elton John",
+  "rank": 486095
+ },
+ "Baby, I Love Your Way|Big Mountain": {
+  "id": 846215,
+  "title": "Baby, I Love Your Way",
+  "artist": "Big Mountain",
+  "rank": 773552
+ },
+ "Shine|Collective Soul": {
+  "id": 1444387612,
+  "title": "Shine",
+  "artist": "Collective Soul",
+  "rank": 619446
+ },
+ "Return to Innocence|Enigma": {
+  "id": 3132752,
+  "title": "Return To Innocence",
+  "artist": "Enigma",
+  "rank": 632489
+ },
+ "All I Wanna Do|Sheryl Crow": {
+  "id": 922014,
+  "title": "All I Wanna Do",
+  "artist": "Sheryl Crow",
+  "rank": 708704
+ },
+ "If It Makes You Happy|Sheryl Crow": {
+  "id": 104621822,
+  "title": "If It Makes You Happy",
+  "artist": "Sheryl Crow",
+  "rank": 440547
+ },
+ "Mmm Mmm Mmm Mmm|Crash Test Dummies": {
+  "id": 15606414,
+  "title": "Mmm Mmm Mmm Mmm",
+  "artist": "Crash Test Dummies",
+  "rank": 809485
+ },
+ "Linger|The Cranberries": null,
+ "Zombie|The Cranberries": null,
+ "Loser|Beck": null,
+ "Streets of Philadelphia|Bruce Springsteen": {
+  "id": 552942362,
+  "title": "Streets of Philadelphia",
+  "artist": "Bruce Springsteen",
+  "rank": 873530
+ },
+ "Another Night|Real McCoy": {
+  "id": 1042543,
+  "title": "Another Night",
+  "artist": "Real McCoy",
+  "rank": 690816
+ },
+ "I Can See Clearly Now|Jimmy Cliff": {
+  "id": 1023566,
+  "title": "I Can See Clearly Now",
+  "artist": "Jimmy Cliff",
+  "rank": 706751
+ },
+ "Always|Bon Jovi": {
+  "id": 538586982,
+  "title": "Always",
+  "artist": "Bon Jovi",
+  "rank": 818575
+ },
+ "Here Comes the Hotstepper|Ini Kamoze": {
+  "id": 13211888,
+  "title": "Here Comes the Hotstepper",
+  "artist": "Ini Kamoze",
+  "rank": 754978
+ },
+ "Mr. Vain|Culture Beat": {
+  "id": 17347911,
+  "title": "Mr. Vain",
+  "artist": "Culture Beat",
+  "rank": 783450
+ },
+ "Black Hole Sun|Soundgarden": {
+  "id": 78631539,
+  "title": "Black Hole Sun",
+  "artist": "Soundgarden",
+  "rank": 870385
+ },
+ "Basket Case|Green Day": {
+  "id": 678044,
+  "title": "Basket Case",
+  "artist": "Green Day",
+  "rank": 883330
+ },
+ "When I Come Around|Green Day": {
+  "id": 678053,
+  "title": "When I Come Around",
+  "artist": "Green Day",
+  "rank": 714307
+ },
+ "Come Out and Play|The Offspring": {
+  "id": 378299591,
+  "title": "Come Out and Play",
+  "artist": "The Offspring",
+  "rank": 849860
+ },
+ "Pretty Fly (for a White Guy)|The Offspring": {
+  "id": 137233982,
+  "title": "Pretty Fly (For A White Guy)",
+  "artist": "The Offspring",
+  "rank": 829795
+ },
+ "Come to My Window|Melissa Etheridge": null,
+ "Waterfalls|TLC": null,
+ "No Scrubs|TLC": {
+  "id": 1075781,
+  "title": "No Scrubs",
+  "artist": "TLC",
+  "rank": 968382
+ },
+ "Always Be My Baby|Mariah Carey": {
+  "id": 1012940,
+  "title": "Always Be My Baby",
+  "artist": "Mariah Carey",
+  "rank": 664275
+ },
+ "This Is How We Do It|Montell Jordan": {
+  "id": 2522953,
+  "title": "This Is How We Do It",
+  "artist": "Montell Jordan",
+  "rank": 674517
+ },
+ "Run-Around|Blues Traveler": {
+  "id": 1168330,
+  "title": "Run-Around",
+  "artist": "Blues Traveler",
+  "rank": 467475
+ },
+ "Hook|Blues Traveler": {
+  "id": 2285409,
+  "title": "Hook",
+  "artist": "Blues Traveler",
+  "rank": 426771
+ },
+ "You Gotta Be|Des'ree": {
+  "id": 866837,
+  "title": "You Gotta Be",
+  "artist": "Des'ree",
+  "rank": 681969
+ },
+ "Hold My Hand|Hootie & the Blowfish": {
+  "id": 4086674,
+  "title": "Hold My Hand",
+  "artist": "Hootie & The Blowfish",
+  "rank": 413138
+ },
+ "Only Wanna Be with You|Hootie & the Blowfish": {
+  "id": 4086676,
+  "title": "Only Wanna Be With You",
+  "artist": "Hootie & The Blowfish",
+  "rank": 504972
+ },
+ "I Got 5 on It|Luniz": {
+  "id": 3638823802,
+  "title": "I Got 5 On It",
+  "artist": "Luniz",
+  "rank": 425877
+ },
+ "Shy Guy|Diana King": {
+  "id": 13165731,
+  "title": "Shy Guy",
+  "artist": "Diana King",
+  "rank": 619998
+ },
+ "Back for Good|Take That": {
+  "id": 848836952,
+  "title": "Back for Good",
+  "artist": "Take That",
+  "rank": 710195
+ },
+ "The Rhythm of the Night|Corona": {
+  "id": 3413806581,
+  "title": "The Rhythm Of The Night",
+  "artist": "Corona",
+  "rank": 823211
+ },
+ "Cotton Eye Joe|Rednex": {
+  "id": 419139102,
+  "title": "Cotton Eye Joe",
+  "artist": "Rednex",
+  "rank": 813442
+ },
+ "I'll Stand by You|The Pretenders": {
+  "id": 3590282,
+  "title": "I'll Stand by You",
+  "artist": "Pretenders",
+  "rank": 840707
+ },
+ "Roll to Me|Del Amitri": null,
+ "I'll Be There for You|The Rembrandts": {
+  "id": 6161511,
+  "title": "I'll Be There for You",
+  "artist": "The Rembrandts",
+  "rank": 424071
+ },
+ "You Oughta Know|Alanis Morissette": {
+  "id": 109843288,
+  "title": "You Oughta Know",
+  "artist": "Alanis Morissette",
+  "rank": 708760
+ },
+ "Ironic|Alanis Morissette": {
+  "id": 789250,
+  "title": "Ironic",
+  "artist": "Alanis Morissette",
+  "rank": 814470
+ },
+ "Lump|The Presidents of the United States of America": {
+  "id": 3719301132,
+  "title": "Lump",
+  "artist": "The Presidents of the United States of America",
+  "rank": 672179
+ },
+ "Glycerine|Bush": null,
+ "Lightning Crashes|Live": {
+  "id": 2523713,
+  "title": "Lightning Crashes",
+  "artist": "Live",
+  "rank": 424880
+ },
+ "Good|Better Than Ezra": {
+  "id": 5271867,
+  "title": "Good",
+  "artist": "Better Than Ezra",
+  "rank": 384220
+ },
+ "Macarena|Los del Río": {
+  "id": 990761,
+  "title": "Macarena",
+  "artist": "Los Del Río",
+  "rank": 693005
+ },
+ "Give Me One Reason|Tracy Chapman": {
+  "id": 2477838,
+  "title": "Give Me One Reason",
+  "artist": "Tracy Chapman",
+  "rank": 687875
+ },
+ "Tha Crossroads|Bone Thugs-n-Harmony": {
+  "id": 134651738,
+  "title": "Tha Crossroads",
+  "artist": "Bone Thugs-N-Harmony",
+  "rank": 593495
+ },
+ "I Love You Always Forever|Donna Lewis": {
+  "id": 846048,
+  "title": "I Love You Always Forever",
+  "artist": "Donna Lewis",
+  "rank": 759412
+ },
+ "C'mon N' Ride It (The Train)|Quad City DJ's": null,
+ "Missing|Everything but the Girl": {
+  "id": 1787737867,
+  "title": "Missing",
+  "artist": "Everything But The Girl",
+  "rank": 760384
+ },
+ "Be My Lover|La Bouche": {
+  "id": 4096754,
+  "title": "Be My Lover",
+  "artist": "La Bouche",
+  "rank": 808872
+ },
+ "Iris|Goo Goo Dolls": {
+  "id": 4290138,
+  "title": "Iris",
+  "artist": "The Goo Goo Dolls",
+  "rank": 944560
+ },
+ "Slide|Goo Goo Dolls": {
+  "id": 2680857,
+  "title": "Slide",
+  "artist": "The Goo Goo Dolls",
+  "rank": 571622
+ },
+ "Where Do You Go|No Mercy": {
+  "id": 1044489,
+  "title": "Where Do You Go",
+  "artist": "No Mercy",
+  "rank": 595350
+ },
+ "One of Us|Joan Osborne": {
+  "id": 2463249,
+  "title": "One Of Us",
+  "artist": "Joan Osborne",
+  "rank": 843075
+ },
+ "Breakfast at Tiffany's|Deep Blue Something": {
+  "id": 2315711,
+  "title": "Breakfast At Tiffany's",
+  "artist": "Deep Blue Something",
+  "rank": 644317
+ },
+ "No Diggity|Blackstreet": {
+  "id": 916496,
+  "title": "No Diggity",
+  "artist": "Blackstreet",
+  "rank": 800717
+ },
+ "1979|The Smashing Pumpkins": {
+  "id": 68976286,
+  "title": "1979",
+  "artist": "The Smashing Pumpkins",
+  "rank": 783978
+ },
+ "Wonderwall|Oasis": null,
+ "Don't Look Back in Anger|Oasis": {
+  "id": 985722002,
+  "title": "Don't Look Back In Anger",
+  "artist": "Oasis",
+  "rank": 905159
+ },
+ "Pony|Ginuwine": null,
+ "My Boo|Ghost Town DJ's": null,
+ "Just a Girl|No Doubt": {
+  "id": 24246271,
+  "title": "Just A Girl",
+  "artist": "No Doubt",
+  "rank": 789630
+ },
+ "Don't Speak|No Doubt": {
+  "id": 24246391,
+  "title": "Don't Speak",
+  "artist": "No Doubt",
+  "rank": 933484
+ },
+ "Killing Me Softly|Fugees": null,
+ "Ready or Not|Fugees": {
+  "id": 869547,
+  "title": "Ready or Not",
+  "artist": "Fugees",
+  "rank": 794619
+ },
+ "Lovefool|The Cardigans": null,
+ "What I Got|Sublime": {
+  "id": 127245037,
+  "title": "What I Got",
+  "artist": "Sublime",
+  "rank": 617674
+ },
+ "Firestarter|The Prodigy": null,
+ "Breathe|The Prodigy": null,
+ "Counting Blue Cars|Dishwalla": null,
+ "You Were Meant for Me|Jewel": {
+  "id": 1444389232,
+  "title": "You Were Meant For Me",
+  "artist": "Jewel",
+  "rank": 436690
+ },
+ "Return of the Mack|Mark Morrison": {
+  "id": 703748,
+  "title": "Return of the Mack",
+  "artist": "Mark Morrison",
+  "rank": 764983
+ },
+ "How Do I Live|LeAnn Rimes": {
+  "id": 75778882,
+  "title": "How Do I Live",
+  "artist": "LeAnn Rimes",
+  "rank": 510981
+ },
+ "Wannabe|Spice Girls": {
+  "id": 3133738,
+  "title": "Wannabe",
+  "artist": "Spice Girls",
+  "rank": 952990
+ },
+ "Say You'll Be There|Spice Girls": {
+  "id": 3133739,
+  "title": "Say You'll Be There",
+  "artist": "Spice Girls",
+  "rank": 647029
+ },
+ "I Want It That Way|Backstreet Boys": {
+  "id": 13141170,
+  "title": "I Want It That Way",
+  "artist": "Backstreet Boys",
+  "rank": 899965
+ },
+ "Everybody (Backstreet's Back)|Backstreet Boys": {
+  "id": 15608663,
+  "title": "Everybody (Backstreet's Back)",
+  "artist": "Backstreet Boys",
+  "rank": 852799
+ },
+ "MMMBop|Hanson": null,
+ "You Make Me Wanna...|Usher": {
+  "id": 1909711527,
+  "title": "You Make Me Wanna...",
+  "artist": "USHER",
+  "rank": 648475
+ },
+ "Semi-Charmed Life|Third Eye Blind": {
+  "id": 685709,
+  "title": "Semi-Charmed Life",
+  "artist": "Third Eye Blind",
+  "rank": 619847
+ },
+ "Jumper|Third Eye Blind": {
+  "id": 4111781,
+  "title": "Jumper",
+  "artist": "Third Eye Blind",
+  "rank": 483826
+ },
+ "Barely Breathing|Duncan Sheik": {
+  "id": 3820033,
+  "title": "Barely Breathing",
+  "artist": "Duncan Sheik",
+  "rank": 401570
+ },
+ "The Freshmen|The Verve Pipe": {
+  "id": 15397348,
+  "title": "The Freshmen",
+  "artist": "The Verve Pipe",
+  "rank": 453232
+ },
+ "I Want You|Savage Garden": {
+  "id": 117262948,
+  "title": "I Want You",
+  "artist": "Savage Garden",
+  "rank": 549251
+ },
+ "Truly Madly Deeply|Savage Garden": {
+  "id": 2167986,
+  "title": "Truly Madly Deeply",
+  "artist": "Savage Garden",
+  "rank": 747562
+ },
+ "All for You|Sister Hazel": {
+  "id": 1563626,
+  "title": "All For You",
+  "artist": "Sister Hazel",
+  "rank": 501945
+ },
+ "Where Have All the Cowboys Gone?|Paula Cole": {
+  "id": 767861,
+  "title": "Where Have All the Cowboys Gone ?",
+  "artist": "Paula Cole",
+  "rank": 384608
+ },
+ "I Don't Want to Wait|Paula Cole": {
+  "id": 3667834,
+  "title": "I Don't Want to Wait",
+  "artist": "Paula Cole",
+  "rank": 605303
+ },
+ "Sunny Came Home|Shawn Colvin": {
+  "id": 13176748,
+  "title": "Sunny Came Home",
+  "artist": "Shawn Colvin",
+  "rank": 326583
+ },
+ "Building a Mystery|Sarah McLachlan": null,
+ "Angel|Sarah McLachlan": null,
+ "Your Woman|White Town": {
+  "id": 3802592782,
+  "title": "Your Woman",
+  "artist": "White Town",
+  "rank": 790602
+ },
+ "Tubthumping|Chumbawamba": null,
+ "On & On|Erykah Badu": {
+  "id": 1123844,
+  "title": "On & On",
+  "artist": "Erykah Badu",
+  "rank": 706731
+ },
+ "Barbie Girl|Aqua": {
+  "id": 1115044,
+  "title": "Barbie Girl",
+  "artist": "Aqua",
+  "rank": 823656
+ },
+ "One Headlight|The Wallflowers": {
+  "id": 2193499,
+  "title": "One Headlight",
+  "artist": "The Wallflowers",
+  "rank": 669578
+ },
+ "Push|Matchbox Twenty": {
+  "id": 72189644,
+  "title": "Push",
+  "artist": "Matchbox Twenty",
+  "rank": 630895
+ },
+ "Fly|Sugar Ray": {
+  "id": 6586787,
+  "title": "Fly",
+  "artist": "Sugar Ray",
+  "rank": 566329
+ },
+ "Every Morning|Sugar Ray": {
+  "id": 4288270,
+  "title": "Every Morning",
+  "artist": "Sugar Ray",
+  "rank": 591059
+ },
+ "Walkin' on the Sun|Smash Mouth": {
+  "id": 917719,
+  "title": "Walkin' On The Sun",
+  "artist": "Smash Mouth",
+  "rank": 642549
+ },
+ "All Star|Smash Mouth": {
+  "id": 917717,
+  "title": "All Star",
+  "artist": "Smash Mouth",
+  "rank": 807187
+ },
+ "How Bizarre|OMC": {
+  "id": 83924705,
+  "title": "How Bizarre",
+  "artist": "OMC",
+  "rank": 635829
+ },
+ "The Impression That I Get|The Mighty Mighty Bosstones": {
+  "id": 2485997701,
+  "title": "The Impression That I Get",
+  "artist": "The Mighty Mighty Bosstones",
+  "rank": 440443
+ },
+ "Too Close|Next": {
+  "id": 1043576,
+  "title": "Too Close",
+  "artist": "Next",
+  "rank": 621796
+ },
+ "The Boy Is Mine|Brandy": {
+  "id": 662355,
+  "title": "The Boy Is Mine",
+  "artist": "Brandy",
+  "rank": 850152
+ },
+ "You're Still the One|Shania Twain": {
+  "id": 731732292,
+  "title": "You're Still The One",
+  "artist": "Shania Twain",
+  "rank": 778504
+ },
+ "Man! I Feel Like a Woman!|Shania Twain": {
+  "id": 537991732,
+  "title": "Man! I Feel Like A Woman!",
+  "artist": "Shania Twain",
+  "rank": 789123
+ },
+ "All My Life|K-Ci & JoJo": null,
+ "No, No, No|Destiny's Child": null,
+ "Bills, Bills, Bills|Destiny's Child": {
+  "id": 580889,
+  "title": "Bills, Bills, Bills",
+  "artist": "Destiny's Child",
+  "rank": 753973
+ },
+ "Crush|Jennifer Paige": {
+  "id": 67576433,
+  "title": "Crush",
+  "artist": "Jennifer Paige",
+  "rank": 360545
+ },
+ "This Kiss|Faith Hill": {
+  "id": 2680838,
+  "title": "This Kiss",
+  "artist": "Faith Hill",
+  "rank": 497408
+ },
+ "Sex and Candy|Marcy Playground": null,
+ "I Want You Back|*NSYNC": {
+  "id": 1022536,
+  "title": "I Want You Back",
+  "artist": "*NSYNC",
+  "rank": 719606
+ },
+ "Never Ever|All Saints": {
+  "id": 706847,
+  "title": "Never Ever",
+  "artist": "All Saints",
+  "rank": 694757
+ },
+ "One Week|Barenaked Ladies": {
+  "id": 13805977,
+  "title": "One Week",
+  "artist": "Barenaked Ladies",
+  "rank": 505795
+ },
+ "I'll Be|Edwin McCain": {
+  "id": 6461705,
+  "title": "I'll Be",
+  "artist": "Edwin McCain",
+  "rank": 419932
+ },
+ "Bitter Sweet Symphony|The Verve": {
+  "id": 398570642,
+  "title": "Bitter Sweet Symphony",
+  "artist": "The Verve",
+  "rank": 909502
+ },
+ "Torn|Natalie Imbruglia": {
+  "id": 992131,
+  "title": "Torn",
+  "artist": "Natalie Imbruglia",
+  "rank": 863129
+ },
+ "The Way|Fastball": null,
+ "Closing Time|Semisonic": {
+  "id": 546248912,
+  "title": "Closing Time",
+  "artist": "Semisonic",
+  "rank": 654871
+ },
+ "Inside Out|Eve 6": {
+  "id": 2311279,
+  "title": "Inside Out",
+  "artist": "Eve 6",
+  "rank": 454917
+ },
+ "Kiss the Rain|Billie Myers": {
+  "id": 2298539,
+  "title": "Kiss The Rain",
+  "artist": "Billie Myers",
+  "rank": 468039
+ },
+ "Save Tonight|Eagle-Eye Cherry": {
+  "id": 15598892,
+  "title": "Save Tonight",
+  "artist": "Eagle-Eye Cherry",
+  "rank": 444739
+ },
+ "C'est la Vie|B*Witched": {
+  "id": 13146474,
+  "title": "C'est la Vie",
+  "artist": "B*Witched",
+  "rank": 455191
+ },
+ "Brimful of Asha|Cornershop": null,
+ "Believe|Cher": null,
+ "...Baby One More Time|Britney Spears": {
+  "id": 540175,
+  "title": "...Baby One More Time",
+  "artist": "Britney Spears",
+  "rank": 956742
+ },
+ "Sometimes|Britney Spears": {
+  "id": 540177,
+  "title": "Sometimes",
+  "artist": "Britney Spears",
+  "rank": 676552
+ },
+ "Kiss Me|Sixpence None the Richer": {
+  "id": 134116940,
+  "title": "Kiss Me",
+  "artist": "Sixpence None The Richer",
+  "rank": 859977
+ },
+ "Genie in a Bottle|Christina Aguilera": {
+  "id": 15627386,
+  "title": "Genie In a Bottle",
+  "artist": "Christina Aguilera",
+  "rank": 839115
+ },
+ "Livin' la Vida Loca|Ricky Martin": {
+  "id": 13704591,
+  "title": "Livin' la Vida Loca",
+  "artist": "Ricky Martin",
+  "rank": 713429
+ },
+ "Where My Girls At?|702": {
+  "id": 1583246,
+  "title": "Where My Girls At",
+  "artist": "702",
+  "rank": 542195
+ },
+ "If You Had My Love|Jennifer Lopez": {
+  "id": 15475926,
+  "title": "If You Had My Love",
+  "artist": "Jennifer Lopez",
+  "rank": 725678
+ },
+ "Bailamos|Enrique Iglesias": {
+  "id": 2279352,
+  "title": "Bailamos",
+  "artist": "Enrique Iglesias",
+  "rank": 620340
+ },
+ "What It's Like|Everlast": {
+  "id": 1586973152,
+  "title": "What It's Like",
+  "artist": "Everlast",
+  "rank": 615515
+ },
+ "Summer Girls|LFO": null,
+ "Doo Wop (That Thing)|Lauryn Hill": {
+  "id": 15586242,
+  "title": "Doo Wop (That Thing)",
+  "artist": "Lauryn Hill",
+  "rank": 836779
+ },
+ "Mambo No. 5|Lou Bega": null,
+ "She's So High|Tal Bachman": {
+  "id": 623469,
+  "title": "She's so High",
+  "artist": "Tal Bachman",
+  "rank": 584118
+ },
+ "Steal My Sunshine|Len": {
+  "id": 82682432,
+  "title": "Steal My Sunshine",
+  "artist": "LEN",
+  "rank": 478102
+ },
+ "I Need to Know|Marc Anthony": {
+  "id": 13175564,
+  "title": "I Need to Know",
+  "artist": "Marc Anthony",
+  "rank": 432795
+ },
+ "Hard Knock Life|Jay-Z": null,
+ "My Own Worst Enemy|Lit": {
+  "id": 967040,
+  "title": "My Own Worst Enemy",
+  "artist": "Lit",
+  "rank": 642170
+ },
+ "Higher|Creed": null,
+ "Learn to Fly|Foo Fighters": {
+  "id": 4311599,
+  "title": "Learn to Fly",
+  "artist": "Foo Fighters",
+  "rank": 771080
+ },
+ "Praise You|Fatboy Slim": {
+  "id": 15686777,
+  "title": "Praise You",
+  "artist": "Fatboy Slim",
+  "rank": 329959
+ },
+ "Blue (Da Ba Dee)|Eiffel 65": {
+  "id": 89629797,
+  "title": "Blue (Da Ba Dee)",
+  "artist": "Eiffel 65",
+  "rank": 841078
+ },
+ "Boom, Boom, Boom, Boom!!|Vengaboys": {
+  "id": 1802253167,
+  "title": "Boom, Boom, Boom, Boom!!",
+  "artist": "Vengaboys",
+  "rank": 725817
+ },
+ "Lullaby|Shawn Mullins": {
+  "id": 70477364,
+  "title": "Lullaby",
+  "artist": "Shawn Mullins",
+  "rank": 369022
+ }
+}

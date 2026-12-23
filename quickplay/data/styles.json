@@ -1,0 +1,11 @@
+{
+  "note": "The art direction test. Each long video gets one of these looks (src/brand/theme.tsx) for its thumbnail and the video itself. They take turns until every look has minVideos videos with click data, then the leaders get more of the uploads each week, and one is locked in when it clearly leads. Only episodes dated `started` or later count: the words on every look changed for 2026-12-23 (the subject first, then the game), so the five videos before that don't. To end the test by hand, set locked to a look; to rest one, take it out of looks.",
+  "started": "2026-12-23",
+  "looks": ["photo", "neon", "retro", "minimal", "sticker"],
+  "minVideos": 2,
+  "windowDays": 14,
+  "lock": {"chance": 0.75, "minVideos": 4, "minDays": 28, "minImpressions": 1500},
+  "weights": null,
+  "weightsFrom": null,
+  "locked": null
+}

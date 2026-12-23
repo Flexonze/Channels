@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-24-rappers",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:00",
+    "title": "Real or Fake: 48 Rappers | Can You Tell When I'm Lying?",
+    "titleOptions": [
+      "Real or Fake: 48 Rappers | Can You Tell When I'm Lying?",
+      "Guess the Rapper: Real Name or Fake? | 48 Rappers",
+      "Rapper Quiz: Real or Fake? 48 Faces, Easy to Impossible"
+    ],
+    "description": "48 rappers, one name each, and some of those names are lies. Say real or fake before the timer runs out. It goes from household names to faces only true hip-hop heads will know.\n\nA new quiz every day on @quickplay-daily\n\nChapters\n0:00 Level 1: Easy\n3:07 Level 2: Medium\n6:03 Level 3: Hard\n7:42 Level 4: Impossible\n8:38 How did you do?\n\nCredits\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Web Summit/Ramsey Cardy/Sportsfile (CC BY 2.0)\nQ2: Gage Skidmore from Surprise, AZ, United States of America (CC BY-SA 4.0)\nQ3, Q48: Adweek (CC BY 3.0)\nQ4: Gage Skidmore (CC BY-SA 3.0)\nQ5: Zach Catanzareti Photo (CC BY 2.0)\nQ6: brinsknaps (CC BY-SA 2.0)\nQ7, Q19, Q34: MILLION DOLLAZ WORTH OF GAME (CC BY 3.0)\nQ8: Gabriel Hutchinson (CC BY-SA 4.0)\nQ10: Colleen Sturtevant (CC BY-SA 4.0)\nQ11: Nate the Director (CC BY-SA 3.0)\nQ12: Jorge Jaramillo (CC BY-SA 4.0)\nQ13: Nicolas Völcker (CC BY-SA 4.0)\nQ14, Q36: Raph_PH (CC BY 4.0)\nQ15: Lexiou WesCudi (CC BY-SA 2.0)\nQ18: Gage Skidmore (CC BY-SA 2.0)\nQ20: Mikamote (CC BY-SA 3.0)\nQ21, Q38: MILLION DOLLAZ WORTH OF GAME (CC BY 4.0)\nQ22: All-Pro Reels (CC BY-SA 2.0)\nQ23: Eric Garcetti (CC BY 2.0)\nQ24: Rick Marshall (CC BY 2.0)\nQ25: HOTSPOTATL (CC BY 3.0)\nQ26: Web Summit (CC BY 2.0)\nQ27: Tripsdubs (CC BY 4.0)\nQ28: Raph_PH (CC BY 2.0)\nQ29: Maryland GovPics (CC BY 2.0)\nQ30: Sidewalks Entertainment (CC BY 3.0)\nQ31: Bandai Namco Entertainment America (CC BY 3.0)\nQ32: Danielle G. Campbell (CC BY-SA 4.0)\nQ33: Philip Nelson from San Antonio, TX, USA (CC BY-SA 2.0)\nQ35: MTV UK (CC BY 3.0)\nQ39: MIT Comparative Media Studies/Writing (CC BY 3.0)\nQ40: Hurstbergn (CC BY 4.0)\nQ41: Tim Blackmon for Galaxy Con (CC BY 2.0)\nQ42: Jasonhm121 (CC BY-SA 4.0)\nQ43: AlfredGoodach (CC BY-SA 4.0)\nQ44: Lygonstreet (CC BY-SA 4.0)\nQ45: Frank Schwichtenberg (CC BY-SA 4.0)\nQ46: Sister Circle TV (CC BY 3.0)\nQ47: Niklas Hellerstedt, Göteborg & Co (CC BY 2.0)",
+    "tags": [
+      "rapper quiz",
+      "guess the rapper",
+      "real or fake",
+      "hip hop quiz",
+      "rap quiz",
+      "guess the celebrity",
+      "music quiz",
+      "hip hop trivia",
+      "rappers",
+      "famous rappers",
+      "quiz",
+      "trivia"
+    ],
+    "thumbnail": "out/thumb.png",
+    "ai": true,
+    "comment": "What did you score out of 103? And which fake name almost got you?"
+  },
+  "shorts": [
+    {
+      "kind": "mini",
+      "file": "out/short-mini.mp4",
+      "duration": "0:48",
+      "title": "Real or fake? 6 rappers, 6 names #shorts",
+      "description": "I name the rapper, you say if I'm lying. #rap #hiphop #quiz\n\nFull quiz: \"Real or Fake: 48 Rappers | Can You Tell When I'm Lying?\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Nate the Director (CC BY-SA 3.0)\nQ3: Lexiou WesCudi (CC BY-SA 2.0)\nQ4: Nicolas Völcker (CC BY-SA 4.0)\nQ5: MILLION DOLLAZ WORTH OF GAME (CC BY 4.0)\nQ6: MILLION DOLLAZ WORTH OF GAME (CC BY 3.0)",
+      "tags": [
+        "rapper quiz",
+        "guess the rapper",
+        "real or fake",
+        "hip hop quiz",
+        "rap quiz",
+        "guess the celebrity",
+        "music quiz",
+        "hip hop trivia",
+        "rappers",
+        "famous rappers",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-mini.png",
+      "ai": true
+    },
+    {
+      "kind": "choices",
+      "file": "out/short-choices.mp4",
+      "duration": "0:44",
+      "title": "Guess the rapper: A, B, C or D? #shorts",
+      "description": "Five rappers, four names each. #rap #hiphop #musicquiz\n\nFull quiz: \"Real or Fake: 48 Rappers | Can You Tell When I'm Lying?\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Web Summit/Ramsey Cardy/Sportsfile (CC BY 2.0)\nQ2: Raph_PH (CC BY 4.0)\nQ4: All-Pro Reels (CC BY-SA 2.0)\nQ5: Bandai Namco Entertainment America (CC BY 3.0)",
+      "tags": [
+        "rapper quiz",
+        "guess the rapper",
+        "real or fake",
+        "hip hop quiz",
+        "rap quiz",
+        "guess the celebrity",
+        "music quiz",
+        "hip hop trivia",
+        "rappers",
+        "famous rappers",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-choices.png",
+      "ai": true
+    },
+    {
+      "kind": "missing-letters",
+      "file": "out/short-missing-letters.mp4",
+      "duration": "0:48",
+      "title": "Guess the rapper with most letters missing #shorts",
+      "description": "Six rappers with most of their names gone. #rap #hiphop #quiz\n\nFull quiz: \"Real or Fake: 48 Rappers | Can You Tell When I'm Lying?\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Zach Catanzareti Photo (CC BY 2.0)\nQ2: Gabriel Hutchinson (CC BY-SA 4.0)\nQ3: Gage Skidmore (CC BY-SA 3.0)\nQ4: Jorge Jaramillo (CC BY-SA 4.0)\nQ5: Danielle G. Campbell (CC BY-SA 4.0)\nQ6: Maryland GovPics (CC BY 2.0)",
+      "tags": [
+        "rapper quiz",
+        "guess the rapper",
+        "real or fake",
+        "hip hop quiz",
+        "rap quiz",
+        "guess the celebrity",
+        "music quiz",
+        "hip hop trivia",
+        "rappers",
+        "famous rappers",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-missing-letters.png",
+      "ai": true
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-18-rap-songs",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:08",
+    "title": "Guess the Rap Song | 50 Hip-Hop Hits from Easy to Impossible",
+    "titleOptions": [
+      "Guess the Rap Song | 50 Hip-Hop Hits from Easy to Impossible",
+      "Rap Quiz: Name 50 Hip-Hop Songs from a Few Seconds",
+      "Can You Name These 50 Rap Songs? Hip-Hop Music Quiz"
+    ],
+    "description": "50 rap songs, from Public Enemy and Ice Cube to Missy Elliott, Drake and Kendrick Lamar. Each one plays for just a few seconds, and the clips get shorter as the levels go up, from six seconds on easy to three on impossible.\n\nSome answers come with a quick story about the song. Keep score and see how many you can name.\n\nChapters\n0:00 Level 1: Easy\n2:56 Level 2: Medium\n5:34 Level 3: Hard\n7:31 Level 4: Impossible\n8:39 How did you do?\n\nCredits\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Carefree\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+    "tags": [
+      "guess the rap song",
+      "rap quiz",
+      "hip hop quiz",
+      "guess the song",
+      "rap song quiz",
+      "rap songs",
+      "hip hop songs",
+      "music quiz",
+      "song quiz",
+      "name that tune",
+      "guess the song challenge",
+      "90s rap",
+      "2000s rap"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 50 rap songs did you name? Post your score and the one you knew from the first second."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:57",
+    "title": "Can you name all 6 of these rap songs? #shorts",
+    "description": "Six rap songs, a few seconds each. All 50 are in the full quiz.\n#rap #hiphop #musicquiz\n\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+    "tags": [
+      "guess the rap song",
+      "rap quiz",
+      "hip hop quiz",
+      "guess the song",
+      "rap song quiz",
+      "rap songs",
+      "hip hop songs",
+      "music quiz",
+      "song quiz",
+      "name that tune",
+      "guess the song challenge",
+      "90s rap",
+      "2000s rap"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

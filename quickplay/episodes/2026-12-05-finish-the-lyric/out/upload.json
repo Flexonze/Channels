@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-05-finish-the-lyric",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:38",
+    "title": "Finish the Lyric | 50 Songs from Easy to Impossible",
+    "titleOptions": [
+      "Finish the Lyric | 50 Songs from Easy to Impossible",
+      "Can You Finish the Lyric? 50 Hit Songs, Easy to Impossible",
+      "Finish the Lyrics Challenge: 50 Songs from Thriller to Taylor Swift"
+    ],
+    "description": "Fifty song lyrics with a few words missing, from 80s classics like Take On Me to recent hits from Taylor Swift and Sabrina Carpenter. Read the line, finish it before the timer runs out, and keep score as the songs go from easy to impossible.\n\nChapters\n0:00 Level 1: Easy\n2:28 Level 2: Medium\n5:07 Level 3: Hard\n7:28 Level 4: Impossible\n9:09 How did you do?\n\nCredits\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Funkorama\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nLyrics via LRCLIB. Lyrics belong to their writers and are quoted for quiz purposes.",
+    "tags": [
+      "finish the lyric",
+      "finish the lyrics",
+      "finish the lyrics challenge",
+      "lyrics quiz",
+      "song quiz",
+      "music quiz",
+      "guess the song",
+      "music trivia",
+      "pop music quiz",
+      "song lyrics",
+      "80s songs",
+      "2020s songs",
+      "quiz",
+      "trivia"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 50 lyrics did you finish? Drop your score below."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:59",
+    "title": "Can you finish all 7 lyrics? #shorts",
+    "description": "Finish each lyric before the timer runs out. #lyrics #musicquiz #finishthelyric\n\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nLyrics via LRCLIB. Lyrics belong to their writers and are quoted for quiz purposes.",
+    "tags": [
+      "finish the lyric",
+      "finish the lyrics",
+      "finish the lyrics challenge",
+      "lyrics quiz",
+      "song quiz",
+      "music quiz",
+      "guess the song",
+      "music trivia",
+      "pop music quiz",
+      "song lyrics",
+      "80s songs",
+      "2020s songs",
+      "quiz",
+      "trivia"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

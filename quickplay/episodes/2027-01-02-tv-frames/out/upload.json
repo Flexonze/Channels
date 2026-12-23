@@ -1,0 +1,114 @@
+{
+  "id": "2027-01-02-tv-frames",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:20",
+    "title": "TV Show Quiz: Name 36 Shows Before I Zoom Out",
+    "titleOptions": [
+      "TV Show Quiz: Name 36 Shows Before I Zoom Out",
+      "Guess the TV Show Zoomed In | 36 Shows",
+      "36 TV Shows, Way Too Close Up: Can You Name Them All?"
+    ],
+    "description": "36 TV shows, one scene from each, and every picture starts zoomed in way too far. It pulls back while the timer runs, and a show you name early is worth double.\n\nIt starts with shows like Friends, The Office and The Simpsons, and gets harder through four levels, from The Twilight Zone to shows that only just ended. A perfect score is 150.\n\nA new quiz every day on @quickplay-daily\n\nChapters\n0:00 Level 1: Easy\n2:56 Level 2: Medium\n6:18 Level 3: Hard\n8:08 Level 4: Impossible\n8:58 How did you do?\n\nCredits\nMusic: made with Eleven Music (AI generated)\nEpisode stills via TVmaze. Shows and stills belong to their networks and studios and are shown for quiz purposes.",
+    "tags": [
+      "tv show quiz",
+      "guess the tv show",
+      "tv quiz",
+      "tv trivia",
+      "zoomed in quiz",
+      "sitcom quiz",
+      "tv series quiz",
+      "guess the show",
+      "90s tv shows",
+      "80s tv shows",
+      "2000s tv shows",
+      "picture quiz",
+      "quiz",
+      "trivia"
+    ],
+    "thumbnail": "out/thumb.png",
+    "ai": true,
+    "comment": "What did you score out of 150? And which show are you about to rewatch?"
+  },
+  "shorts": [
+    {
+      "kind": "mini",
+      "file": "out/short-mini.mp4",
+      "duration": "0:44",
+      "title": "Guess the TV show before it zooms out #shorts",
+      "description": "Five TV shows, way too close up. How early can you name them?\n#tvshows #tvquiz #quiz\n\nFull quiz: \"TV Show Quiz: Name 36 Shows Before I Zoom Out\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nEpisode stills via TVmaze. Shows and stills belong to their networks and studios and are shown for quiz purposes.",
+      "tags": [
+        "tv show quiz",
+        "guess the tv show",
+        "tv quiz",
+        "tv trivia",
+        "zoomed in quiz",
+        "sitcom quiz",
+        "tv series quiz",
+        "guess the show",
+        "90s tv shows",
+        "80s tv shows",
+        "2000s tv shows",
+        "picture quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-mini.png",
+      "ai": true
+    },
+    {
+      "kind": "real-or-fake",
+      "file": "out/short-real-or-fake.mp4",
+      "duration": "0:40",
+      "title": "Real or fake? 5 TV shows, 5 titles #shorts",
+      "description": "Five scenes, five titles, and some of the titles are wrong. Can you tell which?\n#tvshows #tvquiz #realorfake\n\nFull quiz: \"TV Show Quiz: Name 36 Shows Before I Zoom Out\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nEpisode stills via TVmaze. Shows and stills belong to their networks and studios and are shown for quiz purposes.",
+      "tags": [
+        "tv show quiz",
+        "guess the tv show",
+        "tv quiz",
+        "tv trivia",
+        "zoomed in quiz",
+        "sitcom quiz",
+        "tv series quiz",
+        "guess the show",
+        "90s tv shows",
+        "80s tv shows",
+        "2000s tv shows",
+        "picture quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-real-or-fake.png",
+      "ai": true
+    },
+    {
+      "kind": "choices",
+      "file": "out/short-choices.mp4",
+      "duration": "0:44",
+      "title": "Which TV show is this? A, B, C or D #shorts",
+      "description": "Five TV shows, one scene and four choices each.\n#tvshows #tvquiz #quiz\n\nFull quiz: \"TV Show Quiz: Name 36 Shows Before I Zoom Out\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nEpisode stills via TVmaze. Shows and stills belong to their networks and studios and are shown for quiz purposes.",
+      "tags": [
+        "tv show quiz",
+        "guess the tv show",
+        "tv quiz",
+        "tv trivia",
+        "zoomed in quiz",
+        "sitcom quiz",
+        "tv series quiz",
+        "guess the show",
+        "90s tv shows",
+        "80s tv shows",
+        "2000s tv shows",
+        "picture quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-choices.png",
+      "ai": true
+    }
+  ]
+}

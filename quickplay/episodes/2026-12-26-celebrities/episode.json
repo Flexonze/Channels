@@ -1,0 +1,4028 @@
+{
+  "id": "2026-12-26-celebrities",
+  "date": "2026-12-26",
+  "format": "celebrities",
+  "mode": "zoom",
+  "style": "sticker",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the",
+    "highlight": "celebrity"
+  },
+  "noun": "celebrities",
+  "prompt": [
+    "which",
+    "celebrity*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 13,
+      "seconds": 7
+    },
+    {
+      "key": "medium",
+      "count": 13,
+      "seconds": 8
+    },
+    {
+      "key": "hard",
+      "count": 7,
+      "seconds": 8
+    },
+    {
+      "key": "impossible",
+      "count": 3,
+      "seconds": 9
+    }
+  ],
+  "questions": [
+    {
+      "id": "will-smith",
+      "answer": "Will Smith",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/will-smith.jpg",
+        "aspect": 0.739
+      },
+      "credit": "TechCrunch (CC BY 2.0)",
+      "fact": "He got famous as a rapper first, and has four Grammy Awards.",
+      "factSource": "https://en.wikipedia.org/wiki/Will_Smith",
+      "line": "Will Smith. He was a rapper first, remember. Four Grammys."
+    },
+    {
+      "id": "dwayne-johnson",
+      "answer": "Dwayne Johnson",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dwayne-johnson.jpg",
+        "aspect": 0.8
+      },
+      "credit": "Harald Krichel (CC BY-SA 4.0)",
+      "aside": "Quick answers count double.",
+      "fact": "He wanted to play pro football, but went undrafted in 1995.",
+      "factSource": "https://en.wikipedia.org/wiki/Dwayne_Johnson",
+      "line": "Dwayne Johnson. The Rock wanted to play pro football, but nobody drafted him. He did okay, though."
+    },
+    {
+      "id": "eminem",
+      "answer": "Eminem",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/eminem.jpg",
+        "aspect": 0.756
+      },
+      "line": "Eminem. The hood gave it away."
+    },
+    {
+      "id": "david-beckham",
+      "answer": "David Beckham",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/david-beckham.jpg",
+        "aspect": 0.74
+      },
+      "credit": "Soccer Aid for Unicef (CC BY 3.0)",
+      "fact": "He was 17 when he made his debut for Manchester United.",
+      "factSource": "https://en.wikipedia.org/wiki/David_Beckham",
+      "line": "David Beckham. He was 17 when he first played for Manchester United."
+    },
+    {
+      "id": "zendaya",
+      "answer": "Zendaya",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/zendaya.jpg",
+        "aspect": 0.665
+      },
+      "credit": "PhilipRomano (CC BY-SA 4.0)",
+      "fact": "She's the youngest ever winner of the Emmy for lead actress in a drama.",
+      "factSource": "https://en.wikipedia.org/wiki/Zendaya",
+      "line": "Zendaya. She won the Emmy for best lead in a drama, and nobody's ever done it younger."
+    },
+    {
+      "id": "kylian-mbappe",
+      "answer": "Kylian Mbappé",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kylian-mbappe.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)",
+      "fact": "He was 18 when he joined Paris Saint-Germain, in a deal worth €180 million.",
+      "factSource": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+      "line": "Kylian Mbappé. He was 18 when Paris signed him, and it cost them 180 million euros."
+    },
+    {
+      "id": "lebron-james",
+      "answer": "LeBron James",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lebron-james.jpg",
+        "aspect": 0.863
+      },
+      "credit": "Erik Drost (CC BY 2.0)",
+      "fact": "He's the oldest active player in the NBA, with a record 24 seasons.",
+      "factSource": "https://en.wikipedia.org/wiki/LeBron_James",
+      "line": "LeBron James. This is season 24 for him. Nobody's ever played that many."
+    },
+    {
+      "id": "cristiano-ronaldo",
+      "answer": "Cristiano Ronaldo",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cristiano-ronaldo.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)",
+      "fact": "He's the only player to have scored 100 goals for four different clubs.",
+      "factSource": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+      "line": "Cristiano Ronaldo. He's scored a hundred goals for four different clubs. He's the only one who has."
+    },
+    {
+      "id": "lady-gaga",
+      "answer": "Lady Gaga",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lady-gaga.jpg",
+        "aspect": 0.682
+      },
+      "credit": "Carlos M. Vazquez II (CC BY 2.0)",
+      "fact": "Her real name is Stefani Joanne Angelina Germanotta.",
+      "factSource": "https://en.wikipedia.org/wiki/Lady_Gaga",
+      "line": "Lady Gaga. Or, on her passport, Stefani Germanotta."
+    },
+    {
+      "id": "neymar",
+      "answer": "Neymar",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/neymar.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)",
+      "line": "That's Neymar, under the hat."
+    },
+    {
+      "id": "jackie-chan",
+      "answer": "Jackie Chan",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jackie-chan.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Segolene Liger (CC BY-SA 4.0)",
+      "fact": "He started out in Hong Kong films as a stuntman.",
+      "factSource": "https://en.wikipedia.org/wiki/Jackie_Chan",
+      "line": "Jackie Chan. He got into movies as a stuntman, and then he just kept doing the stunts."
+    },
+    {
+      "id": "lionel-messi",
+      "answer": "Lionel Messi",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lionel-messi.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)",
+      "fact": "He has won 47 team trophies, more than any other footballer.",
+      "factSource": "https://en.wikipedia.org/wiki/Lionel_Messi",
+      "line": "Lionel Messi. 47 trophies, and that's the most of any footballer, ever."
+    },
+    {
+      "id": "taylor-swift",
+      "answer": "Taylor Swift",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/taylor-swift.png",
+        "aspect": 0.703
+      },
+      "credit": "iHeartRadioCA (CC BY 3.0)",
+      "line": "Taylor Swift. You had that one from the bangs."
+    },
+    {
+      "id": "adele",
+      "answer": "Adele",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/adele.jpg",
+        "aspect": 0.753
+      },
+      "credit": "Marc E. (CC BY 2.0)",
+      "fact": "Her album 21 topped the US chart for 24 weeks.",
+      "factSource": "https://en.wikipedia.org/wiki/Adele",
+      "line": "Adele. Her album 21 was number one in the States for 24 weeks."
+    },
+    {
+      "id": "kevin-hart",
+      "answer": "Kevin Hart",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kevin-hart.jpg",
+        "aspect": 0.74
+      },
+      "credit": "Eva Rinaldi (CC BY-SA 2.0)",
+      "fact": "His first stand-up album was called I'm a Grown Little Man.",
+      "factSource": "https://en.wikipedia.org/wiki/Kevin_Hart",
+      "line": "Kevin Hart. His first comedy album was called I'm a Grown Little Man. His words, not mine."
+    },
+    {
+      "id": "cardi-b",
+      "answer": "Cardi B",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cardi-b.jpg",
+        "aspect": 0.738
+      },
+      "credit": "Runawaymo (CC BY-SA 4.0)",
+      "fact": "She's the first solo woman to win the Grammy for Best Rap Album.",
+      "factSource": "https://en.wikipedia.org/wiki/Cardi_B",
+      "line": "Cardi B. The first solo woman to win the Grammy for Best Rap Album."
+    },
+    {
+      "id": "kourtney-kardashian",
+      "answer": "Kourtney Kardashian",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kourtney-kardashian.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Toglenn (CC BY-SA 3.0)",
+      "fact": "She launched her own website, called Poosh, in 2019.",
+      "factSource": "https://en.wikipedia.org/wiki/Kourtney_Kardashian",
+      "line": "Kourtney. Not Kim, not Khloé. She's the one who started a website called Poosh."
+    },
+    {
+      "id": "jimmy-fallon",
+      "answer": "Jimmy Fallon",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jimmy-fallon.jpg",
+        "aspect": 0.714
+      },
+      "credit": "Montclair Film (CC BY 2.0)",
+      "fact": "Joining Saturday Night Live in 1998 was a lifelong dream of his.",
+      "factSource": "https://en.wikipedia.org/wiki/Jimmy_Fallon",
+      "line": "Jimmy Fallon. Getting on Saturday Night Live was his lifelong dream, and in 1998, he did it."
+    },
+    {
+      "id": "britney-spears",
+      "answer": "Britney Spears",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/britney-spears.jpg",
+        "aspect": 0.629
+      },
+      "credit": "Glenn Francis (CC BY-SA 4.0)",
+      "line": "It's Britney. Britney Spears."
+    },
+    {
+      "id": "jason-statham",
+      "answer": "Jason Statham",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jason-statham.jpg",
+        "aspect": 0.778
+      },
+      "credit": "MTV International (CC BY 3.0)",
+      "aside": "That is a serious face.",
+      "fact": "He used to work at market stalls, which inspired his first film casting.",
+      "factSource": "https://en.wikipedia.org/wiki/Jason_Statham",
+      "line": "Jason Statham. He used to work on market stalls, and that's what got him cast by Guy Ritchie."
+    },
+    {
+      "id": "kendall-jenner",
+      "answer": "Kendall Jenner",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kendall-jenner.jpg",
+        "aspect": 0.738
+      },
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)",
+      "fact": "She started modeling when she was 14.",
+      "factSource": "https://en.wikipedia.org/wiki/Kendall_Jenner",
+      "line": "Kendall Jenner. She's been modeling since she was 14."
+    },
+    {
+      "id": "shakira",
+      "answer": "Shakira",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shakira.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Junta de Andalucía (CC BY-SA 2.0)",
+      "fact": "She made her recording debut when she was 14.",
+      "factSource": "https://en.wikipedia.org/wiki/Shakira",
+      "line": "Shakira. And she was 14 when she made her first record. I'm starting to feel behind."
+    },
+    {
+      "id": "rihanna",
+      "answer": "Rihanna",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rihanna.png",
+        "aspect": 0.751
+      },
+      "credit": "SIGMA (CC BY 3.0)",
+      "fact": "Her full name is Robyn Rihanna Fenty.",
+      "factSource": "https://en.wikipedia.org/wiki/Rihanna",
+      "line": "Rihanna. That's her middle name, by the way. The first one's Robyn."
+    },
+    {
+      "id": "drake",
+      "answer": "Drake",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/drake.jpg",
+        "aspect": 0.722
+      },
+      "credit": "GabboT (CC BY-SA 2.0)",
+      "fact": "He first got known as Jimmy Brooks on the teen drama Degrassi.",
+      "factSource": "https://en.wikipedia.org/wiki/Drake_(musician)",
+      "line": "Drake. Before all the music, he was Jimmy on Degrassi."
+    },
+    {
+      "id": "ellen-degeneres",
+      "answer": "Ellen DeGeneres",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ellen-degeneres.jpg",
+        "aspect": 0.671
+      },
+      "credit": "Toglenn (CC BY-SA 4.0)",
+      "aside": "You'd know the voice.",
+      "fact": "She's the voice of Dory in Finding Nemo and Finding Dory.",
+      "factSource": "https://en.wikipedia.org/wiki/Ellen_DeGeneres",
+      "line": "Ellen DeGeneres. Or, if you've got kids, that's Dory."
+    },
+    {
+      "id": "justin-timberlake",
+      "answer": "Justin Timberlake",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/justin-timberlake.jpg",
+        "aspect": 0.62
+      },
+      "credit": "Gage Skidmore (CC BY-SA 3.0)",
+      "fact": "He's the voice of Branch in the Trolls movies.",
+      "factSource": "https://en.wikipedia.org/wiki/Justin_Timberlake",
+      "line": "Justin Timberlake. And that's another cartoon voice. He's Branch, from Trolls."
+    },
+    {
+      "id": "charli-d-amelio",
+      "answer": "Charli D'Amelio",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/charli-d-amelio.jpg",
+        "aspect": 0.743
+      },
+      "credit": "NickRewind (CC BY 3.0)",
+      "fact": "She won Dancing with the Stars in 2022.",
+      "factSource": "https://en.wikipedia.org/wiki/Charli_D%27Amelio",
+      "line": "Charli D'Amelio. She got famous dancing on TikTok, and then she went and won Dancing with the Stars."
+    },
+    {
+      "id": "jennie",
+      "answer": "Jennie",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jennie.jpg",
+        "aspect": 0.785
+      },
+      "credit": "티비텐 (CC BY 4.0)",
+      "line": "Jennie, from Blackpink. Hold that thought."
+    },
+    {
+      "id": "shah-rukh-khan",
+      "answer": "Shah Rukh Khan",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shah-rukh-khan.jpg",
+        "aspect": 0.698
+      },
+      "credit": "Bollywood Hungama (CC BY 3.0)",
+      "fact": "He has been in more than 90 films, and is known as King Khan.",
+      "factSource": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+      "line": "{Shah Rukh Khan|Shah Rook Khan}. More than 90 movies, and they call him King Khan."
+    },
+    {
+      "id": "ishowspeed",
+      "answer": "IShowSpeed",
+      "say": "I Show Speed",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ishowspeed.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Chin Yu Chu (CC BY-SA 2.0)",
+      "aside": "He's not usually this quiet.",
+      "fact": "He's a huge supporter of Cristiano Ronaldo, and makes videos about it.",
+      "factSource": "https://en.wikipedia.org/wiki/IShowSpeed",
+      "line": "{IShowSpeed|I Show Speed}. And if you've seen his streams, you know he really, really likes Cristiano Ronaldo."
+    },
+    {
+      "id": "lisa",
+      "answer": "Lisa",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lisa.jpg",
+        "aspect": 0.731
+      },
+      "credit": "티비텐 (CC BY 3.0)",
+      "fact": "Her song Money was the first by a K-pop soloist to hit a billion Spotify streams.",
+      "factSource": "https://en.wikipedia.org/wiki/Lisa_(rapper)",
+      "line": "Lisa. Also Blackpink. And the first K-pop soloist to get a billion Spotify streams on one song."
+    },
+    {
+      "id": "demi-lovato",
+      "answer": "Demi Lovato",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/demi-lovato.jpg",
+        "aspect": 0.848
+      },
+      "credit": "Frank Schwichtenberg (CC BY-SA 4.0)",
+      "fact": "Years before Camp Rock came Barney & Friends.",
+      "factSource": "https://en.wikipedia.org/wiki/Demi_Lovato",
+      "line": "Demi Lovato. And way before Camp Rock, there was Barney and Friends."
+    },
+    {
+      "id": "rose",
+      "answer": "Rosé",
+      "say": "Rozay",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rose.jpg",
+        "aspect": 0.715
+      },
+      "credit": "TV10 (CC BY 3.0)",
+      "line": "{Rosé|Rozay}. And yes, that's three from Blackpink. I couldn't pick just one."
+    },
+    {
+      "id": "karol-g",
+      "answer": "Karol G",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/karol-g.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Junta de Andalucía (CC BY-SA 2.0)",
+      "fact": "As a teenager, she was on the Colombian spinoff of The X Factor.",
+      "factSource": "https://en.wikipedia.org/wiki/Karol_G",
+      "line": "Karol G. She got her start on the Colombian X Factor, as a teenager."
+    },
+    {
+      "id": "khaby-lame",
+      "answer": "Khaby Lame",
+      "say": "Kahbee Lahmay",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/khaby-lame.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Web Summit (CC BY 4.0)",
+      "aside": "He won't tell you, either.",
+      "fact": "He was a judge on Italia's Got Talent in 2023.",
+      "factSource": "https://en.wikipedia.org/wiki/Khaby_Lame",
+      "line": "{Khaby Lame|Kahbee Lahmay}. He's silent in his videos, and then he was a judge on Italia's Got Talent."
+    },
+    {
+      "id": "addison-rae",
+      "answer": "Addison Rae",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/addison-rae.jpg",
+        "aspect": 0.749
+      },
+      "credit": "Raph_PH (CC BY 4.0)",
+      "fact": "Her first album got her a Grammy nomination for Best New Artist.",
+      "factSource": "https://en.wikipedia.org/wiki/Addison_Rae",
+      "line": "And the last one's Addison Rae. From TikTok to a Grammy nomination for Best New Artist."
+    }
+  ],
+  "teaser": [
+    4,
+    12,
+    21
+  ],
+  "host": {
+    "intro": "36 famous faces, and I'm starting way too close. Who's this?",
+    "level:2": "Good, your eyes have adjusted. Two points each, or four if you're early.",
+    "level:3": "Level three. Some of these people live on your phone. Three points each.",
+    "level:4": "Three left. Five points each, and ten if you're fast.",
+    "outro": "And that's everybody. A perfect score was 150, if you named every single one up close. So, what'd you get? Tell me in the comments. And tell me which face you should've known.",
+    "subscribe": "Tomorrow, we're playing higher or lower. Subscribe, and I'll see you there.",
+    "mini:answer:0": "Lady Gaga.",
+    "mini:answer:1": "That's LeBron James.",
+    "mini:answer:2": "The Rock. Dwayne Johnson.",
+    "mini:answer:3": "Ellen DeGeneres.",
+    "mini:answer:4": "And Jimmy Fallon. How many did you get up close?",
+    "real-or-fake:answer:0": "Yep, that's really Taylor Swift.",
+    "real-or-fake:answer:1": "Nope. That's Jason Statham.",
+    "real-or-fake:answer:2": "Real. It's Eminem.",
+    "real-or-fake:answer:3": "Fake. That's Kylian Mbappé.",
+    "real-or-fake:answer:4": "And yes, that's Kevin Hart. Did I fool you?",
+    "choices:answer:0": "It's B, David Beckham.",
+    "choices:answer:1": "D. Zendaya.",
+    "choices:answer:2": "That's A. Cristiano Ronaldo.",
+    "choices:answer:3": "C, Rihanna.",
+    "choices:answer:4": "And Justin Timberlake. Did you get them all?"
+  },
+  "copy": {
+    "titles": [
+      "Guess the Celebrity Zoomed In | 36 Famous Faces",
+      "Can You Name 36 Celebrities From a Close-Up?",
+      "Zoomed In Celebrity Quiz | Name the Face Before I Zoom Out"
+    ],
+    "title": "Guess the Celebrity Zoomed In | 36 Famous Faces",
+    "description": "36 famous faces, and every one of them starts way too close. Name the celebrity before the picture zooms out, and you get double points.\n\nIt starts with people you'd know from one eyebrow, like Taylor Swift and The Rock, and works its way up through singers, athletes, actors and people who live on your phone. There are four levels, and a perfect score is 150.",
+    "tags": [
+      "guess the celebrity",
+      "celebrity quiz",
+      "zoomed in quiz",
+      "guess the celebrity zoomed in",
+      "guess the famous person",
+      "famous faces quiz",
+      "celebrity close up",
+      "name the celebrity",
+      "picture quiz",
+      "guess who",
+      "celebrity trivia",
+      "quiz",
+      "trivia"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Guess the celebrity before it zooms out #shorts",
+        "description": "Five famous faces, way too close up. How early can you get them?\n#guessthecelebrity #celebrityquiz #quiz"
+      },
+      "real-or-fake": {
+        "title": "Real or fake? 5 celebrities, 5 names #shorts",
+        "description": "I'll give you a face and a name. Is it really them?\n#celebrityquiz #realorfake #quiz"
+      },
+      "choices": {
+        "title": "Guess the celebrity: A, B, C or D? #shorts",
+        "description": "Five famous faces, four choices each.\n#guessthecelebrity #quiz #trivia"
+      }
+    },
+    "pinnedComment": "What did you score out of 150? And which face took you way too long?"
+  },
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "jennifer-lopez",
+      "kylie-jenner",
+      "miley-cyrus",
+      "kim-kardashian",
+      "dua-lipa",
+      "billie-eilish",
+      "michael-jackson"
+    ],
+    "medium": [
+      "gal-gadot",
+      "snoop-dogg",
+      "bob-marley",
+      "lamine-yamal",
+      "ariana-grande"
+    ],
+    "hard": [
+      "khloe-kardashian",
+      "bella-poarch"
+    ],
+    "impossible": [
+      "jason-derulo",
+      "michael-le"
+    ]
+  },
+  "log": [
+    "2026-12-22T16:33:14.279Z created with 36 questions",
+    "2026-12-22T16:33:50.624Z swap Q26: Vin Diesel -> Justin Timberlake",
+    "2026-12-22T16:33:54.670Z swap Q23: Virat Kohli -> Rihanna",
+    "2026-12-22T16:34:01.039Z swap Q27: Amitabh Bachchan -> Charli D'Amelio",
+    "2026-12-22T16:34:04.633Z swap Q30: Akshay Kumar -> IShowSpeed",
+    "2026-12-22T16:38:13.834Z voice: long 9:30",
+    "2026-12-22T16:50:29.864Z rendered",
+    "2026-12-22T16:51:10.138Z packaged",
+    "2026-12-22T16:52:31.551Z uploaded long: https://youtu.be/n3vFOErhMnI",
+    "2026-12-22T16:52:39.144Z uploaded short mini: https://youtube.com/shorts/2sKRrUSw1PI",
+    "2026-12-22T16:52:46.367Z uploaded short real-or-fake: https://youtube.com/shorts/khhG5cH4B9s",
+    "2026-12-22T16:52:54.603Z uploaded short choices: https://youtube.com/shorts/pR4WqnnW4Eg",
+    "2026-12-22T16:53:52.700Z uploaded",
+    "2026-12-22T22:31:22.611Z rendered",
+    "2026-12-22T22:31:47.144Z new thumbnails on YouTube"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 6,
+      "items": [
+        {
+          "q": 8
+        },
+        {
+          "q": 6
+        },
+        {
+          "q": 1
+        },
+        {
+          "q": 24
+        },
+        {
+          "q": 17
+        }
+      ]
+    },
+    {
+      "kind": "real-or-fake",
+      "seconds": 4,
+      "items": [
+        {
+          "q": 12,
+          "claim": "Taylor Swift"
+        },
+        {
+          "q": 19,
+          "claim": "Vin Diesel"
+        },
+        {
+          "q": 2,
+          "claim": "Eminem"
+        },
+        {
+          "q": 5,
+          "claim": "Neymar"
+        },
+        {
+          "q": 14,
+          "claim": "Kevin Hart"
+        }
+      ]
+    },
+    {
+      "kind": "choices",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 3,
+          "options": [
+            "Jason Statham",
+            "David Beckham",
+            "Justin Timberlake",
+            "Jimmy Fallon"
+          ]
+        },
+        {
+          "q": 4,
+          "options": [
+            "Kylie Jenner",
+            "Dua Lipa",
+            "Ariana Grande",
+            "Zendaya"
+          ]
+        },
+        {
+          "q": 7,
+          "options": [
+            "Cristiano Ronaldo",
+            "Lionel Messi",
+            "Neymar",
+            "Kylian Mbappé"
+          ]
+        },
+        {
+          "q": 22,
+          "options": [
+            "Cardi B",
+            "Zendaya",
+            "Rihanna",
+            "Ariana Grande"
+          ]
+        },
+        {
+          "q": 25,
+          "options": [
+            "Jimmy Fallon",
+            "Justin Timberlake",
+            "Jason Statham",
+            "David Beckham"
+          ]
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/4fadbf6b70993463.wav",
+        "frames": 147,
+        "text": "36 famous faces, and I'm starting way too close. Who's this?",
+        "turn": 91,
+        "words": [
+          [
+            "36",
+            0
+          ],
+          [
+            "famous",
+            11
+          ],
+          [
+            "faces,",
+            28
+          ],
+          [
+            "and",
+            53
+          ],
+          [
+            "I'm",
+            61
+          ],
+          [
+            "starting",
+            67
+          ],
+          [
+            "way",
+            75
+          ],
+          [
+            "too",
+            91
+          ],
+          [
+            "close.",
+            98
+          ],
+          [
+            "Who's",
+            124
+          ],
+          [
+            "this?",
+            133
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/dc77f1ae0ba72d4e.wav",
+        "frames": 141,
+        "text": "Good, your eyes have adjusted. Two points each, or four if you're early.",
+        "turn": 64,
+        "words": [
+          [
+            "Good,",
+            0
+          ],
+          [
+            "your",
+            20
+          ],
+          [
+            "eyes",
+            23
+          ],
+          [
+            "have",
+            31
+          ],
+          [
+            "adjusted.",
+            35
+          ],
+          [
+            "Two",
+            64
+          ],
+          [
+            "points",
+            69
+          ],
+          [
+            "each,",
+            76
+          ],
+          [
+            "or",
+            94
+          ],
+          [
+            "four",
+            101
+          ],
+          [
+            "if",
+            113
+          ],
+          [
+            "you're",
+            121
+          ],
+          [
+            "early.",
+            126
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/ef344d8ba4d758db.wav",
+        "frames": 144,
+        "text": "Level three. Some of these people live on your phone. Three points each.",
+        "turn": 37,
+        "words": [
+          [
+            "Level",
+            0
+          ],
+          [
+            "three.",
+            7
+          ],
+          [
+            "Some",
+            37
+          ],
+          [
+            "of",
+            47
+          ],
+          [
+            "these",
+            52
+          ],
+          [
+            "people",
+            56
+          ],
+          [
+            "live",
+            66
+          ],
+          [
+            "on",
+            73
+          ],
+          [
+            "your",
+            77
+          ],
+          [
+            "phone.",
+            81
+          ],
+          [
+            "Three",
+            110
+          ],
+          [
+            "points",
+            118
+          ],
+          [
+            "each.",
+            126
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/206a4385cfe623cf.wav",
+        "frames": 114,
+        "text": "Three left. Five points each, and ten if you're fast.",
+        "turn": 30,
+        "words": [
+          [
+            "Three",
+            0
+          ],
+          [
+            "left.",
+            5
+          ],
+          [
+            "Five",
+            30
+          ],
+          [
+            "points",
+            38
+          ],
+          [
+            "each,",
+            47
+          ],
+          [
+            "and",
+            67
+          ],
+          [
+            "ten",
+            71
+          ],
+          [
+            "if",
+            83
+          ],
+          [
+            "you're",
+            91
+          ],
+          [
+            "fast.",
+            94
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/6399b8056f98f789.wav",
+        "frames": 130,
+        "text": "Will Smith. He was a rapper first, remember. Four Grammys.",
+        "turn": 32,
+        "words": [
+          [
+            "Will",
+            0
+          ],
+          [
+            "Smith.",
+            6
+          ],
+          [
+            "He",
+            32
+          ],
+          [
+            "was",
+            41
+          ],
+          [
+            "a",
+            45
+          ],
+          [
+            "rapper",
+            48
+          ],
+          [
+            "first,",
+            56
+          ],
+          [
+            "remember.",
+            74
+          ],
+          [
+            "Four",
+            95
+          ],
+          [
+            "Grammys.",
+            106
+          ]
+        ]
+      },
+      "aside:1": {
+        "src": "ep/voice/ad4067043543dbbc.wav",
+        "frames": 55,
+        "text": "Quick answers count double.",
+        "words": [
+          [
+            "Quick",
+            0
+          ],
+          [
+            "answers",
+            5
+          ],
+          [
+            "count",
+            17
+          ],
+          [
+            "double.",
+            31
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/165c5347d5862692.wav",
+        "frames": 202,
+        "text": "Dwayne Johnson. The Rock wanted to play pro football, but nobody drafted him. He did okay, though.",
+        "turn": 27,
+        "words": [
+          [
+            "Dwayne",
+            0
+          ],
+          [
+            "Johnson.",
+            14
+          ],
+          [
+            "The",
+            27
+          ],
+          [
+            "Rock",
+            52
+          ],
+          [
+            "wanted",
+            61
+          ],
+          [
+            "to",
+            70
+          ],
+          [
+            "play",
+            75
+          ],
+          [
+            "pro",
+            81
+          ],
+          [
+            "football,",
+            89
+          ],
+          [
+            "but",
+            113
+          ],
+          [
+            "nobody",
+            119
+          ],
+          [
+            "drafted",
+            134
+          ],
+          [
+            "him.",
+            149
+          ],
+          [
+            "He",
+            172
+          ],
+          [
+            "did",
+            176
+          ],
+          [
+            "okay,",
+            180
+          ],
+          [
+            "though.",
+            187
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/e06b89e9f73a3d84.wav",
+        "frames": 68,
+        "text": "Eminem. The hood gave it away.",
+        "turn": 32,
+        "words": [
+          [
+            "Eminem.",
+            0
+          ],
+          [
+            "The",
+            32
+          ],
+          [
+            "hood",
+            35
+          ],
+          [
+            "gave",
+            42
+          ],
+          [
+            "it",
+            49
+          ],
+          [
+            "away.",
+            53
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/0929958274ef7fcf.wav",
+        "frames": 138,
+        "text": "David Beckham. He was 17 when he first played for Manchester United.",
+        "turn": 38,
+        "words": [
+          [
+            "David",
+            0
+          ],
+          [
+            "Beckham.",
+            10
+          ],
+          [
+            "He",
+            38
+          ],
+          [
+            "was",
+            44
+          ],
+          [
+            "17",
+            49
+          ],
+          [
+            "when",
+            62
+          ],
+          [
+            "he",
+            74
+          ],
+          [
+            "first",
+            77
+          ],
+          [
+            "played",
+            85
+          ],
+          [
+            "for",
+            95
+          ],
+          [
+            "Manchester",
+            100
+          ],
+          [
+            "United.",
+            112
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/e65f982514289e54.wav",
+        "frames": 168,
+        "text": "Zendaya. She won the Emmy for best lead in a drama, and nobody's ever done it younger.",
+        "turn": 32,
+        "words": [
+          [
+            "Zendaya.",
+            0
+          ],
+          [
+            "She",
+            32
+          ],
+          [
+            "won",
+            39
+          ],
+          [
+            "the",
+            44
+          ],
+          [
+            "Emmy",
+            48
+          ],
+          [
+            "for",
+            55
+          ],
+          [
+            "best",
+            62
+          ],
+          [
+            "lead",
+            72
+          ],
+          [
+            "in",
+            80
+          ],
+          [
+            "a",
+            84
+          ],
+          [
+            "drama,",
+            86
+          ],
+          [
+            "and",
+            109
+          ],
+          [
+            "nobody's",
+            112
+          ],
+          [
+            "ever",
+            128
+          ],
+          [
+            "done",
+            139
+          ],
+          [
+            "it",
+            147
+          ],
+          [
+            "younger.",
+            150
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/491f993c05cffd81.wav",
+        "frames": 206,
+        "text": "Kylian Mbappé. He was 18 when Paris signed him, and it cost them 180 million euros.",
+        "turn": 46,
+        "words": [
+          [
+            "Kylian",
+            0
+          ],
+          [
+            "Mbappé.",
+            14
+          ],
+          [
+            "He",
+            46
+          ],
+          [
+            "was",
+            52
+          ],
+          [
+            "18",
+            57
+          ],
+          [
+            "when",
+            70
+          ],
+          [
+            "Paris",
+            81
+          ],
+          [
+            "signed",
+            89
+          ],
+          [
+            "him,",
+            101
+          ],
+          [
+            "and",
+            116
+          ],
+          [
+            "it",
+            118
+          ],
+          [
+            "cost",
+            121
+          ],
+          [
+            "them",
+            127
+          ],
+          [
+            "180",
+            134
+          ],
+          [
+            "million",
+            161
+          ],
+          [
+            "euros.",
+            181
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/14cf6bd81fd617b9.wav",
+        "frames": 159,
+        "text": "LeBron James. This is season 24 for him. Nobody's ever played that many.",
+        "turn": 41,
+        "words": [
+          [
+            "LeBron",
+            0
+          ],
+          [
+            "James.",
+            12
+          ],
+          [
+            "This",
+            41
+          ],
+          [
+            "is",
+            46
+          ],
+          [
+            "season",
+            50
+          ],
+          [
+            "24",
+            58
+          ],
+          [
+            "for",
+            77
+          ],
+          [
+            "him.",
+            87
+          ],
+          [
+            "Nobody's",
+            104
+          ],
+          [
+            "ever",
+            119
+          ],
+          [
+            "played",
+            127
+          ],
+          [
+            "that",
+            137
+          ],
+          [
+            "many.",
+            143
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/482e5a0863abe685.wav",
+        "frames": 195,
+        "text": "Cristiano Ronaldo. He's scored a hundred goals for four different clubs. He's the only one who has.",
+        "turn": 44,
+        "words": [
+          [
+            "Cristiano",
+            0
+          ],
+          [
+            "Ronaldo.",
+            17
+          ],
+          [
+            "He's",
+            44
+          ],
+          [
+            "scored",
+            54
+          ],
+          [
+            "a",
+            63
+          ],
+          [
+            "hundred",
+            66
+          ],
+          [
+            "goals",
+            77
+          ],
+          [
+            "for",
+            89
+          ],
+          [
+            "four",
+            96
+          ],
+          [
+            "different",
+            107
+          ],
+          [
+            "clubs.",
+            116
+          ],
+          [
+            "He's",
+            141
+          ],
+          [
+            "the",
+            149
+          ],
+          [
+            "only",
+            152
+          ],
+          [
+            "one",
+            164
+          ],
+          [
+            "who",
+            173
+          ],
+          [
+            "has.",
+            178
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/d721be4a0ad55033.wav",
+        "frames": 133,
+        "text": "Lady Gaga. Or, on her passport, Stefani Germanotta.",
+        "turn": 35,
+        "words": [
+          [
+            "Lady",
+            0
+          ],
+          [
+            "Gaga.",
+            8
+          ],
+          [
+            "Or,",
+            35
+          ],
+          [
+            "on",
+            47
+          ],
+          [
+            "her",
+            58
+          ],
+          [
+            "passport,",
+            62
+          ],
+          [
+            "Stefani",
+            91
+          ],
+          [
+            "Germanotta.",
+            105
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/883497ed73ae260a.wav",
+        "frames": 58,
+        "text": "That's Neymar, under the hat.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Neymar,",
+            9
+          ],
+          [
+            "under",
+            26
+          ],
+          [
+            "the",
+            40
+          ],
+          [
+            "hat.",
+            46
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/17e9e597ea7927b9.wav",
+        "frames": 168,
+        "text": "Jackie Chan. He got into movies as a stuntman, and then he just kept doing the stunts.",
+        "turn": 39,
+        "words": [
+          [
+            "Jackie",
+            0
+          ],
+          [
+            "Chan.",
+            10
+          ],
+          [
+            "He",
+            39
+          ],
+          [
+            "got",
+            43
+          ],
+          [
+            "into",
+            47
+          ],
+          [
+            "movies",
+            53
+          ],
+          [
+            "as",
+            64
+          ],
+          [
+            "a",
+            72
+          ],
+          [
+            "stuntman,",
+            74
+          ],
+          [
+            "and",
+            101
+          ],
+          [
+            "then",
+            108
+          ],
+          [
+            "he",
+            115
+          ],
+          [
+            "just",
+            124
+          ],
+          [
+            "kept",
+            130
+          ],
+          [
+            "doing",
+            136
+          ],
+          [
+            "the",
+            143
+          ],
+          [
+            "stunts.",
+            149
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/e54a29c103ed4851.wav",
+        "frames": 176,
+        "text": "Lionel Messi. 47 trophies, and that's the most of any footballer, ever.",
+        "turn": 42,
+        "words": [
+          [
+            "Lionel",
+            0
+          ],
+          [
+            "Messi.",
+            15
+          ],
+          [
+            "47",
+            42
+          ],
+          [
+            "trophies,",
+            63
+          ],
+          [
+            "and",
+            96
+          ],
+          [
+            "that's",
+            100
+          ],
+          [
+            "the",
+            106
+          ],
+          [
+            "most",
+            110
+          ],
+          [
+            "of",
+            116
+          ],
+          [
+            "any",
+            121
+          ],
+          [
+            "footballer,",
+            131
+          ],
+          [
+            "ever.",
+            152
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/b55e31769029a087.wav",
+        "frames": 90,
+        "text": "Taylor Swift. You had that one from the bangs.",
+        "turn": 36,
+        "words": [
+          [
+            "Taylor",
+            0
+          ],
+          [
+            "Swift.",
+            8
+          ],
+          [
+            "You",
+            36
+          ],
+          [
+            "had",
+            44
+          ],
+          [
+            "that",
+            50
+          ],
+          [
+            "one",
+            55
+          ],
+          [
+            "from",
+            59
+          ],
+          [
+            "the",
+            65
+          ],
+          [
+            "bangs.",
+            68
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/cbcc3f97c3b10d6f.wav",
+        "frames": 164,
+        "text": "Adele. Her album 21 was number one in the States for 24 weeks.",
+        "turn": 27,
+        "words": [
+          [
+            "Adele.",
+            0
+          ],
+          [
+            "Her",
+            27
+          ],
+          [
+            "album",
+            32
+          ],
+          [
+            "21",
+            41
+          ],
+          [
+            "was",
+            66
+          ],
+          [
+            "number",
+            70
+          ],
+          [
+            "one",
+            82
+          ],
+          [
+            "in",
+            95
+          ],
+          [
+            "the",
+            99
+          ],
+          [
+            "States",
+            102
+          ],
+          [
+            "for",
+            109
+          ],
+          [
+            "24",
+            117
+          ],
+          [
+            "weeks.",
+            138
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/c732603ad78803d0.wav",
+        "frames": 196,
+        "text": "Kevin Hart. His first comedy album was called I'm a Grown Little Man. His words, not mine.",
+        "turn": 35,
+        "words": [
+          [
+            "Kevin",
+            0
+          ],
+          [
+            "Hart.",
+            7
+          ],
+          [
+            "His",
+            35
+          ],
+          [
+            "first",
+            40
+          ],
+          [
+            "comedy",
+            47
+          ],
+          [
+            "album",
+            58
+          ],
+          [
+            "was",
+            68
+          ],
+          [
+            "called",
+            76
+          ],
+          [
+            "I'm",
+            95
+          ],
+          [
+            "a",
+            101
+          ],
+          [
+            "Grown",
+            104
+          ],
+          [
+            "Little",
+            115
+          ],
+          [
+            "Man.",
+            121
+          ],
+          [
+            "His",
+            148
+          ],
+          [
+            "words,",
+            152
+          ],
+          [
+            "not",
+            173
+          ],
+          [
+            "mine.",
+            179
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/e26ad331570b126b.wav",
+        "frames": 147,
+        "text": "Cardi B. The first solo woman to win the Grammy for Best Rap Album.",
+        "turn": 12,
+        "words": [
+          [
+            "Cardi",
+            0
+          ],
+          [
+            "B.",
+            12
+          ],
+          [
+            "The",
+            34
+          ],
+          [
+            "first",
+            41
+          ],
+          [
+            "solo",
+            50
+          ],
+          [
+            "woman",
+            64
+          ],
+          [
+            "to",
+            76
+          ],
+          [
+            "win",
+            82
+          ],
+          [
+            "the",
+            88
+          ],
+          [
+            "Grammy",
+            91
+          ],
+          [
+            "for",
+            99
+          ],
+          [
+            "Best",
+            108
+          ],
+          [
+            "Rap",
+            119
+          ],
+          [
+            "Album.",
+            129
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/4dc7132f8e4093f0.wav",
+        "frames": 167,
+        "text": "Kourtney. Not Kim, not Khloé. She's the one who started a website called Poosh.",
+        "turn": 28,
+        "words": [
+          [
+            "Kourtney.",
+            1
+          ],
+          [
+            "Not",
+            28
+          ],
+          [
+            "Kim,",
+            32
+          ],
+          [
+            "not",
+            57
+          ],
+          [
+            "Khloé.",
+            61
+          ],
+          [
+            "She's",
+            88
+          ],
+          [
+            "the",
+            99
+          ],
+          [
+            "one",
+            101
+          ],
+          [
+            "who",
+            105
+          ],
+          [
+            "started",
+            109
+          ],
+          [
+            "a",
+            117
+          ],
+          [
+            "website",
+            122
+          ],
+          [
+            "called",
+            133
+          ],
+          [
+            "Poosh.",
+            143
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/4d60058241743060.wav",
+        "frames": 209,
+        "text": "Jimmy Fallon. Getting on Saturday Night Live was his lifelong dream, and in 1998, he did it.",
+        "turn": 25,
+        "words": [
+          [
+            "Jimmy",
+            0
+          ],
+          [
+            "Fallon.",
+            8
+          ],
+          [
+            "Getting",
+            25
+          ],
+          [
+            "on",
+            45
+          ],
+          [
+            "Saturday",
+            52
+          ],
+          [
+            "Night",
+            62
+          ],
+          [
+            "Live",
+            70
+          ],
+          [
+            "was",
+            80
+          ],
+          [
+            "his",
+            89
+          ],
+          [
+            "lifelong",
+            94
+          ],
+          [
+            "dream,",
+            110
+          ],
+          [
+            "and",
+            127
+          ],
+          [
+            "in",
+            148
+          ],
+          [
+            "1998,",
+            156
+          ],
+          [
+            "he",
+            179
+          ],
+          [
+            "did",
+            194
+          ],
+          [
+            "it.",
+            201
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/541d033e15ebee66.wav",
+        "frames": 64,
+        "text": "It's Britney. Britney Spears.",
+        "turn": 31,
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Britney.",
+            7
+          ],
+          [
+            "Britney",
+            31
+          ],
+          [
+            "Spears.",
+            41
+          ]
+        ]
+      },
+      "aside:19": {
+        "src": "ep/voice/44f1e90bbaa7d72c.wav",
+        "frames": 58,
+        "text": "That is a serious face.",
+        "words": [
+          [
+            "That",
+            0
+          ],
+          [
+            "is",
+            7
+          ],
+          [
+            "a",
+            14
+          ],
+          [
+            "serious",
+            17
+          ],
+          [
+            "face.",
+            33
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/a9762ed566e20283.wav",
+        "frames": 170,
+        "text": "Jason Statham. He used to work on market stalls, and that's what got him cast by Guy Ritchie.",
+        "turn": 44,
+        "words": [
+          [
+            "Jason",
+            0
+          ],
+          [
+            "Statham.",
+            10
+          ],
+          [
+            "He",
+            44
+          ],
+          [
+            "used",
+            50
+          ],
+          [
+            "to",
+            55
+          ],
+          [
+            "work",
+            59
+          ],
+          [
+            "on",
+            64
+          ],
+          [
+            "market",
+            69
+          ],
+          [
+            "stalls,",
+            79
+          ],
+          [
+            "and",
+            101
+          ],
+          [
+            "that's",
+            106
+          ],
+          [
+            "what",
+            116
+          ],
+          [
+            "got",
+            119
+          ],
+          [
+            "him",
+            125
+          ],
+          [
+            "cast",
+            128
+          ],
+          [
+            "by",
+            138
+          ],
+          [
+            "Guy",
+            145
+          ],
+          [
+            "Ritchie.",
+            151
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/466bfbb1e5f94ebd.wav",
+        "frames": 104,
+        "text": "Kendall Jenner. She's been modeling since she was 14.",
+        "turn": 31,
+        "words": [
+          [
+            "Kendall",
+            0
+          ],
+          [
+            "Jenner.",
+            8
+          ],
+          [
+            "She's",
+            31
+          ],
+          [
+            "been",
+            42
+          ],
+          [
+            "modeling",
+            46
+          ],
+          [
+            "since",
+            56
+          ],
+          [
+            "she",
+            67
+          ],
+          [
+            "was",
+            73
+          ],
+          [
+            "14.",
+            77
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/004c93bec5ec7019.wav",
+        "frames": 167,
+        "text": "Shakira. And she was 14 when she made her first record. I'm starting to feel behind.",
+        "turn": 27,
+        "words": [
+          [
+            "Shakira.",
+            0
+          ],
+          [
+            "And",
+            27
+          ],
+          [
+            "she",
+            35
+          ],
+          [
+            "was",
+            39
+          ],
+          [
+            "14",
+            44
+          ],
+          [
+            "when",
+            59
+          ],
+          [
+            "she",
+            70
+          ],
+          [
+            "made",
+            74
+          ],
+          [
+            "her",
+            79
+          ],
+          [
+            "first",
+            83
+          ],
+          [
+            "record.",
+            92
+          ],
+          [
+            "I'm",
+            117
+          ],
+          [
+            "starting",
+            124
+          ],
+          [
+            "to",
+            131
+          ],
+          [
+            "feel",
+            137
+          ],
+          [
+            "behind.",
+            142
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/73bfde67af8e42b6.wav",
+        "frames": 120,
+        "text": "Rihanna. That's her middle name, by the way. The first one's Robyn.",
+        "turn": 28,
+        "words": [
+          [
+            "Rihanna.",
+            0
+          ],
+          [
+            "That's",
+            28
+          ],
+          [
+            "her",
+            37
+          ],
+          [
+            "middle",
+            40
+          ],
+          [
+            "name,",
+            45
+          ],
+          [
+            "by",
+            58
+          ],
+          [
+            "the",
+            58
+          ],
+          [
+            "way.",
+            61
+          ],
+          [
+            "The",
+            80
+          ],
+          [
+            "first",
+            84
+          ],
+          [
+            "one's",
+            89
+          ],
+          [
+            "Robyn.",
+            99
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/949b0bd2fa835797.wav",
+        "frames": 117,
+        "text": "Drake. Before all the music, he was Jimmy on Degrassi.",
+        "turn": 10,
+        "words": [
+          [
+            "Drake.",
+            0
+          ],
+          [
+            "Before",
+            10
+          ],
+          [
+            "all",
+            34
+          ],
+          [
+            "the",
+            41
+          ],
+          [
+            "music,",
+            44
+          ],
+          [
+            "he",
+            67
+          ],
+          [
+            "was",
+            70
+          ],
+          [
+            "Jimmy",
+            75
+          ],
+          [
+            "on",
+            86
+          ],
+          [
+            "Degrassi.",
+            93
+          ]
+        ]
+      },
+      "aside:24": {
+        "src": "ep/voice/2574ac729fc3b693.wav",
+        "frames": 36,
+        "text": "You'd know the voice.",
+        "words": [
+          [
+            "You'd",
+            0
+          ],
+          [
+            "know",
+            8
+          ],
+          [
+            "the",
+            12
+          ],
+          [
+            "voice.",
+            16
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/3e45f0580e07785d.wav",
+        "frames": 117,
+        "text": "Ellen DeGeneres. Or, if you've got kids, that's Dory.",
+        "turn": 38,
+        "words": [
+          [
+            "Ellen",
+            0
+          ],
+          [
+            "DeGeneres.",
+            7
+          ],
+          [
+            "Or,",
+            38
+          ],
+          [
+            "if",
+            55
+          ],
+          [
+            "you've",
+            60
+          ],
+          [
+            "got",
+            65
+          ],
+          [
+            "kids,",
+            69
+          ],
+          [
+            "that's",
+            94
+          ],
+          [
+            "Dory.",
+            101
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/c7b57c58cdddd042.wav",
+        "frames": 163,
+        "text": "Justin Timberlake. And that's another cartoon voice. He's Branch, from Trolls.",
+        "turn": 46,
+        "words": [
+          [
+            "Justin",
+            0
+          ],
+          [
+            "Timberlake.",
+            10
+          ],
+          [
+            "And",
+            46
+          ],
+          [
+            "that's",
+            53
+          ],
+          [
+            "another",
+            63
+          ],
+          [
+            "cartoon",
+            71
+          ],
+          [
+            "voice.",
+            84
+          ],
+          [
+            "He's",
+            109
+          ],
+          [
+            "Branch,",
+            116
+          ],
+          [
+            "from",
+            125
+          ],
+          [
+            "Trolls.",
+            142
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/1f3a81d22b5c2beb.wav",
+        "frames": 192,
+        "text": "Charli D'Amelio. She got famous dancing on TikTok, and then she went and won Dancing with the Stars.",
+        "turn": 43,
+        "words": [
+          [
+            "Charli",
+            0
+          ],
+          [
+            "D'Amelio.",
+            10
+          ],
+          [
+            "She",
+            43
+          ],
+          [
+            "got",
+            49
+          ],
+          [
+            "famous",
+            53
+          ],
+          [
+            "dancing",
+            64
+          ],
+          [
+            "on",
+            76
+          ],
+          [
+            "TikTok,",
+            83
+          ],
+          [
+            "and",
+            109
+          ],
+          [
+            "then",
+            115
+          ],
+          [
+            "she",
+            125
+          ],
+          [
+            "went",
+            134
+          ],
+          [
+            "and",
+            140
+          ],
+          [
+            "won",
+            145
+          ],
+          [
+            "Dancing",
+            151
+          ],
+          [
+            "with",
+            163
+          ],
+          [
+            "the",
+            169
+          ],
+          [
+            "Stars.",
+            173
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/5513e9a926f3bef1.wav",
+        "frames": 81,
+        "text": "Jennie, from Blackpink. Hold that thought.",
+        "turn": 53,
+        "words": [
+          [
+            "Jennie,",
+            0
+          ],
+          [
+            "from",
+            9
+          ],
+          [
+            "Blackpink.",
+            23
+          ],
+          [
+            "Hold",
+            53
+          ],
+          [
+            "that",
+            63
+          ],
+          [
+            "thought.",
+            69
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/8ca9355812690827.wav",
+        "frames": 146,
+        "text": "{Shah Rukh Khan|Shah Rook Khan}. More than 90 movies, and they call him King Khan.",
+        "turn": 41,
+        "words": [
+          [
+            "Shah",
+            0
+          ],
+          [
+            "Rukh",
+            6
+          ],
+          [
+            "Khan.",
+            11
+          ],
+          [
+            "More",
+            41
+          ],
+          [
+            "than",
+            47
+          ],
+          [
+            "90",
+            52
+          ],
+          [
+            "movies,",
+            65
+          ],
+          [
+            "and",
+            91
+          ],
+          [
+            "they",
+            97
+          ],
+          [
+            "call",
+            100
+          ],
+          [
+            "him",
+            107
+          ],
+          [
+            "King",
+            113
+          ],
+          [
+            "Khan.",
+            124
+          ]
+        ]
+      },
+      "aside:29": {
+        "src": "ep/voice/5c3e9adb451c4bc8.wav",
+        "frames": 49,
+        "text": "He's not usually this quiet.",
+        "words": [
+          [
+            "He's",
+            0
+          ],
+          [
+            "not",
+            5
+          ],
+          [
+            "usually",
+            10
+          ],
+          [
+            "this",
+            23
+          ],
+          [
+            "quiet.",
+            31
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/9945e833256710c3.wav",
+        "frames": 201,
+        "text": "{IShowSpeed|I Show Speed}. And if you've seen his streams, you know he really, really likes Cristiano Ronaldo.",
+        "turn": 44,
+        "words": [
+          [
+            "IShowSpeed.",
+            0
+          ],
+          [
+            "And",
+            44
+          ],
+          [
+            "if",
+            49
+          ],
+          [
+            "you've",
+            53
+          ],
+          [
+            "seen",
+            58
+          ],
+          [
+            "his",
+            64
+          ],
+          [
+            "streams,",
+            69
+          ],
+          [
+            "you",
+            92
+          ],
+          [
+            "know",
+            96
+          ],
+          [
+            "he",
+            101
+          ],
+          [
+            "really,",
+            108
+          ],
+          [
+            "really",
+            133
+          ],
+          [
+            "likes",
+            149
+          ],
+          [
+            "Cristiano",
+            159
+          ],
+          [
+            "Ronaldo.",
+            176
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/6985f6a5ee478385.wav",
+        "frames": 219,
+        "text": "Lisa. Also Blackpink. And the first K-pop soloist to get a billion Spotify streams on one song.",
+        "turn": 25,
+        "words": [
+          [
+            "Lisa.",
+            0
+          ],
+          [
+            "Also",
+            25
+          ],
+          [
+            "Blackpink.",
+            35
+          ],
+          [
+            "And",
+            68
+          ],
+          [
+            "the",
+            76
+          ],
+          [
+            "first",
+            85
+          ],
+          [
+            "K-pop",
+            94
+          ],
+          [
+            "soloist",
+            109
+          ],
+          [
+            "to",
+            126
+          ],
+          [
+            "get",
+            131
+          ],
+          [
+            "a",
+            134
+          ],
+          [
+            "billion",
+            139
+          ],
+          [
+            "Spotify",
+            152
+          ],
+          [
+            "streams",
+            168
+          ],
+          [
+            "on",
+            182
+          ],
+          [
+            "one",
+            190
+          ],
+          [
+            "song.",
+            199
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/d2ebe79a3509aa2e.wav",
+        "frames": 135,
+        "text": "Demi Lovato. And way before Camp Rock, there was Barney and Friends.",
+        "turn": 39,
+        "words": [
+          [
+            "Demi",
+            0
+          ],
+          [
+            "Lovato.",
+            11
+          ],
+          [
+            "And",
+            39
+          ],
+          [
+            "way",
+            46
+          ],
+          [
+            "before",
+            56
+          ],
+          [
+            "Camp",
+            67
+          ],
+          [
+            "Rock,",
+            75
+          ],
+          [
+            "there",
+            94
+          ],
+          [
+            "was",
+            96
+          ],
+          [
+            "Barney",
+            101
+          ],
+          [
+            "and",
+            114
+          ],
+          [
+            "Friends.",
+            117
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/cef6e96d4e3fdde1.wav",
+        "frames": 156,
+        "text": "{Rosé|Rozay}. And yes, that's three from Blackpink. I couldn't pick just one.",
+        "turn": 27,
+        "words": [
+          [
+            "Rosé.",
+            0
+          ],
+          [
+            "And",
+            27
+          ],
+          [
+            "yes,",
+            36
+          ],
+          [
+            "that's",
+            55
+          ],
+          [
+            "three",
+            66
+          ],
+          [
+            "from",
+            76
+          ],
+          [
+            "Blackpink.",
+            83
+          ],
+          [
+            "I",
+            110
+          ],
+          [
+            "couldn't",
+            116
+          ],
+          [
+            "pick",
+            127
+          ],
+          [
+            "just",
+            130
+          ],
+          [
+            "one.",
+            137
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/9c808946a3a5cd5f.wav",
+        "frames": 141,
+        "text": "Karol G. She got her start on the Colombian X Factor, as a teenager.",
+        "turn": 9,
+        "words": [
+          [
+            "Karol",
+            2
+          ],
+          [
+            "G.",
+            9
+          ],
+          [
+            "She",
+            35
+          ],
+          [
+            "got",
+            41
+          ],
+          [
+            "her",
+            47
+          ],
+          [
+            "start",
+            51
+          ],
+          [
+            "on",
+            59
+          ],
+          [
+            "the",
+            66
+          ],
+          [
+            "Colombian",
+            69
+          ],
+          [
+            "X",
+            85
+          ],
+          [
+            "Factor,",
+            93
+          ],
+          [
+            "as",
+            105
+          ],
+          [
+            "a",
+            118
+          ],
+          [
+            "teenager.",
+            121
+          ]
+        ]
+      },
+      "aside:34": {
+        "src": "ep/voice/49db6926ffd918e2.wav",
+        "frames": 42,
+        "text": "He won't tell you, either.",
+        "words": [
+          [
+            "He",
+            0
+          ],
+          [
+            "won't",
+            3
+          ],
+          [
+            "tell",
+            11
+          ],
+          [
+            "you,",
+            17
+          ],
+          [
+            "either.",
+            23
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/754caa5635af8452.wav",
+        "frames": 172,
+        "text": "{Khaby Lame|Kahbee Lahmay}. He's silent in his videos, and then he was a judge on Italia's Got Talent.",
+        "turn": 43,
+        "words": [
+          [
+            "Khaby",
+            0
+          ],
+          [
+            "Lame.",
+            12
+          ],
+          [
+            "He's",
+            43
+          ],
+          [
+            "silent",
+            51
+          ],
+          [
+            "in",
+            61
+          ],
+          [
+            "his",
+            67
+          ],
+          [
+            "videos,",
+            70
+          ],
+          [
+            "and",
+            94
+          ],
+          [
+            "then",
+            100
+          ],
+          [
+            "he",
+            109
+          ],
+          [
+            "was",
+            118
+          ],
+          [
+            "a",
+            122
+          ],
+          [
+            "judge",
+            125
+          ],
+          [
+            "on",
+            132
+          ],
+          [
+            "Italia's",
+            138
+          ],
+          [
+            "Got",
+            152
+          ],
+          [
+            "Talent.",
+            157
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/2e789c6ac714e3f2.wav",
+        "frames": 181,
+        "text": "And the last one's Addison Rae. From TikTok to a Grammy nomination for Best New Artist.",
+        "turn": 42,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "the",
+            4
+          ],
+          [
+            "last",
+            7
+          ],
+          [
+            "one's",
+            14
+          ],
+          [
+            "Addison",
+            26
+          ],
+          [
+            "Rae.",
+            42
+          ],
+          [
+            "From",
+            71
+          ],
+          [
+            "TikTok",
+            76
+          ],
+          [
+            "to",
+            88
+          ],
+          [
+            "a",
+            103
+          ],
+          [
+            "Grammy",
+            107
+          ],
+          [
+            "nomination",
+            117
+          ],
+          [
+            "for",
+            134
+          ],
+          [
+            "Best",
+            144
+          ],
+          [
+            "New",
+            154
+          ],
+          [
+            "Artist.",
+            161
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/a3d1a4145bf2989d.wav",
+        "frames": 340,
+        "text": "And that's everybody. A perfect score was 150, if you named every single one up close. So, what'd you get? Tell me in the comments. And tell me which face you should've known.",
+        "turn": 45,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            7
+          ],
+          [
+            "everybody.",
+            17
+          ],
+          [
+            "A",
+            45
+          ],
+          [
+            "perfect",
+            48
+          ],
+          [
+            "score",
+            59
+          ],
+          [
+            "was",
+            71
+          ],
+          [
+            "150,",
+            79
+          ],
+          [
+            "if",
+            105
+          ],
+          [
+            "you",
+            123
+          ],
+          [
+            "named",
+            127
+          ],
+          [
+            "every",
+            133
+          ],
+          [
+            "single",
+            146
+          ],
+          [
+            "one",
+            156
+          ],
+          [
+            "up",
+            166
+          ],
+          [
+            "close.",
+            172
+          ],
+          [
+            "So,",
+            199
+          ],
+          [
+            "what'd",
+            214
+          ],
+          [
+            "you",
+            221
+          ],
+          [
+            "get?",
+            223
+          ],
+          [
+            "Tell",
+            242
+          ],
+          [
+            "me",
+            245
+          ],
+          [
+            "in",
+            249
+          ],
+          [
+            "the",
+            251
+          ],
+          [
+            "comments.",
+            253
+          ],
+          [
+            "And",
+            278
+          ],
+          [
+            "tell",
+            283
+          ],
+          [
+            "me",
+            288
+          ],
+          [
+            "which",
+            292
+          ],
+          [
+            "face",
+            297
+          ],
+          [
+            "you",
+            305
+          ],
+          [
+            "should've",
+            311
+          ],
+          [
+            "known.",
+            325
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/68b284853c23d5fe.wav",
+        "frames": 135,
+        "text": "Tomorrow, we're playing higher or lower. Subscribe, and I'll see you there.",
+        "turn": 55,
+        "words": [
+          [
+            "Tomorrow,",
+            0
+          ],
+          [
+            "we're",
+            20
+          ],
+          [
+            "playing",
+            25
+          ],
+          [
+            "higher",
+            32
+          ],
+          [
+            "or",
+            46
+          ],
+          [
+            "lower.",
+            55
+          ],
+          [
+            "Subscribe,",
+            80
+          ],
+          [
+            "and",
+            105
+          ],
+          [
+            "I'll",
+            110
+          ],
+          [
+            "see",
+            114
+          ],
+          [
+            "you",
+            119
+          ],
+          [
+            "there.",
+            122
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/47aa50829e630863.wav",
+        "frames": 71,
+        "text": "Guess the celebrity before it zooms out.",
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "celebrity",
+            14
+          ],
+          [
+            "before",
+            26
+          ],
+          [
+            "it",
+            40
+          ],
+          [
+            "zooms",
+            46
+          ],
+          [
+            "out.",
+            58
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/80412bb48042d2f2.wav",
+        "frames": 30,
+        "text": "Lady Gaga.",
+        "words": [
+          [
+            "Lady",
+            0
+          ],
+          [
+            "Gaga.",
+            8
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/3769c05c6f7d4aed.wav",
+        "frames": 45,
+        "text": "That's LeBron James.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "LeBron",
+            10
+          ],
+          [
+            "James.",
+            21
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/d54adb3834c5f0e6.wav",
+        "frames": 69,
+        "text": "The Rock. Dwayne Johnson.",
+        "turn": 34,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Rock.",
+            5
+          ],
+          [
+            "Dwayne",
+            34
+          ],
+          [
+            "Johnson.",
+            48
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/5a8ec92b33358330.wav",
+        "frames": 35,
+        "text": "Ellen DeGeneres.",
+        "words": [
+          [
+            "Ellen",
+            0
+          ],
+          [
+            "DeGeneres.",
+            7
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/f99ac5371068df77.wav",
+        "frames": 95,
+        "text": "And Jimmy Fallon. How many did you get up close?",
+        "turn": 46,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Jimmy",
+            8
+          ],
+          [
+            "Fallon.",
+            18
+          ],
+          [
+            "How",
+            46
+          ],
+          [
+            "many",
+            55
+          ],
+          [
+            "did",
+            59
+          ],
+          [
+            "you",
+            65
+          ],
+          [
+            "get",
+            68
+          ],
+          [
+            "up",
+            73
+          ],
+          [
+            "close?",
+            76
+          ]
+        ]
+      },
+      "real-or-fake:hook": {
+        "src": "ep/voice/1ccbe5e98939d5bd.wav",
+        "frames": 42,
+        "text": "Real, or fake?",
+        "words": [
+          [
+            "Real,",
+            0
+          ],
+          [
+            "or",
+            11
+          ],
+          [
+            "fake?",
+            25
+          ]
+        ]
+      },
+      "real-or-fake:claim:0": {
+        "src": "ep/voice/abf3f2aeb119d456.wav",
+        "frames": 43,
+        "text": "Is this Taylor Swift?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Taylor",
+            13
+          ],
+          [
+            "Swift?",
+            26
+          ]
+        ]
+      },
+      "real-or-fake:answer:0": {
+        "src": "ep/voice/e205fca447d20888.wav",
+        "frames": 66,
+        "text": "Yep, that's really Taylor Swift.",
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "that's",
+            18
+          ],
+          [
+            "really",
+            27
+          ],
+          [
+            "Taylor",
+            37
+          ],
+          [
+            "Swift.",
+            46
+          ]
+        ]
+      },
+      "real-or-fake:claim:1": {
+        "src": "ep/voice/c79a93bf031e9192.wav",
+        "frames": 39,
+        "text": "Is this Vin Diesel?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Vin",
+            11
+          ],
+          [
+            "Diesel?",
+            19
+          ]
+        ]
+      },
+      "real-or-fake:answer:1": {
+        "src": "ep/voice/3160e3d2a4e27e1f.wav",
+        "frames": 65,
+        "text": "Nope. That's Jason Statham.",
+        "turn": 25,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            25
+          ],
+          [
+            "Jason",
+            35
+          ],
+          [
+            "Statham.",
+            43
+          ]
+        ]
+      },
+      "real-or-fake:claim:2": {
+        "src": "ep/voice/99719f3f1e187525.wav",
+        "frames": 38,
+        "text": "Is this Eminem?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Eminem?",
+            13
+          ]
+        ]
+      },
+      "real-or-fake:answer:2": {
+        "src": "ep/voice/1d96f5d6640e4128.wav",
+        "frames": 53,
+        "text": "Real. It's Eminem.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "It's",
+            23
+          ],
+          [
+            "Eminem.",
+            32
+          ]
+        ]
+      },
+      "real-or-fake:claim:3": {
+        "src": "ep/voice/d5362f53ae2173d0.wav",
+        "frames": 35,
+        "text": "Is this Neymar?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Neymar?",
+            12
+          ]
+        ]
+      },
+      "real-or-fake:answer:3": {
+        "src": "ep/voice/7ca612ffcca4b5d7.wav",
+        "frames": 67,
+        "text": "Fake. That's Kylian Mbappé.",
+        "turn": 21,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            21
+          ],
+          [
+            "Kylian",
+            32
+          ],
+          [
+            "Mbappé.",
+            44
+          ]
+        ]
+      },
+      "real-or-fake:claim:4": {
+        "src": "ep/voice/f381361981b057c7.wav",
+        "frames": 35,
+        "text": "Is this Kevin Hart?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Kevin",
+            10
+          ],
+          [
+            "Hart?",
+            20
+          ]
+        ]
+      },
+      "real-or-fake:answer:4": {
+        "src": "ep/voice/221485365b52d448.wav",
+        "frames": 96,
+        "text": "And yes, that's Kevin Hart. Did I fool you?",
+        "turn": 43,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "yes,",
+            6
+          ],
+          [
+            "that's",
+            26
+          ],
+          [
+            "Kevin",
+            38
+          ],
+          [
+            "Hart.",
+            43
+          ],
+          [
+            "Did",
+            69
+          ],
+          [
+            "I",
+            74
+          ],
+          [
+            "fool",
+            78
+          ],
+          [
+            "you?",
+            84
+          ]
+        ]
+      },
+      "choices:hook": {
+        "src": "ep/voice/1121f3b644f32557.wav",
+        "frames": 116,
+        "text": "Guess the celebrity. A, B, C, or D?",
+        "turn": 25,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            7
+          ],
+          [
+            "celebrity.",
+            13
+          ],
+          [
+            "A,",
+            25
+          ],
+          [
+            "B,",
+            58
+          ],
+          [
+            "C,",
+            77
+          ],
+          [
+            "or",
+            98
+          ],
+          [
+            "D?",
+            101
+          ]
+        ]
+      },
+      "choices:answer:0": {
+        "src": "ep/voice/3528d1be0508fe3f.wav",
+        "frames": 58,
+        "text": "It's B, David Beckham.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "B,",
+            7
+          ],
+          [
+            "David",
+            26
+          ],
+          [
+            "Beckham.",
+            38
+          ]
+        ]
+      },
+      "choices:answer:1": {
+        "src": "ep/voice/2f9ea790a0e23d0a.wav",
+        "frames": 46,
+        "text": "D. Zendaya.",
+        "turn": 20,
+        "words": [
+          [
+            "D.",
+            0
+          ],
+          [
+            "Zendaya.",
+            20
+          ]
+        ]
+      },
+      "choices:answer:2": {
+        "src": "ep/voice/56fbdf90a8782fe7.wav",
+        "frames": 71,
+        "text": "That's A. Cristiano Ronaldo.",
+        "turn": 15,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "A.",
+            15
+          ],
+          [
+            "Cristiano",
+            34
+          ],
+          [
+            "Ronaldo.",
+            49
+          ]
+        ]
+      },
+      "choices:answer:3": {
+        "src": "ep/voice/9a14d8613a53649c.wav",
+        "frames": 44,
+        "text": "C, Rihanna.",
+        "words": [
+          [
+            "C,",
+            0
+          ],
+          [
+            "Rihanna.",
+            20
+          ]
+        ]
+      },
+      "choices:answer:4": {
+        "src": "ep/voice/96514f28f8d6f2ba.wav",
+        "frames": 83,
+        "text": "And Justin Timberlake. Did you get them all?",
+        "turn": 53,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Justin",
+            7
+          ],
+          [
+            "Timberlake.",
+            20
+          ],
+          [
+            "Did",
+            53
+          ],
+          [
+            "you",
+            61
+          ],
+          [
+            "get",
+            64
+          ],
+          [
+            "them",
+            68
+          ],
+          [
+            "all?",
+            72
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 0,
+  "score": [
+    "long",
+    "short-mini",
+    "short-real-or-fake",
+    "short-choices"
+  ],
+  "scoreBy": "eleven-music"
+}

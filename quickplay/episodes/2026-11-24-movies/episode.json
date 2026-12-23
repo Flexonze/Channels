@@ -1,0 +1,1179 @@
+{
+  "id": "2026-11-24-movies",
+  "date": "2026-11-24",
+  "format": "movies",
+  "title": {
+    "lead": "guess the",
+    "highlight": "movie"
+  },
+  "noun": "movies",
+  "prompt": [
+    "what",
+    "movie*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 8
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 9
+    }
+  ],
+  "questions": [
+    {
+      "id": "dumbo",
+      "answer": "Dumbo",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Elephant",
+          "Ear",
+          "Circus tent"
+        ],
+        "srcs": [
+          "ep/emoji/elephant.svg",
+          "ep/emoji/ear.svg",
+          "ep/emoji/circus-tent.svg"
+        ]
+      },
+      "year": 1941
+    },
+    {
+      "id": "rocky",
+      "answer": "Rocky",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Rock",
+          "Boxing glove",
+          "Man running"
+        ],
+        "srcs": [
+          "ep/emoji/rock.svg",
+          "ep/emoji/boxing-glove.svg",
+          "ep/emoji/man-running.svg"
+        ]
+      },
+      "year": 1976,
+      "fact": "Sylvester Stallone wrote the screenplay for Rocky in just three days.",
+      "factSource": "https://en.wikipedia.org/wiki/Rocky"
+    },
+    {
+      "id": "madagascar",
+      "answer": "Madagascar",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Lion",
+          "Zebra",
+          "Giraffe",
+          "Hippopotamus"
+        ],
+        "srcs": [
+          "ep/emoji/lion.svg",
+          "ep/emoji/zebra.svg",
+          "ep/emoji/giraffe.svg",
+          "ep/emoji/hippopotamus.svg"
+        ]
+      },
+      "year": 2005
+    },
+    {
+      "id": "monsters-inc",
+      "answer": "Monsters, Inc.",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Ogre",
+          "Door",
+          "Girl",
+          "Face screaming in fear"
+        ],
+        "srcs": [
+          "ep/emoji/ogre.svg",
+          "ep/emoji/door.svg",
+          "ep/emoji/girl.svg",
+          "ep/emoji/face-screaming-in-fear.svg"
+        ]
+      },
+      "year": 2001
+    },
+    {
+      "id": "finding-nemo",
+      "answer": "Finding Nemo",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Tropical fish",
+          "Magnifying glass tilted left"
+        ],
+        "srcs": [
+          "ep/emoji/tropical-fish.svg",
+          "ep/emoji/magnifying-glass-tilted-left.svg"
+        ]
+      },
+      "year": 2003,
+      "fact": "The idea started with the fish tank at the dentist Andrew Stanton loved visiting as a kid.",
+      "factSource": "https://en.wikipedia.org/wiki/Finding_Nemo"
+    },
+    {
+      "id": "home-alone",
+      "answer": "Home Alone",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Boy",
+          "House",
+          "Christmas tree"
+        ],
+        "srcs": [
+          "ep/emoji/boy.svg",
+          "ep/emoji/house.svg",
+          "ep/emoji/christmas-tree.svg"
+        ]
+      },
+      "year": 1990
+    },
+    {
+      "id": "jaws",
+      "answer": "Jaws",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Shark",
+          "Mouth",
+          "Beach with umbrella"
+        ],
+        "srcs": [
+          "ep/emoji/shark.svg",
+          "ep/emoji/mouth.svg",
+          "ep/emoji/beach-with-umbrella.svg"
+        ]
+      },
+      "year": 1975
+    },
+    {
+      "id": "cinderella",
+      "answer": "Cinderella",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Princess",
+          "High-heeled shoe",
+          "Twelve oclock"
+        ],
+        "srcs": [
+          "ep/emoji/princess.svg",
+          "ep/emoji/high-heeled-shoe.svg",
+          "ep/emoji/twelve-oclock.svg"
+        ]
+      },
+      "year": 1950
+    },
+    {
+      "id": "beauty-and-the-beast",
+      "answer": "Beauty and the Beast",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Rose",
+          "Candle",
+          "Mantelpiece clock",
+          "Teapot"
+        ],
+        "srcs": [
+          "ep/emoji/rose.svg",
+          "ep/emoji/candle.svg",
+          "ep/emoji/mantelpiece-clock.svg",
+          "ep/emoji/teapot.svg"
+        ]
+      },
+      "year": 1991
+    },
+    {
+      "id": "up",
+      "answer": "Up",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Old man",
+          "Balloon",
+          "House"
+        ],
+        "srcs": [
+          "ep/emoji/old-man.svg",
+          "ep/emoji/balloon.svg",
+          "ep/emoji/house.svg"
+        ]
+      },
+      "year": 2009,
+      "fact": "Up was originally titled Heliums.",
+      "factSource": "https://en.wikipedia.org/wiki/Up_(2009_film)"
+    },
+    {
+      "id": "the-incredibles",
+      "answer": "The Incredibles",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man superhero",
+          "Woman superhero",
+          "Boy",
+          "Baby"
+        ],
+        "srcs": [
+          "ep/emoji/man-superhero.svg",
+          "ep/emoji/woman-superhero.svg",
+          "ep/emoji/boy.svg",
+          "ep/emoji/baby.svg"
+        ]
+      },
+      "year": 2004
+    },
+    {
+      "id": "jumanji",
+      "answer": "Jumanji",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Game die",
+          "Drum",
+          "Monkey",
+          "Rhinoceros"
+        ],
+        "srcs": [
+          "ep/emoji/game-die.svg",
+          "ep/emoji/drum.svg",
+          "ep/emoji/monkey.svg",
+          "ep/emoji/rhinoceros.svg"
+        ]
+      },
+      "year": 1995
+    },
+    {
+      "id": "iron-man",
+      "answer": "Iron Man",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man superhero",
+          "Nut and bolt",
+          "Mechanical arm"
+        ],
+        "srcs": [
+          "ep/emoji/man-superhero.svg",
+          "ep/emoji/nut-and-bolt.svg",
+          "ep/emoji/mechanical-arm.svg"
+        ]
+      },
+      "year": 2008
+    },
+    {
+      "id": "pinocchio",
+      "answer": "Pinocchio",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Lying face",
+          "Wood",
+          "Cricket"
+        ],
+        "srcs": [
+          "ep/emoji/lying-face.svg",
+          "ep/emoji/wood.svg",
+          "ep/emoji/cricket.svg"
+        ]
+      },
+      "year": 1940,
+      "fact": "It was the first animated feature to win a competitive Academy Award.",
+      "factSource": "https://en.wikipedia.org/wiki/Pinocchio_(1940_film)"
+    },
+    {
+      "id": "encanto",
+      "answer": "Encanto",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Candle",
+          "Butterfly",
+          "Sparkles",
+          "Glasses"
+        ],
+        "srcs": [
+          "ep/emoji/candle.svg",
+          "ep/emoji/butterfly.svg",
+          "ep/emoji/sparkles.svg",
+          "ep/emoji/glasses.svg"
+        ]
+      },
+      "year": 2021
+    },
+    {
+      "id": "the-mask",
+      "answer": "The Mask",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Performing arts",
+          "Zany face",
+          "Dog"
+        ],
+        "srcs": [
+          "ep/emoji/performing-arts.svg",
+          "ep/emoji/zany-face.svg",
+          "ep/emoji/dog.svg"
+        ]
+      },
+      "year": 1994
+    },
+    {
+      "id": "pulp-fiction",
+      "answer": "Pulp Fiction",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Hamburger",
+          "Briefcase",
+          "Man dancing"
+        ],
+        "srcs": [
+          "ep/emoji/hamburger.svg",
+          "ep/emoji/briefcase.svg",
+          "ep/emoji/man-dancing.svg"
+        ]
+      },
+      "year": 1994,
+      "fact": "TriStar Pictures turned the script down for being \"too demented\".",
+      "factSource": "https://en.wikipedia.org/wiki/Pulp_Fiction"
+    },
+    {
+      "id": "wonder-woman",
+      "answer": "Wonder Woman",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Woman superhero",
+          "Shield",
+          "Crossed swords"
+        ],
+        "srcs": [
+          "ep/emoji/woman-superhero.svg",
+          "ep/emoji/shield.svg",
+          "ep/emoji/crossed-swords.svg"
+        ]
+      },
+      "year": 2017
+    },
+    {
+      "id": "spirited-away",
+      "answer": "Spirited Away",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Girl",
+          "Pig",
+          "Hot springs",
+          "Dragon"
+        ],
+        "srcs": [
+          "ep/emoji/girl.svg",
+          "ep/emoji/pig.svg",
+          "ep/emoji/hot-springs.svg",
+          "ep/emoji/dragon.svg"
+        ]
+      },
+      "year": 2001
+    },
+    {
+      "id": "paddington",
+      "answer": "Paddington",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Bear",
+          "Sandwich",
+          "Station"
+        ],
+        "srcs": [
+          "ep/emoji/bear.svg",
+          "ep/emoji/sandwich.svg",
+          "ep/emoji/station.svg"
+        ]
+      },
+      "year": 2014,
+      "fact": "Colin Firth was set to voice Paddington until he dropped out in post-production.",
+      "factSource": "https://en.wikipedia.org/wiki/Paddington_(film)"
+    },
+    {
+      "id": "the-lego-movie",
+      "answer": "The Lego Movie",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Brick",
+          "Man construction worker",
+          "Clapper board"
+        ],
+        "srcs": [
+          "ep/emoji/brick.svg",
+          "ep/emoji/man-construction-worker.svg",
+          "ep/emoji/clapper-board.svg"
+        ]
+      },
+      "year": 2014
+    },
+    {
+      "id": "the-truman-show",
+      "answer": "The Truman Show",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man",
+          "Television",
+          "Video camera",
+          "Sailboat"
+        ],
+        "srcs": [
+          "ep/emoji/man.svg",
+          "ep/emoji/television.svg",
+          "ep/emoji/video-camera.svg",
+          "ep/emoji/sailboat.svg"
+        ]
+      },
+      "year": 1998
+    },
+    {
+      "id": "the-devil-wears-prada",
+      "answer": "The Devil Wears Prada",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Smiling face with horns",
+          "Dress",
+          "Handbag"
+        ],
+        "srcs": [
+          "ep/emoji/smiling-face-with-horns.svg",
+          "ep/emoji/dress.svg",
+          "ep/emoji/handbag.svg"
+        ]
+      },
+      "year": 2006
+    },
+    {
+      "id": "groundhog-day",
+      "answer": "Groundhog Day",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Alarm clock",
+          "Repeat button",
+          "Tear-off calendar",
+          "Snowflake"
+        ],
+        "srcs": [
+          "ep/emoji/alarm-clock.svg",
+          "ep/emoji/repeat-button.svg",
+          "ep/emoji/tear-off-calendar.svg",
+          "ep/emoji/snowflake.svg"
+        ]
+      },
+      "year": 1993,
+      "fact": "It was filmed almost entirely in Woodstock, Illinois, not in Punxsutawney.",
+      "factSource": "https://en.wikipedia.org/wiki/Groundhog_Day_(film)"
+    },
+    {
+      "id": "the-greatest-showman",
+      "answer": "The Greatest Showman",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Trophy",
+          "Top hat",
+          "Circus tent"
+        ],
+        "srcs": [
+          "ep/emoji/trophy.svg",
+          "ep/emoji/top-hat.svg",
+          "ep/emoji/circus-tent.svg"
+        ]
+      },
+      "year": 2017
+    },
+    {
+      "id": "mrs-doubtfire",
+      "answer": "Mrs. Doubtfire",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man",
+          "Lipstick",
+          "Old woman"
+        ],
+        "srcs": [
+          "ep/emoji/man.svg",
+          "ep/emoji/lipstick.svg",
+          "ep/emoji/old-woman.svg"
+        ]
+      },
+      "year": 1993
+    },
+    {
+      "id": "toy-story-3",
+      "answer": "Toy Story 3",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Cowboy hat face",
+          "Teddy bear",
+          "Graduation cap",
+          "Fire"
+        ],
+        "srcs": [
+          "ep/emoji/cowboy-hat-face.svg",
+          "ep/emoji/teddy-bear.svg",
+          "ep/emoji/graduation-cap.svg",
+          "ep/emoji/fire.svg"
+        ]
+      },
+      "year": 2010
+    },
+    {
+      "id": "how-to-train-your-dragon",
+      "answer": "How to Train Your Dragon",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Boy",
+          "Dragon",
+          "Axe",
+          "Mechanical leg"
+        ],
+        "srcs": [
+          "ep/emoji/boy.svg",
+          "ep/emoji/dragon.svg",
+          "ep/emoji/axe.svg",
+          "ep/emoji/mechanical-leg.svg"
+        ]
+      },
+      "year": 2010
+    },
+    {
+      "id": "big-hero-6",
+      "answer": "Big Hero 6",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Boy",
+          "Robot",
+          "Adhesive bandage",
+          "Oncoming fist"
+        ],
+        "srcs": [
+          "ep/emoji/boy.svg",
+          "ep/emoji/robot.svg",
+          "ep/emoji/adhesive-bandage.svg",
+          "ep/emoji/oncoming-fist.svg"
+        ]
+      },
+      "year": 2014
+    },
+    {
+      "id": "the-notebook",
+      "answer": "The Notebook",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Notebook with decorative cover",
+          "Canoe",
+          "Cloud with rain",
+          "Kiss mark"
+        ],
+        "srcs": [
+          "ep/emoji/notebook-with-decorative-cover.svg",
+          "ep/emoji/canoe.svg",
+          "ep/emoji/cloud-with-rain.svg",
+          "ep/emoji/kiss-mark.svg"
+        ]
+      },
+      "year": 2004
+    },
+    {
+      "id": "ferris-bueller-s-day-off",
+      "answer": "Ferris Bueller's Day Off",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Ferris wheel",
+          "Face with thermometer",
+          "Racing car"
+        ],
+        "srcs": [
+          "ep/emoji/ferris-wheel.svg",
+          "ep/emoji/face-with-thermometer.svg",
+          "ep/emoji/racing-car.svg"
+        ]
+      },
+      "year": 1986
+    },
+    {
+      "id": "love-actually",
+      "answer": "Love Actually",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Placard",
+          "Red heart",
+          "Christmas tree"
+        ],
+        "srcs": [
+          "ep/emoji/placard.svg",
+          "ep/emoji/red-heart.svg",
+          "ep/emoji/christmas-tree.svg"
+        ]
+      },
+      "year": 2003
+    },
+    {
+      "id": "big",
+      "answer": "Big",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Boy",
+          "Crystal ball",
+          "Man"
+        ],
+        "srcs": [
+          "ep/emoji/boy.svg",
+          "ep/emoji/crystal-ball.svg",
+          "ep/emoji/man.svg"
+        ]
+      },
+      "year": 1988
+    },
+    {
+      "id": "schindler-s-list",
+      "answer": "Schindler's List",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man in tuxedo",
+          "Factory",
+          "Memo"
+        ],
+        "srcs": [
+          "ep/emoji/man-in-tuxedo.svg",
+          "ep/emoji/factory.svg",
+          "ep/emoji/memo.svg"
+        ]
+      },
+      "year": 1993,
+      "fact": "Spielberg tried to hand it to several other directors before making it himself.",
+      "factSource": "https://en.wikipedia.org/wiki/Schindler%27s_List"
+    },
+    {
+      "id": "soul",
+      "answer": "Soul",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Musical keyboard",
+          "Cat",
+          "Ghost"
+        ],
+        "srcs": [
+          "ep/emoji/musical-keyboard.svg",
+          "ep/emoji/cat.svg",
+          "ep/emoji/ghost.svg"
+        ]
+      },
+      "year": 2020
+    },
+    {
+      "id": "rocketman",
+      "answer": "Rocketman",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Rocket",
+          "Man singer",
+          "Glasses"
+        ],
+        "srcs": [
+          "ep/emoji/rocket.svg",
+          "ep/emoji/man-singer.svg",
+          "ep/emoji/glasses.svg"
+        ]
+      },
+      "year": 2019,
+      "fact": "Tom Hardy was once set to star, before the project stalled for several years.",
+      "factSource": "https://en.wikipedia.org/wiki/Rocketman_(film)"
+    },
+    {
+      "id": "the-grand-budapest-hotel",
+      "answer": "The Grand Budapest Hotel",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Snow-capped mountain",
+          "Hotel",
+          "Bellhop bell",
+          "Framed picture"
+        ],
+        "srcs": [
+          "ep/emoji/snow-capped-mountain.svg",
+          "ep/emoji/hotel.svg",
+          "ep/emoji/bellhop-bell.svg",
+          "ep/emoji/framed-picture.svg"
+        ]
+      },
+      "year": 2014
+    },
+    {
+      "id": "the-ring",
+      "answer": "The Ring",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Videocassette",
+          "Television",
+          "Telephone",
+          "Girl"
+        ],
+        "srcs": [
+          "ep/emoji/videocassette.svg",
+          "ep/emoji/television.svg",
+          "ep/emoji/telephone.svg",
+          "ep/emoji/girl.svg"
+        ]
+      },
+      "year": 2002
+    },
+    {
+      "id": "willy-wonka--the-chocolate-factory",
+      "answer": "Willy Wonka & the Chocolate Factory",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Chocolate bar",
+          "Ticket",
+          "Blueberries"
+        ],
+        "srcs": [
+          "ep/emoji/chocolate-bar.svg",
+          "ep/emoji/ticket.svg",
+          "ep/emoji/blueberries.svg"
+        ]
+      },
+      "year": 1971,
+      "fact": "Roald Dahl is credited with the screenplay, but he later disowned the film.",
+      "factSource": "https://en.wikipedia.org/wiki/Willy_Wonka_%26_the_Chocolate_Factory"
+    },
+    {
+      "id": "turning-red",
+      "answer": "Turning Red",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Girl",
+          "Right arrow",
+          "Panda",
+          "Red circle"
+        ],
+        "srcs": [
+          "ep/emoji/girl.svg",
+          "ep/emoji/right-arrow.svg",
+          "ep/emoji/panda.svg",
+          "ep/emoji/red-circle.svg"
+        ]
+      },
+      "year": 2022
+    },
+    {
+      "id": "aquaman",
+      "answer": "Aquaman",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Water wave",
+          "Man superhero",
+          "Trident emblem"
+        ],
+        "srcs": [
+          "ep/emoji/water-wave.svg",
+          "ep/emoji/man-superhero.svg",
+          "ep/emoji/trident-emblem.svg"
+        ]
+      },
+      "year": 2018
+    },
+    {
+      "id": "speed",
+      "answer": "Speed",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Bus",
+          "Bomb",
+          "Dashing away"
+        ],
+        "srcs": [
+          "ep/emoji/bus.svg",
+          "ep/emoji/bomb.svg",
+          "ep/emoji/dashing-away.svg"
+        ]
+      },
+      "year": 1994
+    },
+    {
+      "id": "isle-of-dogs",
+      "answer": "Isle of Dogs",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Map of japan",
+          "Wastebasket",
+          "Desert island",
+          "Dog"
+        ],
+        "srcs": [
+          "ep/emoji/map-of-japan.svg",
+          "ep/emoji/wastebasket.svg",
+          "ep/emoji/desert-island.svg",
+          "ep/emoji/dog.svg"
+        ]
+      },
+      "year": 2018
+    },
+    {
+      "id": "close-encounters-of-the-third-kind",
+      "answer": "Close Encounters of the Third Kind",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Flying saucer",
+          "Potato",
+          "Mountain",
+          "Musical notes"
+        ],
+        "srcs": [
+          "ep/emoji/flying-saucer.svg",
+          "ep/emoji/potato.svg",
+          "ep/emoji/mountain.svg",
+          "ep/emoji/musical-notes.svg"
+        ]
+      },
+      "year": 1977,
+      "fact": "The title comes from a UFO classification made by astronomer J. Allen Hynek.",
+      "factSource": "https://en.wikipedia.org/wiki/Close_Encounters_of_the_Third_Kind"
+    },
+    {
+      "id": "there-will-be-blood",
+      "answer": "There Will Be Blood",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Oil drum",
+          "Drop of blood",
+          "Cup with straw"
+        ],
+        "srcs": [
+          "ep/emoji/oil-drum.svg",
+          "ep/emoji/drop-of-blood.svg",
+          "ep/emoji/cup-with-straw.svg"
+        ]
+      },
+      "year": 2007
+    },
+    {
+      "id": "heat",
+      "answer": "Heat",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Hot face",
+          "Bank",
+          "Man police officer"
+        ],
+        "srcs": [
+          "ep/emoji/hot-face.svg",
+          "ep/emoji/bank.svg",
+          "ep/emoji/man-police-officer.svg"
+        ]
+      },
+      "year": 1995,
+      "fact": "It was the first time De Niro and Pacino shared a scene on screen.",
+      "factSource": "https://en.wikipedia.org/wiki/Heat_(1995_film)"
+    },
+    {
+      "id": "moonlight",
+      "answer": "Moonlight",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Crescent moon",
+          "Light bulb",
+          "Boy",
+          "Water wave"
+        ],
+        "srcs": [
+          "ep/emoji/crescent-moon.svg",
+          "ep/emoji/light-bulb.svg",
+          "ep/emoji/boy.svg",
+          "ep/emoji/water-wave.svg"
+        ]
+      },
+      "year": 2016
+    },
+    {
+      "id": "taxi-driver",
+      "answer": "Taxi Driver",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Taxi",
+          "Mirror",
+          "Speech balloon"
+        ],
+        "srcs": [
+          "ep/emoji/taxi.svg",
+          "ep/emoji/mirror.svg",
+          "ep/emoji/speech-balloon.svg"
+        ]
+      },
+      "year": 1976
+    },
+    {
+      "id": "apocalypse-now",
+      "answer": "Apocalypse Now",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Helicopter",
+          "Palm tree",
+          "Fire",
+          "Motor boat"
+        ],
+        "srcs": [
+          "ep/emoji/helicopter.svg",
+          "ep/emoji/palm-tree.svg",
+          "ep/emoji/fire.svg",
+          "ep/emoji/motor-boat.svg"
+        ]
+      },
+      "year": 1979,
+      "fact": "George Lucas was originally set to direct it, with Coppola producing.",
+      "factSource": "https://en.wikipedia.org/wiki/Apocalypse_Now"
+    },
+    {
+      "id": "memento",
+      "answer": "Memento",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Camera with flash",
+          "Brain",
+          "Fast reverse button"
+        ],
+        "srcs": [
+          "ep/emoji/camera-with-flash.svg",
+          "ep/emoji/brain.svg",
+          "ep/emoji/fast-reverse-button.svg"
+        ]
+      },
+      "year": 2000
+    }
+  ],
+  "copy": {
+    "titles": [
+      "Movie Quiz: Guess 50 Movies from Emoji, Easy to Impossible",
+      "Guess the Movie from Emoji | 50 Movies from Easy to Impossible",
+      "Can You Name These 50 Movies from Just Emoji?"
+    ],
+    "title": "Movie Quiz: Guess 50 Movies from Emoji, Easy to Impossible",
+    "description": "50 movies told in emoji, four levels, a few seconds each. Keep score and see how far you get.\n\nEasy starts with Disney and Pixar favorites. Impossible ends with crime classics and Oscar winners squeezed into three or four emoji. Some answers come with a quick fact about the film.",
+    "tags": [
+      "guess the movie",
+      "movie quiz",
+      "emoji quiz",
+      "guess the movie by emoji",
+      "emoji movie quiz",
+      "film quiz",
+      "movie trivia",
+      "emoji challenge",
+      "quiz",
+      "trivia",
+      "brain games",
+      "quiz game",
+      "quickplay"
+    ],
+    "short": {
+      "title": "Can you guess all 6 movies from emoji? #shorts",
+      "description": "6 emoji puzzles, 4 seconds each. All 50 are in the full quiz.\n#moviequiz #emojiquiz #shorts"
+    },
+    "pinnedComment": "How many of the 50 movies did you get? Which emoji puzzle stumped you?"
+  },
+  "short": {
+    "seconds": 4,
+    "picks": [
+      12,
+      18,
+      26,
+      36,
+      37,
+      43
+    ]
+  },
+  "teaser": [
+    39,
+    22,
+    25
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "ratatouille",
+      "top-gun",
+      "zootopia",
+      "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+      "the-wizard-of-oz",
+      "the-jungle-book",
+      "bambi",
+      "the-hunger-games"
+    ],
+    "medium": [
+      "coraline",
+      "matilda",
+      "the-silence-of-the-lambs",
+      "puss-in-boots",
+      "cast-away",
+      "the-fast-and-the-furious",
+      "beetlejuice",
+      "the-shining"
+    ],
+    "hard": [
+      "the-social-network",
+      "slumdog-millionaire",
+      "hairspray",
+      "cocaine-bear",
+      "pacific-rim",
+      "goodfellas"
+    ],
+    "impossible": [
+      "drive",
+      "reservoir-dogs",
+      "oldboy",
+      "tron"
+    ]
+  },
+  "log": [
+    "2026-11-24T16:00:30.724Z created with 50 questions",
+    "2026-11-24T16:04:22.659Z fetch: 50 questions updated",
+    "2026-11-24T16:54:40.699Z rendered",
+    "2026-11-24T17:06:14.979Z rendered",
+    "2026-11-24T17:09:53.559Z rendered",
+    "2026-11-24T17:16:21.851Z rendered",
+    "2026-11-24T17:17:03.665Z packaged",
+    "2026-11-26T16:01:14.300Z uploaded long: https://youtu.be/XMSUQ8y5mYU",
+    "2026-11-26T16:01:20.580Z uploaded short: https://youtube.com/shorts/sC_V8sJP_8g",
+    "2026-11-26T16:02:24.570Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    }
+  ]
+}

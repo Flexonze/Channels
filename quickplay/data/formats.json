@@ -1,0 +1,92 @@
+{
+  "note": "The games. week: which one each day of the week plays. Since 2026-12-22 every other day plays a game that suits songs (classic, speed, choices), because song quizzes make most of the channel's watch time; the days between play picture games, so the channel isn't only songs. Higher or lower left the week: 39% of viewers were still there after 30 seconds and 11% of the video got watched, against 75% and 40% for songs. modes: the question kinds a game works with, the smallest pool it needs, how many answers carry a spoken fun fact (share of questions, min and max), and its levels (count and think time in seconds) for an episode of about nine minutes. levels.default applies unless the question kind has its own. shorts: the day's Shorts, three a day. mini plays the episode's own game, except one in longOnly (higher or lower is for long videos only, decided 2026-12-21); the games in keep (real or fake and A, B, C or D, decided 2026-12-21) go out every day the topic suits them; missing letters fills what's left. editions: a day whose video isn't the usual nine minutes, for these question kinds and pools this big. Sunday's 16 minute song quiz is a test since 2026-12-22: on the best song quiz 31% of viewers were still there at the end, and most watch it on a TV. seasonLeadDays: a seasonal topic starts running this many days before its season's first day (decided 2026-12-21). Most viewers should get most answers (decided 2026-12-16): about 70% of a long video is easy or medium, and Shorts only use those two.",
+  "week": {"mon": "choices", "tue": "blur", "wed": "classic", "thu": "real-or-fake", "fri": "speed", "sat": "zoom", "sun": "classic"},
+  "editions": {"sun": {"minutes": 16, "kinds": ["audio"], "minPool": 150}},
+  "topicGapDays": 21,
+  "seasonLeadDays": 14,
+  "modes": {
+    "classic": {
+      "name": "Classic levels",
+      "kinds": ["logo", "image", "emoji", "screens", "audio", "text"],
+      "minPool": 55,
+      "facts": [0.5, 1],
+      "levels": {
+        "default": [{"key": "easy", "count": 14, "seconds": 5}, {"key": "medium", "count": 14, "seconds": 6}, {"key": "hard", "count": 8, "seconds": 7}, {"key": "impossible", "count": 4, "seconds": 8}],
+        "emoji": [{"key": "easy", "count": 13, "seconds": 6}, {"key": "medium", "count": 13, "seconds": 7}, {"key": "hard", "count": 8, "seconds": 8}, {"key": "impossible", "count": 3, "seconds": 9}],
+        "text": [{"key": "easy", "count": 13, "seconds": 6}, {"key": "medium", "count": 13, "seconds": 7}, {"key": "hard", "count": 8, "seconds": 8}, {"key": "impossible", "count": 3, "seconds": 9}],
+        "screens": [{"key": "easy", "count": 11, "seconds": 9}, {"key": "medium", "count": 11, "seconds": 9}, {"key": "hard", "count": 6, "seconds": 11}, {"key": "impossible", "count": 3, "seconds": 12}],
+        "audio": [{"key": "easy", "count": 14, "seconds": 8}, {"key": "medium", "count": 14, "seconds": 7}, {"key": "hard", "count": 8, "seconds": 6}, {"key": "impossible", "count": 4, "seconds": 5}]
+      }
+    },
+    "speed": {
+      "name": "Speed round",
+      "kinds": ["logo", "image", "audio", "text"],
+      "minPool": 120,
+      "facts": [0.05, 0.2],
+      "levels": {
+        "default": [{"key": "easy", "count": 32, "seconds": 3}, {"key": "medium", "count": 30, "seconds": 3}, {"key": "hard", "count": 16, "seconds": 3}, {"key": "impossible", "count": 7, "seconds": 3}],
+        "audio": [{"key": "easy", "count": 26, "seconds": 4}, {"key": "medium", "count": 25, "seconds": 4}, {"key": "hard", "count": 15, "seconds": 4}, {"key": "impossible", "count": 6, "seconds": 4}]
+      }
+    },
+    "blur": {
+      "name": "Blurred reveal",
+      "kinds": ["logo", "image", "screens"],
+      "minPool": 50,
+      "facts": [0.5, 1],
+      "levels": {"default": [{"key": "easy", "count": 13, "seconds": 7}, {"key": "medium", "count": 13, "seconds": 8}, {"key": "hard", "count": 7, "seconds": 8}, {"key": "impossible", "count": 3, "seconds": 9}]}
+    },
+    "real-or-fake": {
+      "name": "Real or fake",
+      "kinds": ["logo", "image", "screens", "text"],
+      "minPool": 65,
+      "facts": [0.35, 0.8],
+      "levels": {"default": [{"key": "easy", "count": 17, "seconds": 4}, {"key": "medium", "count": 17, "seconds": 4}, {"key": "hard", "count": 9, "seconds": 5}, {"key": "impossible", "count": 5, "seconds": 5}],
+        "text": [{"key": "easy", "count": 13, "seconds": 5}, {"key": "medium", "count": 13, "seconds": 5}, {"key": "hard", "count": 7, "seconds": 6}, {"key": "impossible", "count": 4, "seconds": 6}]
+      }
+    },
+    "choices": {
+      "name": "A, B, C or D",
+      "kinds": ["logo", "image", "screens", "audio", "text"],
+      "minPool": 55,
+      "facts": [0.4, 0.9],
+      "levels": {
+        "default": [{"key": "easy", "count": 14, "seconds": 6}, {"key": "medium", "count": 14, "seconds": 7}, {"key": "hard", "count": 8, "seconds": 7}, {"key": "impossible", "count": 4, "seconds": 8}],
+        "text": [{"key": "easy", "count": 12, "seconds": 6}, {"key": "medium", "count": 12, "seconds": 7}, {"key": "hard", "count": 7, "seconds": 7}, {"key": "impossible", "count": 4, "seconds": 8}]
+      }
+    },
+    "zoom": {
+      "name": "Zoomed in",
+      "kinds": ["logo", "image", "screens"],
+      "minPool": 50,
+      "facts": [0.5, 1],
+      "levels": {"default": [{"key": "easy", "count": 13, "seconds": 7}, {"key": "medium", "count": 13, "seconds": 8}, {"key": "hard", "count": 7, "seconds": 8}, {"key": "impossible", "count": 3, "seconds": 9}]}
+    },
+    "higher-lower": {
+      "name": "Higher or lower",
+      "kinds": ["image", "screens"],
+      "minPool": 80,
+      "needsViews": true,
+      "facts": [0.15, 0.6],
+      "levels": {"default": [{"key": "easy", "count": 14, "seconds": 6}, {"key": "medium", "count": 14, "seconds": 7}, {"key": "hard", "count": 8, "seconds": 7}, {"key": "impossible", "count": 4, "seconds": 8}]}
+    }
+  },
+  "ratios": {"easy": [3, 12], "medium": [2, 3], "hard": [1.6, 2], "impossible": [1.35, 1.6]},
+  "shorts": {
+    "perDay": 3,
+    "keep": ["real-or-fake", "choices"],
+    "longOnly": ["higher-lower"],
+    "mini": {
+      "classic": {"count": 6, "seconds": 5},
+      "screens": {"count": 4, "seconds": 8},
+      "audio": {"count": 5, "seconds": 6},
+      "speed": {"count": 8, "seconds": 3},
+      "blur": {"count": 5, "seconds": 6},
+      "zoom": {"count": 5, "seconds": 6},
+      "real-or-fake": {"count": 6, "seconds": 4},
+      "choices": {"count": 5, "seconds": 6}
+    },
+    "choices": {"count": 5, "seconds": 5},
+    "real-or-fake": {"count": 5, "seconds": 4},
+    "missing-letters": {"count": 6, "seconds": 5}
+  }
+}

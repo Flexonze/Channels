@@ -1,0 +1,4250 @@
+{
+  "id": "2026-12-25-songs-2026",
+  "date": "2026-12-25",
+  "format": "songs-2026",
+  "mode": "choices",
+  "style": "minimal",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the 2026",
+    "highlight": "song"
+  },
+  "noun": "songs of 2026",
+  "prompt": [
+    "what",
+    "song*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 14,
+      "seconds": 6
+    },
+    {
+      "key": "medium",
+      "count": 14,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 8,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 4,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "be-her",
+      "answer": "Be Her",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/be-her.mp3",
+        "start": 17,
+        "seconds": 6,
+        "artist": "Ella Langley",
+        "art": "ep/audio/be-her.jpg",
+        "checked": true
+      },
+      "byline": "Ella Langley",
+      "options": [
+        "Midnight Sun",
+        "Be Her",
+        "Choosin' Texas",
+        "The Cure"
+      ],
+      "fact": "It peaked at number two, blocked by her own song Choosin' Texas.",
+      "factSource": "https://en.wikipedia.org/wiki/Be_Her",
+      "line": "Be Her. It got stuck at number two, behind Choosin' Texas. Which is also hers."
+    },
+    {
+      "id": "stupid-song",
+      "answer": "Stupid Song",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/stupid-song.mp3",
+        "start": 6,
+        "seconds": 6,
+        "artist": "Olivia Rodrigo",
+        "art": "ep/audio/stupid-song.jpg",
+        "checked": true
+      },
+      "byline": "Olivia Rodrigo",
+      "options": [
+        "Choosin' Texas",
+        "Patient Zero",
+        "Stupid Song",
+        "Man I Need"
+      ],
+      "line": "Stupid Song. Olivia Rodrigo."
+    },
+    {
+      "id": "dracula",
+      "answer": "Dracula",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/dracula.mp3",
+        "start": 3,
+        "seconds": 6,
+        "artist": "Tame Impala",
+        "art": "ep/audio/dracula.jpg",
+        "checked": true
+      },
+      "byline": "Tame Impala",
+      "options": [
+        "Dracula",
+        "DTMF",
+        "Dai Dai",
+        "Risk It All"
+      ],
+      "fact": "It's a disco song about finding solace in darkness.",
+      "factSource": "https://en.wikipedia.org/wiki/Dracula_(song)",
+      "line": "Dracula. And yeah, it's a disco song about feeling better in the dark."
+    },
+    {
+      "id": "risk-it-all",
+      "answer": "Risk It All",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/risk-it-all.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Bruno Mars",
+        "art": "ep/audio/risk-it-all.jpg",
+        "checked": true
+      },
+      "byline": "Bruno Mars",
+      "options": [
+        "American Girls",
+        "Risk It All",
+        "Aperture",
+        "My Body Isn't Ready"
+      ],
+      "fact": "On the 7-inch single, the Spanish version is the A-side.",
+      "factSource": "https://en.wikipedia.org/wiki/Risk_It_All_(Bruno_Mars_song)",
+      "line": "Risk It All. Bruno Mars did it in Spanish too, and on the vinyl, that's the A-side."
+    },
+    {
+      "id": "i-knew-it-i-knew-you",
+      "answer": "I Knew It, I Knew You",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-knew-it-i-knew-you.mp3",
+        "start": 7,
+        "seconds": 6,
+        "artist": "Taylor Swift",
+        "art": "ep/audio/i-knew-it-i-knew-you.jpg",
+        "checked": true
+      },
+      "byline": "Taylor Swift",
+      "options": [
+        "Patient Zero",
+        "I Just Might",
+        "Choosin' Texas",
+        "I Knew It, I Knew You"
+      ],
+      "fact": "It's from Toy Story 5, and written from Jessie's point of view.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Knew_It,_I_Knew_You",
+      "line": "I Knew It, I Knew You. That's from Toy Story 5, and she's singing it as Jessie."
+    },
+    {
+      "id": "daisies",
+      "answer": "Daisies",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/daisies.mp3",
+        "start": 15,
+        "seconds": 6,
+        "artist": "Justin Bieber",
+        "art": "ep/audio/daisies.jpg",
+        "checked": true
+      },
+      "byline": "Justin Bieber",
+      "options": [
+        "Mutt",
+        "Daisies",
+        "DTMF",
+        "Dai Dai"
+      ],
+      "line": "Daisies. Justin Bieber."
+    },
+    {
+      "id": "dtmf",
+      "answer": "DTMF",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/dtmf.mp3",
+        "start": 20,
+        "seconds": 6,
+        "artist": "Bad Bunny",
+        "art": "ep/audio/dtmf.jpg",
+        "checked": true
+      },
+      "byline": "Bad Bunny",
+      "options": [
+        "DTMF",
+        "Back to Friends",
+        "E85",
+        "Daisies"
+      ],
+      "fact": "The letters stand for \"I should have taken more photos\" in Spanish.",
+      "factSource": "https://en.wikipedia.org/wiki/DTMF_(song)",
+      "line": "DTMF. In Spanish, that's short for, I should've taken more photos."
+    },
+    {
+      "id": "midnight-sun",
+      "answer": "Midnight Sun",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/midnight-sun.mp3",
+        "start": 4.5,
+        "seconds": 6,
+        "artist": "Zara Larsson",
+        "art": "ep/audio/midnight-sun.jpg",
+        "checked": true
+      },
+      "byline": "Zara Larsson",
+      "options": [
+        "Die on This Hill",
+        "Midnight Sun",
+        "Dai Dai",
+        "The Cure"
+      ],
+      "fact": "It got Zara Larsson her first Grammy nomination.",
+      "factSource": "https://en.wikipedia.org/wiki/Midnight_Sun_(Zara_Larsson_song)",
+      "line": "Midnight Sun. This one got Zara Larsson her first Grammy nomination."
+    },
+    {
+      "id": "where-is-my-husband",
+      "answer": "Where Is My Husband!",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/where-is-my-husband.mp3",
+        "start": 11,
+        "seconds": 6,
+        "artist": "Raye",
+        "art": "ep/audio/where-is-my-husband.jpg",
+        "checked": true
+      },
+      "byline": "Raye",
+      "options": [
+        "Opalite",
+        "Where Is My Husband!",
+        "The Fate of Ophelia",
+        "Drop Dead"
+      ],
+      "fact": "In the music video, Raye is trying to reach a mysterious man.",
+      "factSource": "https://en.wikipedia.org/wiki/Where_Is_My_Husband!",
+      "line": "Where Is My Husband! She spends the whole video trying to reach some mysterious man."
+    },
+    {
+      "id": "boston",
+      "answer": "Boston",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/boston.mp3",
+        "start": 7,
+        "seconds": 6,
+        "artist": "Stella Lefty",
+        "art": "ep/audio/boston.jpg",
+        "checked": true
+      },
+      "byline": "Stella Lefty",
+      "options": [
+        "Boston",
+        "Housewife",
+        "The Fate of Ophelia",
+        "Patient Zero"
+      ],
+      "fact": "Its chorus uses the melody of Stick Season, by Noah Kahan.",
+      "factSource": "https://en.wikipedia.org/wiki/Boston_(Stella_Lefty_song)",
+      "line": "Boston. If the chorus sounds familiar, it borrows its tune from Stick Season."
+    },
+    {
+      "id": "i-just-might",
+      "answer": "I Just Might",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-just-might.mp3",
+        "start": 6.5,
+        "seconds": 6,
+        "artist": "Bruno Mars",
+        "art": "ep/audio/i-just-might.jpg",
+        "checked": true
+      },
+      "byline": "Bruno Mars",
+      "options": [
+        "Daisies",
+        "Babydoll",
+        "Back to Friends",
+        "I Just Might"
+      ],
+      "fact": "It reached number one in 18 countries.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Just_Might",
+      "line": "I Just Might. Bruno again, and that one hit number one in 18 countries."
+    },
+    {
+      "id": "hate-that-i-made-you-love-me",
+      "answer": "Hate That I Made You Love Me",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hate-that-i-made-you-love-me.mp3",
+        "start": 23.5,
+        "seconds": 6,
+        "artist": "Ariana Grande",
+        "art": "ep/audio/hate-that-i-made-you-love-me.jpg",
+        "checked": true
+      },
+      "byline": "Ariana Grande",
+      "options": [
+        "Midnight Sun",
+        "Nicole Kidman",
+        "The Fate of Ophelia",
+        "Hate That I Made You Love Me"
+      ],
+      "fact": "It won Song of Summer at the 2026 MTV Video Music Awards.",
+      "factSource": "https://en.wikipedia.org/wiki/Hate_That_I_Made_You_Love_Me",
+      "line": "Hate That I Made You Love Me. MTV gave it Song of Summer."
+    },
+    {
+      "id": "drop-dead",
+      "answer": "Drop Dead",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/drop-dead.mp3",
+        "start": 11.5,
+        "seconds": 6,
+        "artist": "Olivia Rodrigo",
+        "art": "ep/audio/drop-dead.jpg",
+        "checked": true
+      },
+      "byline": "Olivia Rodrigo",
+      "options": [
+        "Die on This Hill",
+        "Boston",
+        "Drop Dead",
+        "Opalite"
+      ],
+      "fact": "The lead singles of her first three albums all debuted at number one.",
+      "factSource": "https://en.wikipedia.org/wiki/Drop_Dead",
+      "line": "Drop Dead. So that's three albums, and three lead singles that went straight in at number one. Nobody had done that."
+    },
+    {
+      "id": "the-cure",
+      "answer": "The Cure",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/the-cure.mp3",
+        "start": 18.5,
+        "seconds": 6,
+        "artist": "Olivia Rodrigo",
+        "art": "ep/audio/the-cure.jpg",
+        "checked": true
+      },
+      "byline": "Olivia Rodrigo",
+      "options": [
+        "Patient Zero",
+        "The Cure",
+        "Drop Dead",
+        "Housewife"
+      ],
+      "line": "The Cure. And yep, that's Olivia Rodrigo again. She had a year."
+    },
+    {
+      "id": "iloveitiloveitiloveit",
+      "answer": "Iloveitiloveitiloveit",
+      "say": "I love it, I love it, I love it",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/iloveitiloveitiloveit.mp3",
+        "start": 1.5,
+        "seconds": 5,
+        "artist": "Bella Kay",
+        "art": "ep/audio/iloveitiloveitiloveit.jpg",
+        "checked": true
+      },
+      "byline": "Bella Kay",
+      "options": [
+        "Iloveitiloveitiloveit",
+        "Mr. Know It All",
+        "Tit for Tat",
+        "The Great Divide"
+      ],
+      "fact": "It took off on TikTok, and reached number one in Ireland and Norway.",
+      "factSource": "https://en.wikipedia.org/wiki/Iloveitiloveitiloveit",
+      "line": "{Iloveitiloveitiloveit|I love it, I love it, I love it}. All one word. It took off on TikTok, and went to number one in Norway."
+    },
+    {
+      "id": "fever-dream",
+      "answer": "Fever Dream",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/fever-dream.mp3",
+        "start": 12,
+        "seconds": 5,
+        "artist": "Alex Warren",
+        "art": "ep/audio/fever-dream.jpg",
+        "checked": true
+      },
+      "byline": "Alex Warren",
+      "options": [
+        "Bby Wow",
+        "Fever Dream",
+        "Elizabeth Taylor",
+        "Honeybee"
+      ],
+      "line": "B. Fever Dream."
+    },
+    {
+      "id": "cleveland",
+      "answer": "Cleveland!",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/cleveland.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "Taylor Swift",
+        "art": "ep/audio/cleveland.jpg",
+        "checked": true
+      },
+      "byline": "Taylor Swift",
+      "options": [
+        "Hit the Wall",
+        "Iloveitiloveitiloveit",
+        "Mr. Know It All",
+        "Cleveland!"
+      ],
+      "fact": "In its honor, Destination Cleveland added exclamation marks to its signs.",
+      "factSource": "https://en.wikipedia.org/wiki/Cleveland!",
+      "line": "Cleveland! With an exclamation mark. And the city went and added them to its signs."
+    },
+    {
+      "id": "flower-in-a-hurricane",
+      "answer": "Flower in a Hurricane",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/flower-in-a-hurricane.mp3",
+        "start": 17,
+        "seconds": 5,
+        "artist": "Justice",
+        "art": "ep/audio/flower-in-a-hurricane.jpg",
+        "checked": true
+      },
+      "byline": "Justice",
+      "options": [
+        "Bby Wow",
+        "Expectations",
+        "Flower in a Hurricane",
+        "Cleveland!"
+      ],
+      "fact": "It's the theme song of Grand Theft Auto VI.",
+      "factSource": "https://en.wikipedia.org/wiki/Flower_in_a_Hurricane",
+      "line": "Flower in a Hurricane. Or, as you might know it, the theme from {Grand Theft Auto VI|Grand Theft Auto six}."
+    },
+    {
+      "id": "loving-life-again",
+      "answer": "Loving Life Again",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/loving-life-again.mp3",
+        "start": 18,
+        "seconds": 5,
+        "artist": "Ella Langley",
+        "art": "ep/audio/loving-life-again.jpg",
+        "checked": true
+      },
+      "byline": "Ella Langley",
+      "options": [
+        "Lies",
+        "Honeybee",
+        "Hit the Wall",
+        "Loving Life Again"
+      ],
+      "fact": "She produced it with Miranda Lambert and Ben West.",
+      "factSource": "https://en.wikipedia.org/wiki/Loving_Life_Again",
+      "line": "Loving Life Again. Ella Langley, with Miranda Lambert helping out on production."
+    },
+    {
+      "id": "bby-wow",
+      "answer": "Bby Wow",
+      "say": "Baby Wow",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/bby-wow.mp3",
+        "start": 2,
+        "seconds": 5,
+        "artist": "Karol G",
+        "art": "ep/audio/bby-wow.jpg",
+        "checked": true
+      },
+      "byline": "Karol G",
+      "options": [
+        "Loving Life Again",
+        "Iloveitiloveitiloveit",
+        "Bby Wow",
+        "Expectations"
+      ],
+      "fact": "She thought it was unfinished, and first meant to leave it off the album.",
+      "factSource": "https://en.wikipedia.org/wiki/Bby_Wow",
+      "line": "{Bby Wow|Baby Wow}. She didn't think it was finished, and it nearly got left off the album."
+    },
+    {
+      "id": "e85",
+      "answer": "E85",
+      "say": "E eighty-five",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/e85.mp3",
+        "start": 10,
+        "seconds": 5,
+        "artist": "Don Toliver",
+        "art": "ep/audio/e85.jpg",
+        "checked": true
+      },
+      "byline": "Don Toliver",
+      "options": [
+        "Flower in a Hurricane",
+        "E85",
+        "Mutt",
+        "My Body Isn't Ready"
+      ],
+      "fact": "It samples Chest Pain (I Love), by Malcolm Todd.",
+      "factSource": "https://en.wikipedia.org/wiki/E85_(song)",
+      "line": "{E85|E eighty-five}. There's a Malcolm Todd sample in there. Remember that name."
+    },
+    {
+      "id": "petal",
+      "answer": "Petal",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/petal.mp3",
+        "start": 8.5,
+        "seconds": 5,
+        "artist": "Ariana Grande",
+        "art": "ep/audio/petal.jpg",
+        "checked": true
+      },
+      "byline": "Ariana Grande",
+      "options": [
+        "Petal",
+        "Hit the Wall",
+        "Expectations",
+        "Fever Dream"
+      ],
+      "fact": "In the music video, she plays a performer named Pepper.",
+      "factSource": "https://en.wikipedia.org/wiki/Petal_(song)",
+      "line": "Petal. In the video, she plays a performer called Pepper."
+    },
+    {
+      "id": "elizabeth-taylor",
+      "answer": "Elizabeth Taylor",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/elizabeth-taylor.mp3",
+        "start": 20.5,
+        "seconds": 5,
+        "artist": "Taylor Swift",
+        "art": "ep/audio/elizabeth-taylor.jpg",
+        "checked": true
+      },
+      "byline": "Taylor Swift",
+      "options": [
+        "Lies",
+        "Elizabeth Taylor",
+        "Mr. Know It All",
+        "Fever Dream"
+      ],
+      "fact": "The video uses footage from Elizabeth Taylor's own films.",
+      "factSource": "https://en.wikipedia.org/wiki/Elizabeth_Taylor_(song)",
+      "line": "Elizabeth Taylor. And the video has clips from her actual movies in it."
+    },
+    {
+      "id": "rein-me-in",
+      "answer": "Rein Me In",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/rein-me-in.mp3",
+        "start": 8.5,
+        "seconds": 5,
+        "artist": "Sam Fender",
+        "art": "ep/audio/rein-me-in.jpg",
+        "checked": true
+      },
+      "byline": "Sam Fender",
+      "options": [
+        "Cleveland!",
+        "Been By Now",
+        "Janice STFU",
+        "Rein Me In"
+      ],
+      "fact": "It spent 23 weeks at number one in the UK, longer than any other song.",
+      "factSource": "https://en.wikipedia.org/wiki/Rein_Me_In",
+      "line": "Rein Me In. 23 weeks at number one in the UK. No song's ever had more."
+    },
+    {
+      "id": "my-body-isn-t-ready",
+      "answer": "My Body Isn't Ready",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/my-body-isn-t-ready.mp3",
+        "start": 6.5,
+        "seconds": 5,
+        "artist": "Sombr",
+        "art": "ep/audio/my-body-isn-t-ready.jpg",
+        "checked": true
+      },
+      "byline": "Sombr",
+      "options": [
+        "Rein Me In",
+        "My Body Isn't Ready",
+        "Earrings",
+        "Janice STFU"
+      ],
+      "line": "My Body Isn't Ready. That's {Sombr|Somber}."
+    },
+    {
+      "id": "mutt",
+      "answer": "Mutt",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/mutt.mp3",
+        "start": 13.5,
+        "seconds": 5,
+        "artist": "Leon Thomas",
+        "art": "ep/audio/mutt.jpg",
+        "checked": true
+      },
+      "byline": "Leon Thomas",
+      "options": [
+        "Babydoll",
+        "Janice STFU",
+        "I Can't Love You Anymore",
+        "Mutt"
+      ],
+      "fact": "It became Leon Thomas's first top ten hit.",
+      "factSource": "https://en.wikipedia.org/wiki/Mutt_(Leon_Thomas_song)",
+      "line": "Mutt. That was Leon Thomas's first ever top ten."
+    },
+    {
+      "id": "earrings",
+      "answer": "Earrings",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/earrings.mp3",
+        "start": 23.5,
+        "seconds": 5,
+        "artist": "Malcolm Todd",
+        "art": "ep/audio/earrings.jpg",
+        "checked": true
+      },
+      "byline": "Malcolm Todd",
+      "options": [
+        "Mutt",
+        "Janice STFU",
+        "Babydoll",
+        "Earrings"
+      ],
+      "fact": "It came out in 2024, and went viral on TikTok two years later.",
+      "factSource": "https://en.wikipedia.org/wiki/Earrings_(song)",
+      "line": "Earrings. And there's Malcolm Todd. It came out in 2024, and TikTok found it two years later."
+    },
+    {
+      "id": "great-expectation",
+      "answer": "Great Expectation",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/great-expectation.mp3",
+        "start": 22,
+        "seconds": 5,
+        "artist": "Sienna Spiro",
+        "art": "ep/audio/great-expectation.jpg",
+        "checked": true
+      },
+      "byline": "Sienna Spiro",
+      "options": [
+        "Great Expectation",
+        "Loving Life Again",
+        "Expectations",
+        "Hit the Wall"
+      ],
+      "line": "Great Expectation. Just the one."
+    },
+    {
+      "id": "freakin-out",
+      "answer": "Freakin' Out",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/freakin-out.mp3",
+        "start": 1.5,
+        "seconds": 5,
+        "artist": "Dexter and the Moonrocks",
+        "art": "ep/audio/freakin-out.jpg",
+        "checked": true
+      },
+      "byline": "Dexter and the Moonrocks",
+      "options": [
+        "Be By You",
+        "Movin' to the Sun",
+        "Spend Dat",
+        "Freakin' Out"
+      ],
+      "fact": "It's the band's first song to reach the Billboard Hot 100.",
+      "factSource": "https://en.wikipedia.org/wiki/Freakin%27_Out_(Dexter_and_the_Moonrocks_song)",
+      "line": "Freakin' Out. The band's called Dexter and the Moonrocks, and it's their first song on the Hot 100."
+    },
+    {
+      "id": "what-you-saying",
+      "answer": "What You Saying",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/what-you-saying.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "Lil Uzi Vert",
+        "art": "ep/audio/what-you-saying.jpg",
+        "checked": true
+      },
+      "byline": "Lil Uzi Vert",
+      "options": [
+        "Don't We",
+        "Make Them Pay",
+        "Self Aware",
+        "What You Saying"
+      ],
+      "fact": "It samples the song Love Story, by Indila.",
+      "factSource": "https://en.wikipedia.org/wiki/What_You_Saying",
+      "line": "What You Saying. And that sample is Love Story. Not the Taylor one, the {Indila|In-deela} one."
+    },
+    {
+      "id": "dead-fresh",
+      "answer": "Dead Fresh",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/dead-fresh.mp3",
+        "start": 1.5,
+        "seconds": 5,
+        "artist": "Lil Baby",
+        "art": "ep/audio/dead-fresh.jpg",
+        "checked": true
+      },
+      "byline": "Lil Baby",
+      "options": [
+        "Nuevayol",
+        "Dead Fresh",
+        "It Depends",
+        "Freakin' Out"
+      ],
+      "fact": "Pharrell Williams first played it at a Louis Vuitton fashion show.",
+      "factSource": "https://en.wikipedia.org/wiki/Dead_Fresh",
+      "line": "Dead Fresh. {Pharrell|Fuh-rell} produced it, and the first people to hear it were at a Louis Vuitton show."
+    },
+    {
+      "id": "body",
+      "answer": "Body",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/body.mp3",
+        "start": 14.5,
+        "seconds": 5,
+        "artist": "Don Toliver",
+        "art": "ep/audio/body.jpg",
+        "checked": true
+      },
+      "byline": "Don Toliver",
+      "options": [
+        "Ran to Atlanta",
+        "2 Hard 4 the Radio",
+        "Sleepless in a Hotel Room",
+        "Body"
+      ],
+      "fact": "It samples Rock Your Body, by Justin Timberlake.",
+      "factSource": "https://en.wikipedia.org/wiki/Body_(Don_Toliver_song)",
+      "line": "Body. As in, Rock Your Body. There's some Justin Timberlake in there."
+    },
+    {
+      "id": "babylon",
+      "answer": "Babylon",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/babylon.mp3",
+        "start": 10,
+        "seconds": 5,
+        "artist": "Taylor Swift",
+        "art": "ep/audio/babylon.jpg",
+        "checked": true
+      },
+      "byline": "Taylor Swift",
+      "options": [
+        "Loser",
+        "Self Aware",
+        "Babylon",
+        "Dandelion"
+      ],
+      "fact": "It's about someone who leaves home to chase fame, and regrets it.",
+      "factSource": "https://en.wikipedia.org/wiki/Babylon_(Taylor_Swift_song)",
+      "line": "Babylon. It's about leaving home to get famous, and then wishing you hadn't."
+    },
+    {
+      "id": "solar-eclipse",
+      "answer": "Solar Eclipse",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/solar-eclipse.mp3",
+        "start": 23,
+        "seconds": 5,
+        "artist": "Drake",
+        "art": "ep/audio/solar-eclipse.jpg",
+        "checked": true
+      },
+      "byline": "Drake",
+      "options": [
+        "Solar Eclipse",
+        "Beautiful Things",
+        "Nuevayol",
+        "Doors"
+      ],
+      "fact": "It borrows from Choosin' Texas, by Ella Langley.",
+      "factSource": "https://en.wikipedia.org/wiki/Solar_Eclipse_(Drake_song)",
+      "line": "Solar Eclipse. Drake borrowed a bit of Choosin' Texas for it. There's no getting away from that song."
+    },
+    {
+      "id": "love-sensation",
+      "answer": "Love Sensation",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/love-sensation.mp3",
+        "start": 11.5,
+        "seconds": 5,
+        "artist": "Madonna",
+        "art": "ep/audio/love-sensation.jpg",
+        "checked": true
+      },
+      "byline": "Madonna",
+      "options": [
+        "What You Saying",
+        "Love Sensation",
+        "What You Need",
+        "Self Aware"
+      ],
+      "fact": "She first sang it live at a surprise concert in Times Square.",
+      "factSource": "https://en.wikipedia.org/wiki/Love_Sensation_(Madonna_song)",
+      "line": "Love Sensation. Madonna sang it for the first time at a surprise show in Times Square."
+    },
+    {
+      "id": "a-couple-minutes",
+      "answer": "A Couple Minutes",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/a-couple-minutes.mp3",
+        "start": 15,
+        "seconds": 5,
+        "artist": "Olivia Dean",
+        "art": "ep/audio/a-couple-minutes.jpg",
+        "checked": true
+      },
+      "byline": "Olivia Dean",
+      "options": [
+        "Pink Clouding",
+        "Self Aware",
+        "What You Need",
+        "A Couple Minutes"
+      ],
+      "line": "A Couple Minutes. Olivia Dean."
+    },
+    {
+      "id": "self-aware",
+      "answer": "Self Aware",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/self-aware.mp3",
+        "start": 4,
+        "seconds": 4,
+        "artist": "Temper City",
+        "art": "ep/audio/self-aware.jpg",
+        "checked": true
+      },
+      "byline": "Temper City",
+      "options": [
+        "2 Hard 4 the Radio",
+        "Movin' to the Sun",
+        "Self Aware",
+        "A Couple Minutes"
+      ],
+      "fact": "It's the very first single by the band Temper City.",
+      "factSource": "https://en.wikipedia.org/wiki/Self_Aware",
+      "line": "Self Aware, by Temper City. And that's the first single they ever put out."
+    },
+    {
+      "id": "loser",
+      "answer": "Loser",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/loser.mp3",
+        "start": 5,
+        "seconds": 4,
+        "artist": "Tame Impala",
+        "art": "ep/audio/loser.jpg",
+        "checked": true
+      },
+      "byline": "Tame Impala",
+      "options": [
+        "Make Them Pay",
+        "Loser",
+        "Don't We",
+        "Ran to Atlanta"
+      ],
+      "line": "Loser. Not you. That's the song."
+    },
+    {
+      "id": "nuevayol",
+      "answer": "Nuevayol",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/nuevayol.mp3",
+        "start": 2,
+        "seconds": 4,
+        "artist": "Bad Bunny",
+        "art": "ep/audio/nuevayol.jpg",
+        "checked": true
+      },
+      "byline": "Bad Bunny",
+      "options": [
+        "Nuevayol",
+        "Dead Fresh",
+        "White Keys",
+        "Ready, Steady, Go!"
+      ],
+      "fact": "The title is Nueva York, spelled the way a Puerto Rican accent says it.",
+      "factSource": "https://en.wikipedia.org/wiki/Nuevayol",
+      "line": "{Nuevayol|Nueva yol}. That's New York, spelled the way it sounds in Puerto Rico."
+    },
+    {
+      "id": "ran-to-atlanta",
+      "answer": "Ran to Atlanta",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/ran-to-atlanta.mp3",
+        "start": 19.5,
+        "seconds": 4,
+        "artist": "Drake",
+        "art": "ep/audio/ran-to-atlanta.jpg",
+        "checked": true
+      },
+      "byline": "Drake",
+      "options": [
+        "Nuevayol",
+        "Ran to Atlanta",
+        "Solar Eclipse",
+        "Dandelion"
+      ],
+      "line": "And that's Ran to Atlanta. Drake, with Future."
+    }
+  ],
+  "teaser": [
+    22,
+    10,
+    11
+  ],
+  "host": {
+    "intro": "Here's 2026, in 40 songs. Four choices each. Ready?",
+    "level:2": "Nice. The next ones are worth two points each.",
+    "level:3": "Okay, now it gets tricky. Three points each.",
+    "level:4": "Last four. Five points each. These are for people who never take their headphones off.",
+    "outro": "And that was 2026. A perfect score was 86. So, what'd you get? Tell me in the comments. And tell me your song of the year, because I know I missed it.",
+    "subscribe": "Tomorrow, I'm zooming in way too close on something. Subscribe, and see if you can tell what it is.",
+    "mini:answer:0": "The Cure. Olivia Rodrigo.",
+    "mini:answer:1": "That one's Boston.",
+    "mini:answer:2": "B. Where Is My Husband!",
+    "mini:answer:3": "A, Dracula.",
+    "mini:answer:4": "And Daisies. Did you get all five?",
+    "missing-letters:answer:0": "Midnight Sun.",
+    "missing-letters:answer:1": "Fever Dream. Alex Warren.",
+    "missing-letters:answer:2": "That's Drop Dead.",
+    "missing-letters:answer:3": "Stupid Song.",
+    "missing-letters:answer:4": "Elizabeth Taylor. The song, not the actress.",
+    "missing-letters:answer:5": "And Earrings. How many did you get?"
+  },
+  "copy": {
+    "titles": [
+      "Guess the 2026 Song | 40 Hits, 4 Choices",
+      "2026 Music Quiz: Name 40 of the Year's Songs",
+      "How Well Do You Know the Songs of 2026? | A, B, C or D"
+    ],
+    "title": "Guess the 2026 Song | 40 Hits, 4 Choices",
+    "description": "40 songs that charted in 2026, and a few seconds of each. Pick A, B, C or D before the timer runs out.\n\nIt starts with the ones you couldn't get away from, like I Just Might and Drop Dead, and works its way down to the ones you only heard once. There are four levels, and the later songs are worth more points. After most answers you hear a story about the song.",
+    "tags": [
+      "guess the song 2026",
+      "2026 songs",
+      "songs of 2026",
+      "music quiz 2026",
+      "guess the song",
+      "music quiz",
+      "name that tune",
+      "2026 hits",
+      "best songs of 2026",
+      "year in review",
+      "song quiz",
+      "pop music quiz",
+      "quiz",
+      "trivia"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Guess the 2026 song: A, B, C or D? #shorts",
+        "description": "Five songs from this year, four choices each.\n#musicquiz #2026songs #quiz"
+      },
+      "missing-letters": {
+        "title": "Guess the 2026 song with most letters missing #shorts",
+        "description": "Six songs from this year, and most of the letters are gone.\n#songs2026 #musicquiz #quiz"
+      }
+    },
+    "pinnedComment": "What did you score out of 86? And what was your song of the year?"
+  },
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "patient-zero",
+      "dai-dai"
+    ],
+    "medium": [
+      "honeybee",
+      "yukon",
+      "tit-for-tat"
+    ],
+    "hard": [
+      "what-you-need",
+      "pink-clouding",
+      "last-thing-you-need"
+    ],
+    "impossible": [
+      "movin-to-the-sun"
+    ]
+  },
+  "log": [
+    "2026-12-22T16:05:56.036Z created with 40 questions",
+    "2026-12-22T16:07:10.952Z swap Q3: Back to Friends -> Dracula",
+    "2026-12-22T16:07:17.679Z swap Q11: Housewife -> I Just Might",
+    "2026-12-22T16:07:24.244Z swap Q12: Opalite -> Hate That I Made You Love Me",
+    "2026-12-22T16:07:29.783Z swap Q13: American Girls -> Drop Dead",
+    "2026-12-22T16:07:35.602Z swap Q14: Man I Need -> The Cure",
+    "2026-12-22T16:07:41.392Z swap Q19: When Did You Get Hot? -> Stop the Wedding!",
+    "2026-12-22T16:07:47.579Z swap Q24: Mr. Know It All -> Rein Me In",
+    "2026-12-22T16:07:53.338Z swap Q26: Hit the Wall -> Mutt",
+    "2026-12-22T16:07:59.576Z swap Q33: Spend Dat -> Babylon",
+    "2026-12-22T16:08:05.669Z swap Q40: Orbiter -> Ran to Atlanta",
+    "2026-12-22T16:08:29.498Z swap Q19: Stop the Wedding! -> Loving Life Again",
+    "2026-12-22T16:12:23.362Z voice: long 9:34",
+    "2026-12-22T16:12:59.079Z voice: long 9:34",
+    "2026-12-22T16:13:30.907Z voice: long 9:34",
+    "2026-12-22T16:24:51.295Z rendered",
+    "2026-12-22T16:26:11.891Z voice: long 9:34",
+    "2026-12-22T16:27:15.882Z rendered",
+    "2026-12-22T16:27:32.034Z packaged",
+    "2026-12-22T16:28:07.304Z uploaded long: https://youtu.be/En0njIaEWfw",
+    "2026-12-22T16:28:11.788Z uploaded short mini: https://youtube.com/shorts/xiiA7jXKGz0",
+    "2026-12-22T16:28:15.786Z uploaded short missing-letters: https://youtube.com/shorts/gV-L8AeXHFU",
+    "2026-12-22T16:29:10.890Z uploaded",
+    "2026-12-22T22:31:16.553Z rendered",
+    "2026-12-22T22:31:47.428Z new thumbnails on YouTube"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 6,
+      "items": [
+        {
+          "q": 13
+        },
+        {
+          "q": 9
+        },
+        {
+          "q": 8
+        },
+        {
+          "q": 2
+        },
+        {
+          "q": 5
+        }
+      ]
+    },
+    {
+      "kind": "missing-letters",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 7
+        },
+        {
+          "q": 15
+        },
+        {
+          "q": 12
+        },
+        {
+          "q": 1
+        },
+        {
+          "q": 22
+        },
+        {
+          "q": 26
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/c5ccfd60ace539f8.wav",
+        "frames": 151,
+        "text": "Here's 2026, in 40 songs. Four choices each. Ready?",
+        "turn": 52,
+        "words": [
+          [
+            "Here's",
+            0
+          ],
+          [
+            "2026,",
+            9
+          ],
+          [
+            "in",
+            34
+          ],
+          [
+            "40",
+            52
+          ],
+          [
+            "songs.",
+            64
+          ],
+          [
+            "Four",
+            92
+          ],
+          [
+            "choices",
+            101
+          ],
+          [
+            "each.",
+            111
+          ],
+          [
+            "Ready?",
+            137
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/ef9b314a2a9909f4.wav",
+        "frames": 97,
+        "text": "Nice. The next ones are worth two points each.",
+        "turn": 27,
+        "words": [
+          [
+            "Nice.",
+            0
+          ],
+          [
+            "The",
+            27
+          ],
+          [
+            "next",
+            32
+          ],
+          [
+            "ones",
+            37
+          ],
+          [
+            "are",
+            44
+          ],
+          [
+            "worth",
+            52
+          ],
+          [
+            "two",
+            60
+          ],
+          [
+            "points",
+            70
+          ],
+          [
+            "each.",
+            79
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/5c608bc96311e76d.wav",
+        "frames": 112,
+        "text": "Okay, now it gets tricky. Three points each.",
+        "turn": 73,
+        "words": [
+          [
+            "Okay,",
+            0
+          ],
+          [
+            "now",
+            22
+          ],
+          [
+            "it",
+            32
+          ],
+          [
+            "gets",
+            38
+          ],
+          [
+            "tricky.",
+            44
+          ],
+          [
+            "Three",
+            73
+          ],
+          [
+            "points",
+            83
+          ],
+          [
+            "each.",
+            92
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/b6910845df2df558.wav",
+        "frames": 159,
+        "text": "Last four. Five points each. These are for people who never take their headphones off.",
+        "turn": 33,
+        "words": [
+          [
+            "Last",
+            0
+          ],
+          [
+            "four.",
+            8
+          ],
+          [
+            "Five",
+            33
+          ],
+          [
+            "points",
+            40
+          ],
+          [
+            "each.",
+            49
+          ],
+          [
+            "These",
+            74
+          ],
+          [
+            "are",
+            83
+          ],
+          [
+            "for",
+            88
+          ],
+          [
+            "people",
+            92
+          ],
+          [
+            "who",
+            101
+          ],
+          [
+            "never",
+            109
+          ],
+          [
+            "take",
+            120
+          ],
+          [
+            "their",
+            128
+          ],
+          [
+            "headphones",
+            133
+          ],
+          [
+            "off.",
+            143
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/f578bca74b46c23a.wav",
+        "frames": 177,
+        "text": "Be Her. It got stuck at number two, behind Choosin' Texas. Which is also hers.",
+        "turn": 35,
+        "words": [
+          [
+            "Be",
+            0
+          ],
+          [
+            "Her.",
+            8
+          ],
+          [
+            "It",
+            35
+          ],
+          [
+            "got",
+            40
+          ],
+          [
+            "stuck",
+            44
+          ],
+          [
+            "at",
+            54
+          ],
+          [
+            "number",
+            58
+          ],
+          [
+            "two,",
+            64
+          ],
+          [
+            "behind",
+            77
+          ],
+          [
+            "Choosin'",
+            93
+          ],
+          [
+            "Texas.",
+            111
+          ],
+          [
+            "Which",
+            140
+          ],
+          [
+            "is",
+            146
+          ],
+          [
+            "also",
+            151
+          ],
+          [
+            "hers.",
+            158
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/217931b54139d5c1.wav",
+        "frames": 87,
+        "text": "Stupid Song. Olivia Rodrigo.",
+        "turn": 46,
+        "words": [
+          [
+            "Stupid",
+            0
+          ],
+          [
+            "Song.",
+            13
+          ],
+          [
+            "Olivia",
+            46
+          ],
+          [
+            "Rodrigo.",
+            58
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/9ae0cca02058c4f8.wav",
+        "frames": 141,
+        "text": "Dracula. And yeah, it's a disco song about feeling better in the dark.",
+        "turn": 31,
+        "words": [
+          [
+            "Dracula.",
+            0
+          ],
+          [
+            "And",
+            31
+          ],
+          [
+            "yeah,",
+            41
+          ],
+          [
+            "it's",
+            59
+          ],
+          [
+            "a",
+            65
+          ],
+          [
+            "disco",
+            68
+          ],
+          [
+            "song",
+            77
+          ],
+          [
+            "about",
+            89
+          ],
+          [
+            "feeling",
+            95
+          ],
+          [
+            "better",
+            107
+          ],
+          [
+            "in",
+            118
+          ],
+          [
+            "the",
+            123
+          ],
+          [
+            "dark.",
+            125
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/8ea21a44d4ac68e9.wav",
+        "frames": 168,
+        "text": "Risk It All. Bruno Mars did it in Spanish too, and on the vinyl, that's the A-side.",
+        "turn": 37,
+        "words": [
+          [
+            "Risk",
+            0
+          ],
+          [
+            "It",
+            9
+          ],
+          [
+            "All.",
+            14
+          ],
+          [
+            "Bruno",
+            37
+          ],
+          [
+            "Mars",
+            45
+          ],
+          [
+            "did",
+            55
+          ],
+          [
+            "it",
+            62
+          ],
+          [
+            "in",
+            65
+          ],
+          [
+            "Spanish",
+            68
+          ],
+          [
+            "too,",
+            78
+          ],
+          [
+            "and",
+            103
+          ],
+          [
+            "on",
+            108
+          ],
+          [
+            "the",
+            112
+          ],
+          [
+            "vinyl,",
+            115
+          ],
+          [
+            "that's",
+            136
+          ],
+          [
+            "the",
+            143
+          ],
+          [
+            "A-side.",
+            146
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/47e2bcedfc8f5860.wav",
+        "frames": 176,
+        "text": "I Knew It, I Knew You. That's from Toy Story 5, and she's singing it as Jessie.",
+        "turn": 46,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Knew",
+            5
+          ],
+          [
+            "It,",
+            17
+          ],
+          [
+            "I",
+            31
+          ],
+          [
+            "Knew",
+            35
+          ],
+          [
+            "You.",
+            46
+          ],
+          [
+            "That's",
+            72
+          ],
+          [
+            "from",
+            82
+          ],
+          [
+            "Toy",
+            85
+          ],
+          [
+            "Story",
+            91
+          ],
+          [
+            "5,",
+            98
+          ],
+          [
+            "and",
+            123
+          ],
+          [
+            "she's",
+            129
+          ],
+          [
+            "singing",
+            138
+          ],
+          [
+            "it",
+            144
+          ],
+          [
+            "as",
+            151
+          ],
+          [
+            "Jessie.",
+            156
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/75cb46479af6b5aa.wav",
+        "frames": 66,
+        "text": "Daisies. Justin Bieber.",
+        "turn": 23,
+        "words": [
+          [
+            "Daisies.",
+            0
+          ],
+          [
+            "Justin",
+            23
+          ],
+          [
+            "Bieber.",
+            43
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/2d8fb3cecd8da377.wav",
+        "frames": 157,
+        "text": "DTMF. In Spanish, that's short for, I should've taken more photos.",
+        "turn": 38,
+        "words": [
+          [
+            "DTMF.",
+            0
+          ],
+          [
+            "In",
+            38
+          ],
+          [
+            "Spanish,",
+            44
+          ],
+          [
+            "that's",
+            68
+          ],
+          [
+            "short",
+            77
+          ],
+          [
+            "for,",
+            82
+          ],
+          [
+            "I",
+            92
+          ],
+          [
+            "should've",
+            109
+          ],
+          [
+            "taken",
+            118
+          ],
+          [
+            "more",
+            125
+          ],
+          [
+            "photos.",
+            131
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/407028d0816fde18.wav",
+        "frames": 136,
+        "text": "Midnight Sun. This one got Zara Larsson her first Grammy nomination.",
+        "turn": 42,
+        "words": [
+          [
+            "Midnight",
+            0
+          ],
+          [
+            "Sun.",
+            12
+          ],
+          [
+            "This",
+            42
+          ],
+          [
+            "one",
+            48
+          ],
+          [
+            "got",
+            53
+          ],
+          [
+            "Zara",
+            59
+          ],
+          [
+            "Larsson",
+            70
+          ],
+          [
+            "her",
+            82
+          ],
+          [
+            "first",
+            89
+          ],
+          [
+            "Grammy",
+            101
+          ],
+          [
+            "nomination.",
+            112
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/d7c6605c9c9ee8ee.wav",
+        "frames": 160,
+        "text": "Where Is My Husband! She spends the whole video trying to reach some mysterious man.",
+        "turn": 49,
+        "words": [
+          [
+            "Where",
+            0
+          ],
+          [
+            "Is",
+            7
+          ],
+          [
+            "My",
+            12
+          ],
+          [
+            "Husband!",
+            17
+          ],
+          [
+            "She",
+            49
+          ],
+          [
+            "spends",
+            57
+          ],
+          [
+            "the",
+            64
+          ],
+          [
+            "whole",
+            70
+          ],
+          [
+            "video",
+            79
+          ],
+          [
+            "trying",
+            92
+          ],
+          [
+            "to",
+            102
+          ],
+          [
+            "reach",
+            106
+          ],
+          [
+            "some",
+            112
+          ],
+          [
+            "mysterious",
+            119
+          ],
+          [
+            "man.",
+            136
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/285554c3006f570f.wav",
+        "frames": 148,
+        "text": "Boston. If the chorus sounds familiar, it borrows its tune from Stick Season.",
+        "turn": 31,
+        "words": [
+          [
+            "Boston.",
+            0
+          ],
+          [
+            "If",
+            31
+          ],
+          [
+            "the",
+            35
+          ],
+          [
+            "chorus",
+            38
+          ],
+          [
+            "sounds",
+            47
+          ],
+          [
+            "familiar,",
+            56
+          ],
+          [
+            "it",
+            83
+          ],
+          [
+            "borrows",
+            86
+          ],
+          [
+            "its",
+            98
+          ],
+          [
+            "tune",
+            102
+          ],
+          [
+            "from",
+            111
+          ],
+          [
+            "Stick",
+            118
+          ],
+          [
+            "Season.",
+            128
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/f1c2f9c18f14483c.wav",
+        "frames": 177,
+        "text": "I Just Might. Bruno again, and that one hit number one in 18 countries.",
+        "turn": 49,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Just",
+            5
+          ],
+          [
+            "Might.",
+            18
+          ],
+          [
+            "Bruno",
+            49
+          ],
+          [
+            "again,",
+            57
+          ],
+          [
+            "and",
+            82
+          ],
+          [
+            "that",
+            86
+          ],
+          [
+            "one",
+            92
+          ],
+          [
+            "hit",
+            96
+          ],
+          [
+            "number",
+            102
+          ],
+          [
+            "one",
+            113
+          ],
+          [
+            "in",
+            127
+          ],
+          [
+            "18",
+            133
+          ],
+          [
+            "countries.",
+            149
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/195710df8f1461e6.wav",
+        "frames": 124,
+        "text": "Hate That I Made You Love Me. MTV gave it Song of Summer.",
+        "turn": 34,
+        "words": [
+          [
+            "Hate",
+            0
+          ],
+          [
+            "That",
+            8
+          ],
+          [
+            "I",
+            13
+          ],
+          [
+            "Made",
+            16
+          ],
+          [
+            "You",
+            22
+          ],
+          [
+            "Love",
+            27
+          ],
+          [
+            "Me.",
+            34
+          ],
+          [
+            "MTV",
+            55
+          ],
+          [
+            "gave",
+            69
+          ],
+          [
+            "it",
+            83
+          ],
+          [
+            "Song",
+            88
+          ],
+          [
+            "of",
+            100
+          ],
+          [
+            "Summer.",
+            106
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/671f4827c1ab59f6.wav",
+        "frames": 246,
+        "text": "Drop Dead. So that's three albums, and three lead singles that went straight in at number one. Nobody had done that.",
+        "turn": 46,
+        "words": [
+          [
+            "Drop",
+            0
+          ],
+          [
+            "Dead.",
+            10
+          ],
+          [
+            "So",
+            46
+          ],
+          [
+            "that's",
+            53
+          ],
+          [
+            "three",
+            67
+          ],
+          [
+            "albums,",
+            77
+          ],
+          [
+            "and",
+            91
+          ],
+          [
+            "three",
+            104
+          ],
+          [
+            "lead",
+            116
+          ],
+          [
+            "singles",
+            125
+          ],
+          [
+            "that",
+            136
+          ],
+          [
+            "went",
+            145
+          ],
+          [
+            "straight",
+            149
+          ],
+          [
+            "in",
+            164
+          ],
+          [
+            "at",
+            173
+          ],
+          [
+            "number",
+            176
+          ],
+          [
+            "one.",
+            182
+          ],
+          [
+            "Nobody",
+            204
+          ],
+          [
+            "had",
+            218
+          ],
+          [
+            "done",
+            226
+          ],
+          [
+            "that.",
+            233
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/c46705da76be0089.wav",
+        "frames": 149,
+        "text": "The Cure. And yep, that's Olivia Rodrigo again. She had a year.",
+        "turn": 35,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Cure.",
+            4
+          ],
+          [
+            "And",
+            35
+          ],
+          [
+            "yep,",
+            41
+          ],
+          [
+            "that's",
+            60
+          ],
+          [
+            "Olivia",
+            68
+          ],
+          [
+            "Rodrigo",
+            76
+          ],
+          [
+            "again.",
+            96
+          ],
+          [
+            "She",
+            116
+          ],
+          [
+            "had",
+            121
+          ],
+          [
+            "a",
+            126
+          ],
+          [
+            "year.",
+            130
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/9f2432bb4dd5570b.wav",
+        "frames": 215,
+        "text": "{Iloveitiloveitiloveit|I love it, I love it, I love it}. All one word. It took off on TikTok, and went to number one in Norway.",
+        "turn": 62,
+        "words": [
+          [
+            "Iloveitiloveitiloveit.",
+            0
+          ],
+          [
+            "All",
+            83
+          ],
+          [
+            "one",
+            89
+          ],
+          [
+            "word.",
+            95
+          ],
+          [
+            "It",
+            117
+          ],
+          [
+            "took",
+            121
+          ],
+          [
+            "off",
+            127
+          ],
+          [
+            "on",
+            133
+          ],
+          [
+            "TikTok,",
+            137
+          ],
+          [
+            "and",
+            145
+          ],
+          [
+            "went",
+            158
+          ],
+          [
+            "to",
+            163
+          ],
+          [
+            "number",
+            167
+          ],
+          [
+            "one",
+            177
+          ],
+          [
+            "in",
+            190
+          ],
+          [
+            "Norway.",
+            196
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/dc2a85e0134dfb7f.wav",
+        "frames": 53,
+        "text": "B. Fever Dream.",
+        "turn": 23,
+        "words": [
+          [
+            "B.",
+            0
+          ],
+          [
+            "Fever",
+            23
+          ],
+          [
+            "Dream.",
+            35
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/7e75d2705e1e1bb3.wav",
+        "frames": 159,
+        "text": "Cleveland! With an exclamation mark. And the city went and added them to its signs.",
+        "turn": 14,
+        "words": [
+          [
+            "Cleveland!",
+            0
+          ],
+          [
+            "With",
+            14
+          ],
+          [
+            "an",
+            36
+          ],
+          [
+            "exclamation",
+            40
+          ],
+          [
+            "mark.",
+            53
+          ],
+          [
+            "And",
+            80
+          ],
+          [
+            "the",
+            88
+          ],
+          [
+            "city",
+            91
+          ],
+          [
+            "went",
+            97
+          ],
+          [
+            "and",
+            106
+          ],
+          [
+            "added",
+            112
+          ],
+          [
+            "them",
+            122
+          ],
+          [
+            "to",
+            129
+          ],
+          [
+            "its",
+            133
+          ],
+          [
+            "signs.",
+            137
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/9c3a5c347fb3445f.wav",
+        "frames": 165,
+        "text": "Flower in a Hurricane. Or, as you might know it, the theme from {Grand Theft Auto VI|Grand Theft Auto six}.",
+        "turn": 53,
+        "words": [
+          [
+            "Flower",
+            0
+          ],
+          [
+            "in",
+            10
+          ],
+          [
+            "a",
+            19
+          ],
+          [
+            "Hurricane.",
+            22
+          ],
+          [
+            "Or,",
+            53
+          ],
+          [
+            "as",
+            67
+          ],
+          [
+            "you",
+            74
+          ],
+          [
+            "might",
+            79
+          ],
+          [
+            "know",
+            85
+          ],
+          [
+            "it,",
+            90
+          ],
+          [
+            "the",
+            103
+          ],
+          [
+            "theme",
+            108
+          ],
+          [
+            "from",
+            116
+          ],
+          [
+            "Grand",
+            122
+          ],
+          [
+            "Theft",
+            130
+          ],
+          [
+            "Auto",
+            138
+          ],
+          [
+            "VI.",
+            144
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/063b8b18cd761fc4.wav",
+        "frames": 151,
+        "text": "Loving Life Again. Ella Langley, with Miranda Lambert helping out on production.",
+        "turn": 55,
+        "words": [
+          [
+            "Loving",
+            0
+          ],
+          [
+            "Life",
+            13
+          ],
+          [
+            "Again.",
+            23
+          ],
+          [
+            "Ella",
+            55
+          ],
+          [
+            "Langley,",
+            61
+          ],
+          [
+            "with",
+            76
+          ],
+          [
+            "Miranda",
+            89
+          ],
+          [
+            "Lambert",
+            98
+          ],
+          [
+            "helping",
+            113
+          ],
+          [
+            "out",
+            121
+          ],
+          [
+            "on",
+            128
+          ],
+          [
+            "production.",
+            131
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/baab256643f9bd4f.wav",
+        "frames": 150,
+        "text": "{Bby Wow|Baby Wow}. She didn't think it was finished, and it nearly got left off the album.",
+        "turn": 44,
+        "words": [
+          [
+            "Bby",
+            0
+          ],
+          [
+            "Wow.",
+            18
+          ],
+          [
+            "She",
+            44
+          ],
+          [
+            "didn't",
+            50
+          ],
+          [
+            "think",
+            59
+          ],
+          [
+            "it",
+            62
+          ],
+          [
+            "was",
+            66
+          ],
+          [
+            "finished,",
+            70
+          ],
+          [
+            "and",
+            94
+          ],
+          [
+            "it",
+            98
+          ],
+          [
+            "nearly",
+            100
+          ],
+          [
+            "got",
+            108
+          ],
+          [
+            "left",
+            116
+          ],
+          [
+            "off",
+            122
+          ],
+          [
+            "the",
+            129
+          ],
+          [
+            "album.",
+            134
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/55d1b3e5b8e36fa7.wav",
+        "frames": 140,
+        "text": "{E85|E eighty-five}. There's a Malcolm Todd sample in there. Remember that name.",
+        "turn": 38,
+        "words": [
+          [
+            "E85.",
+            0
+          ],
+          [
+            "There's",
+            38
+          ],
+          [
+            "a",
+            52
+          ],
+          [
+            "Malcolm",
+            55
+          ],
+          [
+            "Todd",
+            59
+          ],
+          [
+            "sample",
+            71
+          ],
+          [
+            "in",
+            82
+          ],
+          [
+            "there.",
+            88
+          ],
+          [
+            "Remember",
+            106
+          ],
+          [
+            "that",
+            115
+          ],
+          [
+            "name.",
+            124
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/6f6147bfc7e1923f.wav",
+        "frames": 114,
+        "text": "Petal. In the video, she plays a performer called Pepper.",
+        "turn": 27,
+        "words": [
+          [
+            "Petal.",
+            0
+          ],
+          [
+            "In",
+            27
+          ],
+          [
+            "the",
+            32
+          ],
+          [
+            "video,",
+            35
+          ],
+          [
+            "she",
+            54
+          ],
+          [
+            "plays",
+            58
+          ],
+          [
+            "a",
+            65
+          ],
+          [
+            "performer",
+            70
+          ],
+          [
+            "called",
+            82
+          ],
+          [
+            "Pepper.",
+            93
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/a193630415326fb0.wav",
+        "frames": 128,
+        "text": "Elizabeth Taylor. And the video has clips from her actual movies in it.",
+        "turn": 45,
+        "words": [
+          [
+            "Elizabeth",
+            0
+          ],
+          [
+            "Taylor.",
+            11
+          ],
+          [
+            "And",
+            45
+          ],
+          [
+            "the",
+            48
+          ],
+          [
+            "video",
+            51
+          ],
+          [
+            "has",
+            58
+          ],
+          [
+            "clips",
+            65
+          ],
+          [
+            "from",
+            74
+          ],
+          [
+            "her",
+            82
+          ],
+          [
+            "actual",
+            86
+          ],
+          [
+            "movies",
+            98
+          ],
+          [
+            "in",
+            113
+          ],
+          [
+            "it.",
+            121
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/e8e328a736e9d302.wav",
+        "frames": 186,
+        "text": "Rein Me In. 23 weeks at number one in the UK. No song's ever had more.",
+        "turn": 39,
+        "words": [
+          [
+            "Rein",
+            0
+          ],
+          [
+            "Me",
+            10
+          ],
+          [
+            "In.",
+            18
+          ],
+          [
+            "23",
+            39
+          ],
+          [
+            "weeks",
+            52
+          ],
+          [
+            "at",
+            70
+          ],
+          [
+            "number",
+            77
+          ],
+          [
+            "one",
+            88
+          ],
+          [
+            "in",
+            101
+          ],
+          [
+            "the",
+            106
+          ],
+          [
+            "UK.",
+            109
+          ],
+          [
+            "No",
+            136
+          ],
+          [
+            "song's",
+            141
+          ],
+          [
+            "ever",
+            149
+          ],
+          [
+            "had",
+            162
+          ],
+          [
+            "more.",
+            170
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/7567b3521272d544.wav",
+        "frames": 90,
+        "text": "My Body Isn't Ready. That's {Sombr|Somber}.",
+        "turn": 57,
+        "words": [
+          [
+            "My",
+            0
+          ],
+          [
+            "Body",
+            6
+          ],
+          [
+            "Isn't",
+            17
+          ],
+          [
+            "Ready.",
+            29
+          ],
+          [
+            "That's",
+            57
+          ],
+          [
+            "Sombr.",
+            68
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/564ccef8d6d256fc.wav",
+        "frames": 119,
+        "text": "Mutt. That was Leon Thomas's first ever top ten.",
+        "turn": 36,
+        "words": [
+          [
+            "Mutt.",
+            3
+          ],
+          [
+            "That",
+            8
+          ],
+          [
+            "was",
+            36
+          ],
+          [
+            "Leon",
+            41
+          ],
+          [
+            "Thomas's",
+            49
+          ],
+          [
+            "first",
+            67
+          ],
+          [
+            "ever",
+            77
+          ],
+          [
+            "top",
+            92
+          ],
+          [
+            "ten.",
+            102
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/df72bca238844d39.wav",
+        "frames": 213,
+        "text": "Earrings. And there's Malcolm Todd. It came out in 2024, and TikTok found it two years later.",
+        "turn": 35,
+        "words": [
+          [
+            "Earrings.",
+            0
+          ],
+          [
+            "And",
+            35
+          ],
+          [
+            "there's",
+            43
+          ],
+          [
+            "Malcolm",
+            55
+          ],
+          [
+            "Todd.",
+            65
+          ],
+          [
+            "It",
+            92
+          ],
+          [
+            "came",
+            96
+          ],
+          [
+            "out",
+            102
+          ],
+          [
+            "in",
+            107
+          ],
+          [
+            "2024,",
+            111
+          ],
+          [
+            "and",
+            133
+          ],
+          [
+            "TikTok",
+            152
+          ],
+          [
+            "found",
+            162
+          ],
+          [
+            "it",
+            175
+          ],
+          [
+            "two",
+            179
+          ],
+          [
+            "years",
+            188
+          ],
+          [
+            "later.",
+            194
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/a3489ca0a4a32233.wav",
+        "frames": 77,
+        "text": "Great Expectation. Just the one.",
+        "turn": 49,
+        "words": [
+          [
+            "Great",
+            0
+          ],
+          [
+            "Expectation.",
+            8
+          ],
+          [
+            "Just",
+            49
+          ],
+          [
+            "the",
+            58
+          ],
+          [
+            "one.",
+            63
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/900ca844ffad6066.wav",
+        "frames": 168,
+        "text": "Freakin' Out. The band's called Dexter and the Moonrocks, and it's their first song on the Hot 100.",
+        "turn": 37,
+        "words": [
+          [
+            "Freakin'",
+            0
+          ],
+          [
+            "Out.",
+            14
+          ],
+          [
+            "The",
+            37
+          ],
+          [
+            "band's",
+            40
+          ],
+          [
+            "called",
+            50
+          ],
+          [
+            "Dexter",
+            55
+          ],
+          [
+            "and",
+            70
+          ],
+          [
+            "the",
+            76
+          ],
+          [
+            "Moonrocks,",
+            78
+          ],
+          [
+            "and",
+            103
+          ],
+          [
+            "it's",
+            107
+          ],
+          [
+            "their",
+            111
+          ],
+          [
+            "first",
+            115
+          ],
+          [
+            "song",
+            122
+          ],
+          [
+            "on",
+            133
+          ],
+          [
+            "the",
+            139
+          ],
+          [
+            "Hot",
+            143
+          ],
+          [
+            "100.",
+            148
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/4fbfc5d70864cbd4.wav",
+        "frames": 168,
+        "text": "What You Saying. And that sample is Love Story. Not the Taylor one, the {Indila|In-deela} one.",
+        "turn": 32,
+        "words": [
+          [
+            "What",
+            0
+          ],
+          [
+            "You",
+            5
+          ],
+          [
+            "Saying.",
+            8
+          ],
+          [
+            "And",
+            32
+          ],
+          [
+            "that",
+            39
+          ],
+          [
+            "sample",
+            44
+          ],
+          [
+            "is",
+            54
+          ],
+          [
+            "Love",
+            65
+          ],
+          [
+            "Story.",
+            79
+          ],
+          [
+            "Not",
+            102
+          ],
+          [
+            "the",
+            109
+          ],
+          [
+            "Taylor",
+            114
+          ],
+          [
+            "one,",
+            121
+          ],
+          [
+            "the",
+            139
+          ],
+          [
+            "Indila",
+            141
+          ],
+          [
+            "one.",
+            157
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/dac321c25e169d80.wav",
+        "frames": 165,
+        "text": "Dead Fresh. {Pharrell|Fuh-rell} produced it, and the first people to hear it were at a Louis Vuitton show.",
+        "turn": 42,
+        "words": [
+          [
+            "Dead",
+            0
+          ],
+          [
+            "Fresh.",
+            8
+          ],
+          [
+            "Pharrell",
+            42
+          ],
+          [
+            "produced",
+            55
+          ],
+          [
+            "it,",
+            64
+          ],
+          [
+            "and",
+            80
+          ],
+          [
+            "the",
+            83
+          ],
+          [
+            "first",
+            88
+          ],
+          [
+            "people",
+            94
+          ],
+          [
+            "to",
+            102
+          ],
+          [
+            "hear",
+            106
+          ],
+          [
+            "it",
+            114
+          ],
+          [
+            "were",
+            119
+          ],
+          [
+            "at",
+            125
+          ],
+          [
+            "a",
+            129
+          ],
+          [
+            "Louis",
+            131
+          ],
+          [
+            "Vuitton",
+            137
+          ],
+          [
+            "show.",
+            149
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/76cc00cd8950fdc7.wav",
+        "frames": 146,
+        "text": "Body. As in, Rock Your Body. There's some Justin Timberlake in there.",
+        "turn": 28,
+        "words": [
+          [
+            "Body.",
+            0
+          ],
+          [
+            "As",
+            28
+          ],
+          [
+            "in,",
+            34
+          ],
+          [
+            "Rock",
+            47
+          ],
+          [
+            "Your",
+            58
+          ],
+          [
+            "Body.",
+            62
+          ],
+          [
+            "There's",
+            88
+          ],
+          [
+            "some",
+            96
+          ],
+          [
+            "Justin",
+            100
+          ],
+          [
+            "Timberlake",
+            109
+          ],
+          [
+            "in",
+            129
+          ],
+          [
+            "there.",
+            133
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/26b6e72945d67415.wav",
+        "frames": 139,
+        "text": "Babylon. It's about leaving home to get famous, and then wishing you hadn't.",
+        "turn": 31,
+        "words": [
+          [
+            "Babylon.",
+            0
+          ],
+          [
+            "It's",
+            31
+          ],
+          [
+            "about",
+            37
+          ],
+          [
+            "leaving",
+            41
+          ],
+          [
+            "home",
+            51
+          ],
+          [
+            "to",
+            61
+          ],
+          [
+            "get",
+            66
+          ],
+          [
+            "famous,",
+            71
+          ],
+          [
+            "and",
+            83
+          ],
+          [
+            "then",
+            98
+          ],
+          [
+            "wishing",
+            103
+          ],
+          [
+            "you",
+            113
+          ],
+          [
+            "hadn't.",
+            121
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/ce9ad09ddd359966.wav",
+        "frames": 190,
+        "text": "Solar Eclipse. Drake borrowed a bit of Choosin' Texas for it. There's no getting away from that song.",
+        "turn": 46,
+        "words": [
+          [
+            "Solar",
+            0
+          ],
+          [
+            "Eclipse.",
+            10
+          ],
+          [
+            "Drake",
+            46
+          ],
+          [
+            "borrowed",
+            55
+          ],
+          [
+            "a",
+            65
+          ],
+          [
+            "bit",
+            70
+          ],
+          [
+            "of",
+            79
+          ],
+          [
+            "Choosin'",
+            83
+          ],
+          [
+            "Texas",
+            92
+          ],
+          [
+            "for",
+            105
+          ],
+          [
+            "it.",
+            116
+          ],
+          [
+            "There's",
+            131
+          ],
+          [
+            "no",
+            140
+          ],
+          [
+            "getting",
+            148
+          ],
+          [
+            "away",
+            154
+          ],
+          [
+            "from",
+            161
+          ],
+          [
+            "that",
+            168
+          ],
+          [
+            "song.",
+            174
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/3585ac052efbe9d6.wav",
+        "frames": 161,
+        "text": "Love Sensation. Madonna sang it for the first time at a surprise show in Times Square.",
+        "turn": 46,
+        "words": [
+          [
+            "Love",
+            0
+          ],
+          [
+            "Sensation.",
+            11
+          ],
+          [
+            "Madonna",
+            46
+          ],
+          [
+            "sang",
+            56
+          ],
+          [
+            "it",
+            68
+          ],
+          [
+            "for",
+            71
+          ],
+          [
+            "the",
+            75
+          ],
+          [
+            "first",
+            77
+          ],
+          [
+            "time",
+            88
+          ],
+          [
+            "at",
+            98
+          ],
+          [
+            "a",
+            104
+          ],
+          [
+            "surprise",
+            107
+          ],
+          [
+            "show",
+            118
+          ],
+          [
+            "in",
+            130
+          ],
+          [
+            "Times",
+            134
+          ],
+          [
+            "Square.",
+            142
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/64f4788d593694bf.wav",
+        "frames": 72,
+        "text": "A Couple Minutes. Olivia Dean.",
+        "turn": 38,
+        "words": [
+          [
+            "A",
+            0
+          ],
+          [
+            "Couple",
+            4
+          ],
+          [
+            "Minutes.",
+            10
+          ],
+          [
+            "Olivia",
+            38
+          ],
+          [
+            "Dean.",
+            51
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/4e21e798d478713c.wav",
+        "frames": 144,
+        "text": "Self Aware, by Temper City. And that's the first single they ever put out.",
+        "turn": 48,
+        "words": [
+          [
+            "Self",
+            0
+          ],
+          [
+            "Aware,",
+            8
+          ],
+          [
+            "by",
+            19
+          ],
+          [
+            "Temper",
+            37
+          ],
+          [
+            "City.",
+            48
+          ],
+          [
+            "And",
+            70
+          ],
+          [
+            "that's",
+            80
+          ],
+          [
+            "the",
+            90
+          ],
+          [
+            "first",
+            93
+          ],
+          [
+            "single",
+            100
+          ],
+          [
+            "they",
+            110
+          ],
+          [
+            "ever",
+            115
+          ],
+          [
+            "put",
+            125
+          ],
+          [
+            "out.",
+            133
+          ]
+        ]
+      },
+      "answer:37": {
+        "src": "ep/voice/9e6bd73c5a71210c.wav",
+        "frames": 92,
+        "text": "Loser. Not you. That's the song.",
+        "turn": 31,
+        "words": [
+          [
+            "Loser.",
+            0
+          ],
+          [
+            "Not",
+            31
+          ],
+          [
+            "you.",
+            37
+          ],
+          [
+            "That's",
+            60
+          ],
+          [
+            "the",
+            69
+          ],
+          [
+            "song.",
+            72
+          ]
+        ]
+      },
+      "answer:38": {
+        "src": "ep/voice/8403e80211cf97b7.wav",
+        "frames": 134,
+        "text": "{Nuevayol|Nueva yol}. That's New York, spelled the way it sounds in Puerto Rico.",
+        "turn": 35,
+        "words": [
+          [
+            "Nuevayol.",
+            0
+          ],
+          [
+            "That's",
+            35
+          ],
+          [
+            "New",
+            46
+          ],
+          [
+            "York,",
+            50
+          ],
+          [
+            "spelled",
+            68
+          ],
+          [
+            "the",
+            80
+          ],
+          [
+            "way",
+            84
+          ],
+          [
+            "it",
+            88
+          ],
+          [
+            "sounds",
+            91
+          ],
+          [
+            "in",
+            101
+          ],
+          [
+            "Puerto",
+            107
+          ],
+          [
+            "Rico.",
+            113
+          ]
+        ]
+      },
+      "answer:39": {
+        "src": "ep/voice/ae8975ba4a20a624.wav",
+        "frames": 97,
+        "text": "And that's Ran to Atlanta. Drake, with Future.",
+        "turn": 50,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            4
+          ],
+          [
+            "Ran",
+            13
+          ],
+          [
+            "to",
+            21
+          ],
+          [
+            "Atlanta.",
+            26
+          ],
+          [
+            "Drake,",
+            50
+          ],
+          [
+            "with",
+            62
+          ],
+          [
+            "Future.",
+            79
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/1296715e4ff98fd3.wav",
+        "frames": 323,
+        "text": "And that was 2026. A perfect score was 86. So, what'd you get? Tell me in the comments. And tell me your song of the year, because I know I missed it.",
+        "turn": 69,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that",
+            7
+          ],
+          [
+            "was",
+            14
+          ],
+          [
+            "2026.",
+            23
+          ],
+          [
+            "A",
+            69
+          ],
+          [
+            "perfect",
+            73
+          ],
+          [
+            "score",
+            85
+          ],
+          [
+            "was",
+            96
+          ],
+          [
+            "86.",
+            105
+          ],
+          [
+            "So,",
+            142
+          ],
+          [
+            "what'd",
+            149
+          ],
+          [
+            "you",
+            166
+          ],
+          [
+            "get?",
+            167
+          ],
+          [
+            "Tell",
+            190
+          ],
+          [
+            "me",
+            192
+          ],
+          [
+            "in",
+            196
+          ],
+          [
+            "the",
+            198
+          ],
+          [
+            "comments.",
+            200
+          ],
+          [
+            "And",
+            209
+          ],
+          [
+            "tell",
+            229
+          ],
+          [
+            "me",
+            236
+          ],
+          [
+            "your",
+            241
+          ],
+          [
+            "song",
+            248
+          ],
+          [
+            "of",
+            257
+          ],
+          [
+            "the",
+            262
+          ],
+          [
+            "year,",
+            266
+          ],
+          [
+            "because",
+            271
+          ],
+          [
+            "I",
+            281
+          ],
+          [
+            "know",
+            292
+          ],
+          [
+            "I",
+            301
+          ],
+          [
+            "missed",
+            306
+          ],
+          [
+            "it.",
+            313
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/fa542e1065f0cce5.wav",
+        "frames": 183,
+        "text": "Tomorrow, I'm zooming in way too close on something. Subscribe, and see if you can tell what it is.",
+        "turn": 103,
+        "words": [
+          [
+            "Tomorrow,",
+            0
+          ],
+          [
+            "I'm",
+            11
+          ],
+          [
+            "zooming",
+            27
+          ],
+          [
+            "in",
+            34
+          ],
+          [
+            "way",
+            42
+          ],
+          [
+            "too",
+            55
+          ],
+          [
+            "close",
+            64
+          ],
+          [
+            "on",
+            73
+          ],
+          [
+            "something.",
+            79
+          ],
+          [
+            "Subscribe,",
+            103
+          ],
+          [
+            "and",
+            117
+          ],
+          [
+            "see",
+            137
+          ],
+          [
+            "if",
+            144
+          ],
+          [
+            "you",
+            148
+          ],
+          [
+            "can",
+            151
+          ],
+          [
+            "tell",
+            155
+          ],
+          [
+            "what",
+            160
+          ],
+          [
+            "it",
+            166
+          ],
+          [
+            "is.",
+            168
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/bdf8f8a47406247a.wav",
+        "frames": 147,
+        "text": "Guess the 2026 song. A, B, C, or D?",
+        "turn": 35,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "2026",
+            14
+          ],
+          [
+            "song.",
+            35
+          ],
+          [
+            "A,",
+            61
+          ],
+          [
+            "B,",
+            83
+          ],
+          [
+            "C,",
+            106
+          ],
+          [
+            "or",
+            129
+          ],
+          [
+            "D?",
+            131
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/160992b29171af08.wav",
+        "frames": 74,
+        "text": "The Cure. Olivia Rodrigo.",
+        "turn": 34,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Cure.",
+            4
+          ],
+          [
+            "Olivia",
+            34
+          ],
+          [
+            "Rodrigo.",
+            44
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/047b46bee7a10e41.wav",
+        "frames": 36,
+        "text": "That one's Boston.",
+        "words": [
+          [
+            "That",
+            0
+          ],
+          [
+            "one's",
+            6
+          ],
+          [
+            "Boston.",
+            14
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/9be7074af2a82756.wav",
+        "frames": 62,
+        "text": "B. Where Is My Husband!",
+        "turn": 25,
+        "words": [
+          [
+            "B.",
+            0
+          ],
+          [
+            "Where",
+            25
+          ],
+          [
+            "Is",
+            32
+          ],
+          [
+            "My",
+            37
+          ],
+          [
+            "Husband!",
+            41
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/504a082781cf8ed6.wav",
+        "frames": 48,
+        "text": "A, Dracula.",
+        "words": [
+          [
+            "A,",
+            0
+          ],
+          [
+            "Dracula.",
+            20
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/227b15a45a39de19.wav",
+        "frames": 79,
+        "text": "And Daisies. Did you get all five?",
+        "turn": 44,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Daisies.",
+            10
+          ],
+          [
+            "Did",
+            44
+          ],
+          [
+            "you",
+            51
+          ],
+          [
+            "get",
+            55
+          ],
+          [
+            "all",
+            60
+          ],
+          [
+            "five?",
+            64
+          ]
+        ]
+      },
+      "missing-letters:hook": {
+        "src": "ep/voice/394db015532ff858.wav",
+        "frames": 89,
+        "text": "Guess the song. Most of the letters are missing.",
+        "turn": 40,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "song.",
+            16
+          ],
+          [
+            "Most",
+            40
+          ],
+          [
+            "of",
+            49
+          ],
+          [
+            "the",
+            54
+          ],
+          [
+            "letters",
+            58
+          ],
+          [
+            "are",
+            64
+          ],
+          [
+            "missing.",
+            73
+          ]
+        ]
+      },
+      "missing-letters:answer:0": {
+        "src": "ep/voice/7928161bbc965cb0.wav",
+        "frames": 31,
+        "text": "Midnight Sun.",
+        "words": [
+          [
+            "Midnight",
+            0
+          ],
+          [
+            "Sun.",
+            11
+          ]
+        ]
+      },
+      "missing-letters:answer:1": {
+        "src": "ep/voice/d4b2e2e4a6baeff7.wav",
+        "frames": 66,
+        "text": "Fever Dream. Alex Warren.",
+        "turn": 34,
+        "words": [
+          [
+            "Fever",
+            0
+          ],
+          [
+            "Dream.",
+            8
+          ],
+          [
+            "Alex",
+            34
+          ],
+          [
+            "Warren.",
+            44
+          ]
+        ]
+      },
+      "missing-letters:answer:2": {
+        "src": "ep/voice/9b86c273e076f119.wav",
+        "frames": 42,
+        "text": "That's Drop Dead.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Drop",
+            10
+          ],
+          [
+            "Dead.",
+            21
+          ]
+        ]
+      },
+      "missing-letters:answer:3": {
+        "src": "ep/voice/3bb12492a7116e86.wav",
+        "frames": 42,
+        "text": "Stupid Song.",
+        "words": [
+          [
+            "Stupid",
+            0
+          ],
+          [
+            "Song.",
+            15
+          ]
+        ]
+      },
+      "missing-letters:answer:4": {
+        "src": "ep/voice/6d95d5a37eb3cf91.wav",
+        "frames": 104,
+        "text": "Elizabeth Taylor. The song, not the actress.",
+        "turn": 46,
+        "words": [
+          [
+            "Elizabeth",
+            0
+          ],
+          [
+            "Taylor.",
+            11
+          ],
+          [
+            "The",
+            46
+          ],
+          [
+            "song,",
+            51
+          ],
+          [
+            "not",
+            72
+          ],
+          [
+            "the",
+            77
+          ],
+          [
+            "actress.",
+            83
+          ]
+        ]
+      },
+      "missing-letters:answer:5": {
+        "src": "ep/voice/f10efeadb410a9e2.wav",
+        "frames": 77,
+        "text": "And Earrings. How many did you get?",
+        "turn": 46,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Earrings.",
+            11
+          ],
+          [
+            "How",
+            46
+          ],
+          [
+            "many",
+            52
+          ],
+          [
+            "did",
+            57
+          ],
+          [
+            "you",
+            62
+          ],
+          [
+            "get?",
+            65
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 0,
+  "score": [
+    "long",
+    "short-mini",
+    "short-missing-letters"
+  ],
+  "scoreBy": "eleven-music"
+}

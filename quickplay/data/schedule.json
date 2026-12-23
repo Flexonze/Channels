@@ -1,0 +1,11 @@
+{
+  "note": "When episodes go live. Every run keeps today and the next `buffer` days covered, each with an episode uploaded to YouTube and scheduled for `publishAt` (local time) on its date, so days the computer is off (weekends, time off, a run that died) still get a video. Since 2026-12-21 that's 5 days ahead, and never fewer than `minimum` (3): qp schedule says LOW when fewer days than that are on YouTube. An episode held for someone to watch first takes no day, so it never leaves one empty. Raise buffer before a longer break. shortsAt: when each of the day's Shorts goes public.",
+  "buffer": 5,
+  "minimum": 3,
+  "publishAt": "11:00",
+  "shortsAt": [
+    "11:00",
+    "15:00",
+    "19:00"
+  ]
+}

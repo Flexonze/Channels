@@ -1,0 +1,402 @@
+[
+  {
+    "n": 1,
+    "id": "mona-lisa",
+    "answer": "Mona Lisa",
+    "title": "Mona Lisa",
+    "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+    "extract": "The Mona Lisa is a half-length portrait painting by the Italian artist Leonardo da Vinci. Considered an archetypal masterpiece of the Italian Renaissance, it has been described as \"the best known, the most visited, the most written about, the most sung about, [and] the most parodied work of art in the world\". The painting's novel qualities include the subject's enigmatic expression, the monumentality of the composition, the subtle modelling of forms, and the atmospheric illusionism. The painting has been traditionally considered to depict the Italian noblewoman Lisa del Giocondo. It is painted in oil on a white poplar panel. Leonardo never gave the painting to the Giocondo family. It was believed to have been painted between 1503 and 1506; however, Leonardo may have continued working on it as late as 1517. King Francis I of France acquired the Mona Lisa after Leonardo's death in 1519, and it later became the property of the French Republic. It has normally been on display at the Louvre in Paris since 1797. The painting's global fame and popularity partly stem from its 1911 theft by Vincenzo Peruggia, who attributed his actions to Italian patriotism—a belief it should belong to Italy. The theft and subsequent recovery in 1914 generated unprecedented publicity for an art theft, and led to the publication of many cultural depictions such as the 1915 opera Mona Lisa, two early 1930s films (The Theft of the Mona Lisa and Arsène Lupin), and the song \"Mona Lisa\" recorded by Nat King"
+  },
+  {
+    "n": 2,
+    "id": "the-milkmaid",
+    "answer": "The Milkmaid",
+    "title": "The Milkmaid (Vermeer)",
+    "url": "https://en.wikipedia.org/wiki/The_Milkmaid_(Vermeer)",
+    "extract": "The Milkmaid (Dutch: De melkmeid or Het melkmeisje), sometimes called The Kitchen Maid (Dutch: De keukenmeid), is an oil-on-canvas painting of a \"milkmaid\", in fact, a domestic kitchen maid, by the Dutch artist Johannes Vermeer. It is in the Rijksmuseum in Amsterdam, the Netherlands, which regards it as \"unquestionably one of the museum's finest attractions\". The exact year of the painting's completion is unknown, with estimates varying by source. The Rijksmuseum estimates it as circa 1658. According to the Metropolitan Museum of Art in New York City, it was painted in about 1657 or 1658. The \"Essential Vermeer\" website gives a broader range of 1658–1661."
+  },
+  {
+    "n": 3,
+    "id": "the-starry-night",
+    "answer": "The Starry Night",
+    "title": "The Starry Night",
+    "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+    "extract": "The Starry Night is an oil-on-canvas painting by the Dutch Post-Impressionist painter Vincent van Gogh. Painted in June 1889, it depicts the view from the east-facing window of his asylum room at Saint-Rémy-de-Provence, just before sunrise, with the addition of an imaginary village. It has been in the permanent collection of the Museum of Modern Art in New York City since 1941, acquired through the Lillie P. Bliss Bequest. Described as a \"touchstone of modern art\", The Starry Night has been regarded as one of the most recognizable paintings in the Western canon. The painting was created in 1889, representing the sky on July 22 and inspired by the view from Van Gogh’s bedroom window at the Saint-Paul-de-Mausole mental asylum near Saint-Rémy-de-Provence. The former monastery functioned as a mental asylum, where Van Gogh voluntarily admitted himself on 8 May 1889, following a mental breakdown and his infamous act of self-mutilation that occurred in late December 1888. Catering to wealthy patients, the facility was less than half full at the time of Van Gogh's admission, allowing the artist access to both a second-story bedroom and a ground-floor studio. During his year-long stay, he remained highly productive, creating many paintings including Irises, a self-portrait, and The Starry Night. The painting's celestial elements include Venus, which was visible in the sky at the time, and the Moon, although the Moon's depiction is not astronomically accurate. The cypress trees in the "
+  },
+  {
+    "n": 4,
+    "id": "nighthawks",
+    "answer": "Nighthawks",
+    "title": "Nighthawks (Hopper)",
+    "url": "https://en.wikipedia.org/wiki/Nighthawks_(Hopper)",
+    "extract": "Nighthawks is a 1942 oil on canvas painting by the American artist Edward Hopper that portrays four people in a downtown diner late at night, as viewed through the diner's large glass window. The light coming from the diner illuminates a darkened and deserted urban streetscape. The painting has been described as Hopper's best-known work and is one of the most recognizable paintings in American art. Classified as part of the American Realism movement, within months of its completion, it was sold to the Art Institute of Chicago for $3,000 (equivalent to $59,110 in 2025). In a letter to Rich that May, Hopper wrote that he was \"very much pleased that you like my Nighthawks well enough to acquire it for the Art Institute\" and called it \"one of the very best things I have painted.\""
+  },
+  {
+    "n": 5,
+    "id": "girl-with-a-pearl-earring",
+    "answer": "Girl with a Pearl Earring",
+    "title": "Girl with a Pearl Earring",
+    "url": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+    "extract": "Girl with a Pearl Earring (Dutch: Meisje met de parel) is an oil painting by Dutch Golden Age painter Johannes Vermeer, dated c. 1665. Going by various names over the centuries, it acquired its present title towards the end of the 20th century. The work has been in the collection of the Mauritshuis in The Hague since 1902 and has been the subject of various literary and cinematic treatments."
+  },
+  {
+    "n": 6,
+    "id": "impression-sunrise",
+    "answer": "Impression, Sunrise",
+    "title": "Impression, Sunrise",
+    "url": "https://en.wikipedia.org/wiki/Impression,_Sunrise",
+    "extract": "Impression, Sunrise (French: Impression, soleil levant) is an 1872 painting by Claude Monet first shown at what would become known as the \"Exhibition of the Impressionists\" in Paris in April, 1874. The painting is credited with inspiring the name of the Impressionist movement. Impression, Sunrise depicts the port of Le Havre, Monet's hometown. It is usually displayed at the Musée Marmottan Monet."
+  },
+  {
+    "n": 7,
+    "id": "ophelia",
+    "answer": "Ophelia",
+    "title": "Ophelia (Millais)",
+    "url": "https://en.wikipedia.org/wiki/Ophelia_(Millais)",
+    "extract": "Ophelia is an 1852 painting by British artist John Everett Millais. It forms part of the collection of Tate Britain, in London. The painting depicts the young Ophelia in William Shakespeare's play Hamlet, who, due to Hamlet's actions, loses her sanity and drowns. The painting, modelled by Elizabeth Siddal, received mixed responses when first exhibited at the Royal Academy of Arts in London, but is today widely regarded as one of the most important mid-nineteenth-century works, and is renowned for its beauty and the detail of its natural setting. The work has influenced artists such as John William Waterhouse, Peter Blake, Ed Ruscha and Friedrich Heyser. "
+  },
+  {
+    "n": 8,
+    "id": "the-last-supper",
+    "answer": "The Last Supper",
+    "title": "The Last Supper (Leonardo)",
+    "url": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)",
+    "extract": "The Last Supper (Italian: Il Cenacolo [il tʃeˈnaːkolo] or L'Ultima Cena [ˈlultima ˈtʃeːna]) is a mural painting by the Italian High Renaissance artist Leonardo da Vinci, dated to c. 1495–1498, housed in the refectory of the Convent of Santa Maria delle Grazie in Milan, Italy. The painting represents the scene of the Last Supper of Jesus with the Twelve Apostles, as it is told in the Gospel of John – specifically the moment after Jesus announces that one of his apostles will betray him. Its handling of space, mastery of perspective, treatment of motion and complex display of human emotion has made it one of the Western world's most recognizable paintings and among Leonardo's most celebrated works. Some commentators consider it pivotal in inaugurating the transition into what is now termed the High Renaissance. The work was commissioned as part of a plan of renovations to the church and its convent buildings by Leonardo's patron Ludovico Sforza, Duke of Milan. In order to permit his inconsistent painting schedule and frequent revisions, it is painted with materials that allowed for regular alterations: tempera on gesso, pitch, and mastic. Due to the methods used, a variety of environmental factors, and intentional damage, little of the original painting remains today despite numerous restoration attempts, the last being completed in 1999. The Last Supper is Leonardo's largest work, aside from the Sala delle Asse."
+  },
+  {
+    "n": 9,
+    "id": "the-raft-of-the-medusa",
+    "answer": "The Raft of the Medusa",
+    "title": "The Raft of the Medusa",
+    "url": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa",
+    "extract": "The Raft of the Medusa (French: Le Radeau de la Méduse [lə ʁado d(ə) la medyz])—originally titled Scène de Naufrage (Shipwreck Scene)—is an oil painting of 1818–1819 by the French Romantic painter and lithographer Théodore Géricault (1791–1824). Completed when the artist was 27, the work has become an icon of French Romanticism. At 491 by 716 cm (16 ft 1 in by 23 ft 6 in), it is an over-life-size painting that depicts a moment from the aftermath of the wreck of the French naval frigate Méduse, which ran aground off the coast of today's Mauritania on 2 July 1816. On 5 July 1816, at least 150 people were set adrift on a hurriedly constructed raft; all but 15 died in the 13 days before their rescue, and those who survived endured starvation and dehydration and practiced cannibalism. The event became an international scandal, in part because its cause was widely attributed to the incompetence of the French captain. Géricault chose this large-scale uncommissioned work to launch his career, using a subject that had already generated widespread public interest. The event fascinated him. Théodore Géricault's social circles had close family connections with the French Navy and were directly involved in France's colonies and France's slave trade.  Indeed, one of these relations, a naval officer and a slave owner, died defending France's colonial interests on the coast of west Africa in 1779 not far from the site of the Méduse shipwreck decades later. Before Géricault began work on the "
+  },
+  {
+    "n": 10,
+    "id": "american-gothic",
+    "answer": "American Gothic",
+    "title": "American Gothic",
+    "url": "https://en.wikipedia.org/wiki/American_Gothic",
+    "extract": "American Gothic is a 1930 oil painting on beaverboard by the American Regionalist artist Grant Wood, depicting a Midwestern farmer and his daughter standing in front of their Carpenter Gothic style home. It is one of the most famous American paintings of the 20th century and is frequently referenced in popular culture. Wood was inspired to paint what is now known as the American Gothic House in Eldon, Iowa, along with \"the kind of people [he] fancied should live in that house\".  The figures were modeled after Wood's sister Nan Wood Graham and Byron McKeeby, the Wood family's dentist. The woman is dressed in a colonial print apron evoking 20th-century rural Americana while the man is adorned in overalls covered by a suit jacket and carries a pitchfork. The plants on the porch of the house are mother-in-law's tongue and beefsteak begonia, which also appear in Wood's 1929 portrait of his mother, Woman with Plants. From 2016 to 2017, the painting was displayed in Paris at the Musée de l'Orangerie and in London at the Royal Academy of Arts, in its first showings outside the United States. The painting is in the collection of the Art Institute of Chicago. "
+  },
+  {
+    "n": 11,
+    "id": "the-scream",
+    "answer": "The Scream",
+    "title": "The Scream",
+    "url": "https://en.wikipedia.org/wiki/The_Scream",
+    "extract": "The Scream is an image first created by the Norwegian artist Edvard Munch in 1893, and later repeated by him in different versions.  The agonized face in the painting has become one of the most iconic images in art, seen as representing a profound experience of existential dread related to the human condition. Munch's work, including The Scream, had a formative influence on the Expressionist movement. Munch recalled that he had been out for a walk at sunset when suddenly the setting sun's light turned the clouds \"a blood red\". He sensed an \"infinite scream passing through nature\". Scholars have located the spot along a fjord path overlooking Oslo and have suggested various explanations for the unnaturally orange sky, ranging from the effects of a volcanic eruption to a psychological reaction by Munch to his sister's involuntary commitment at a nearby lunatic asylum. Munch created two versions in paint and two in pastels, as well as a lithograph stone from which several prints survive. Both painted versions have been stolen from public museums, but since recovered. In 2012, one of the pastel versions commanded the highest nominal price paid for an artwork at a public auction at that time. The Norwegian name of the piece is Skrik ('Scream'), and the German title under which it was first exhibited is Der Schrei der Natur ('The Scream of Nature')."
+  },
+  {
+    "n": 12,
+    "id": "the-kiss",
+    "answer": "The Kiss",
+    "title": "The Kiss (Klimt)",
+    "url": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)",
+    "extract": "The Kiss (German: Der Kuss) is an oil-on-canvas painting with added gold leaf, silver and platinum by the Austrian Symbolist painter Gustav Klimt. It was painted at some point in 1907 and 1908, during the height of what scholars call his \"Golden Period\". It was exhibited in 1908 under the title Liebespaar (the lovers) as stated in the catalogue of the exhibition. The painting depicts a couple embracing each other, their bodies entwined in elaborate robes decorated in a style influenced by the contemporary Art Nouveau style and the organic forms of the earlier Arts and Crafts movement.  The painting now hangs in the Österreichische Galerie Belvedere museum in the Upper Belvedere Palace in Vienna, and is considered a masterpiece of Vienna Secession – the local variation of Art Nouveau – and probably Klimt's most important work."
+  },
+  {
+    "n": 13,
+    "id": "the-night-watch",
+    "answer": "The Night Watch",
+    "title": "The Night Watch",
+    "url": "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "extract": "Militia Company of District II under the Command of Captain Frans Banninck Cocq, also known as The Shooting Company of Frans Banning Cocq and Willem van Ruytenburch, but commonly referred to as The Night Watch (Dutch: De Nachtwacht), is a 1642 painting by Rembrandt van Rijn. It is in the collection of the Amsterdam Museum but is prominently displayed in the Rijksmuseum as the best-known painting in its collection. The Night Watch is one of the most famous Dutch Golden Age paintings. Rembrandt's large painting of 363 by 437 centimetres (12 by 14+1⁄2 feet) is famed for transforming a group portrait of a civic militia guards (Dutch: schutterij or kloveniers) company into a compelling drama energised by light and shadow (tenebrism). The title Night Watch is a misnomer; the painting does not depict a nocturnal scene. The Night Watch was completed in 1642 at the peak of the Dutch Golden Age. It depicts the militia company moving out, led by Captain Frans Banninck Cocq (dressed in black, with a red sash) and his lieutenant, Willem van Ruytenburch (dressed in yellow, with a white sash). Behind them, the company's colours are carried by the ensign, Jan Visscher Cornelissen. Rembrandt incorporated the traditional emblem of the arquebusiers in the figure of the young girl who carries a dead chicken on her belt, referencing the clauweniers (arquebusiers) and a type of drinking horn used at group banquets."
+  },
+  {
+    "n": 14,
+    "id": "the-gleaners",
+    "answer": "The Gleaners",
+    "title": "The Gleaners",
+    "url": "https://en.wikipedia.org/wiki/The_Gleaners",
+    "extract": "The Gleaners (Des glaneuses) is an oil painting by Jean-François Millet completed in 1857. It is held in the Musée d'Orsay, in Paris. It depicts three peasant women gleaning a field of stray stalks of wheat after the harvest. The painting is famous for featuring in a sympathetic way what were then the lowest ranks of rural society; it was received poorly by the French upper classes."
+  },
+  {
+    "n": 15,
+    "id": "a-sunday-on-la-grande-jatte",
+    "answer": "A Sunday on La Grande Jatte",
+    "title": "A Sunday Afternoon on the Island of La Grande Jatte",
+    "url": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte",
+    "extract": "A Sunday Afternoon on the Island of La Grande Jatte (French: Un dimanche après-midi à l'Île de la Grande Jatte) was painted from 1884 to 1886 and is Georges Seurat's most famous work. It is recognised as a leading example of pointillist technique and as a founding work of the neo-impressionist movement.  Seurat's composition, painted on a large canvas, includes a number of Parisians at a park on the banks of the River Seine. It is held in the collection of the Art Institute of Chicago."
+  },
+  {
+    "n": 16,
+    "id": "mr-and-mrs-andrews",
+    "answer": "Mr and Mrs Andrews",
+    "title": "Mr and Mrs Andrews",
+    "url": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews",
+    "extract": "Mr and Mrs Andrews is an oil on canvas portrait of about 1750 by Thomas Gainsborough, now in the National Gallery, London. Today it is one of his most famous works, but it remained in the family of the sitters until 1960 and was very little known before it appeared in an exhibition in Ipswich in 1927, after which it was regularly requested for other exhibitions in Britain and abroad, and praised by critics for its charm and freshness. By the post-war years its iconic status was established, and it was one of four paintings chosen to represent British art in an exhibition in Paris celebrating the Coronation of Queen Elizabeth II in 1953. Soon the painting began to receive hostile scrutiny as a paradigm of the paternalist and capitalist society of 18th-century England, but it remains a firm popular favourite. The work is an unusual combination of two common types of painting of the period: a double portrait, here of a recently married couple, Robert and Frances Andrews, as well as a landscape view of the English countryside. Gainsborough's work mainly consisted of these two different genres, but their striking combination side-by-side in this extended horizontal format is unique in Gainsborough's oeuvre, and extremely rare for other painters. Conversation piece was the term for a group portrait that contained other elements and activities, but these normally showed more figures, seen engaged in some activity or in an interior, rather than a landscape empty of people. Gainsborou"
+  },
+  {
+    "n": 17,
+    "id": "the-art-of-painting",
+    "answer": "The Art of Painting",
+    "title": "The Art of Painting",
+    "url": "https://en.wikipedia.org/wiki/The_Art_of_Painting",
+    "extract": "The Art of Painting, also known as The Allegory of Painting (Dutch: Allegorie op de schilderkunst),  or Painter in his Studio, is a 17th-century oil on canvas painting by Dutch painter Johannes Vermeer. It is owned by the Austrian Republic and is on display in the Kunsthistorisches Museum in Vienna. Many art historians think that it is an allegory of painting, hence the alternative title of the painting. Its composition and iconography make it  Vermeer's most complex work. After Vermeer's Christ in the House of Martha and Mary and The Procuress, it is his largest work. This illusionistic painting is one of Vermeer's most famous. In 1868 Théophile Thoré-Bürger, known today for his rediscovery of Vermeer, regarded this painting as his most interesting. Svetlana Alpers describes it as unique and ambitious; Walter Liedtke as \"a virtuoso display of the artist's power of invention and execution, staged in an imaginary version of his studio....\" According to Albert Blankert, \"No other painting so flawlessly integrates naturalistic technique, brightly illuminated space, and a complexly integrated composition.\" "
+  },
+  {
+    "n": 18,
+    "id": "dance-at-le-moulin-de-la-galette",
+    "answer": "Dance at Le Moulin de la Galette",
+    "title": "Bal du moulin de la Galette",
+    "url": "https://en.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette",
+    "extract": "Bal du moulin de la Galette (commonly known as Dance at Le moulin de la Galette) is an 1876 painting by French artist Pierre-Auguste Renoir. It is housed at the Musée d'Orsay in Paris and is one of Impressionism's most celebrated masterpieces. The painting depicts a typical Sunday afternoon at the original Moulin de la Galette in the district of Montmartre in Paris. In the late 19th century, working-class Parisians would dress up and spend time there dancing, drinking, and eating galettes into the evening. Like other works of Renoir's early maturity, Bal du moulin de la Galette is a typically Impressionist snapshot of real life. It shows a richness of form, a fluidity of brush stroke, and a flickering, sun-dappled light. From 1879–94 the painting was in the collection of the French painter Gustave Caillebotte; when he died it became the property of the French Republic as payment for death duties. From 1896-1929 the painting hung in the Musée du Luxembourg in Paris. From 1929 it hung in the Louvre until it was transferred to the Musée d'Orsay in 1986. In October 2026, it was displayed in the UK for the first time in the National Gallery in London."
+  },
+  {
+    "n": 19,
+    "id": "the-cardsharps",
+    "answer": "The Cardsharps",
+    "title": "The Cardsharps",
+    "url": "https://en.wikipedia.org/wiki/The_Cardsharps",
+    "extract": "The Cardsharps (Italian: I bari) is a c. 1596–1597 painting by the Italian Baroque artist Caravaggio. The original is generally agreed to be the work acquired by the Kimbell Art Museum in 1987, although Caravaggio may have painted more than one version."
+  },
+  {
+    "n": 20,
+    "id": "the-hay-wain",
+    "answer": "The Hay Wain",
+    "title": "The Hay Wain",
+    "url": "https://en.wikipedia.org/wiki/The_Hay_Wain",
+    "extract": "The Hay Wain – originally titled Landscape: Noon – is a painting by John Constable, completed in 1821, which depicts a rural scene on the River Stour between the English counties of Suffolk and Essex. It hangs in the National Gallery in London and is regarded as \"Constable's most famous image\" and one of the greatest and most popular English paintings. It is considered as one of the quintessential paintings from the Romantic movement of arts and literature. Painted in oils on canvas, the work depicts as its central feature three horses pulling what appears to be a wood wain or large farm waggon across the river. Willy Lott's Cottage, also the subject of an eponymous painting by Constable, is visible on the far-left. The scene takes place near Flatford Mill in Suffolk, though since the Stour forms the border of two counties, the left bank is in Suffolk and the landscape on the right bank is in Essex. The Hay Wain is one of a series of paintings by Constable called the \"six-footers\", large-scale canvasses which he painted for the annual summer exhibitions at the Royal Academy. As with all of the paintings in this series, Constable produced a full-scale oil sketch for the work; this is now in the Victoria and Albert Museum in London. Another small oil-sketch, the first in his experimentation with extending of the composition of the painting to the right, is now in the collection of the Yale Center for British Art. Constable originally exhibited the finished work with the title L"
+  },
+  {
+    "n": 21,
+    "id": "the-goldfinch",
+    "answer": "The Goldfinch",
+    "title": "The Goldfinch (painting)",
+    "url": "https://en.wikipedia.org/wiki/The_Goldfinch_(painting)",
+    "extract": "The Goldfinch (Dutch: Het puttertje) is an oil painting by Carel Fabritius, a Dutch Golden Age artist, of a life-sized chained European goldfinch. Signed and dated 1654, it has been in the collection of the Mauritshuis in The Hague, Netherlands since 1896. The work is a trompe-l'œil oil on panel measuring 33.5 by 22.8 centimetres (13.2 in × 9.0 in) that was once part of a larger structure, perhaps a window jamb or a protective cover. It is possible that the painting was in its creator's workshop in Delft at the time of the gunpowder explosion that killed him and destroyed much of the city. A common and colourful bird with a pleasing song, the goldfinch was a popular pet, and could be taught simple tricks including lifting a thimble-sized bucket of water. It was reputedly a bringer of good health, and was used in Italian Renaissance painting as a symbol of Christian redemption and the Passion of Jesus. The Goldfinch is unusual for the Dutch Golden Age painting period in the simplicity of its composition and use of illusionary techniques. Following the death of its creator, it was lost for more than two centuries before its rediscovery in Brussels. The painting was featured in a Dutch Golden Age world tour in 2012–2014, and was the centrepiece of a 2026 bird art exhibition at the Mauritshuis. An eponymous novel by the US author Donna Tartt won the 2014 Pulitzer Prize for fiction and led to a 2019 film. "
+  },
+  {
+    "n": 22,
+    "id": "the-battle-of-alexander-at-issus",
+    "answer": "The Battle of Alexander at Issus",
+    "title": "The Battle of Alexander at Issus",
+    "url": "https://en.wikipedia.org/wiki/The_Battle_of_Alexander_at_Issus",
+    "extract": "The Battle of Alexander at Issus (German: Alexanderschlacht) is a 1529 oil painting by the German artist Albrecht Altdorfer (c. 1480–1538), a pioneer of landscape art and a founding member of the Danube school. The painting portrays the 333 BC Battle of Issus, in which Alexander the Great secured a decisive victory over Darius III of Persia and gained crucial leverage in his campaign against the Persian Empire. The painting is widely regarded as Altdorfer's masterpiece, and is one of the most famous examples of the type of Renaissance landscape painting known as the world landscape, which here reaches an unprecedented grandeur. Duke William IV of Bavaria commissioned The Battle of Alexander at Issus in 1528 as part of a set of historical pieces that was to hang in his Munich residence. Modern commentators suggest that the painting, through its abundant use of anachronism, was intended to liken Alexander's heroic victory at Issus to the contemporary European conflict with the Ottoman Empire. In particular, the defeat of Suleiman the Magnificent at the siege of Vienna may have been an inspiration for Altdorfer. A religious undercurrent is detectable, especially in the extraordinary sky; this was probably inspired by the prophecies of Daniel and contemporary concern within the Church about an impending apocalypse. The Battle of Alexander at Issus  and four others that were part of William's initial set are in the Alte Pinakothek art museum in Munich."
+  },
+  {
+    "n": 23,
+    "id": "when-will-you-marry",
+    "answer": "When Will You Marry?",
+    "title": "When Will You Marry?",
+    "url": "https://en.wikipedia.org/wiki/When_Will_You_Marry%3F",
+    "extract": "When Will You Marry? (French: Quand te maries-tu?, Tahitian: Nafea faa ipoipo?) is an oil painting from 1892 by the French Post-Impressionist artist Paul Gauguin. On loan to the Kunstmuseum in Basel, Switzerland for nearly a half-century, it was sold privately by the family of Rudolf Staechelin to Sheikha Al-Mayassa bint Hamad Al-Thani, in February 2015 for close to US$210 million (£155 million), one of the highest prices ever paid for a work of art. The painting was on exhibition at the Fondation Beyeler, Riehen, until 28 June 2015."
+  },
+  {
+    "n": 24,
+    "id": "the-blue-boy",
+    "answer": "The Blue Boy",
+    "title": "The Blue Boy",
+    "url": "https://en.wikipedia.org/wiki/The_Blue_Boy",
+    "extract": "The Blue Boy is a full-length oil on canvas portrait in oil by English artist Thomas Gainsborough, from c. 1770. It is owned by The Huntington in San Marino, California. Although both it and its creator are well known, the subject's identity is disputed."
+  },
+  {
+    "n": 25,
+    "id": "a-burial-at-ornans",
+    "answer": "A Burial at Ornans",
+    "title": "A Burial at Ornans",
+    "url": "https://en.wikipedia.org/wiki/A_Burial_at_Ornans",
+    "extract": "A Burial at Ornans (French: Un enterrement à Ornans, also known as A Funeral at Ornans) is a painting of 1849–50 by Gustave Courbet. It is widely regarded as a major turning point in 19th-century French art.  The painting records a funeral in Courbet's birthplace, the small town of Ornans. It treats an ordinary, provincial funeral with frank realism, and on the grand scale traditionally reserved for the heroic or religious scenes of history painting. Its exhibition at the Paris Salon of 1850 created an \"explosive reaction\" and brought Courbet instant fame. It is currently displayed at the Musée d'Orsay in Paris, France. It underwent conservation treatment led by Cinzia Pasquali in 2026."
+  },
+  {
+    "n": 26,
+    "id": "the-death-of-general-wolfe",
+    "answer": "The Death of General Wolfe",
+    "title": "The Death of General Wolfe",
+    "url": "https://en.wikipedia.org/wiki/The_Death_of_General_Wolfe",
+    "extract": "The Death of General Wolfe is a 1770 painting by Anglo-American artist Benjamin West, commemorating the 1759 Battle of Quebec, where General James Wolfe died at the moment of victory. The painting, containing vivid suggestions of martyrdom, broke a standard rule of historical portraiture by featuring individuals who had not been present at the scene and dressed in modern, instead of classical, costumes. The painting has become one of the best-known images in 18th-century art."
+  },
+  {
+    "n": 27,
+    "id": "irises",
+    "answer": "Irises",
+    "title": "Irises (painting)",
+    "url": "https://en.wikipedia.org/wiki/Irises_(painting)",
+    "extract": "Irises is an oil painting by Dutch artist Vincent van Gogh. Painted in 1889, the work is a landscape with a cropped composition and is one of a series of several hundred paintings that van Gogh made at the Saint Paul-de-Mausole asylum in Saint-Rémy-de-Provence, France, in the last year before his death in 1890. It has been in the permanent collection of The Getty in Los Angeles, California since 1990. The painting depicts vibrantly blooming irises with dynamic brushstrokes. The flowers are a mix of deep blues and violets, contrasting with lush green leaves, red-orange earth, and yellow flowers in the background. Van Gogh's characteristic impasto technique adds texture and movement within the painting, creating an energetic and expressive feeling. The overall cropped composition of Irises, includes broad areas of vivid color and monumental rippled irises overflowing the borders of the canvas which helps move the viewer's eye throughout the canvas."
+  },
+  {
+    "n": 28,
+    "id": "skull-of-a-skeleton-with-burning-cigarette",
+    "answer": "Skull of a Skeleton with Burning Cigarette",
+    "title": "Skull of a Skeleton with Burning Cigarette",
+    "url": "https://en.wikipedia.org/wiki/Skull_of_a_Skeleton_with_Burning_Cigarette",
+    "extract": "Skull of a Skeleton with Burning Cigarette (Dutch: Kop van een skelet met brandende sigaret is what it is called in some museums) is an early work by Vincent van Gogh. The relatively small and undated oil-on-canvas painting featuring a skeleton and cigarette is part of the permanent collection of the Van Gogh Museum in Amsterdam. It was most likely painted in the winter of 1885–86 as a satirical comment on conservative academic practices. Before it was common to use live humans as models, the academic routine included the study of skeletons to develop an understanding of human anatomy. Van Gogh was in Antwerp, Belgium at that time attending classes at the Royal Academy of Fine Arts, which he later said were boring and taught him nothing."
+  },
+  {
+    "n": 29,
+    "id": "view-of-delft",
+    "answer": "View of Delft",
+    "title": "View of Delft",
+    "url": "https://en.wikipedia.org/wiki/View_of_Delft",
+    "extract": "View of Delft (Dutch: Zicht op Delft) is an oil painting by Johannes Vermeer, painted c. 1659–1661. The painting of the Dutch artist's hometown is among his best known. It is one of three known paintings of Delft by Vermeer, along with The Little Street and the lost painting House Standing in Delft, and his only cityscape. According to art historian Emma Barker, cityscapes across water, which were popular in the Netherlands at the time, celebrated the city and its trade. Vermeer's View of Delft has been held in the Dutch Royal Cabinet of Paintings at the Mauritshuis in The Hague since its establishment in 1822. The painting was featured in the 1980 BBC Two series 100 Great Paintings."
+  },
+  {
+    "n": 30,
+    "id": "where-do-we-come-from",
+    "answer": "Where Do We Come From?",
+    "title": "Where Do We Come From? What Are We? Where Are We Going?",
+    "url": "https://en.wikipedia.org/wiki/Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F",
+    "extract": "Where Do We Come From? What Are We? Where Are We Going? (French: D'où venons-nous ? Que sommes-nous ? Où allons-nous ?) is an 1897–98 painting by French artist Paul Gauguin. The painting was created in Tahiti and is in the Museum of Fine Arts in Boston, Massachusetts. Viewed as a masterpiece by Gauguin, the painting is considered \"a philosophical work comparable to the themes of the Gospels\". The painting is notable for its enigmatic subject and atmosphere. Some scholars have attributed these qualities to personal conflicts that Gauguin experienced while creating this artwork. It is an accentuation of Gauguin's trailblazing Post-Impressionistic style. Frizeau sold the painting around 1913 to Galerie Barbazanges, which sold it before 1920 to the Norwegian ship owner and art collector Jørgen Breder Stang. He sold the painting via Alfred Gold in 1935, and it was bought by the Marie Harriman Gallery in New York City in 1936. The Museum of Fine Arts, Boston, acquired it from the Marie Harriman Gallery on 16 April 1936."
+  },
+  {
+    "n": 31,
+    "id": "syndics-of-the-drapers-guild",
+    "answer": "Syndics of the Drapers' Guild",
+    "title": "Syndics of the Drapers' Guild",
+    "url": "https://en.wikipedia.org/wiki/Syndics_of_the_Drapers%27_Guild",
+    "extract": "The Sampling Officials (Dutch: De Staalmeesters), also called Syndics of the Drapers' Guild (Dutch: De waardijns van het Amsterdamse lakenbereidersgilde), is a 1662 oil painting by Rembrandt. It is now in the Rijksmuseum in Amsterdam. It has been described as his \"last great collective portrait\". The painting is a group portrait of five gentlemen from the Amsterdam cloth guild who were responsible for inspecting the cloth, along with their servant. They were not the regents of the guild but the wardens: two Catholics, a Mennonite, a Remonstrant, and a Reformed Protestant. Their one-year terms in office began on Good Friday and they were expected to conduct their inspections thrice weekly. It was an unpaid honorary position. To compare the quality of different batches of cloth, they used 'samples,' test pieces of fabric—hence their name, \"staalmeesters\" (masters of samples in Dutch). There were four grades of quality, the highest was indicated by pressing four seals and the lowest by pressing only one. The inspectors used pliers to press the seals of their city (front) and guild (reverse) into penny-sized slugs of lead that were specially affixed to record the results of the inspection. They met three times a week. The \"staalmeesters\" depicted performed their duties from Good Friday 1661 to Good Friday 1662. Van Doeyenburg acted as the chairman of the group. The open book likely concerns the guild's accounting records. For a long time it was thought that the man on the far rig"
+  },
+  {
+    "n": 32,
+    "id": "the-sleeping-gypsy",
+    "answer": "The Sleeping Gypsy",
+    "title": "The Sleeping Gypsy",
+    "url": "https://en.wikipedia.org/wiki/The_Sleeping_Gypsy",
+    "extract": "The Sleeping Gypsy  (French: La Bohémienne endormie) is an 1897 oil on canvas painting by the French Naïve artist Henri Rousseau (1844–1910). It is a fantastical depiction of a lion musing over a sleeping woman on a moonlit night.  It is held by the Museum of Modern Art in New York City, to which it was donated by Olga Guggenheim in 1939. In the museum, the painting is housed next to Vincent van Gogh's famous 1889 painting The Starry Night. The painting was featured in the 1980 BBC Two series 100 Great Paintings. "
+  },
+  {
+    "n": 33,
+    "id": "the-ballet-class",
+    "answer": "The Ballet Class",
+    "title": "The Ballet Class (Degas, Musée d'Orsay)",
+    "url": "https://en.wikipedia.org/wiki/The_Ballet_Class_(Degas,_Mus%C3%A9e_d%27Orsay)",
+    "extract": "The Ballet Class (French: La Classe de danse) is an oil painting on canvas created between 1874 and 1876 by the French artist Edgar Degas. The painting depicts a group of ballet dancers at the end of a lesson, led by ballet master Jules Perrot. Known for portraying dancers, Degas captured the grace and the rigorous nature of ballet as a profession. The Ballet Class is housed in the Musée d'Orsay, Paris, France. It was commissioned by the composer Jean-Baptiste Faure. The Ballet Class closely resembles The Dance Class, also painted by Degas in 1874. The painting was purchased by Count Isaac de Camondo and donated to the Louvre, together with dozens of other Degas' works, upon his death in 1911. "
+  },
+  {
+    "n": 34,
+    "id": "the-harvesters",
+    "answer": "The Harvesters",
+    "title": "The Harvesters (painting)",
+    "url": "https://en.wikipedia.org/wiki/The_Harvesters_(painting)",
+    "extract": "The Harvesters is an oil painting on wood completed by the Netherlandish Renaissance artist Pieter Bruegel the Elder in 1565. It depicts the harvest time set in a landscape, in the months of July and August or late summer. Nicolaes Jonghelinck, a merchant banker and art collector from Antwerp, commissioned this painting as part of a cycle of six paintings depicting various seasonal transitions during the year."
+  },
+  {
+    "n": 35,
+    "id": "the-yellow-house",
+    "answer": "The Yellow House",
+    "title": "The Yellow House",
+    "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+    "extract": "The Yellow House (Dutch: Het gele huis), alternatively named The Street (Dutch: De straat), is an 1888 oil painting by the 19th-century Dutch Post-Impressionist painter Vincent van Gogh. The house was the right wing of 2 Place Lamartine, Arles, France, where, on May 1, 1888, Van Gogh rented four rooms. He occupied two large ones on the ground floor to serve as an atelier (workshop) and kitchen, and on the first floor, two smaller ones facing Place Lamartine. The window on the first floor nearest the corner with both shutters open is that of Van Gogh's guest room, where Paul Gauguin lived for nine weeks from late October 1888. Behind the next window, with shutters nearly closed, is Van Gogh's bedroom. The two small rooms at the rear were rented by Van Gogh at a later time. Van Gogh indicated that the restaurant where he used to have his meals was in the building painted pink, close to the left edge of the painting (28 Place Lamartine). It was run by Widow Venissac, who was also Van Gogh's landlady, and who owned several of the other buildings depicted. To the right of the Yellow House, the Avenue Montmajour runs down to the two railway bridges. The first line (with a train just passing) served the local connection to Lunel, which is on the opposite (that is, right) bank of river Rhône. The other line was owned by the P.-L.-M. Railway Company (Paris Lyon Méditerranée). In the left foreground is an indication of the corner of the pedestrian walk which surrounded one of the publi"
+  },
+  {
+    "n": 36,
+    "id": "the-astronomer",
+    "answer": "The Astronomer",
+    "title": "The Astronomer",
+    "url": "https://en.wikipedia.org/wiki/The_Astronomer",
+    "extract": "The Astronomer (Dutch: De astronoom) is an oil-on-canvas painting that was completed in 1668 by Johannes Vermeer, a painter of the Dutch Golden Age. Measuring 51 cm × 45 cm (20 in × 18 in), The Astronomer is now in the collection of the Louvre in Paris. "
+  },
+  {
+    "n": 37,
+    "id": "lady-with-a-fan",
+    "answer": "Lady with a Fan",
+    "title": "Lady with a Fan (Klimt)",
+    "url": "https://en.wikipedia.org/wiki/Lady_with_a_Fan_(Klimt)",
+    "extract": "Lady with a Fan (German: Dame mit Fächer) was the final portrait created by the Austrian painter Gustav Klimt. Painted in 1917, the uncommissioned piece depicting an unidentified woman was on an easel in his studio when he died in 1918. Like many of Klimt's late works, it incorporates strong Asian influences including many Chinese motifs. In June 2023, it sold at auction with Sotheby's in London for £85.3 million ($108.4 million, €99.2 million), the highest price ever achieved in Europe for a work of art at the time. It was bought by art dealer Patti Wong on behalf of a Hong Kong collector."
+  },
+  {
+    "n": 38,
+    "id": "the-sea-of-ice",
+    "answer": "The Sea of Ice",
+    "title": "The Sea of Ice",
+    "url": "https://en.wikipedia.org/wiki/The_Sea_of_Ice",
+    "extract": "The Sea of Ice (German: Das Eismeer) is an 1823–1824 oil-on-canvas painting by the German Romantic painter Caspar David Friedrich. It depicts Friedrich's interpretation of an Arctic landscape, with a shipwreck half-buried in the ice. Its radical composition and subject matter were unusual for their time and the work was met with incomprehension. It has been retrospectively considered one of Friedrich's masterpieces. The Sea of Ice was commissioned by Johann Gottlob von Quandt, who sought two paintings of southern and northern nature. Friedrich's influences are unconfirmed, but he likely drew upon William Edward Parry's 1820–1821 exhibition for the Northwest Passage; he also studied ice floes on the Elbe. Commentators have also linked it to Théodore Géricault's 'The Raft of the Medusa', and speculate it was influenced by the childhood death of Friedrich's brother, who fell through thin ice. The painting was first exhibited at the Prague Academy exhibition of 1824 titled An Idealized Scene of an Arctic Sea, with a Wrecked Ship on the Heaped Masses of Ice, and before 1826 it was called The Polar Sea. The painting was still unsold when Friedrich died in 1840. It is currently held by the Kunsthalle Hamburg in Hamburg. "
+  },
+  {
+    "n": 39,
+    "id": "the-burning-of-the-houses-of-parliament",
+    "answer": "The Burning of the Houses of Parliament",
+    "title": "The Burning of the Houses of Lords and Commons",
+    "url": "https://en.wikipedia.org/wiki/The_Burning_of_the_Houses_of_Lords_and_Commons",
+    "extract": "The Burning of the Houses of Lords and Commons, 16th October, 1834 is the title of two oil on canvas paintings by J. M. W. Turner, depicting different views of the fire that broke out at the Houses of Parliament on the evening of 16 October 1834.  They are now in the Philadelphia Museum of Art and Cleveland Museum of Art.   Along with thousands of other spectators, Turner himself witnessed the Burning of Parliament from the south bank of the River Thames, opposite Westminster.  He made sketches using both pencil and watercolour in two sketchbooks from different vantage points, including from a rented boat, although it is unclear that the sketches were made instantly, en plein air.  The sketchbooks were left by Turner to the National Gallery as part of the Turner Bequest and are now held by the Tate Gallery.  Some other sketches in Turner's sketchbooks, previously thought to also show the Burning of Parliament, have been reassessed and may be sketches of the fire that destroyed the Grand Storehouse at the Tower of London on 30 October 1841. It is not clear why Turner painted two oil versions of the same event. Financially, there was an opportunity for more engravings to be produced from his pictures. However, the two paintings portray very different aspects of the fire and Turner might have wished to explore multiple angles of the same event. The paintings were made in late 1834 or early 1835 and both measure 92.1 centimetres (36.3 in) by 123.2 centimetres (48.5 in).  Turner s"
+  },
+  {
+    "n": 40,
+    "id": "belshazzar-s-feast",
+    "answer": "Belshazzar's Feast",
+    "title": "Belshazzar's Feast (Rembrandt)",
+    "url": "https://en.wikipedia.org/wiki/Belshazzar%27s_Feast_(Rembrandt)",
+    "extract": "Belshazzar's Feast is a major painting by Rembrandt now in the National Gallery, London. The painting is Rembrandt's attempt to establish himself as a painter of large, baroque history paintings. The date of the painting is unknown, but most sources give a date between 1635 and 1638. "
+  },
+  {
+    "n": 41,
+    "id": "the-colossus",
+    "answer": "The Colossus",
+    "title": "The Colossus (painting)",
+    "url": "https://en.wikipedia.org/wiki/The_Colossus_(painting)",
+    "extract": "The Colossus (also known as The Giant), is known in Spanish as El Coloso and also El Gigante (The Giant), El Pánico (The Panic) and La Tormenta (The Storm). It is a painting traditionally attributed to Francisco de Goya that shows a giant in the centre of the canvas walking towards the left hand side of the picture. Mountains obscure his legs up to his thighs and clouds surround his body; the giant appears to be adopting an aggressive posture as he is holding one of his fists up at shoulder height. A dark valley containing a crowd of people and herds of cattle fleeing in all directions occupies the lower third of the painting. The painting became the property of Goya's son, Javier Goya, in 1812. The painting was later owned by Pedro Fernández Durán, who bequeathed his collection to Madrid's Museo del Prado, where it has been kept since 1931."
+  },
+  {
+    "n": 42,
+    "id": "napoleon-on-his-imperial-throne",
+    "answer": "Napoleon on His Imperial Throne",
+    "title": "Napoleon I on His Imperial Throne",
+    "url": "https://en.wikipedia.org/wiki/Napoleon_I_on_His_Imperial_Throne",
+    "extract": "Napoleon I on his Imperial Throne (French: Napoléon Ier sur le trône impérial) is an 1806 portrait of Napoleon I of France in his coronation costume, painted by the French painter Jean-Auguste-Dominique Ingres. "
+  },
+  {
+    "n": 43,
+    "id": "aristotle-with-a-bust-of-homer",
+    "answer": "Aristotle with a Bust of Homer",
+    "title": "Aristotle with a Bust of Homer",
+    "url": "https://en.wikipedia.org/wiki/Aristotle_with_a_Bust_of_Homer",
+    "extract": "Aristotle with a Bust of Homer (Dutch: Aristoteles bij de buste van Homerus), also known as Aristotle Contemplating a Bust of Homer, is an oil-on-canvas painting by Rembrandt that depicts Aristotle wearing a gold chain and contemplating a sculpted bust of Homer. It was created as a commission for Don Antonio Ruffo's collection. It was bought and sold by several collectors until it was eventually purchased by the Metropolitan Museum of Art. The mysterious tone in the painting has led several scholars to different interpretations of Rembrandt's theme. "
+  },
+  {
+    "n": 44,
+    "id": "the-railway",
+    "answer": "The Railway",
+    "title": "The Railway",
+    "url": "https://en.wikipedia.org/wiki/The_Railway",
+    "extract": "The Railway (French: Le Chemin de fer), widely known as Gare Saint-Lazare, is an 1873 painting by Édouard Manet.  It is the last painting by Manet of his favourite model, the fellow painter Victorine Meurent, who was also the model for Olympia and the Luncheon on the Grass, among other paintings by Manet. It was exhibited at the Paris Salon in 1874 and donated to the National Gallery of Art in Washington, D.C. in 1956."
+  },
+  {
+    "n": 45,
+    "id": "girl-with-peaches",
+    "answer": "Girl with Peaches",
+    "title": "Girl with Peaches",
+    "url": "https://en.wikipedia.org/wiki/Girl_with_Peaches",
+    "extract": "Girl with Peaches (Russian: Девочка с персиками, romanized: Devochka s Persikami) is an 1887 painting by the Russian painter Valentin Serov. It is considered to be one of Serov's greatest works and one of his most famous. Serov's friend and biographer, Russian art historian Igor Grabar, acclaimed it as \"the masterpiece of Russian painting\". According to the book 1000 Drawings of Genius, although the style of the painting (and Serov's early style in general) \"has much in common with the French Impressionists, [Serov] did not become acquainted with their work until after he had painted [it]\"."
+  },
+  {
+    "n": 46,
+    "id": "the-balcony",
+    "answer": "The Balcony",
+    "title": "The Balcony (Manet)",
+    "url": "https://en.wikipedia.org/wiki/The_Balcony_(Manet)",
+    "extract": "The Balcony (French: Le balcon) is an 1868–69 oil painting by the French painter Édouard Manet. It depicts four figures on a balcony, one of whom is sitting: the painter Berthe Morisot, who married Manet's brother Eugène in 1874. In the centre is the painter Jean Baptiste Antoine Guillemet. On the right is Fanny Claus, a violinist. The fourth figure, partially obscured in the interior's background, is possibly Léon Leenhoff, Manet's son.  It was exhibited at the 1869 Paris Salon, and then kept by Manet until his death in 1883. It was sold to the painter Gustave Caillebotte in 1884, who left it to the French state in 1894. It is currently held at the Musée d'Orsay, Paris."
+  },
+  {
+    "n": 47,
+    "id": "women-in-the-garden",
+    "answer": "Women in the Garden",
+    "title": "Women in the Garden",
+    "url": "https://en.wikipedia.org/wiki/Women_in_the_Garden",
+    "extract": "Women in the Garden (French: Femmes au jardin) is an oil painting begun in 1866 by French artist Claude Monet when he was 26. It is a large work painted en plein air; the size of the canvas necessitated Monet painting its upper half with the canvas lowered into a trench he had dug, so that he could maintain a single point of view for the entire work. The setting is the garden of a property he was renting. His companion and future wife Camille Doncieux posed for the figures. Monet finished the work indoors, and used magazine illustrations to render fashionable clothing. Monet at this time was early in his career, experimenting with method and subject matter. His earlier paintings were successful at Paris Salons, but Women in the Garden was rejected in 1867 on the grounds of subject and narrative weakness. This piece is simply a work that was meant to fit within his theme: the interplay of light and atmosphere. His paintings established him as a leader emerging the impressionist movement. The Salon was also troubled by Monet's heavy brushstrokes, a style which would, of course, become one of the hallmarks of Impressionism. A judge commented, \"Too many young people think of nothing but continuing in this abominable direction. It is high time to protect them and save art!\"  The painting was purchased by fellow artist Frédéric Bazille to help support Monet at a time when he had no money. Although the Musée d'Orsay, the painting's owner, comments that \"Monet has skilfully rendered "
+  },
+  {
+    "n": 48,
+    "id": "dempsey-and-firpo",
+    "answer": "Dempsey and Firpo",
+    "title": "Dempsey and Firpo",
+    "url": "https://en.wikipedia.org/wiki/Dempsey_and_Firpo",
+    "extract": "Dempsey and Firpo (sometimes referred to as Dempsey Through The Ropes) is an oil-on-canvas painting executed in  1923–1924 by the American artist George Bellows. It depicts the September 14, 1923, boxing match between American Jack Dempsey and Argentine Luis Firpo. It has become Bellows' most famous boxing painting. The work has been in the collection of the Whitney Museum of Art since the museum's opening in 1931."
+  },
+  {
+    "n": 49,
+    "id": "self-portrait-with-two-circles",
+    "answer": "Self-Portrait with Two Circles",
+    "title": "Self-Portrait with Two Circles",
+    "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_Two_Circles",
+    "extract": "Self-Portrait with Two Circles is an oil-on-canvas painting by the Dutch artist Rembrandt, painted c. 1665–1669, one of over 40 painted self-portraits by Rembrandt.  In the portrait, Rembrandt holds his palette, brushes, and maulstick. The painting is notable for its monumentality and the enigmatic background consisting of a shallow space with the fragments of two circles."
+  },
+  {
+    "n": 50,
+    "id": "portrait-of-a-lady",
+    "answer": "Portrait of a Lady",
+    "title": "Portrait of a Lady (Klimt)",
+    "url": "https://en.wikipedia.org/wiki/Portrait_of_a_Lady_(Klimt)",
+    "extract": "Portrait of a Lady is an oil painting on canvas by Gustav Klimt, painted between 1916 and 1917. The painting measures 60 by 55 centimetres (24 in × 22 in). It depicts a portrait of a female figure, composed in an unusually lively expressionistic style. It was acquired by the Galleria Ricci-Oddi in Piacenza in 1925. In 1996, X-ray analysis revealed that the portrait was an overpainted version of Klimt's lost work Portrait of a Young Lady (in hat and with scarf), which disappeared in 1917. The original portrait showed a woman with whom Klimt is believed to have had a love affair, but after she died suddenly, he painted over the work."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "n": 1,
+    "id": "6OzrBCQf8cjERkYgzSg8",
+    "name": "Young Jamal",
+    "about": "male, young, chill",
+    "file": "/Users/felixgravel/Projects/Channels/quickplay/data/voice-auditions/1-Young-Jamal.wav",
+    "match": 0.99,
+    "moves": 10
+  },
+  {
+    "n": 2,
+    "id": "UgBBYS2sOqTuMpoF3BR0",
+    "name": "Mark - Natural Conversations",
+    "about": "male, young, casual",
+    "file": "/Users/felixgravel/Projects/Channels/quickplay/data/voice-auditions/2-Mark.wav",
+    "match": 1,
+    "moves": 15.3
+  },
+  {
+    "n": 3,
+    "id": "tnSpp4vdxKPjI9w0GnoV",
+    "name": "Hope - upbeat and clear",
+    "about": "female, young, upbeat",
+    "file": "/Users/felixgravel/Projects/Channels/quickplay/data/voice-auditions/3-Hope.wav",
+    "match": 1,
+    "moves": 12.5
+  },
+  {
+    "n": 4,
+    "id": "OYTbf65OHHFELVut7v2H",
+    "name": "Hope - Natural, Clear and Calm",
+    "about": "female, young, crisp",
+    "file": "/Users/felixgravel/Projects/Channels/quickplay/data/voice-auditions/4-Hope.wav",
+    "match": 1,
+    "moves": 12.2
+  }
+]

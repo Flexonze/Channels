@@ -1,0 +1,3968 @@
+{
+  "id": "2026-12-22-flags",
+  "date": "2026-12-22",
+  "format": "flags",
+  "mode": "speed",
+  "style": "neon",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the",
+    "highlight": "flag"
+  },
+  "noun": "flags",
+  "thing": [
+    "country",
+    "countries"
+  ],
+  "prompt": [
+    "whose",
+    "flag*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 32,
+      "seconds": 3
+    },
+    {
+      "key": "medium",
+      "count": 30,
+      "seconds": 3
+    },
+    {
+      "key": "hard",
+      "count": 16,
+      "seconds": 3
+    },
+    {
+      "key": "impossible",
+      "count": 7,
+      "seconds": 3
+    }
+  ],
+  "questions": [
+    {
+      "id": "pk",
+      "answer": "Pakistan",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/pk.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Pakistan."
+    },
+    {
+      "id": "in",
+      "answer": "India",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/in.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "India."
+    },
+    {
+      "id": "cn",
+      "answer": "China",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/cn.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "China. Five stars."
+    },
+    {
+      "id": "za",
+      "answer": "South Africa",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/za.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "South Africa."
+    },
+    {
+      "id": "ua",
+      "answer": "Ukraine",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ua.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Ukraine."
+    },
+    {
+      "id": "pt",
+      "answer": "Portugal",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/pt.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Portugal."
+    },
+    {
+      "id": "it",
+      "answer": "Italy",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/it.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Italy. Too easy?"
+    },
+    {
+      "id": "gr",
+      "answer": "Greece",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/gr.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Greece. The story goes those nine stripes are the syllables of Freedom or Death.",
+      "fact": "Its nine stripes are said to stand for the syllables of Freedom or Death.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+    },
+    {
+      "id": "us",
+      "answer": "United States",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/us.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "The United States."
+    },
+    {
+      "id": "co",
+      "answer": "Colombia",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/co.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Colombia."
+    },
+    {
+      "id": "dk",
+      "answer": "Denmark",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/dk.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Denmark. And Guinness says that's the oldest national flag still in use.",
+      "fact": "Guinness lists it as the oldest national flag in continuous use.",
+      "factSource": "https://en.wikipedia.org/wiki/Dannebrog"
+    },
+    {
+      "id": "kr",
+      "answer": "South Korea",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/kr.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "South Korea."
+    },
+    {
+      "id": "mx",
+      "answer": "Mexico",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/mx.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Mexico. That's an eagle on a cactus, eating a snake."
+    },
+    {
+      "id": "au",
+      "answer": "Australia",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/au.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Australia."
+    },
+    {
+      "id": "tr",
+      "answer": "Turkey",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/tr.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Turkey."
+    },
+    {
+      "id": "fr",
+      "answer": "France",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/fr.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "France."
+    },
+    {
+      "id": "ru",
+      "answer": "Russia",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ru.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Russia."
+    },
+    {
+      "id": "jp",
+      "answer": "Japan",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/jp.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Japan. Come on."
+    },
+    {
+      "id": "es",
+      "answer": "Spain",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/es.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Spain."
+    },
+    {
+      "id": "ie",
+      "answer": "Ireland",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ie.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Ireland."
+    },
+    {
+      "id": "cl",
+      "answer": "Chile",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/cl.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Chile."
+    },
+    {
+      "id": "de",
+      "answer": "Germany",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/de.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Germany."
+    },
+    {
+      "id": "gb",
+      "answer": "United Kingdom",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/gb.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "The United Kingdom."
+    },
+    {
+      "id": "br",
+      "answer": "Brazil",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/br.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Brazil. Now, those stars are the real night sky over Rio, on the day it became a republic.",
+      "fact": "Its stars show the sky over Rio de Janeiro on 15 November 1889.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Brazil"
+    },
+    {
+      "id": "ca",
+      "answer": "Canada",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ca.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Canada. Count the points on that leaf sometime. There are 11.",
+      "fact": "The maple leaf in the middle has 11 points.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Canada"
+    },
+    {
+      "id": "ar",
+      "answer": "Argentina",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ar.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Argentina. That's the Sun of May."
+    },
+    {
+      "id": "jm",
+      "answer": "Jamaica",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/jm.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Jamaica."
+    },
+    {
+      "id": "se",
+      "answer": "Sweden",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/se.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Sweden."
+    },
+    {
+      "id": "no",
+      "answer": "Norway",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/no.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Norway."
+    },
+    {
+      "id": "ch",
+      "answer": "Switzerland",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ch.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Switzerland."
+    },
+    {
+      "id": "th",
+      "answer": "Thailand",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/th.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Thailand."
+    },
+    {
+      "id": "eg",
+      "answer": "Egypt",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/eg.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Egypt."
+    },
+    {
+      "id": "ph",
+      "answer": "Philippines",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ph.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "The Philippines. Fly it upside down, red on top, and it means war.",
+      "fact": "Flown upside down, with red on top, it signals a state of war.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_the_Philippines"
+    },
+    {
+      "id": "fi",
+      "answer": "Finland",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/fi.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Finland."
+    },
+    {
+      "id": "ke",
+      "answer": "Kenya",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ke.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Kenya. That's a Maasai shield."
+    },
+    {
+      "id": "lk",
+      "answer": "Sri Lanka",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/lk.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Sri Lanka."
+    },
+    {
+      "id": "sa",
+      "answer": "Saudi Arabia",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/sa.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Saudi Arabia."
+    },
+    {
+      "id": "hr",
+      "answer": "Croatia",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/hr.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Croatia."
+    },
+    {
+      "id": "cz",
+      "answer": "Czechia",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/cz.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Czechia, or the Czech Republic."
+    },
+    {
+      "id": "sg",
+      "answer": "Singapore",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/sg.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Singapore."
+    },
+    {
+      "id": "ma",
+      "answer": "Morocco",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ma.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Morocco."
+    },
+    {
+      "id": "cu",
+      "answer": "Cuba",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/cu.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Cuba."
+    },
+    {
+      "id": "pa",
+      "answer": "Panama",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/pa.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Panama."
+    },
+    {
+      "id": "id",
+      "answer": "Indonesia",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/id.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Indonesia. And if you said Monaco, honestly, fair. They're nearly the same flag.",
+      "fact": "It's almost identical to the flag of Monaco.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Indonesia"
+    },
+    {
+      "id": "is",
+      "answer": "Iceland",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/is.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Iceland. Red for the volcanoes, white for the ice."
+    },
+    {
+      "id": "il",
+      "answer": "Israel",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/il.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Israel."
+    },
+    {
+      "id": "at",
+      "answer": "Austria",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/at.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Austria."
+    },
+    {
+      "id": "pe",
+      "answer": "Peru",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/pe.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Peru."
+    },
+    {
+      "id": "iq",
+      "answer": "Iraq",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/iq.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Iraq."
+    },
+    {
+      "id": "vn",
+      "answer": "Vietnam",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/vn.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Vietnam."
+    },
+    {
+      "id": "nz",
+      "answer": "New Zealand",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/nz.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "New Zealand. The red stars give it away."
+    },
+    {
+      "id": "ng",
+      "answer": "Nigeria",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ng.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Nigeria."
+    },
+    {
+      "id": "be",
+      "answer": "Belgium",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/be.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Belgium."
+    },
+    {
+      "id": "lb",
+      "answer": "Lebanon",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/lb.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Lebanon. That's a cedar."
+    },
+    {
+      "id": "my",
+      "answer": "Malaysia",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/my.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Malaysia."
+    },
+    {
+      "id": "ht",
+      "answer": "Haiti",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ht.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Haiti."
+    },
+    {
+      "id": "nl",
+      "answer": "Netherlands",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/nl.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "The Netherlands. Oldest tricolour still flying. Russia's and France's both came from that one.",
+      "fact": "The oldest tricolour in continuous use; it inspired Russia's and France's.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_the_Netherlands"
+    },
+    {
+      "id": "np",
+      "answer": "Nepal",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/np.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Nepal. The only national flag in the world that isn't a rectangle.",
+      "fact": "It's the only national flag in the world that isn't a rectangle.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Nepal"
+    },
+    {
+      "id": "ae",
+      "answer": "United Arab Emirates",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ae.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "The United Arab Emirates. The person who designed that was 19.",
+      "fact": "It was designed in 1971 by a 19-year-old who won a contest.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_the_United_Arab_Emirates"
+    },
+    {
+      "id": "gh",
+      "answer": "Ghana",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/gh.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Ghana."
+    },
+    {
+      "id": "pl",
+      "answer": "Poland",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/pl.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Poland. Indonesia, flipped."
+    },
+    {
+      "id": "dz",
+      "answer": "Algeria",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/dz.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Algeria."
+    },
+    {
+      "id": "kz",
+      "answer": "Kazakhstan",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/kz.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Kazakhstan."
+    },
+    {
+      "id": "ec",
+      "answer": "Ecuador",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ec.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Ecuador. Not Colombia."
+    },
+    {
+      "id": "hn",
+      "answer": "Honduras",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/hn.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Honduras."
+    },
+    {
+      "id": "ug",
+      "answer": "Uganda",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ug.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Uganda. That's a crested crane."
+    },
+    {
+      "id": "do",
+      "answer": "Dominican Republic",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/do.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "The Dominican Republic."
+    },
+    {
+      "id": "bt",
+      "answer": "Bhutan",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/bt.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Bhutan. They reshaped that flag to match India's, because India's fluttered better.",
+      "fact": "Its shape was changed to match India's flag, which seemed to flutter better.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Bhutan"
+    },
+    {
+      "id": "uz",
+      "answer": "Uzbekistan",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/uz.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Uzbekistan."
+    },
+    {
+      "id": "al",
+      "answer": "Albania",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/al.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Albania. The eagle's got two heads."
+    },
+    {
+      "id": "mg",
+      "answer": "Madagascar",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/mg.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Madagascar."
+    },
+    {
+      "id": "by",
+      "answer": "Belarus",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/by.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Belarus."
+    },
+    {
+      "id": "zm",
+      "answer": "Zambia",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/zm.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Zambia."
+    },
+    {
+      "id": "mz",
+      "answer": "Mozambique",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/mz.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Mozambique."
+    },
+    {
+      "id": "cr",
+      "answer": "Costa Rica",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/cr.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Costa Rica."
+    },
+    {
+      "id": "ao",
+      "answer": "Angola",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ao.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Angola."
+    },
+    {
+      "id": "tn",
+      "answer": "Tunisia",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/tn.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Tunisia."
+    },
+    {
+      "id": "am",
+      "answer": "Armenia",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/am.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Armenia."
+    },
+    {
+      "id": "lt",
+      "answer": "Lithuania",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/lt.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Lithuania."
+    },
+    {
+      "id": "bo",
+      "answer": "Bolivia",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/bo.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Bolivia. If you got that one, I'm impressed."
+    },
+    {
+      "id": "sv",
+      "answer": "El Salvador",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/sv.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "El Salvador."
+    },
+    {
+      "id": "bb",
+      "answer": "Barbados",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/bb.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Barbados. The broken trident stands for breaking from colonial rule.",
+      "fact": "The broken trident stands for the break from colonial rule.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Barbados"
+    },
+    {
+      "id": "mm",
+      "answer": "Myanmar",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/mm.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Myanmar."
+    },
+    {
+      "id": "zw",
+      "answer": "Zimbabwe",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/zw.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Zimbabwe."
+    },
+    {
+      "id": "tz",
+      "answer": "Tanzania",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/tz.svg",
+        "aspect": 1.3333333333333333
+      },
+      "line": "Tanzania. And that's the last one."
+    }
+  ],
+  "teaser": [
+    26,
+    21,
+    32
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "cu",
+      "kp",
+      "my",
+      "ro",
+      "lk",
+      "et",
+      "np",
+      "at",
+      "ma",
+      "mn",
+      "ir",
+      "pl",
+      "qa",
+      "ve",
+      "hu",
+      "fi"
+    ],
+    "medium": [
+      "lu",
+      "bs",
+      "si",
+      "uy",
+      "py",
+      "bw",
+      "ly",
+      "cy",
+      "rs",
+      "ci",
+      "kh",
+      "sk",
+      "ba",
+      "ni",
+      "gt"
+    ],
+    "hard": [
+      "me",
+      "az",
+      "tt",
+      "mk",
+      "na",
+      "mt",
+      "bd",
+      "ee"
+    ],
+    "impossible": [
+      "ge",
+      "sn",
+      "bz"
+    ]
+  },
+  "log": [
+    "2026-12-19T16:03:31.182Z created with 85 questions",
+    "2026-12-19T16:15:12.482Z swap Q34: Monaco -> Finland",
+    "2026-12-19T16:15:15.428Z swap Q36: Rwanda -> Sri Lanka",
+    "2026-12-19T16:15:18.663Z swap Q41: Cameroon -> Morocco",
+    "2026-12-19T16:15:21.924Z swap Q42: Laos -> Cuba",
+    "2026-12-19T16:15:23.799Z swap Q47: Latvia -> Austria",
+    "2026-12-19T16:15:26.444Z swap Q55: Moldova -> Malaysia",
+    "2026-12-19T16:15:28.731Z swap Q58: Sudan -> Nepal",
+    "2026-12-19T16:15:32.255Z swap Q61: Bulgaria -> Poland",
+    "2026-12-20T16:03:28.857Z swap Q79: Afghanistan -> Lithuania",
+    "2026-12-21T16:07:10.051Z voice: long 9:51",
+    "2026-12-21T16:09:49.334Z voice: long 9:00",
+    "2026-12-21T16:10:58.416Z voice: long 9:00",
+    "2026-12-21T16:22:48.829Z rendered",
+    "2026-12-21T16:23:17.375Z packaged",
+    "2026-12-21T16:24:05.024Z uploaded long: https://youtu.be/CWDYEmPvwSk",
+    "2026-12-21T16:24:09.839Z uploaded short mini: https://youtube.com/shorts/nTj8jb0-e14",
+    "2026-12-21T16:24:15.616Z uploaded short missing-letters: https://youtube.com/shorts/iMc-uvwqnRM",
+    "2026-12-21T16:24:20.107Z uploaded short real-or-fake: https://youtube.com/shorts/Eb3vDTswoOY",
+    "2026-12-21T16:25:14.484Z uploaded"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 3,
+      "items": [
+        {
+          "q": 21
+        },
+        {
+          "q": 22
+        },
+        {
+          "q": 9
+        },
+        {
+          "q": 26
+        },
+        {
+          "q": 6
+        },
+        {
+          "q": 51
+        },
+        {
+          "q": 33
+        },
+        {
+          "q": 40
+        }
+      ]
+    },
+    {
+      "kind": "missing-letters",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 25
+        },
+        {
+          "q": 27
+        },
+        {
+          "q": 7
+        },
+        {
+          "q": 13
+        },
+        {
+          "q": 36
+        },
+        {
+          "q": 44
+        }
+      ]
+    },
+    {
+      "kind": "real-or-fake",
+      "seconds": 4,
+      "items": [
+        {
+          "q": 23,
+          "claim": "Brazil"
+        },
+        {
+          "q": 2,
+          "claim": "China"
+        },
+        {
+          "q": 30,
+          "claim": "Qatar"
+        },
+        {
+          "q": 52,
+          "claim": "United Arab Emirates"
+        },
+        {
+          "q": 46,
+          "claim": "Austria"
+        }
+      ]
+    }
+  ],
+  "host": {
+    "intro": "85 flags, three seconds each. Don't blink.",
+    "level:2": "Medium now. Same three seconds, but two points each.",
+    "level:3": "Hard ones. Three points, and still three seconds.",
+    "level:4": "Last seven. Five points each. Good luck.",
+    "outro": "And that's all 85. A perfect score was 175. So, what'd you get? Tell me in the comments. And tell me which flag got you.",
+    "subscribe": "I'm back tomorrow with something a lot slower, I promise. Subscribe, and I'll see you then.",
+    "mini:answer:0": "Germany.",
+    "mini:answer:1": "The United Kingdom.",
+    "mini:answer:2": "That's Colombia.",
+    "mini:answer:3": "Jamaica.",
+    "mini:answer:4": "Italy. Easy one.",
+    "mini:answer:5": "Nigeria.",
+    "mini:answer:6": "Finland.",
+    "mini:answer:7": "And Morocco. How many out of eight?",
+    "missing-letters:answer:0": "Argentina.",
+    "missing-letters:answer:1": "Sweden.",
+    "missing-letters:answer:2": "That's Greece.",
+    "missing-letters:answer:3": "Australia.",
+    "missing-letters:answer:4": "Saudi Arabia.",
+    "missing-letters:answer:5": "And Iceland. Did you get all six?",
+    "real-or-fake:answer:0": "Yep, that's Brazil.",
+    "real-or-fake:answer:1": "Real. That's China.",
+    "real-or-fake:answer:2": "Nope, I lied. That's Thailand.",
+    "real-or-fake:answer:3": "Fake. That one's Belgium.",
+    "real-or-fake:answer:4": "Real. That's Austria. So, how many times did I fool you?"
+  },
+  "copy": {
+    "titles": [
+      "Guess the Flag in 3 Seconds | 85 Flags",
+      "Flag Speed Round: Name 85 Countries, 3 Seconds Each",
+      "How Many Flags Can You Name in 3 Seconds? | 85 Countries"
+    ],
+    "title": "Guess the Flag in 3 Seconds | 85 Flags",
+    "description": "85 country flags, and three seconds to name each one. It starts with the flags everybody knows and ends with ones even geography fans mix up. Easy flags are worth one point and the hardest ones five, so keep score as you go.",
+    "tags": [
+      "flag quiz",
+      "guess the flag",
+      "flags of the world",
+      "country flags",
+      "geography quiz",
+      "speed quiz",
+      "world flags quiz",
+      "flag trivia",
+      "guess the country",
+      "quiz",
+      "trivia",
+      "vexillology"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Guess the flag in 3 seconds #shorts",
+        "description": "Eight flags, three seconds each. How many did you get? #flags #geography #quiz"
+      },
+      "missing-letters": {
+        "title": "Guess the country with most letters missing #shorts",
+        "description": "Six countries with most of their letters gone. Can you fill them in? #geography #quiz #flags"
+      },
+      "real-or-fake": {
+        "title": "Real or fake? 5 flags, 5 country names #shorts",
+        "description": "I name the flag, you tell me if I'm lying. #flags #geography #quiz"
+      }
+    },
+    "pinnedComment": "What did you score out of 175? And which flag got you?"
+  },
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/c241fff75fc3eda9.wav",
+        "frames": 108,
+        "text": "85 flags, three seconds each. Don't blink.",
+        "turn": 60,
+        "words": [
+          [
+            "85",
+            0
+          ],
+          [
+            "flags,",
+            12
+          ],
+          [
+            "three",
+            37
+          ],
+          [
+            "seconds",
+            50
+          ],
+          [
+            "each.",
+            60
+          ],
+          [
+            "Don't",
+            83
+          ],
+          [
+            "blink.",
+            93
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/f06cde1442ffdcb0.wav",
+        "frames": 111,
+        "text": "Medium now. Same three seconds, but two points each.",
+        "turn": 34,
+        "words": [
+          [
+            "Medium",
+            0
+          ],
+          [
+            "now.",
+            11
+          ],
+          [
+            "Same",
+            34
+          ],
+          [
+            "three",
+            41
+          ],
+          [
+            "seconds,",
+            50
+          ],
+          [
+            "but",
+            73
+          ],
+          [
+            "two",
+            76
+          ],
+          [
+            "points",
+            86
+          ],
+          [
+            "each.",
+            94
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/24a608ddf87f0317.wav",
+        "frames": 107,
+        "text": "Hard ones. Three points, and still three seconds.",
+        "turn": 31,
+        "words": [
+          [
+            "Hard",
+            0
+          ],
+          [
+            "ones.",
+            7
+          ],
+          [
+            "Three",
+            31
+          ],
+          [
+            "points,",
+            40
+          ],
+          [
+            "and",
+            50
+          ],
+          [
+            "still",
+            65
+          ],
+          [
+            "three",
+            77
+          ],
+          [
+            "seconds.",
+            85
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/542c6d69bf1964f8.wav",
+        "frames": 95,
+        "text": "Last seven. Five points each. Good luck.",
+        "turn": 34,
+        "words": [
+          [
+            "Last",
+            0
+          ],
+          [
+            "seven.",
+            8
+          ],
+          [
+            "Five",
+            34
+          ],
+          [
+            "points",
+            43
+          ],
+          [
+            "each.",
+            52
+          ],
+          [
+            "Good",
+            76
+          ],
+          [
+            "luck.",
+            81
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/ca5b8191ec945be4.wav",
+        "frames": 24,
+        "text": "Pakistan.",
+        "words": [
+          [
+            "Pakistan.",
+            0
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/97857fc67c113cc8.wav",
+        "frames": 21,
+        "text": "India.",
+        "words": [
+          [
+            "India.",
+            0
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/070e73d18f2f68b7.wav",
+        "frames": 59,
+        "text": "China. Five stars.",
+        "turn": 23,
+        "words": [
+          [
+            "China.",
+            0
+          ],
+          [
+            "Five",
+            23
+          ],
+          [
+            "stars.",
+            34
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/549d730ca643df4e.wav",
+        "frames": 33,
+        "text": "South Africa.",
+        "words": [
+          [
+            "South",
+            0
+          ],
+          [
+            "Africa.",
+            9
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/d1db505da3301dda.wav",
+        "frames": 24,
+        "text": "Ukraine.",
+        "words": [
+          [
+            "Ukraine.",
+            0
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/82dcf369fbf65f3b.wav",
+        "frames": 23,
+        "text": "Portugal.",
+        "words": [
+          [
+            "Portugal.",
+            0
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/3e589d21a18ebe55.wav",
+        "frames": 54,
+        "text": "Italy. Too easy?",
+        "turn": 19,
+        "words": [
+          [
+            "Italy.",
+            0
+          ],
+          [
+            "Too",
+            19
+          ],
+          [
+            "easy?",
+            31
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/db6f28985434a3a4.wav",
+        "frames": 164,
+        "text": "Greece. The story goes those nine stripes are the syllables of Freedom or Death.",
+        "turn": 31,
+        "words": [
+          [
+            "Greece.",
+            0
+          ],
+          [
+            "The",
+            31
+          ],
+          [
+            "story",
+            34
+          ],
+          [
+            "goes",
+            43
+          ],
+          [
+            "those",
+            62
+          ],
+          [
+            "nine",
+            67
+          ],
+          [
+            "stripes",
+            78
+          ],
+          [
+            "are",
+            90
+          ],
+          [
+            "the",
+            99
+          ],
+          [
+            "syllables",
+            102
+          ],
+          [
+            "of",
+            115
+          ],
+          [
+            "Freedom",
+            124
+          ],
+          [
+            "or",
+            136
+          ],
+          [
+            "Death.",
+            147
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/b9b21019ab934c8c.wav",
+        "frames": 38,
+        "text": "The United States.",
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "United",
+            4
+          ],
+          [
+            "States.",
+            11
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/c721c188f206b546.wav",
+        "frames": 24,
+        "text": "Colombia.",
+        "words": [
+          [
+            "Colombia.",
+            0
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/e3b3c28d7aabd1bf.wav",
+        "frames": 147,
+        "text": "Denmark. And Guinness says that's the oldest national flag still in use.",
+        "turn": 31,
+        "words": [
+          [
+            "Denmark.",
+            0
+          ],
+          [
+            "And",
+            31
+          ],
+          [
+            "Guinness",
+            36
+          ],
+          [
+            "says",
+            47
+          ],
+          [
+            "that's",
+            55
+          ],
+          [
+            "the",
+            68
+          ],
+          [
+            "oldest",
+            71
+          ],
+          [
+            "national",
+            85
+          ],
+          [
+            "flag",
+            97
+          ],
+          [
+            "still",
+            111
+          ],
+          [
+            "in",
+            124
+          ],
+          [
+            "use.",
+            130
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/532343f01b590620.wav",
+        "frames": 31,
+        "text": "South Korea.",
+        "words": [
+          [
+            "South",
+            0
+          ],
+          [
+            "Korea.",
+            8
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/c8c1744c2d4a4473.wav",
+        "frames": 118,
+        "text": "Mexico. That's an eagle on a cactus, eating a snake.",
+        "turn": 30,
+        "words": [
+          [
+            "Mexico.",
+            0
+          ],
+          [
+            "That's",
+            30
+          ],
+          [
+            "an",
+            41
+          ],
+          [
+            "eagle",
+            44
+          ],
+          [
+            "on",
+            53
+          ],
+          [
+            "a",
+            61
+          ],
+          [
+            "cactus,",
+            64
+          ],
+          [
+            "eating",
+            77
+          ],
+          [
+            "a",
+            94
+          ],
+          [
+            "snake.",
+            100
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/8ae809781f56df72.wav",
+        "frames": 25,
+        "text": "Australia.",
+        "words": [
+          [
+            "Australia.",
+            0
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/d94cad2e97a4b1e4.wav",
+        "frames": 20,
+        "text": "Turkey.",
+        "words": [
+          [
+            "Turkey.",
+            0
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/9e3d5272e43f98cb.wav",
+        "frames": 20,
+        "text": "France.",
+        "words": [
+          [
+            "France.",
+            0
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/b727573e4f8cc369.wav",
+        "frames": 20,
+        "text": "Russia.",
+        "words": [
+          [
+            "Russia.",
+            0
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/40098866a51ce9e6.wav",
+        "frames": 57,
+        "text": "Japan. Come on.",
+        "turn": 26,
+        "words": [
+          [
+            "Japan.",
+            0
+          ],
+          [
+            "Come",
+            26
+          ],
+          [
+            "on.",
+            37
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/b66956875fe453fd.wav",
+        "frames": 24,
+        "text": "Spain.",
+        "words": [
+          [
+            "Spain.",
+            0
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/d61e90288d2f3b43.wav",
+        "frames": 21,
+        "text": "Ireland.",
+        "words": [
+          [
+            "Ireland.",
+            0
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/b6dce85e1bc8b20c.wav",
+        "frames": 18,
+        "text": "Chile.",
+        "words": [
+          [
+            "Chile.",
+            0
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/111a5f7525c1c7e7.wav",
+        "frames": 23,
+        "text": "Germany.",
+        "words": [
+          [
+            "Germany.",
+            0
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/11e4234beb1c5b3b.wav",
+        "frames": 38,
+        "text": "The United Kingdom.",
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "United",
+            4
+          ],
+          [
+            "Kingdom.",
+            13
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/e1f11d2b5cf3430d.wav",
+        "frames": 189,
+        "text": "Brazil. Now, those stars are the real night sky over Rio, on the day it became a republic.",
+        "turn": 31,
+        "words": [
+          [
+            "Brazil.",
+            0
+          ],
+          [
+            "Now,",
+            31
+          ],
+          [
+            "those",
+            48
+          ],
+          [
+            "stars",
+            57
+          ],
+          [
+            "are",
+            69
+          ],
+          [
+            "the",
+            78
+          ],
+          [
+            "real",
+            81
+          ],
+          [
+            "night",
+            94
+          ],
+          [
+            "sky",
+            101
+          ],
+          [
+            "over",
+            111
+          ],
+          [
+            "Rio,",
+            121
+          ],
+          [
+            "on",
+            143
+          ],
+          [
+            "the",
+            148
+          ],
+          [
+            "day",
+            151
+          ],
+          [
+            "it",
+            157
+          ],
+          [
+            "became",
+            160
+          ],
+          [
+            "a",
+            168
+          ],
+          [
+            "republic.",
+            172
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/db50a820973044d3.wav",
+        "frames": 127,
+        "text": "Canada. Count the points on that leaf sometime. There are 11.",
+        "turn": 28,
+        "words": [
+          [
+            "Canada.",
+            0
+          ],
+          [
+            "Count",
+            28
+          ],
+          [
+            "the",
+            36
+          ],
+          [
+            "points",
+            41
+          ],
+          [
+            "on",
+            49
+          ],
+          [
+            "that",
+            55
+          ],
+          [
+            "leaf",
+            59
+          ],
+          [
+            "sometime.",
+            66
+          ],
+          [
+            "There",
+            94
+          ],
+          [
+            "are",
+            100
+          ],
+          [
+            "11.",
+            104
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/06f141c67c16c6ad.wav",
+        "frames": 78,
+        "text": "Argentina. That's the Sun of May.",
+        "turn": 33,
+        "words": [
+          [
+            "Argentina.",
+            0
+          ],
+          [
+            "That's",
+            33
+          ],
+          [
+            "the",
+            47
+          ],
+          [
+            "Sun",
+            50
+          ],
+          [
+            "of",
+            58
+          ],
+          [
+            "May.",
+            62
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/c5220963510401b0.wav",
+        "frames": 24,
+        "text": "Jamaica.",
+        "words": [
+          [
+            "Jamaica.",
+            0
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/3253339072e2d73e.wav",
+        "frames": 23,
+        "text": "Sweden.",
+        "words": [
+          [
+            "Sweden.",
+            0
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/7017cf27fca05089.wav",
+        "frames": 24,
+        "text": "Norway.",
+        "words": [
+          [
+            "Norway.",
+            0
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/3398a799177db165.wav",
+        "frames": 26,
+        "text": "Switzerland.",
+        "words": [
+          [
+            "Switzerland.",
+            0
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/4bcb81c0289423b0.wav",
+        "frames": 20,
+        "text": "Thailand.",
+        "words": [
+          [
+            "Thailand.",
+            0
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/ae9f57dbd0bc3be9.wav",
+        "frames": 20,
+        "text": "Egypt.",
+        "words": [
+          [
+            "Egypt.",
+            0
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/ed74ad5db9013107.wav",
+        "frames": 145,
+        "text": "The Philippines. Fly it upside down, red on top, and it means war.",
+        "turn": 37,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Philippines.",
+            4
+          ],
+          [
+            "Fly",
+            37
+          ],
+          [
+            "it",
+            46
+          ],
+          [
+            "upside",
+            50
+          ],
+          [
+            "down,",
+            56
+          ],
+          [
+            "red",
+            79
+          ],
+          [
+            "on",
+            86
+          ],
+          [
+            "top,",
+            91
+          ],
+          [
+            "and",
+            112
+          ],
+          [
+            "it",
+            115
+          ],
+          [
+            "means",
+            118
+          ],
+          [
+            "war.",
+            125
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/e5ee7f4ae12dcd51.wav",
+        "frames": 21,
+        "text": "Finland.",
+        "words": [
+          [
+            "Finland.",
+            0
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/4fd007ac30957699.wav",
+        "frames": 66,
+        "text": "Kenya. That's a Maasai shield.",
+        "turn": 23,
+        "words": [
+          [
+            "Kenya.",
+            0
+          ],
+          [
+            "That's",
+            23
+          ],
+          [
+            "a",
+            37
+          ],
+          [
+            "Maasai",
+            38
+          ],
+          [
+            "shield.",
+            51
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/9349be08e4222cf3.wav",
+        "frames": 27,
+        "text": "Sri Lanka.",
+        "words": [
+          [
+            "Sri",
+            0
+          ],
+          [
+            "Lanka.",
+            7
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/badc3f14ea6f1070.wav",
+        "frames": 34,
+        "text": "Saudi Arabia.",
+        "words": [
+          [
+            "Saudi",
+            0
+          ],
+          [
+            "Arabia.",
+            10
+          ]
+        ]
+      },
+      "answer:37": {
+        "src": "ep/voice/d1221a8208c8effe.wav",
+        "frames": 27,
+        "text": "Croatia.",
+        "words": [
+          [
+            "Croatia.",
+            0
+          ]
+        ]
+      },
+      "answer:38": {
+        "src": "ep/voice/de063a1bd39f3a7d.wav",
+        "frames": 72,
+        "text": "Czechia, or the Czech Republic.",
+        "words": [
+          [
+            "Czechia,",
+            0
+          ],
+          [
+            "or",
+            17
+          ],
+          [
+            "the",
+            34
+          ],
+          [
+            "Czech",
+            43
+          ],
+          [
+            "Republic.",
+            50
+          ]
+        ]
+      },
+      "answer:39": {
+        "src": "ep/voice/3f629d11c2838cd4.wav",
+        "frames": 25,
+        "text": "Singapore.",
+        "words": [
+          [
+            "Singapore.",
+            0
+          ]
+        ]
+      },
+      "answer:40": {
+        "src": "ep/voice/bf7b68d97864e86d.wav",
+        "frames": 26,
+        "text": "Morocco.",
+        "words": [
+          [
+            "Morocco.",
+            0
+          ]
+        ]
+      },
+      "answer:41": {
+        "src": "ep/voice/306897bd42de39eb.wav",
+        "frames": 18,
+        "text": "Cuba.",
+        "words": [
+          [
+            "Cuba.",
+            0
+          ]
+        ]
+      },
+      "answer:42": {
+        "src": "ep/voice/a17bc626021c9260.wav",
+        "frames": 21,
+        "text": "Panama.",
+        "words": [
+          [
+            "Panama.",
+            0
+          ]
+        ]
+      },
+      "answer:43": {
+        "src": "ep/voice/7df41bc958a323cc.wav",
+        "frames": 180,
+        "text": "Indonesia. And if you said Monaco, honestly, fair. They're nearly the same flag.",
+        "turn": 34,
+        "words": [
+          [
+            "Indonesia.",
+            0
+          ],
+          [
+            "And",
+            34
+          ],
+          [
+            "if",
+            40
+          ],
+          [
+            "you",
+            43
+          ],
+          [
+            "said",
+            47
+          ],
+          [
+            "Monaco,",
+            54
+          ],
+          [
+            "honestly,",
+            83
+          ],
+          [
+            "fair.",
+            107
+          ],
+          [
+            "They're",
+            129
+          ],
+          [
+            "nearly",
+            137
+          ],
+          [
+            "the",
+            146
+          ],
+          [
+            "same",
+            152
+          ],
+          [
+            "flag.",
+            160
+          ]
+        ]
+      },
+      "answer:44": {
+        "src": "ep/voice/7ea4189fd20441bd.wav",
+        "frames": 111,
+        "text": "Iceland. Red for the volcanoes, white for the ice.",
+        "turn": 28,
+        "words": [
+          [
+            "Iceland.",
+            0
+          ],
+          [
+            "Red",
+            28
+          ],
+          [
+            "for",
+            37
+          ],
+          [
+            "the",
+            43
+          ],
+          [
+            "volcanoes,",
+            46
+          ],
+          [
+            "white",
+            73
+          ],
+          [
+            "for",
+            83
+          ],
+          [
+            "the",
+            91
+          ],
+          [
+            "ice.",
+            94
+          ]
+        ]
+      },
+      "answer:45": {
+        "src": "ep/voice/1b92b0728a0c00ac.wav",
+        "frames": 20,
+        "text": "Israel.",
+        "words": [
+          [
+            "Israel.",
+            0
+          ]
+        ]
+      },
+      "answer:46": {
+        "src": "ep/voice/67145b79d635f844.wav",
+        "frames": 24,
+        "text": "Austria.",
+        "words": [
+          [
+            "Austria.",
+            0
+          ]
+        ]
+      },
+      "answer:47": {
+        "src": "ep/voice/fe0c567dacc40334.wav",
+        "frames": 22,
+        "text": "Peru.",
+        "words": [
+          [
+            "Peru.",
+            0
+          ]
+        ]
+      },
+      "answer:48": {
+        "src": "ep/voice/3ab6da87f5e97986.wav",
+        "frames": 19,
+        "text": "Iraq.",
+        "words": [
+          [
+            "Iraq.",
+            0
+          ]
+        ]
+      },
+      "answer:49": {
+        "src": "ep/voice/789976f328f5ecaa.wav",
+        "frames": 27,
+        "text": "Vietnam.",
+        "words": [
+          [
+            "Vietnam.",
+            0
+          ]
+        ]
+      },
+      "answer:50": {
+        "src": "ep/voice/dd9b7c706abe86d6.wav",
+        "frames": 87,
+        "text": "New Zealand. The red stars give it away.",
+        "turn": 34,
+        "words": [
+          [
+            "New",
+            0
+          ],
+          [
+            "Zealand.",
+            5
+          ],
+          [
+            "The",
+            34
+          ],
+          [
+            "red",
+            40
+          ],
+          [
+            "stars",
+            47
+          ],
+          [
+            "give",
+            56
+          ],
+          [
+            "it",
+            68
+          ],
+          [
+            "away.",
+            71
+          ]
+        ]
+      },
+      "answer:51": {
+        "src": "ep/voice/65852a56a63918b0.wav",
+        "frames": 28,
+        "text": "Nigeria.",
+        "words": [
+          [
+            "Nigeria.",
+            0
+          ]
+        ]
+      },
+      "answer:52": {
+        "src": "ep/voice/ece5f6314767361f.wav",
+        "frames": 23,
+        "text": "Belgium.",
+        "words": [
+          [
+            "Belgium.",
+            0
+          ]
+        ]
+      },
+      "answer:53": {
+        "src": "ep/voice/aefb4d0543146f3f.wav",
+        "frames": 63,
+        "text": "Lebanon. That's a cedar.",
+        "turn": 29,
+        "words": [
+          [
+            "Lebanon.",
+            0
+          ],
+          [
+            "That's",
+            29
+          ],
+          [
+            "a",
+            43
+          ],
+          [
+            "cedar.",
+            45
+          ]
+        ]
+      },
+      "answer:54": {
+        "src": "ep/voice/8876c832bcd50f41.wav",
+        "frames": 25,
+        "text": "Malaysia.",
+        "words": [
+          [
+            "Malaysia.",
+            0
+          ]
+        ]
+      },
+      "answer:55": {
+        "src": "ep/voice/1893ad0f7e887dcf.wav",
+        "frames": 19,
+        "text": "Haiti.",
+        "words": [
+          [
+            "Haiti.",
+            0
+          ]
+        ]
+      },
+      "answer:56": {
+        "src": "ep/voice/cc8ee4f02607a990.wav",
+        "frames": 194,
+        "text": "The Netherlands. Oldest tricolour still flying. Russia's and France's both came from that one.",
+        "turn": 32,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Netherlands.",
+            5
+          ],
+          [
+            "Oldest",
+            32
+          ],
+          [
+            "tricolour",
+            46
+          ],
+          [
+            "still",
+            65
+          ],
+          [
+            "flying.",
+            76
+          ],
+          [
+            "Russia's",
+            105
+          ],
+          [
+            "and",
+            124
+          ],
+          [
+            "France's",
+            133
+          ],
+          [
+            "both",
+            152
+          ],
+          [
+            "came",
+            161
+          ],
+          [
+            "from",
+            170
+          ],
+          [
+            "that",
+            176
+          ],
+          [
+            "one.",
+            182
+          ]
+        ]
+      },
+      "answer:57": {
+        "src": "ep/voice/949984a99498c963.wav",
+        "frames": 143,
+        "text": "Nepal. The only national flag in the world that isn't a rectangle.",
+        "turn": 29,
+        "words": [
+          [
+            "Nepal.",
+            0
+          ],
+          [
+            "The",
+            29
+          ],
+          [
+            "only",
+            38
+          ],
+          [
+            "national",
+            49
+          ],
+          [
+            "flag",
+            62
+          ],
+          [
+            "in",
+            74
+          ],
+          [
+            "the",
+            79
+          ],
+          [
+            "world",
+            82
+          ],
+          [
+            "that",
+            92
+          ],
+          [
+            "isn't",
+            100
+          ],
+          [
+            "a",
+            117
+          ],
+          [
+            "rectangle.",
+            119
+          ]
+        ]
+      },
+      "answer:58": {
+        "src": "ep/voice/3151a682fb457a87.wav",
+        "frames": 137,
+        "text": "The United Arab Emirates. The person who designed that was 19.",
+        "turn": 61,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "United",
+            5
+          ],
+          [
+            "Arab",
+            14
+          ],
+          [
+            "Emirates.",
+            30
+          ],
+          [
+            "The",
+            61
+          ],
+          [
+            "person",
+            67
+          ],
+          [
+            "who",
+            75
+          ],
+          [
+            "designed",
+            81
+          ],
+          [
+            "that",
+            90
+          ],
+          [
+            "was",
+            100
+          ],
+          [
+            "19.",
+            107
+          ]
+        ]
+      },
+      "answer:59": {
+        "src": "ep/voice/953374f0aa03c5a8.wav",
+        "frames": 20,
+        "text": "Ghana.",
+        "words": [
+          [
+            "Ghana.",
+            0
+          ]
+        ]
+      },
+      "answer:60": {
+        "src": "ep/voice/71c9475a4ffee2eb.wav",
+        "frames": 83,
+        "text": "Poland. Indonesia, flipped.",
+        "turn": 11,
+        "words": [
+          [
+            "Poland.",
+            0
+          ],
+          [
+            "Indonesia,",
+            11
+          ],
+          [
+            "flipped.",
+            46
+          ]
+        ]
+      },
+      "answer:61": {
+        "src": "ep/voice/8affb823fd832e41.wav",
+        "frames": 30,
+        "text": "Algeria.",
+        "words": [
+          [
+            "Algeria.",
+            0
+          ]
+        ]
+      },
+      "answer:62": {
+        "src": "ep/voice/d458cb4c55146644.wav",
+        "frames": 25,
+        "text": "Kazakhstan.",
+        "words": [
+          [
+            "Kazakhstan.",
+            0
+          ]
+        ]
+      },
+      "answer:63": {
+        "src": "ep/voice/c0f3da0455c55b59.wav",
+        "frames": 65,
+        "text": "Ecuador. Not Colombia.",
+        "turn": 35,
+        "words": [
+          [
+            "Ecuador.",
+            0
+          ],
+          [
+            "Not",
+            35
+          ],
+          [
+            "Colombia.",
+            40
+          ]
+        ]
+      },
+      "answer:64": {
+        "src": "ep/voice/412ba2a495c9371e.wav",
+        "frames": 27,
+        "text": "Honduras.",
+        "words": [
+          [
+            "Honduras.",
+            0
+          ]
+        ]
+      },
+      "answer:65": {
+        "src": "ep/voice/6c29bbd1c6d49150.wav",
+        "frames": 78,
+        "text": "Uganda. That's a crested crane.",
+        "turn": 34,
+        "words": [
+          [
+            "Uganda.",
+            0
+          ],
+          [
+            "That's",
+            34
+          ],
+          [
+            "a",
+            45
+          ],
+          [
+            "crested",
+            46
+          ],
+          [
+            "crane.",
+            56
+          ]
+        ]
+      },
+      "answer:66": {
+        "src": "ep/voice/c5495193fe434040.wav",
+        "frames": 42,
+        "text": "The Dominican Republic.",
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Dominican",
+            4
+          ],
+          [
+            "Republic.",
+            15
+          ]
+        ]
+      },
+      "answer:67": {
+        "src": "ep/voice/43951ee259b45cd3.wav",
+        "frames": 157,
+        "text": "Bhutan. They reshaped that flag to match India's, because India's fluttered better.",
+        "turn": 32,
+        "words": [
+          [
+            "Bhutan.",
+            0
+          ],
+          [
+            "They",
+            32
+          ],
+          [
+            "reshaped",
+            37
+          ],
+          [
+            "that",
+            51
+          ],
+          [
+            "flag",
+            57
+          ],
+          [
+            "to",
+            66
+          ],
+          [
+            "match",
+            71
+          ],
+          [
+            "India's,",
+            78
+          ],
+          [
+            "because",
+            104
+          ],
+          [
+            "India's",
+            111
+          ],
+          [
+            "fluttered",
+            130
+          ],
+          [
+            "better.",
+            143
+          ]
+        ]
+      },
+      "answer:68": {
+        "src": "ep/voice/6c0e3de84db28a74.wav",
+        "frames": 29,
+        "text": "Uzbekistan.",
+        "words": [
+          [
+            "Uzbekistan.",
+            0
+          ]
+        ]
+      },
+      "answer:69": {
+        "src": "ep/voice/a6267c2b91f75a5d.wav",
+        "frames": 90,
+        "text": "Albania. The eagle's got two heads.",
+        "turn": 35,
+        "words": [
+          [
+            "Albania.",
+            0
+          ],
+          [
+            "The",
+            35
+          ],
+          [
+            "eagle's",
+            41
+          ],
+          [
+            "got",
+            49
+          ],
+          [
+            "two",
+            59
+          ],
+          [
+            "heads.",
+            69
+          ]
+        ]
+      },
+      "answer:70": {
+        "src": "ep/voice/3270ba251bbab8b0.wav",
+        "frames": 30,
+        "text": "Madagascar.",
+        "words": [
+          [
+            "Madagascar.",
+            0
+          ]
+        ]
+      },
+      "answer:71": {
+        "src": "ep/voice/52836ca027be43be.wav",
+        "frames": 27,
+        "text": "Belarus.",
+        "words": [
+          [
+            "Belarus.",
+            0
+          ]
+        ]
+      },
+      "answer:72": {
+        "src": "ep/voice/fd1dcb8cd583c97e.wav",
+        "frames": 24,
+        "text": "Zambia.",
+        "words": [
+          [
+            "Zambia.",
+            0
+          ]
+        ]
+      },
+      "answer:73": {
+        "src": "ep/voice/4be03b82b63c57c8.wav",
+        "frames": 29,
+        "text": "Mozambique.",
+        "words": [
+          [
+            "Mozambique.",
+            0
+          ]
+        ]
+      },
+      "answer:74": {
+        "src": "ep/voice/5d4a243c5816d8bd.wav",
+        "frames": 29,
+        "text": "Costa Rica.",
+        "words": [
+          [
+            "Costa",
+            0
+          ],
+          [
+            "Rica.",
+            8
+          ]
+        ]
+      },
+      "answer:75": {
+        "src": "ep/voice/8af8b69a2b95c7f3.wav",
+        "frames": 25,
+        "text": "Angola.",
+        "words": [
+          [
+            "Angola.",
+            0
+          ]
+        ]
+      },
+      "answer:76": {
+        "src": "ep/voice/c588375366452dd8.wav",
+        "frames": 25,
+        "text": "Tunisia.",
+        "words": [
+          [
+            "Tunisia.",
+            0
+          ]
+        ]
+      },
+      "answer:77": {
+        "src": "ep/voice/052d7ddb19832316.wav",
+        "frames": 27,
+        "text": "Armenia.",
+        "words": [
+          [
+            "Armenia.",
+            0
+          ]
+        ]
+      },
+      "answer:78": {
+        "src": "ep/voice/e07805edb92c0e5b.wav",
+        "frames": 28,
+        "text": "Lithuania.",
+        "words": [
+          [
+            "Lithuania.",
+            0
+          ]
+        ]
+      },
+      "answer:79": {
+        "src": "ep/voice/39c366d6c0890792.wav",
+        "frames": 99,
+        "text": "Bolivia. If you got that one, I'm impressed.",
+        "turn": 31,
+        "words": [
+          [
+            "Bolivia.",
+            0
+          ],
+          [
+            "If",
+            31
+          ],
+          [
+            "you",
+            37
+          ],
+          [
+            "got",
+            41
+          ],
+          [
+            "that",
+            47
+          ],
+          [
+            "one,",
+            53
+          ],
+          [
+            "I'm",
+            71
+          ],
+          [
+            "impressed.",
+            76
+          ]
+        ]
+      },
+      "answer:80": {
+        "src": "ep/voice/fd52cd8994aceacd.wav",
+        "frames": 28,
+        "text": "El Salvador.",
+        "words": [
+          [
+            "El",
+            0
+          ],
+          [
+            "Salvador.",
+            5
+          ]
+        ]
+      },
+      "answer:81": {
+        "src": "ep/voice/b8347b25213eef46.wav",
+        "frames": 142,
+        "text": "Barbados. The broken trident stands for breaking from colonial rule.",
+        "turn": 41,
+        "words": [
+          [
+            "Barbados.",
+            0
+          ],
+          [
+            "The",
+            41
+          ],
+          [
+            "broken",
+            45
+          ],
+          [
+            "trident",
+            53
+          ],
+          [
+            "stands",
+            70
+          ],
+          [
+            "for",
+            79
+          ],
+          [
+            "breaking",
+            88
+          ],
+          [
+            "from",
+            100
+          ],
+          [
+            "colonial",
+            108
+          ],
+          [
+            "rule.",
+            122
+          ]
+        ]
+      },
+      "answer:82": {
+        "src": "ep/voice/4b5b1d69ca065d98.wav",
+        "frames": 25,
+        "text": "Myanmar.",
+        "words": [
+          [
+            "Myanmar.",
+            0
+          ]
+        ]
+      },
+      "answer:83": {
+        "src": "ep/voice/219fb1880bfc81dd.wav",
+        "frames": 29,
+        "text": "Zimbabwe.",
+        "words": [
+          [
+            "Zimbabwe.",
+            0
+          ]
+        ]
+      },
+      "answer:84": {
+        "src": "ep/voice/b309e52d1e0529a0.wav",
+        "frames": 74,
+        "text": "Tanzania. And that's the last one.",
+        "turn": 34,
+        "words": [
+          [
+            "Tanzania.",
+            0
+          ],
+          [
+            "And",
+            34
+          ],
+          [
+            "that's",
+            43
+          ],
+          [
+            "the",
+            51
+          ],
+          [
+            "last",
+            55
+          ],
+          [
+            "one.",
+            61
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/fd5562f923cb4067.wav",
+        "frames": 303,
+        "text": "And that's all 85. A perfect score was 175. So, what'd you get? Tell me in the comments. And tell me which flag got you.",
+        "turn": 60,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            6
+          ],
+          [
+            "all",
+            18
+          ],
+          [
+            "85.",
+            26
+          ],
+          [
+            "A",
+            60
+          ],
+          [
+            "perfect",
+            64
+          ],
+          [
+            "score",
+            75
+          ],
+          [
+            "was",
+            86
+          ],
+          [
+            "175.",
+            95
+          ],
+          [
+            "So,",
+            155
+          ],
+          [
+            "what'd",
+            170
+          ],
+          [
+            "you",
+            179
+          ],
+          [
+            "get?",
+            180
+          ],
+          [
+            "Tell",
+            199
+          ],
+          [
+            "me",
+            205
+          ],
+          [
+            "in",
+            208
+          ],
+          [
+            "the",
+            211
+          ],
+          [
+            "comments.",
+            212
+          ],
+          [
+            "And",
+            237
+          ],
+          [
+            "tell",
+            247
+          ],
+          [
+            "me",
+            258
+          ],
+          [
+            "which",
+            262
+          ],
+          [
+            "flag",
+            269
+          ],
+          [
+            "got",
+            280
+          ],
+          [
+            "you.",
+            290
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/8b4a84b9a14f2f2a.wav",
+        "frames": 165,
+        "text": "I'm back tomorrow with something a lot slower, I promise. Subscribe, and I'll see you then.",
+        "turn": 80,
+        "words": [
+          [
+            "I'm",
+            0
+          ],
+          [
+            "back",
+            5
+          ],
+          [
+            "tomorrow",
+            10
+          ],
+          [
+            "with",
+            20
+          ],
+          [
+            "something",
+            29
+          ],
+          [
+            "a",
+            38
+          ],
+          [
+            "lot",
+            47
+          ],
+          [
+            "slower,",
+            58
+          ],
+          [
+            "I",
+            80
+          ],
+          [
+            "promise.",
+            83
+          ],
+          [
+            "Subscribe,",
+            110
+          ],
+          [
+            "and",
+            122
+          ],
+          [
+            "I'll",
+            140
+          ],
+          [
+            "see",
+            147
+          ],
+          [
+            "you",
+            151
+          ],
+          [
+            "then.",
+            155
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/a56988a981468117.wav",
+        "frames": 84,
+        "text": "Guess the flag. You've got three seconds.",
+        "turn": 39,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            7
+          ],
+          [
+            "flag.",
+            14
+          ],
+          [
+            "You've",
+            39
+          ],
+          [
+            "got",
+            46
+          ],
+          [
+            "three",
+            50
+          ],
+          [
+            "seconds.",
+            61
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/111a5f7525c1c7e7.wav",
+        "frames": 23,
+        "text": "Germany.",
+        "words": [
+          [
+            "Germany.",
+            0
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/11e4234beb1c5b3b.wav",
+        "frames": 38,
+        "text": "The United Kingdom.",
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "United",
+            4
+          ],
+          [
+            "Kingdom.",
+            13
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/97735ed368fa4f51.wav",
+        "frames": 34,
+        "text": "That's Colombia.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Colombia.",
+            9
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/c5220963510401b0.wav",
+        "frames": 24,
+        "text": "Jamaica.",
+        "words": [
+          [
+            "Jamaica.",
+            0
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/721b7cb0ec82f909.wav",
+        "frames": 52,
+        "text": "Italy. Easy one.",
+        "turn": 23,
+        "words": [
+          [
+            "Italy.",
+            0
+          ],
+          [
+            "Easy",
+            23
+          ],
+          [
+            "one.",
+            36
+          ]
+        ]
+      },
+      "mini:answer:5": {
+        "src": "ep/voice/65852a56a63918b0.wav",
+        "frames": 28,
+        "text": "Nigeria.",
+        "words": [
+          [
+            "Nigeria.",
+            0
+          ]
+        ]
+      },
+      "mini:answer:6": {
+        "src": "ep/voice/e5ee7f4ae12dcd51.wav",
+        "frames": 21,
+        "text": "Finland.",
+        "words": [
+          [
+            "Finland.",
+            0
+          ]
+        ]
+      },
+      "mini:answer:7": {
+        "src": "ep/voice/f2d6a35e91052786.wav",
+        "frames": 85,
+        "text": "And Morocco. How many out of eight?",
+        "turn": 46,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Morocco.",
+            11
+          ],
+          [
+            "How",
+            46
+          ],
+          [
+            "many",
+            53
+          ],
+          [
+            "out",
+            59
+          ],
+          [
+            "of",
+            67
+          ],
+          [
+            "eight?",
+            70
+          ]
+        ]
+      },
+      "missing-letters:hook": {
+        "src": "ep/voice/ac86adadb3bd3005.wav",
+        "frames": 92,
+        "text": "Guess the country. Most of the letters are missing.",
+        "turn": 41,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "country.",
+            14
+          ],
+          [
+            "Most",
+            41
+          ],
+          [
+            "of",
+            49
+          ],
+          [
+            "the",
+            55
+          ],
+          [
+            "letters",
+            58
+          ],
+          [
+            "are",
+            65
+          ],
+          [
+            "missing.",
+            72
+          ]
+        ]
+      },
+      "missing-letters:answer:0": {
+        "src": "ep/voice/e6c871cb541eb5b5.wav",
+        "frames": 27,
+        "text": "Argentina.",
+        "words": [
+          [
+            "Argentina.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:1": {
+        "src": "ep/voice/3253339072e2d73e.wav",
+        "frames": 23,
+        "text": "Sweden.",
+        "words": [
+          [
+            "Sweden.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:2": {
+        "src": "ep/voice/5a16f7655c2439f0.wav",
+        "frames": 31,
+        "text": "That's Greece.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Greece.",
+            10
+          ]
+        ]
+      },
+      "missing-letters:answer:3": {
+        "src": "ep/voice/8ae809781f56df72.wav",
+        "frames": 25,
+        "text": "Australia.",
+        "words": [
+          [
+            "Australia.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:4": {
+        "src": "ep/voice/badc3f14ea6f1070.wav",
+        "frames": 34,
+        "text": "Saudi Arabia.",
+        "words": [
+          [
+            "Saudi",
+            0
+          ],
+          [
+            "Arabia.",
+            10
+          ]
+        ]
+      },
+      "missing-letters:answer:5": {
+        "src": "ep/voice/425df2f280379c99.wav",
+        "frames": 80,
+        "text": "And Iceland. Did you get all six?",
+        "turn": 43,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Iceland.",
+            8
+          ],
+          [
+            "Did",
+            43
+          ],
+          [
+            "you",
+            50
+          ],
+          [
+            "get",
+            53
+          ],
+          [
+            "all",
+            58
+          ],
+          [
+            "six?",
+            61
+          ]
+        ]
+      },
+      "real-or-fake:hook": {
+        "src": "ep/voice/1ccbe5e98939d5bd.wav",
+        "frames": 42,
+        "text": "Real, or fake?",
+        "words": [
+          [
+            "Real,",
+            0
+          ],
+          [
+            "or",
+            11
+          ],
+          [
+            "fake?",
+            25
+          ]
+        ]
+      },
+      "real-or-fake:claim:0": {
+        "src": "ep/voice/91e5ba90a0b86b23.wav",
+        "frames": 32,
+        "text": "Is this Brazil?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Brazil?",
+            10
+          ]
+        ]
+      },
+      "real-or-fake:answer:0": {
+        "src": "ep/voice/2fd2c7cc9022d791.wav",
+        "frames": 44,
+        "text": "Yep, that's Brazil.",
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "that's",
+            19
+          ],
+          [
+            "Brazil.",
+            26
+          ]
+        ]
+      },
+      "real-or-fake:claim:1": {
+        "src": "ep/voice/9880d2f9d4fb7ab3.wav",
+        "frames": 34,
+        "text": "Is this China?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "China?",
+            12
+          ]
+        ]
+      },
+      "real-or-fake:answer:1": {
+        "src": "ep/voice/b3e499e6c6287873.wav",
+        "frames": 55,
+        "text": "Real. That's China.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "That's",
+            23
+          ],
+          [
+            "China.",
+            34
+          ]
+        ]
+      },
+      "real-or-fake:claim:2": {
+        "src": "ep/voice/3b8f1879f61ed664.wav",
+        "frames": 34,
+        "text": "Is this Qatar?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Qatar?",
+            11
+          ]
+        ]
+      },
+      "real-or-fake:answer:2": {
+        "src": "ep/voice/cb753e5bf1806e78.wav",
+        "frames": 74,
+        "text": "Nope, I lied. That's Thailand.",
+        "turn": 43,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "I",
+            18
+          ],
+          [
+            "lied.",
+            22
+          ],
+          [
+            "That's",
+            43
+          ],
+          [
+            "Thailand.",
+            50
+          ]
+        ]
+      },
+      "real-or-fake:claim:3": {
+        "src": "ep/voice/ee58494399cf982a.wav",
+        "frames": 59,
+        "text": "Is this United Arab Emirates?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "United",
+            11
+          ],
+          [
+            "Arab",
+            23
+          ],
+          [
+            "Emirates?",
+            35
+          ]
+        ]
+      },
+      "real-or-fake:answer:3": {
+        "src": "ep/voice/4c4ac0f71e28c0e9.wav",
+        "frames": 56,
+        "text": "Fake. That one's Belgium.",
+        "turn": 19,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That",
+            19
+          ],
+          [
+            "one's",
+            26
+          ],
+          [
+            "Belgium.",
+            34
+          ]
+        ]
+      },
+      "real-or-fake:claim:4": {
+        "src": "ep/voice/2405d1e8e52b4246.wav",
+        "frames": 40,
+        "text": "Is this Austria?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Austria?",
+            12
+          ]
+        ]
+      },
+      "real-or-fake:answer:4": {
+        "src": "ep/voice/307ff479dc5dfc20.wav",
+        "frames": 134,
+        "text": "Real. That's Austria. So, how many times did I fool you?",
+        "turn": 24,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "That's",
+            24
+          ],
+          [
+            "Austria.",
+            34
+          ],
+          [
+            "So,",
+            64
+          ],
+          [
+            "how",
+            84
+          ],
+          [
+            "many",
+            91
+          ],
+          [
+            "times",
+            94
+          ],
+          [
+            "did",
+            103
+          ],
+          [
+            "I",
+            109
+          ],
+          [
+            "fool",
+            112
+          ],
+          [
+            "you?",
+            120
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 1,
+  "score": [
+    "long",
+    "short-mini",
+    "short-missing-letters",
+    "short-real-or-fake"
+  ],
+  "scoreBy": "eleven-music"
+}

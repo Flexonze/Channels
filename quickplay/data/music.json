@@ -1,0 +1,12 @@
+{
+  "note": "Placeholder library. Replace with YouTube Audio Library tracks when you have them; keep this file in sync.",
+  "tracks": [
+    {"file": "pixel-peeker-polka-faster.mp3", "title": "Pixel Peeker Polka - faster", "credit": "\"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"},
+    {"file": "funkorama.mp3", "title": "Funkorama", "credit": "\"Funkorama\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"},
+    {"file": "wallpaper.mp3", "title": "Wallpaper", "credit": "\"Wallpaper\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"},
+    {"file": "carefree.mp3", "title": "Carefree", "credit": "\"Carefree\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"},
+    {"file": "hyperfun.mp3", "title": "Hyperfun", "credit": "\"Hyperfun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"},
+    {"file": "run-amok.mp3", "title": "Run Amok", "credit": "\"Run Amok\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"},
+    {"file": "life-of-riley.mp3", "title": "Life of Riley", "credit": "\"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/"}
+  ]
+}

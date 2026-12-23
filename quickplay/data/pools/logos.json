@@ -1,0 +1,911 @@
+{
+  "source": "simple-icons",
+  "note": "Reviewed 2026-11-23. Wordmarks, white or pale icons and unreadable scripts removed.",
+  "items": [
+    {
+      "id": "mcdonalds",
+      "answer": "McDonald's",
+      "tier": 1
+    },
+    {
+      "id": "nike",
+      "answer": "Nike",
+      "tier": 1
+    },
+    {
+      "id": "apple",
+      "answer": "Apple",
+      "tier": 1
+    },
+    {
+      "id": "starbucks",
+      "answer": "Starbucks",
+      "tier": 1
+    },
+    {
+      "id": "shell",
+      "answer": "Shell",
+      "tier": 1
+    },
+    {
+      "id": "spotify",
+      "answer": "Spotify",
+      "tier": 1
+    },
+    {
+      "id": "youtube",
+      "answer": "YouTube",
+      "tier": 1
+    },
+    {
+      "id": "instagram",
+      "answer": "Instagram",
+      "tier": 1
+    },
+    {
+      "id": "facebook",
+      "answer": "Facebook",
+      "tier": 1
+    },
+    {
+      "id": "whatsapp",
+      "answer": "WhatsApp",
+      "tier": 1
+    },
+    {
+      "id": "netflix",
+      "answer": "Netflix",
+      "tier": 1
+    },
+    {
+      "id": "google",
+      "answer": "Google",
+      "tier": 1
+    },
+    {
+      "id": "tiktok",
+      "answer": "TikTok",
+      "tier": 1
+    },
+    {
+      "id": "snapchat",
+      "answer": "Snapchat",
+      "tier": 1
+    },
+    {
+      "id": "adidas",
+      "answer": "Adidas",
+      "tier": 1
+    },
+    {
+      "id": "toyota",
+      "answer": "Toyota",
+      "tier": 1
+    },
+    {
+      "id": "audi",
+      "answer": "Audi",
+      "tier": 1
+    },
+    {
+      "id": "volkswagen",
+      "answer": "Volkswagen",
+      "tier": 1
+    },
+    {
+      "id": "ferrari",
+      "answer": "Ferrari",
+      "tier": 1
+    },
+    {
+      "id": "mastercard",
+      "answer": "Mastercard",
+      "tier": 1
+    },
+    {
+      "id": "playstation",
+      "answer": "PlayStation",
+      "tier": 1
+    },
+    {
+      "id": "redbull",
+      "answer": "Red Bull",
+      "tier": 1
+    },
+    {
+      "id": "twitch",
+      "answer": "Twitch",
+      "tier": 1
+    },
+    {
+      "id": "discord",
+      "answer": "Discord",
+      "tier": 1
+    },
+    {
+      "id": "reddit",
+      "answer": "Reddit",
+      "tier": 1
+    },
+    {
+      "id": "airbnb",
+      "answer": "Airbnb",
+      "tier": 1
+    },
+    {
+      "id": "android",
+      "answer": "Android",
+      "tier": 1
+    },
+    {
+      "id": "googlechrome",
+      "answer": "Google Chrome",
+      "tier": 1
+    },
+    {
+      "id": "pinterest",
+      "answer": "Pinterest",
+      "tier": 1
+    },
+    {
+      "id": "messenger",
+      "answer": "Messenger",
+      "tier": 1
+    },
+    {
+      "id": "telegram",
+      "answer": "Telegram",
+      "tier": 1
+    },
+    {
+      "id": "paypal",
+      "answer": "PayPal",
+      "tier": 1
+    },
+    {
+      "id": "wikipedia",
+      "answer": "Wikipedia",
+      "tier": 1
+    },
+    {
+      "id": "duolingo",
+      "answer": "Duolingo",
+      "tier": 1
+    },
+    {
+      "id": "lamborghini",
+      "answer": "Lamborghini",
+      "tier": 2
+    },
+    {
+      "id": "chevrolet",
+      "answer": "Chevrolet",
+      "tier": 2
+    },
+    {
+      "id": "honda",
+      "answer": "Honda",
+      "tier": 1
+    },
+    {
+      "id": "mitsubishi",
+      "answer": "Mitsubishi",
+      "tier": 2
+    },
+    {
+      "id": "puma",
+      "answer": "Puma",
+      "tier": 1
+    },
+    {
+      "id": "jordan",
+      "answer": "Jordan",
+      "tier": 1
+    },
+    {
+      "id": "firefoxbrowser",
+      "answer": "Firefox",
+      "tier": 2
+    },
+    {
+      "id": "steam",
+      "answer": "Steam",
+      "tier": 2
+    },
+    {
+      "id": "tesla",
+      "answer": "Tesla",
+      "tier": 1
+    },
+    {
+      "id": "applemusic",
+      "answer": "Apple Music",
+      "tier": 1
+    },
+    {
+      "id": "gmail",
+      "answer": "Gmail",
+      "tier": 1
+    },
+    {
+      "id": "googlemaps",
+      "answer": "Google Maps",
+      "tier": 1
+    },
+    {
+      "id": "underarmour",
+      "answer": "Under Armour",
+      "tier": 2
+    },
+    {
+      "id": "reebok",
+      "answer": "Reebok",
+      "tier": 2
+    },
+    {
+      "id": "newbalance",
+      "answer": "New Balance",
+      "tier": 2
+    },
+    {
+      "id": "shazam",
+      "answer": "Shazam",
+      "tier": 2
+    },
+    {
+      "id": "soundcloud",
+      "answer": "SoundCloud",
+      "tier": 2
+    },
+    {
+      "id": "tinder",
+      "answer": "Tinder",
+      "tier": 2
+    },
+    {
+      "id": "dropbox",
+      "answer": "Dropbox",
+      "tier": 2
+    },
+    {
+      "id": "ubisoft",
+      "answer": "Ubisoft",
+      "tier": 2
+    },
+    {
+      "id": "rockstargames",
+      "answer": "Rockstar Games",
+      "tier": 2
+    },
+    {
+      "id": "riotgames",
+      "answer": "Riot Games",
+      "tier": 2
+    },
+    {
+      "id": "valorant",
+      "answer": "Valorant",
+      "tier": 2
+    },
+    {
+      "id": "leagueoflegends",
+      "answer": "League of Legends",
+      "tier": 2
+    },
+    {
+      "id": "fortnite",
+      "answer": "Fortnite",
+      "tier": 2
+    },
+    {
+      "id": "roblox",
+      "answer": "Roblox",
+      "tier": 2
+    },
+    {
+      "id": "tacobell",
+      "answer": "Taco Bell",
+      "tier": 2
+    },
+    {
+      "id": "target",
+      "answer": "Target",
+      "tier": 2
+    },
+    {
+      "id": "etsy",
+      "answer": "Etsy",
+      "tier": 2
+    },
+    {
+      "id": "shopify",
+      "answer": "Shopify",
+      "tier": 2
+    },
+    {
+      "id": "deezer",
+      "answer": "Deezer",
+      "tier": 2
+    },
+    {
+      "id": "nvidia",
+      "answer": "Nvidia",
+      "tier": 2
+    },
+    {
+      "id": "hyundai",
+      "answer": "Hyundai",
+      "tier": 2
+    },
+    {
+      "id": "mazda",
+      "answer": "Mazda",
+      "tier": 2
+    },
+    {
+      "id": "subaru",
+      "answer": "Subaru",
+      "tier": 2
+    },
+    {
+      "id": "suzuki",
+      "answer": "Suzuki",
+      "tier": 2
+    },
+    {
+      "id": "renault",
+      "answer": "Renault",
+      "tier": 2
+    },
+    {
+      "id": "citroen",
+      "answer": "Citroën",
+      "tier": 2
+    },
+    {
+      "id": "maserati",
+      "answer": "Maserati",
+      "tier": 2
+    },
+    {
+      "id": "cadillac",
+      "answer": "Cadillac",
+      "tier": 2
+    },
+    {
+      "id": "lufthansa",
+      "answer": "Lufthansa",
+      "tier": 2
+    },
+    {
+      "id": "airfrance",
+      "answer": "Air France",
+      "tier": 2
+    },
+    {
+      "id": "britishairways",
+      "answer": "British Airways",
+      "tier": 2
+    },
+    {
+      "id": "unitedairlines",
+      "answer": "United Airlines",
+      "tier": 2
+    },
+    {
+      "id": "americanairlines",
+      "answer": "American Airlines",
+      "tier": 2
+    },
+    {
+      "id": "ryanair",
+      "answer": "Ryanair",
+      "tier": 2
+    },
+    {
+      "id": "turkishairlines",
+      "answer": "Turkish Airlines",
+      "tier": 2
+    },
+    {
+      "id": "spacex",
+      "answer": "SpaceX",
+      "tier": 2
+    },
+    {
+      "id": "nba",
+      "answer": "NBA",
+      "tier": 2
+    },
+    {
+      "id": "premierleague",
+      "answer": "Premier League",
+      "tier": 2
+    },
+    {
+      "id": "crunchyroll",
+      "answer": "Crunchyroll",
+      "tier": 2
+    },
+    {
+      "id": "patreon",
+      "answer": "Patreon",
+      "tier": 2
+    },
+    {
+      "id": "opera",
+      "answer": "Opera",
+      "tier": 2
+    },
+    {
+      "id": "brave",
+      "answer": "Brave",
+      "tier": 2
+    },
+    {
+      "id": "linux",
+      "answer": "Linux",
+      "tier": 2
+    },
+    {
+      "id": "ubuntu",
+      "answer": "Ubuntu",
+      "tier": 2
+    },
+    {
+      "id": "github",
+      "answer": "GitHub",
+      "tier": 2
+    },
+    {
+      "id": "tumblr",
+      "answer": "Tumblr",
+      "tier": 2
+    },
+    {
+      "id": "quora",
+      "answer": "Quora",
+      "tier": 2
+    },
+    {
+      "id": "yelp",
+      "answer": "Yelp",
+      "tier": 2
+    },
+    {
+      "id": "tripadvisor",
+      "answer": "Tripadvisor",
+      "tier": 2
+    },
+    {
+      "id": "bookingdotcom",
+      "answer": "Booking.com",
+      "tier": 3
+    },
+    {
+      "id": "deliveroo",
+      "answer": "Deliveroo",
+      "tier": 2
+    },
+    {
+      "id": "doordash",
+      "answer": "DoorDash",
+      "tier": 2
+    },
+    {
+      "id": "waze",
+      "answer": "Waze",
+      "tier": 2
+    },
+    {
+      "id": "audible",
+      "answer": "Audible",
+      "tier": 2
+    },
+    {
+      "id": "goodreads",
+      "answer": "Goodreads",
+      "tier": 3
+    },
+    {
+      "id": "behance",
+      "answer": "Behance",
+      "tier": 4
+    },
+    {
+      "id": "figma",
+      "answer": "Figma",
+      "tier": 2
+    },
+    {
+      "id": "bitcoin",
+      "answer": "Bitcoin",
+      "tier": 2
+    },
+    {
+      "id": "ethereum",
+      "answer": "Ethereum",
+      "tier": 2
+    },
+    {
+      "id": "binance",
+      "answer": "Binance",
+      "tier": 2
+    },
+    {
+      "id": "revolut",
+      "answer": "Revolut",
+      "tier": 3
+    },
+    {
+      "id": "klarna",
+      "answer": "Klarna",
+      "tier": 3
+    },
+    {
+      "id": "cashapp",
+      "answer": "Cash App",
+      "tier": 2
+    },
+    {
+      "id": "wechat",
+      "answer": "WeChat",
+      "tier": 2
+    },
+    {
+      "id": "signal",
+      "answer": "Signal",
+      "tier": 2
+    },
+    {
+      "id": "threads",
+      "answer": "Threads",
+      "tier": 2
+    },
+    {
+      "id": "vimeo",
+      "answer": "Vimeo",
+      "tier": 2
+    },
+    {
+      "id": "giphy",
+      "answer": "GIPHY",
+      "tier": 2
+    },
+    {
+      "id": "bugatti",
+      "answer": "Bugatti",
+      "tier": 3
+    },
+    {
+      "id": "rollsroyce",
+      "answer": "Rolls-Royce",
+      "tier": 3
+    },
+    {
+      "id": "bentley",
+      "answer": "Bentley",
+      "tier": 3
+    },
+    {
+      "id": "skoda",
+      "answer": "Škoda",
+      "tier": 2
+    },
+    {
+      "id": "seat",
+      "answer": "SEAT",
+      "tier": 2
+    },
+    {
+      "id": "infiniti",
+      "answer": "Infiniti",
+      "tier": 2
+    },
+    {
+      "id": "acura",
+      "answer": "Acura",
+      "tier": 2
+    },
+    {
+      "id": "polestar",
+      "answer": "Polestar",
+      "tier": 2
+    },
+    {
+      "id": "yamahamotorcorporation",
+      "answer": "Yamaha",
+      "tier": 3
+    },
+    {
+      "id": "qatarairways",
+      "answer": "Qatar Airways",
+      "tier": 3
+    },
+    {
+      "id": "singaporeairlines",
+      "answer": "Singapore Airlines",
+      "tier": 3
+    },
+    {
+      "id": "aircanada",
+      "answer": "Air Canada",
+      "tier": 3
+    },
+    {
+      "id": "qantas",
+      "answer": "Qantas",
+      "tier": 3
+    },
+    {
+      "id": "southwestairlines",
+      "answer": "Southwest Airlines",
+      "tier": 3
+    },
+    {
+      "id": "boeing",
+      "answer": "Boeing",
+      "tier": 3
+    },
+    {
+      "id": "mlb",
+      "answer": "MLB",
+      "tier": 3
+    },
+    {
+      "id": "mozilla",
+      "answer": "Mozilla",
+      "tier": 4
+    },
+    {
+      "id": "torbrowser",
+      "answer": "Tor",
+      "tier": 4
+    },
+    {
+      "id": "debian",
+      "answer": "Debian",
+      "tier": 4
+    },
+    {
+      "id": "raspberrypi",
+      "answer": "Raspberry Pi",
+      "tier": 3
+    },
+    {
+      "id": "arduino",
+      "answer": "Arduino",
+      "tier": 4
+    },
+    {
+      "id": "blender",
+      "answer": "Blender",
+      "tier": 3
+    },
+    {
+      "id": "unrealengine",
+      "answer": "Unreal Engine",
+      "tier": 3
+    },
+    {
+      "id": "flickr",
+      "answer": "Flickr",
+      "tier": 3
+    },
+    {
+      "id": "unsplash",
+      "answer": "Unsplash",
+      "tier": 3
+    },
+    {
+      "id": "imgur",
+      "answer": "Imgur",
+      "tier": 3
+    },
+    {
+      "id": "dribbble",
+      "answer": "Dribbble",
+      "tier": 3
+    },
+    {
+      "id": "mastodon",
+      "answer": "Mastodon",
+      "tier": 3
+    },
+    {
+      "id": "bluesky",
+      "answer": "Bluesky",
+      "tier": 3
+    },
+    {
+      "id": "viber",
+      "answer": "Viber",
+      "tier": 3
+    },
+    {
+      "id": "kick",
+      "answer": "Kick",
+      "tier": 3
+    },
+    {
+      "id": "wise",
+      "answer": "Wise",
+      "tier": 4
+    },
+    {
+      "id": "stripe",
+      "answer": "Stripe",
+      "tier": 4
+    },
+    {
+      "id": "alipay",
+      "answer": "Alipay",
+      "tier": 3
+    },
+    {
+      "id": "strava",
+      "answer": "Strava",
+      "tier": 3
+    },
+    {
+      "id": "peloton",
+      "answer": "Peloton",
+      "tier": 3
+    },
+    {
+      "id": "fitbit",
+      "answer": "Fitbit",
+      "tier": 3
+    },
+    {
+      "id": "sennheiser",
+      "answer": "Sennheiser",
+      "tier": 4
+    },
+    {
+      "id": "xiaomi",
+      "answer": "Xiaomi",
+      "tier": 3
+    },
+    {
+      "id": "huawei",
+      "answer": "Huawei",
+      "tier": 3
+    },
+    {
+      "id": "oneplus",
+      "answer": "OnePlus",
+      "tier": 3
+    },
+    {
+      "id": "motorola",
+      "answer": "Motorola",
+      "tier": 3
+    },
+    {
+      "id": "razer",
+      "answer": "Razer",
+      "tier": 3
+    },
+    {
+      "id": "corsair",
+      "answer": "Corsair",
+      "tier": 3
+    },
+    {
+      "id": "steelseries",
+      "answer": "SteelSeries",
+      "tier": 3
+    },
+    {
+      "id": "bandcamp",
+      "answer": "Bandcamp",
+      "tier": 4
+    },
+    {
+      "id": "tidal",
+      "answer": "Tidal",
+      "tier": 3
+    },
+    {
+      "id": "pandora",
+      "answer": "Pandora",
+      "tier": 3
+    },
+    {
+      "id": "trivago",
+      "answer": "Trivago",
+      "tier": 4
+    },
+    {
+      "id": "expedia",
+      "answer": "Expedia",
+      "tier": 4
+    },
+    {
+      "id": "justeat",
+      "answer": "Just Eat",
+      "tier": 3
+    },
+    {
+      "id": "paramountplus",
+      "answer": "Paramount+",
+      "tier": 2
+    },
+    {
+      "id": "squareenix",
+      "answer": "Square Enix",
+      "tier": 4
+    },
+    {
+      "id": "sega",
+      "answer": "Sega",
+      "tier": 3
+    },
+    {
+      "id": "cdprojekt",
+      "answer": "CD Projekt",
+      "tier": 4
+    },
+    {
+      "id": "atari",
+      "answer": "Atari",
+      "tier": 3
+    },
+    {
+      "id": "godotengine",
+      "answer": "Godot Engine",
+      "tier": 4
+    },
+    {
+      "id": "dacia",
+      "answer": "Dacia",
+      "tier": 4
+    },
+    {
+      "id": "koenigsegg",
+      "answer": "Koenigsegg",
+      "tier": 4
+    },
+    {
+      "id": "lucid",
+      "answer": "Lucid",
+      "tier": 4
+    },
+    {
+      "id": "tata",
+      "answer": "Tata",
+      "tier": 4
+    },
+    {
+      "id": "proton",
+      "answer": "Proton",
+      "tier": 4
+    },
+    {
+      "id": "deutschebahn",
+      "answer": "Deutsche Bahn",
+      "tier": 4
+    },
+    {
+      "id": "transportforlondon",
+      "answer": "Transport for London",
+      "tier": 3
+    },
+    {
+      "id": "carrefour",
+      "answer": "Carrefour",
+      "tier": 4
+    },
+    {
+      "id": "tamiya",
+      "answer": "Tamiya",
+      "tier": 4
+    },
+    {
+      "id": "dungeonsanddragons",
+      "answer": "Dungeons & Dragons",
+      "tier": 3
+    }
+  ]
+}

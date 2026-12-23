@@ -1,0 +1,723 @@
+{
+  "id": "2026-12-08-actors",
+  "date": "2026-12-08",
+  "format": "actors",
+  "title": {
+    "lead": "guess the",
+    "highlight": "actor"
+  },
+  "noun": "actors",
+  "copy": {
+    "titles": [
+      "Actor Quiz: Guess 50 Movie Stars from Easy to Impossible",
+      "Guess the Actor | 50 Famous Faces from Easy to Impossible",
+      "Can You Name These 50 Actors? From Blockbusters to Old Hollywood"
+    ],
+    "title": "Actor Quiz: Guess 50 Movie Stars from Easy to Impossible",
+    "description": "Fifty Oscar-nominated actors, one photo each. It opens with faces from this year's blockbusters and works back to the legends of classic Hollywood. Keep score and see how far you get before the impossible round.",
+    "tags": [
+      "guess the actor",
+      "actor quiz",
+      "movie quiz",
+      "famous actors",
+      "hollywood quiz",
+      "oscar quiz",
+      "celebrity quiz",
+      "guess the celebrity",
+      "movie trivia",
+      "film trivia",
+      "picture quiz",
+      "face quiz",
+      "easy to impossible quiz",
+      "quiz game"
+    ],
+    "short": {
+      "title": "8 Oscar-nominated faces. How many can you name? #shorts",
+      "description": "Eight famous actors, a few seconds each. How many did you get? #actors #movies #quiz"
+    },
+    "pinnedComment": "How many of the 50 actors did you name? Drop your score, and the face that stumped you."
+  },
+  "prompt": [
+    "which",
+    "actor*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 5
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "johnny-depp",
+      "answer": "Johnny Depp",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/johnny-depp.jpg",
+        "aspect": 0.727
+      },
+      "credit": "Harald Krichel (CC BY-SA 3.0)"
+    },
+    {
+      "id": "natalie-portman",
+      "answer": "Natalie Portman",
+      "fact": "Natalie Portman earned a psychology degree at Harvard while making the Star Wars prequels.",
+      "factSource": "https://en.wikipedia.org/wiki/Natalie_Portman",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/natalie-portman.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Colleen Sturtevant (CC BY 4.0)"
+    },
+    {
+      "id": "jack-nicholson",
+      "answer": "Jack Nicholson",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jack-nicholson.jpg",
+        "aspect": 0.737
+      },
+      "credit": "Georges Biard (CC BY-SA 3.0)"
+    },
+    {
+      "id": "ethan-hawke",
+      "answer": "Ethan Hawke",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ethan-hawke.jpg",
+        "aspect": 0.768
+      },
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "matt-damon",
+      "answer": "Matt Damon",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/matt-damon.jpg",
+        "aspect": 0.665
+      },
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "james-stewart",
+      "answer": "James Stewart",
+      "fact": "His It's a Wonderful Life flopped at first and became a classic after its copyright expired.",
+      "factSource": "https://en.wikipedia.org/wiki/James_Stewart",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/james-stewart.jpg",
+        "aspect": 0.792
+      }
+    },
+    {
+      "id": "judi-dench",
+      "answer": "Judi Dench",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/judi-dench.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "meryl-streep",
+      "answer": "Meryl Streep",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/meryl-streep.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Ministry of culture, sports and Tourism- Lee Jeong-woo (CC BY-SA 4.0)"
+    },
+    {
+      "id": "nicole-kidman",
+      "answer": "Nicole Kidman",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/nicole-kidman.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Martin Kraft (CC BY-SA 4.0)"
+    },
+    {
+      "id": "sylvester-stallone",
+      "answer": "Sylvester Stallone",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sylvester-stallone.jpg",
+        "aspect": 0.751
+      }
+    },
+    {
+      "id": "helen-mirren",
+      "answer": "Helen Mirren",
+      "fact": "Helen Mirren was born Ilyena Lydia Mironoff.",
+      "factSource": "https://en.wikipedia.org/wiki/Helen_Mirren",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/helen-mirren.jpg",
+        "aspect": 0.668
+      },
+      "credit": "Sarran Hamilton (CC BY-SA 4.0)"
+    },
+    {
+      "id": "anne-hathaway",
+      "answer": "Anne Hathaway",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/anne-hathaway.jpg",
+        "aspect": 0.665
+      },
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "leonardo-dicaprio",
+      "answer": "Leonardo DiCaprio",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/leonardo-dicaprio.jpg",
+        "aspect": 0.72
+      },
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "ian-mckellen",
+      "answer": "Ian McKellen",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ian-mckellen.jpg",
+        "aspect": 0.697
+      },
+      "credit": "Gage Skidmore (CC BY-SA 2.0)"
+    },
+    {
+      "id": "john-travolta",
+      "answer": "John Travolta",
+      "fact": "John Travolta has released nine albums, with four singles in the Billboard Top 40.",
+      "factSource": "https://en.wikipedia.org/wiki/John_Travolta",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/john-travolta.jpg",
+        "aspect": 0.667
+      },
+      "credit": "RON RAFFETY (CC BY-SA 2.0)"
+    },
+    {
+      "id": "robert-duvall",
+      "answer": "Robert Duvall",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/robert-duvall.jpg",
+        "aspect": 0.75
+      }
+    },
+    {
+      "id": "michelle-williams",
+      "answer": "Michelle Williams",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/michelle-williams.jpg",
+        "aspect": 0.665
+      },
+      "credit": "PhilipRomanoPhoto (CC BY-SA 4.0)"
+    },
+    {
+      "id": "charlie-chaplin",
+      "answer": "Charlie Chaplin",
+      "fact": "Charlie Chaplin was sent to a workhouse twice before he turned nine.",
+      "factSource": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/charlie-chaplin.jpg",
+        "aspect": 0.702
+      }
+    },
+    {
+      "id": "reese-witherspoon",
+      "answer": "Reese Witherspoon",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/reese-witherspoon.jpg",
+        "aspect": 0.741
+      },
+      "credit": "CaseyJNewell (CC BY-SA 4.0)"
+    },
+    {
+      "id": "warren-beatty",
+      "answer": "Warren Beatty",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/warren-beatty.jpg",
+        "aspect": 0.713
+      },
+      "credit": "Kingkongphoto & www.celebrity-photos.com from Laurel Marylan (CC BY-SA 2.0)"
+    },
+    {
+      "id": "viggo-mortensen",
+      "answer": "Viggo Mortensen",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/viggo-mortensen.jpg",
+        "aspect": 0.73
+      },
+      "credit": "Unknown author (CC BY-SA 2.0)"
+    },
+    {
+      "id": "bradley-cooper",
+      "answer": "Bradley Cooper",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bradley-cooper.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jeremy-renner",
+      "answer": "Jeremy Renner",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jeremy-renner.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Max Surprenant (CC BY 4.0)"
+    },
+    {
+      "id": "amy-adams",
+      "answer": "Amy Adams",
+      "fact": "Before films, Amy Adams spent four years dancing in a dinner theater.",
+      "factSource": "https://en.wikipedia.org/wiki/Amy_Adams",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/amy-adams.jpg",
+        "aspect": 0.771
+      },
+      "credit": "Sara Komatsu (CC BY-SA 4.0)"
+    },
+    {
+      "id": "margot-robbie",
+      "answer": "Margot Robbie",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/margot-robbie.jpg",
+        "aspect": 0.667
+      }
+    },
+    {
+      "id": "jessie-buckley",
+      "answer": "Jessie Buckley",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jessie-buckley.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Jay Dixit (CC BY 4.0)"
+    },
+    {
+      "id": "jane-fonda",
+      "answer": "Jane Fonda",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jane-fonda.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tommy-lee-jones",
+      "answer": "Tommy Lee Jones",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tommy-lee-jones.jpg",
+        "aspect": 0.75
+      }
+    },
+    {
+      "id": "anthony-hopkins",
+      "answer": "Anthony Hopkins",
+      "fact": "Laurence Olivier spotted Anthony Hopkins and invited him to join the National Theatre.",
+      "factSource": "https://en.wikipedia.org/wiki/Anthony_Hopkins",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/anthony-hopkins.jpg",
+        "aspect": 0.833
+      },
+      "credit": "Omar David Sandoval Sida (CC BY-SA 4.0)"
+    },
+    {
+      "id": "cate-blanchett",
+      "answer": "Cate Blanchett",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cate-blanchett.jpg",
+        "aspect": 0.749
+      },
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "casey-affleck",
+      "answer": "Casey Affleck",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/casey-affleck.jpg",
+        "aspect": 0.75
+      },
+      "credit": "LucaFazPhoto (CC BY-SA 4.0)"
+    },
+    {
+      "id": "mary-mcdonnell",
+      "answer": "Mary McDonnell",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mary-mcdonnell.jpg",
+        "aspect": 0.773
+      },
+      "credit": "John Manard (CC BY-SA 4.0)"
+    },
+    {
+      "id": "humphrey-bogart",
+      "answer": "Humphrey Bogart",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/humphrey-bogart.jpg",
+        "aspect": 0.738
+      }
+    },
+    {
+      "id": "kathy-bates",
+      "answer": "Kathy Bates",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kathy-bates.jpg",
+        "aspect": 0.687
+      },
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "maggie-smith",
+      "answer": "Maggie Smith",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/maggie-smith.jpg",
+        "aspect": 0.853
+      }
+    },
+    {
+      "id": "gregory-peck",
+      "answer": "Gregory Peck",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/gregory-peck.jpg",
+        "aspect": 0.787
+      }
+    },
+    {
+      "id": "christopher-plummer",
+      "answer": "Christopher Plummer",
+      "fact": "Christopher Plummer was the only Canadian to win the Triple Crown of Acting.",
+      "factSource": "https://en.wikipedia.org/wiki/Christopher_Plummer",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/christopher-plummer.jpg",
+        "aspect": 0.715
+      }
+    },
+    {
+      "id": "ben-kingsley",
+      "answer": "Ben Kingsley",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ben-kingsley.jpg",
+        "aspect": 0.706
+      },
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "ann-margret",
+      "answer": "Ann-Margret",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ann-margret.jpg",
+        "aspect": 0.796
+      }
+    },
+    {
+      "id": "sigourney-weaver",
+      "answer": "Sigourney Weaver",
+      "fact": "Sigourney Weaver's first screen role was a small part in Annie Hall.",
+      "factSource": "https://en.wikipedia.org/wiki/Sigourney_Weaver",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sigourney-weaver.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Desmond Herzfelder (CC BY 4.0)"
+    },
+    {
+      "id": "jessica-lange",
+      "answer": "Jessica Lange",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jessica-lange.jpg",
+        "aspect": 0.739
+      },
+      "credit": "iDominick (CC BY-SA 2.0)"
+    },
+    {
+      "id": "dianne-wiest",
+      "answer": "Dianne Wiest",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dianne-wiest.jpg",
+        "aspect": 0.604
+      }
+    },
+    {
+      "id": "john-hurt",
+      "answer": "John Hurt",
+      "fact": "David Lynch called John Hurt simply the greatest actor in the world.",
+      "factSource": "https://en.wikipedia.org/wiki/John_Hurt",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/john-hurt.jpg",
+        "aspect": 0.799
+      },
+      "credit": "David Shankbone (CC BY 3.0)"
+    },
+    {
+      "id": "anne-bancroft",
+      "answer": "Anne Bancroft",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/anne-bancroft.jpg",
+        "aspect": 0.8
+      }
+    },
+    {
+      "id": "sidney-poitier",
+      "answer": "Sidney Poitier",
+      "fact": "Sidney Poitier was born in Miami while his Bahamian family was there on a visit.",
+      "factSource": "https://en.wikipedia.org/wiki/Sidney_Poitier",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sidney-poitier.jpg",
+        "aspect": 0.82
+      }
+    },
+    {
+      "id": "richard-dreyfuss",
+      "answer": "Richard Dreyfuss",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/richard-dreyfuss.jpg",
+        "aspect": 0.75
+      },
+      "credit": "John Manard for Super Festivals/Galaxy Con from Ft. Lauderda (CC BY 2.0)"
+    },
+    {
+      "id": "jack-lemmon",
+      "answer": "Jack Lemmon",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jack-lemmon.jpg",
+        "aspect": 0.792
+      }
+    },
+    {
+      "id": "helen-hunt",
+      "answer": "Helen Hunt",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/helen-hunt.jpg",
+        "aspect": 0.8
+      },
+      "credit": "John Manard (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bette-davis",
+      "answer": "Bette Davis",
+      "fact": "Bette Davis was the first person to earn ten Academy Award nominations for acting.",
+      "factSource": "https://en.wikipedia.org/wiki/Bette_Davis",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bette-davis.jpg",
+        "aspect": 0.835
+      }
+    },
+    {
+      "id": "james-woods",
+      "answer": "James Woods",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/james-woods.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Toglenn (CC BY-SA 3.0)"
+    }
+  ],
+  "short": {
+    "seconds": 5,
+    "picks": [
+      1,
+      10,
+      23,
+      25,
+      29,
+      31,
+      39,
+      47
+    ],
+    "loop": true
+  },
+  "teaser": [
+    26,
+    36,
+    17
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "morgan-freeman",
+      "clint-eastwood",
+      "john-malkovich",
+      "angelina-jolie",
+      "timothee-chalamet",
+      "cynthia-erivo",
+      "robert-downey-jr",
+      "al-pacino"
+    ],
+    "medium": [
+      "susan-sarandon",
+      "gene-hackman",
+      "diane-keaton",
+      "paul-newman",
+      "kirk-douglas",
+      "julianne-moore",
+      "adam-driver"
+    ],
+    "hard": [
+      "joan-cusack",
+      "whoopi-goldberg",
+      "john-lithgow",
+      "christoph-waltz",
+      "angela-bassett"
+    ],
+    "impossible": [
+      "montgomery-clift",
+      "frances-mcdormand",
+      "joan-crawford"
+    ]
+  },
+  "log": [
+    "2026-12-07T16:06:10.952Z created with 50 questions",
+    "2026-12-07T16:06:31.719Z swap Q23: Mahershala Ali -> Jeremy Renner",
+    "2026-12-07T16:06:32.454Z swap Q37: Catherine Keener -> Christopher Plummer",
+    "2026-12-07T16:06:33.247Z swap Q45: Eddie Redmayne -> Sidney Poitier",
+    "2026-12-07T16:10:49.422Z rendered",
+    "2026-12-07T16:11:13.703Z packaged",
+    "2026-12-07T16:11:46.959Z uploaded long: https://youtu.be/nbzjRgmjnjM",
+    "2026-12-07T16:11:55.718Z uploaded short: https://youtube.com/shorts/-8-aKkl1hKg",
+    "2026-12-07T16:12:39.150Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "n": 1,
+    "id": "toyota",
+    "answer": "Toyota",
+    "title": "Toyota",
+    "url": "https://en.wikipedia.org/wiki/Toyota",
+    "extract": "Toyota Motor Corporation (Japanese: トヨタ自動車株式会社, Hepburn: Toyota Jidōsha kabushiki gaisha; IPA: [toꜜjota], English: ), commonly known as simply Toyota, is a Japanese multinational automotive manufacturer headquartered in Toyota City, Aichi, Japan. Founded in 1937 by Kiichiro Toyoda, Toyota is the largest automobile manufacturer in the world, producing about 10 million vehicles per year. The company was founded as a spinoff of Toyota Industries, a machine maker started by Kiichiro's father, Sakichi Toyoda, in 1926. Both companies are now part of the Toyota Group, one of the largest conglomerates in the world. While still a department of Toyota Industries, the company developed its first product, the Type A engine, in 1934, and its first passenger car, the Toyota AA, in 1936. In the 1960s, Toyota took advantage of the rapidly growing Japanese economy to sell cars to a growing middle class, leading to the development of the Toyota Corolla, which became the best-selling automobile of all time. The booming economy also funded an international expansion that allowed Toyota to grow into one of the largest automakers in the world, the largest company in Japan and the ninth largest company in the world by revenue as of December 2020. Toyota was the world's first automobile manufacturer to produce more than 10 million vehicles per year, a record set in 2012, when it also reported the production of its 200 millionth vehicle. By September 2023, total production reached 300 million vehicle"
+  },
+  {
+    "n": 2,
+    "id": "gmail",
+    "answer": "Gmail",
+    "title": "Gmail",
+    "url": "https://en.wikipedia.org/wiki/Gmail",
+    "extract": "Gmail is a mailbox provider by Google. It is the largest email service worldwide, with 1.8 billion users. It is accessible via a web browser (webmail), mobile app, or through third-party email clients via the POP and IMAP protocols. Users also have the option to connect non-Gmail e-mail accounts to their Gmail inbox. The service was launched as a beta version in 2004 and came out of beta in 2009. For individual users, the service includes 15 gigabytes of storage free of charge, which includes any use by other Google services such as Google Drive and Google Photos; the limit can be increased via a paid subscription to Google One. Users can receive emails up to 50 megabytes in size, including attachments; they have the ability to send emails up to 25 megabytes in size. Gmail supports integration with Google Drive, allowing for larger attachments by sharing a file with Google Drive. The Gmail interface has a search engine and supports a \"conversation view\" similar to an Internet forum. The service is notable among website developers for its early adoption of Ajax. Google's mail servers automatically scan emails to filter spam and malware. Emails are hidden from the inbox and moved to a separate spam folder if the contents are suspected as being spam, malware, or phishing."
+  },
+  {
+    "n": 3,
+    "id": "paypal",
+    "answer": "PayPal",
+    "title": "PayPal",
+    "url": "https://en.wikipedia.org/wiki/PayPal",
+    "extract": "PayPal Holdings, Inc. is an American multinational financial technology company operating an online payments system in the majority of countries that support online money transfers; it serves as an electronic alternative to traditional paper methods such as checks and money orders. The company operates as a payment processor for online vendors, auction sites and many other commercial and company users, which involve a fee.  Established in March 2000 after a merger between Confinity and X.com, PayPal went public through an IPO in 2002. It became a wholly owned subsidiary of eBay later that year, valued at $1.5 billion. In 2015, eBay spun off PayPal to its shareholders, and PayPal became an independent company again. The company was ranked 143rd on the 2022 Fortune 500 of the largest United States corporations by revenue."
+  },
+  {
+    "n": 4,
+    "id": "nike",
+    "answer": "Nike",
+    "title": "Nike, Inc.",
+    "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+    "extract": "Nike, Inc. is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon. It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment, with revenue in excess of US$46 billion in its fiscal year 2022. The company was founded on January 25, 1964, as \"Blue Ribbon Sports\", by Bill Bowerman and Phil Knight, and officially became Nike, Inc. on May 30, 1971. The company takes its name from Nike, the Greek goddess of victory. Nike markets its products under its own brand, as well as Nike Golf, Nike Pro, Nike+, Nike Blazers, Air Force 1, Nike Dunk, Air Max, Foamposite, Nike Skateboarding and Nike CR7. The company also sells products under its Air Jordan brand and its Converse subsidiary. Nike also owned Bauer Hockey from 1995 to 2008, and previously owned Cole Haan, Umbro, and Hurley International. In addition to manufacturing sportswear and equipment, the company operates retail stores under the Niketown name. Nike sponsors many high-profile athletes and sports teams around the world, with the highly recognized trademarks of \"Just Do It\" and the Swoosh logo. keviAs of 2024, it employed 83,700 people worldwide. In 2020, the brand alone was valued in excess of $32 billion, making it the most valuable brand among sports businesses. Previously, in 2017, the Nike brand was valued at $29.6 billion. Nike ranked 89th in the 2018 Fortune 500 list of the largest United States corporations by revenue. The company "
+  },
+  {
+    "n": 5,
+    "id": "twitch",
+    "answer": "Twitch",
+    "title": "Twitch (service)",
+    "url": "https://en.wikipedia.org/wiki/Twitch_(service)",
+    "extract": "Twitch is an American video live-streaming service popular in video games, including broadcasts of esports competitions. It also offers music broadcasts, creative content, and \"in real life\" streams. Twitch is operated by Twitch Interactive, a subsidiary of Amazon Entertainment, a division of Amazon. It was introduced in June 2011 as a spin-off of the general-interest streaming platform Justin.tv. Content on the site can be viewed either live or via video on demand. The games shown on Twitch's current homepage are listed according to audience preference and include genres such as real-time strategy games, fighting games, racing games, and first-person shooters. The popularity of Twitch eclipsed that of Justin.tv. In October 2013, the website had 45 million unique viewers, and by February 2014, it was considered the fourth-largest source of peak Internet traffic in the United States. At the same time, Justin.tv's parent company was re-branded as Twitch Interactive to represent the shift in focus when Justin.tv was getting shut down in August 2014. The same month, the service was acquired by Amazon for US$970 million, which later led to the introduction of synergies with the company's subscription service Amazon Prime. By 2015, Twitch had more than 100 million viewers per month. In 2017, Twitch remained the leading live-streaming video service for video games in the US, and had an advantage over YouTube Gaming, which shut down its standalone app in May 2019. As of February 2020"
+  },
+  {
+    "n": 6,
+    "id": "volkswagen",
+    "answer": "Volkswagen",
+    "title": "Volkswagen",
+    "url": "https://en.wikipedia.org/wiki/Volkswagen",
+    "extract": "Volkswagen (German pronunciation: [ˈfɔlksˌvaːɡŋ̍] ), commonly abbreviated to VW, is a German automobile brand based in Wolfsburg, Lower Saxony, Germany. Established in 1937 by the German Labour Front, it was revived after World War II by British Army officer Ivan Hirst and grew into a global brand. As of 2025, the company had a market capitalization of approximately US$58.9 billion. The name Volkswagen derives from the German words Volk ('people') and Wagen ('wagon'), meaning 'people's car', or more directly 'folk's wain (wagon)'."
+  },
+  {
+    "n": 7,
+    "id": "pinterest",
+    "answer": "Pinterest",
+    "title": "Pinterest",
+    "url": "https://en.wikipedia.org/wiki/Pinterest",
+    "extract": "Pinterest is an American social media service for publishing and discovery of information in the form of digital pinboards. This includes recipes, home, style, motivation, and inspiration on the Internet using image sharing. Pinterest, Inc. was founded by Ben Silbermann, Paul Sciarra, and Evan Sharp, and is headquartered in San Francisco. "
+  },
+  {
+    "n": 8,
+    "id": "jordan",
+    "answer": "Jordan",
+    "title": "Air Jordan",
+    "url": "https://en.wikipedia.org/wiki/Air_Jordan",
+    "extract": "Air Jordan is a line of basketball and sportswear shoes produced by Nike, Inc. The shoes, related apparel and accessories are now marketed under Jordan Brand. The first Air Jordan shoe was produced for basketball player Michael Jordan during his time with the Chicago Bulls on November 17, 1984, and released to the public on April 1, 1985. The shoes were designed for Nike by Peter Moore, Tinker Hatfield, and Bruce Kilgore. The brand's logo, known as the \"Jumpman\", originated from a photograph by Co Rentmeester that was taken before Jordan played for Team USA in the 1984 Summer Olympics."
+  },
+  {
+    "n": 9,
+    "id": "playstation",
+    "answer": "PlayStation",
+    "title": "PlayStation",
+    "url": "https://en.wikipedia.org/wiki/PlayStation",
+    "extract": "PlayStation is a video gaming brand owned and produced by Sony Interactive Entertainment (SIE), a subsidiary of Japanese conglomerate Sony. The brand is recognized primarily for its series of home video game consoles, though it also includes handheld devices, online services, and other media products. The brainchild of Sony executive Ken Kutaragi, the brand began with the first PlayStation home console released in Japan in 1994 and worldwide the following year, which became the first console of any type to ship over 100 million units, which made PlayStation a globally recognized brand. Since then there have been numerous newer consoles—the most recent being the PlayStation 5 released in 2020—while there have also been a series of handheld consoles and a number of other electronics such as a media center and a smartphone. The main series of controllers utilized by the PlayStation series is the DualShock, a line of vibration-feedback gamepads. SIE also operate numerous online services like PlayStation Network, the PlayStation Store, and the subscription-based PlayStation Plus, which may also offer non-gaming entertainment services; the PlayStation Network has over 127 million active users monthly as of September 2026. The series also has a strong line-up of first-party games due to PlayStation Studios, a group of many studios owned by Sony Interactive Entertainment that exclusively developed them for PlayStation consoles. In addition, the series features various budget re-relea"
+  },
+  {
+    "n": 10,
+    "id": "honda",
+    "answer": "Honda",
+    "title": "Honda",
+    "url": "https://en.wikipedia.org/wiki/Honda",
+    "extract": "Honda Motor Co., Ltd., commonly known as Honda, is a Japanese multinational conglomerate automotive manufacturer headquartered at the Toranomon Alcea Tower in Toranomon, Minato, Tokyo, Japan. Founded in October 1946 by Soichiro Honda, Honda has been the world's largest motorcycle manufacturer since 1959, reaching a production of 500 million as of May 2025. It is the world's largest manufacturer of internal combustion engines measured by number of units, producing more than 14 million internal combustion engines each year. Honda became the second-largest Japanese automobile manufacturer in 2001. As of 2026, Honda is one of the world's major manufacturers, with an estimated market capitalization of around US$32,000,000,000. Honda was the eighth largest automobile manufacturer in the world. Honda has built and sold the most produced motor vehicle in history, the Honda Super Cub. Honda was the first Japanese automobile manufacturer to release a dedicated luxury brand, Acura, in March 1986. Aside from its core automobile and motorcycle businesses, Honda also manufactures garden equipment, marine engines, personal watercraft, power generators, and other products. Since 1986, Honda has been involved with artificial intelligence/robotics research and released its ASIMO robot in 2000. It has ventured into aerospace with the establishment of GE Honda Aero Engines in 2004 and the Honda HA-420 HondaJet, which began production in 2012. Honda has four joint-ventures in China: Dongfeng Hond"
+  },
+  {
+    "n": 11,
+    "id": "adidas",
+    "answer": "Adidas",
+    "title": "Adidas",
+    "url": "https://en.wikipedia.org/wiki/Adidas",
+    "extract": "Adidas AG (German pronunciation: [ˈadiˌdas] ; styled as adidas since 1949) is a German multinational athletic apparel and footwear corporation headquartered in Herzogenaurach, Germany. It is the largest sportswear manufacturer in Europe, and the second largest in the world, after Nike. It is the holding company for the Adidas Group, which also owns an 8.33% stake in the football club Bayern Munich, and Runtastic, a fitness technology company. Adidas's revenue for 2024 was listed at €23 billion. Adidas is known for its brand image, extensive long origin history for participating in sponsoring athletes, and  gear in the FIFA World Cup series. The brand is also recognized for performance innovation of their shoes with ties within sports culture and durability with their focus of sport shoes, clothing, backpacks, and other accessories. In February 2024, the company introduced the global brand tagline \"You Got This\" to replace its long-running \"Impossible Is Nothing\" slogan. The company was started by Adolf Dassler in his mother's house. He was joined by his elder brother Rudolf in 1924 under the name Gebrüder Dassler Schuhfabrik (\"Dassler Brothers Shoe Factory\"). Dassler assisted in the development of spiked running shoes (spikes) for multiple athletic events. To enhance the quality of spiked athletic footwear, he transitioned from a previous model of heavy metal spikes to utilising canvas and rubber. Dassler persuaded U.S. sprinter Jesse Owens to use his handmade spikes at the 1"
+  },
+  {
+    "n": 12,
+    "id": "airbnb",
+    "answer": "Airbnb",
+    "title": "Airbnb",
+    "url": "https://en.wikipedia.org/wiki/Airbnb",
+    "extract": "Airbnb, Inc. ( AIR-bee-en-BEE, an abbreviation of its original name, \"Airbed and Breakfast\") is an American company operating an online marketplace for short-and-long-term homestays, experiences and services in various countries and regions. It acts as a broker and charges a commission from each booking. Airbnb was founded in 2008 by Brian Chesky, Nathan Blecharczyk, and Joe Gebbia. "
+  },
+  {
+    "n": 13,
+    "id": "googlechrome",
+    "answer": "Google Chrome",
+    "title": "Google Chrome",
+    "url": "https://en.wikipedia.org/wiki/Google_Chrome",
+    "extract": "Google Chrome is a cross-platform web browser developed by Google. It was launched in September 2008 for Microsoft Windows, built with free and open-source (FOSS) components from Apple WebKit and Mozilla Firefox. Versions for Linux, macOS, iOS, iPadOS, and Android were later released, and Chrome became the default browser on Android devices. It is also the main component of ChromeOS, on which it serves as the platform for web applications. Most of Chrome's source code comes from Google's FOSS software project known as Chromium, but Chrome is licensed as proprietary freeware. Having originally used WebKit as the rendering engine for Chrome, Google eventually forked it to create the Blink engine; every version of Chrome uses Blink as of 2017, except for the version on iOS.  As of October 2026, StatCounter estimates that Chrome has a 66.98% worldwide browser market share on personal computers. It is the most used browser on tablets having an estimated 54.77% market share. Chrome is also dominant on smartphones with around 70.37% market share. With a market share of 68.79% across all platforms combined as of October 2026, Chrome is the most used web browser in the world. Chrome has approximately 3.62 billion users as of March 2026. Google chief executive Eric Schmidt was previously involved in the \"browser wars\" (a part of U.S. corporate history) and opposed the expansion of the company into such a new area. However, Google co-founders, Sergey Brin and Larry Page, spearheaded a s"
+  },
+  {
+    "n": 14,
+    "id": "facebook",
+    "answer": "Facebook",
+    "title": "Facebook",
+    "url": "https://en.wikipedia.org/wiki/Facebook",
+    "extract": "Facebook is a social networking service owned by the American technology conglomerate Meta Platforms. It was founded in 2004 by Mark Zuckerberg, along with his Harvard College roommates and fellow students Eduardo Saverin, Andrew McCollum, Dustin Moskovitz, and Chris Hughes. The name Facebook derives from the face book directories often given to American university students. The service was initially targeted to Harvard students only before gradually expanding to other universities in North America. Since 2006, Facebook has permitted registration by individuals aged 13 and older, with the exception of South Korea, Spain, and Quebec, where the minimum age is 14. As of December 2023, Facebook reported approximately 3.07 billion monthly active users worldwide. It was the most downloaded mobile application of the 2010s. As of October 2026, it was ranked as the third-most-visited website in the world, with 24 percent of its traffic originating from the United States, according to Similarweb data. Facebook also ranked second among social media brands in the United States on Similarweb's AI visibility leaderboard for ChatGPT, with a visibility score of 69 percent.  Facebook can be accessed from devices with Internet connectivity, such as personal computers, tablets and smartphones. After registering, users can create a profile revealing personal information about themselves. They can post text, photos, and multimedia which are shared either publicly or exclusively with other users w"
+  },
+  {
+    "n": 15,
+    "id": "figma",
+    "answer": "Figma",
+    "title": "Figma",
+    "url": "https://en.wikipedia.org/wiki/Figma",
+    "extract": "Figma is a collaborative web-based application for user interface design. It supports the design of mobile apps, websites, and illustrations, with 13 million users as of 2025. It is the product of the eponymous Figma, Inc., founded in 2012 by Dylan Field and Evan Wallace.  Figma began as an application allowing multiple users to edit the same design simultaneously. Its early technology relied on WebGL and WebAssembly to render vector graphics in a web browser with hardware acceleration. Figma later expanded to add desktop and mobile companion apps, and features such as prompt-based design generation and video editing. "
+  },
+  {
+    "n": 16,
+    "id": "acura",
+    "answer": "Acura",
+    "title": "Acura",
+    "url": "https://en.wikipedia.org/wiki/Acura",
+    "extract": "Acura (Japanese: アキュラ, Hepburn: Akyura) is the luxury and performance division of Japanese automaker Honda, based primarily in North America. The brand was launched on March 27, 1986, marketing luxury and performance automobiles. Acura sells cars in the United States, Canada, Mexico and Panama. The company has also previously sold cars in Mainland China, Hong Kong, Russia, Ukraine and Kuwait. Acura began selling the Integra Type S in the Japanese market in 2026; previous plans to sell Acura vehicles in Japan did not happen due to the 2008 financial crisis. Acura was the first luxury division established by a Japanese automaker. The creation of Acura coincided with the introduction of a JDM Honda dealership sales channel, called Honda Clio, which sold luxury vehicles, joining previously established Honda Verno, followed by Honda Primo the following year. In its first few years of existence, Acura was among the best-selling luxury marques in the US, outselling established brands such as BMW and Mercedes-Benz. Though sales were down in the mid-to-late 1990s, the brand experienced a revival in the early 2000s, due to drastic redesigns and the introductions of new models. In the late 1980s, the success of the company's first flagship vehicle, the Legend, inspired fellow Japanese automakers Toyota and Nissan to launch their own luxury brands, Lexus and Infiniti, respectively. The 1990 launch of the NSX, a mid-engine exotic sports car, offered a reliable and practical alternative to"
+  },
+  {
+    "n": 17,
+    "id": "riotgames",
+    "answer": "Riot Games",
+    "title": "Riot Games",
+    "url": "https://en.wikipedia.org/wiki/Riot_Games",
+    "extract": "Riot Games, Inc. is an American video game developer, publisher, and esports tournament organizer based in Los Angeles. It was founded in September 2006 by Brandon Beck and Marc Merrill to develop League of Legends and went on to develop several spin-off games and the unrelated first-person shooter game Valorant. In 2011, Riot Games was acquired by Chinese conglomerate Tencent. Its publishing arm, Riot Forge, oversaw the production of League of Legends spin-offs by other developers until its shutdown in January 2024. The company worked with Fortiche to release Arcane, a television series based on the League of Legends universe. Riot Games operates League of Legends esports leagues and the Valorant Champions Tour. The company, which had 21 offices worldwide as of 2026, sells corporate sponsorships, merchandise, and streaming rights for its leagues. Riot has faced allegations and lawsuits alleging a toxic workplace culture, including gender discrimination and sexual harassment. The company was criticized for its use of forced arbitration in response to these allegations."
+  },
+  {
+    "n": 18,
+    "id": "etsy",
+    "answer": "Etsy",
+    "title": "Etsy",
+    "url": "https://en.wikipedia.org/wiki/Etsy",
+    "extract": "Etsy, Inc. is an American e-commerce company focused on handmade or vintage items and craft supplies. Its marketplace includes categories such as jewelry, apparel, home decor, furniture, toys, and art. Items described as vintage must be at least 20 years old. The platform provides sellers with individual storefronts where they list their goods for a fee of US$0.20 per item. Since 2013, the company has allowed the sale of mass-manufactured items. As of December 31, 2024, Etsy's marketplace contained more than 100 million active listings and connected 8 million sellers with 96 million buyers. At the end of 2024, Etsy had 2,400 employees. In 2024, Etsy had gross merchandise sales of US$12.6 billion, a revenue of $2.81 billion, and a net gain of $303 million.  The platform generates revenue from three streams. Marketplace revenue includes a 6.5% transaction fee on the final sale value and a listing fee of $0.20 per item. Seller Services include fees for services such as \"Promoted Listings,\" payment processing, and the purchase of shipping labels through the platform. Other revenue includes fees received from third-party payment processors."
+  },
+  {
+    "n": 19,
+    "id": "hyundai",
+    "answer": "Hyundai",
+    "title": "Hyundai",
+    "url": "https://en.wikipedia.org/wiki/Hyundai",
+    "extract": "Hyundai is a former South Korean industrial conglomerate (\"chaebol\"), which was restructured into the following groups: Hyundai Group, parts of the former conglomerate which have not been divested Hyundai Asan, a real estate construction and civil engineering company Hyundai Motor Group, the automotive part of the former conglomerate which also owns Kia and Genesis Hyundai Motor Company, an automobile manufacturer Hyundai Mobis, a car parts company Hyundai Motorsport, a racing team Hyundai Rotem, a manufacturer of railway vehicles, defense systems, and factory equipment Hyundai Engineering and Construction, a construction company HD Hyundai Group, the heavy industry part of the former conglomerate HD Hyundai Heavy Industries, the primary company representing the group HD Hyundai Mipo, a shipbuilding company HD Hyundai Samho, a shipbuilding company HD Hyundai Oilbank, a petroleum refinery company HD Hyundai Electric, a smart energy sensations specialist company Hyundai Department Store Group, the retail division of the former conglomerate Hyundai Department Store, a department store chain HDC Holdings, a conglomerate with emphasis on real estate development and financial services Hyundai Development Company, a construction and civil engineering company HDC Hyundai EP, a manufacturer of petrochemicals and plastics Hyundai Fomex, a professional lighting manufacturer Hyundai Marine & Fire Insurance, an insurance company Hyundai Corporation, a trading and industrial investment com"
+  },
+  {
+    "n": 20,
+    "id": "tinder",
+    "answer": "Tinder",
+    "title": "Tinder (app)",
+    "url": "https://en.wikipedia.org/wiki/Tinder_(app)",
+    "extract": "Tinder operates a platform for online dating and geosocial networking accessible via Web site and mobile app. It was launched in 2012 and is owned by Match Group. It is available in 190 countries and 60 languages. It has a minimum age requirement of 18. Tinder uses a freemium model; the platform is free, but users must pay for additional functions and features. In 2025, the platform had 75 million monthly active users, including 9 million paying users, and generated $1.862 billion in revenue and $832 million in operating income. Along with Bumble and Hinge, Tinder is one of the most popular dating apps worldwide. To use the service, Tinder users create a profile with photos, a short biography, and list of interests and then \"swipe right\" to \"like\" or \"swipe left\" to \"dislike\" other users' profiles. The platform uses a \"double opt-in\" system, also called \"matching\", where two users must \"like\" each other before they can exchange messages; the selections a user makes are not known to other users, unless two users swipe right on each other's profiles."
+  },
+  {
+    "n": 21,
+    "id": "tumblr",
+    "answer": "Tumblr",
+    "title": "Tumblr",
+    "url": "https://en.wikipedia.org/wiki/Tumblr",
+    "extract": "Tumblr ( TUM-blər) is a microblogging and social media platform founded by David Karp in 2007 and operated by American company Tumblr, Inc., a subsidiary of Automattic. The service allows users to post multimedia and other content to a short-form blog. It has attracted significant attention and controversy for hosting a wide range of progressive user-generated content."
+  },
+  {
+    "n": 22,
+    "id": "subaru",
+    "answer": "Subaru",
+    "title": "Subaru",
+    "url": "https://en.wikipedia.org/wiki/Subaru",
+    "extract": "Subaru (スバル;  or ; Japanese pronunciation: [sɯꜜbaɾɯ]) is the automobile manufacturing division of Japanese transportation conglomerate Subaru Corporation (formerly known as Fuji Heavy Industries), the twenty-first largest automaker by production worldwide in 2017. Subaru cars are known for their use of a boxer engine layout in most internal combustion vehicles above 1,500 cc. The Symmetrical All Wheel Drive drive-train layout was introduced in 1972. Both became standard equipment for mid-size and smaller cars in most markets by 1996. The lone exceptions are the BRZ, introduced in 2012 via a partnership with Toyota, which pairs the boxer engine with rear-wheel-drive, and the Uncharted, introduced in 2026 also in partnership with Toyota, which is front-wheel-drive in its standard configuration and offers Symmetrical All Wheel Drive as a factory option. Subaru also offers turbocharged versions of its passenger cars, such as the WRX, Levorg STI, Outback XT, Ascent, and formerly the Legacy GT, Legacy XT, and Forester XT. In Western markets, Subaru vehicles have traditionally attracted a small but devoted core of buyers. The company's marketing targets those who desire its signature engine and drive train, all-wheel drive and rough-road capabilities, or affordable sports car designs. Subaru is the transliteration of the Japanese すばる, meaning the Pleiades star cluster M45, or the \"Seven Sisters\" (one of whom tradition says is invisible — hence only six stars in the Subaru logo), whi"
+  },
+  {
+    "n": 23,
+    "id": "crunchyroll",
+    "answer": "Crunchyroll",
+    "title": "Crunchyroll",
+    "url": "https://en.wikipedia.org/wiki/Crunchyroll",
+    "extract": "Crunchyroll is an American subscription video on-demand over-the-top streaming television service owned by the Sony Group Corporation. The service primarily distributes Japanese anime television series and films, as well as other East Asian media, and also hosts anime content from other providers, content add-ons, live events, music, video games, and video channels. Launched in May 2006, the service offers more than 1,000 anime series, more than 200 East Asian dramas in more than 18 languages, and formerly offered around 80 manga titles through its Crunchyroll Manga anthology, although the number of available titles varies by country due to licensing restrictions. Crunchyroll is one of the most-subscribed video on demand streaming media services globally, with 21 million subscriptions as of 2026. Since the Sony acquisition of Crunchyroll in 2021, Sony has integrated Crunchyroll into much of its products, starting with the addition on the service on Sony's Bravia TV remotes in 2023.  Crunchyroll is a member of The Association of Japanese Animations (AJA). \"Crunchyroll Hime\", also known as \"Hime\", has been the official mascot of Crunchyroll since June 2013."
+  },
+  {
+    "n": 24,
+    "id": "threads",
+    "answer": "Threads",
+    "title": "Threads (social network)",
+    "url": "https://en.wikipedia.org/wiki/Threads_(social_network)",
+    "extract": "Threads  is an American social media microblogging service operated by Meta Platforms under Instagram. Threads requires an Instagram account to use the service and features integration between the two platforms. Upon its launch in 2023, Threads became the fastest-growing consumer software application in history, gaining over 100 million users in its first five days and surpassing the record previously set by ChatGPT. As of June 16, 2026, Threads has over 500 million monthly active users. After Elon Musk's acquisition of Twitter in October 2022, Meta employees explored the concept of introducing text-based functionality to Instagram. This feature, known as Instagram Notes, was rolled out in December 2022. The company subsequently began developing a separate app focused on text-based posts. Development on Threads—internally known as \"Project 92\"—commenced in January 2023, with the platform officially launching on July 5, 2023. Threads immediately became available in 100 countries, but until December 14, 2023, had delayed its launch in the European Union as it waited for regulatory clarity from the European Commission regarding the service's data collection policies. "
+  },
+  {
+    "n": 25,
+    "id": "airfrance",
+    "answer": "Air France",
+    "title": "Air France",
+    "url": "https://en.wikipedia.org/wiki/Air_France",
+    "extract": "Air France (French pronunciation: [ɛːʁ fʁɑ̃s]; legally Société Air France, S.A.), stylised as AIRFRANCE, is the flag carrier of France. The airline is a subsidiary of the Air France–KLM Group and is one of the founding members of the SkyTeam airline alliance. As of 2013, Air France served 29 destinations in France and operates worldwide scheduled passenger and cargo services to 201 destinations in 78 countries (93 including overseas departments and territories of France) and also carried 46,803,000 passengers in 2019. The airline maintains its global and domestic hub at Charles de Gaulle Airport. Air France's corporate headquarters, previously in Montparnasse, Paris, are located at the Roissypôle complex on the grounds of Charles de Gaulle Airport, north of Paris. Tracing its origins back to the 1910s, Air France was formed on 30 August 1933 through the merger of five existing airlines in France. During the Cold War, from 1950 until 1990, it was one of the three main Allied scheduled airlines operating in Germany at West Berlin's Tempelhof and Tegel airports. In 1990, it acquired the operations of French domestic carrier Air Inter and international rival UTA – Union de Transports Aériens. It merged with KLM to form Air France–KLM in 2003. In 2018, Air France and its regional subsidiary Hop carried 51.4 million passengers. Air France operates a mixed fleet of Airbus and Boeing wide-body jets on long-haul routes, and uses Airbus A320 family narrow-body aircraft on short-haul ro"
+  },
+  {
+    "n": 26,
+    "id": "mitsubishi",
+    "answer": "Mitsubishi",
+    "title": "Mitsubishi",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi",
+    "extract": "Mitsubishi Group (三菱グループ, Mitsubishi Gurūpu) is a group of autonomous Japanese multinational companies. Founded by Iwasaki Yatarō in 1870, the Mitsubishi Group traces its origins to the Mitsubishi zaibatsu, a unified company that existed from 1870 to 1946. The company, along with other major zaibatsu, was disbanded during the occupation of Japan following World War II by the order of the Allies. Despite the dissolution, the former constituent companies continue to share the Mitsubishi brand and trademark. While the group of companies engages in limited business cooperation, most notably through monthly \"Friday Conference\" executive meetings, they remain formally independent and are not under common control. The three main entities (gosanke) are MUFG (the largest bank in Japan), Mitsubishi Corporation (a general trading company), and Mitsubishi Heavy Industries (a diversified manufacturing company). A 2020 estimate concluded that all the Mitsubishi companies combined generate 7.7% of the total revenue of all publicly traded companies in Japan, and the group's assets amount to 433 trillion yen. "
+  },
+  {
+    "n": 27,
+    "id": "vimeo",
+    "answer": "Vimeo",
+    "title": "Vimeo",
+    "url": "https://en.wikipedia.org/wiki/Vimeo",
+    "extract": "Vimeo ( VIM-ee-oh) is an American video hosting, sharing, and services provider founded in 2004 and headquartered in New York City. Vimeo focuses on the delivery of high-definition video across a range of devices and operates on a software as a service (SaaS) business model. The platform provides tools for video creation, editing, and broadcasting along with enterprise software solutions and the means for video professionals to connect with clients and other professionals. As of December 2021, the site had 260 million users, with around 1.6 million subscribers to its services. The site was initially built by Jake Lodwick and Zach Klein in 2004 as a skunkworks project of CollegeHumor, taking inspiration from the photo sharing site Flickr launched earlier that year by Ludicorp. The project was organized as a division of CollegeHumor's parent, Connected Ventures, a startup formed by Ricky Van Veen, Josh Abramson, Lodwick and Klein. IAC acquired a 51% controlling stake in Connected Ventures in August 2006 for US$21 million. Following the acquisition of YouTube by Google less than three months later for over US$1.65 billion, IAC directed more effort into Vimeo. Lodwick and Klein both departed by 2008 and IAC implemented a more corporate-focused structure to build out Vimeo's services. In May 2021, Vimeo became a standalone public company. However, in September 2025, Bending Spoons announced a $1.38 billion all-cash deal to take Vimeo private, which finalized in November."
+  },
+  {
+    "n": 28,
+    "id": "maserati",
+    "answer": "Maserati",
+    "title": "Maserati",
+    "url": "https://en.wikipedia.org/wiki/Maserati",
+    "extract": "Maserati S.p.A. (Italian: [mazeˈraːti]) is an Italian luxury car manufacturer. Established on 1 December 1914 in Bologna, Italy, the company's headquarters are now in Modena, and its emblem is a trident. The company has been owned by Stellantis since 2021. "
+  },
+  {
+    "n": 29,
+    "id": "pandora",
+    "answer": "Pandora",
+    "title": "Pandora (service)",
+    "url": "https://en.wikipedia.org/wiki/Pandora_(service)",
+    "extract": "Pandora is an American subscription-based music streaming service owned by the broadcasting corporation SiriusXM that is based in Oakland, California, United States. The service carries a focus on recommendations based on the \"Music Genome Project\", which is a means of classifying individual songs by musical traits such as genres and shared instrumentation. The service originally launched in the consumer market as an internet radio service that would generate personalized channels based on these traits as well as specific tracks liked by the user; this service is available in an advertising-supported tier and additionally a subscription-based version. In 2017, the service launched Pandora Premium, which is an on-demand version of the service more in line with contemporary competitors. The company was founded in 2000 as Savage Beast Technologies, and initially conceived as a business-to-business company licensing the Music Genome Project to retailers as a  recommendation platform. In 2005, the company shifted its focus to the consumer market by launching Pandora as an internet radio product. Pandora is a freemium service; basic features are free with advertisements or limitations, while additional features, such as improved streaming quality, music downloads and offline channels are offered via paid subscriptions. In February 2019, SiriusXM acquired Pandora for $3.5 billion in stock. In 2021, Pandora had about 55.9 million active monthly users, and 6.4 million subscribers. As "
+  },
+  {
+    "n": 30,
+    "id": "klarna",
+    "answer": "Klarna",
+    "title": "Klarna",
+    "url": "https://en.wikipedia.org/wiki/Klarna",
+    "extract": "Klarna Group plc is a Swedish financial technology company and digital bank. Founded in 2005 in Stockholm, Sweden, Klarna provides digital payments, short-term consumer credit, cards, banking services and merchant tools for online and in-store commerce. It is listed on the New York Stock Exchange and is best known for buy now, pay later payment products. Klarna Bank AB, the group's Swedish banking subsidiary, is authorized as a bank and supervised by the Swedish Financial Supervisory Authority. It provides financial services in the European Economic Area under European Union banking rules as well as areas outside the EEA, including in the United States and the United Kingdom, through local subsidiaries. As of 2026, Klarna reported more than 119 million active consumers, more than one million merchants, 3.4 million transactions per day and operations across 26 countries. "
+  },
+  {
+    "n": 31,
+    "id": "singaporeairlines",
+    "answer": "Singapore Airlines",
+    "title": "Singapore Airlines",
+    "url": "https://en.wikipedia.org/wiki/Singapore_Airlines",
+    "extract": "Singapore Airlines Limited is the flag carrier of Singapore with its hub located at Changi Airport. The airline flies a diverse fleet of 160 Airbus and Boeing passenger and freighter aircraft. Historically, it was the launch customer for the Airbus A380—the world's largest passenger aircraft—and the Boeing 787-10, as well as the first operator of the ultra-long-range version of the Airbus A350-900. The airline has been a member of Star Alliance since April 2000, and ranks amongst the top 15 carriers worldwide in terms of revenue passenger kilometres and international passengers carried. Singapore Airlines Group has more than 20 subsidiaries, including numerous airline-related businesses. SIA Engineering Company handles maintenance, repair and overhaul (MRO) operations across nine countries, while Singapore Airlines Cargo manages the group's freighter fleet and cargo-hold capacity. Scoot, a wholly owned subsidiary, operates as a low-cost carrier. The airline is also notable for highlighting the \"Singapore Girl\" as its central figure in its corporate branding. The airline is widely recognised for its service quality. It is certified as a 5-star airline and has been ranked as the world's best airline by Skytrax six times. It also frequently appears at the top of corporate rankings such as Fortune's 2026 World’s Most Admired Companies list, where it ranked 24th overall across all industries and first in the airline category. "
+  },
+  {
+    "n": 32,
+    "id": "revolut",
+    "answer": "Revolut",
+    "title": "Revolut",
+    "url": "https://en.wikipedia.org/wiki/Revolut",
+    "extract": "Revolut Group Holdings Ltd, known as Revolut and in select territories as Revolut Bank, is a British multinational neobank and financial technology company headquartered in London, England. It was founded in July 2015 by Nik Storonsky and Vlad Yatsenko. The company offers free and subscription‑based digital banking services, primarily through a mobile app. "
+  },
+  {
+    "n": 33,
+    "id": "mastodon",
+    "answer": "Mastodon",
+    "title": "Mastodon (social network)",
+    "url": "https://en.wikipedia.org/wiki/Mastodon_(social_network)",
+    "extract": "Mastodon is a free and open-source software platform for decentralized social networking with microblogging features similar to Twitter. It operates as a federated network of independently managed servers that communicate using the ActivityPub protocol, allowing users to connect across different instances within the Fediverse. Each Mastodon instance establishes its own moderation policies and content guidelines, distinguishing it from centrally controlled social media platforms. First released in 2016 by Eugen Rochko, Mastodon has positioned itself as an alternative to mainstream social media, particularly for users seeking decentralized, community-driven spaces. The platform has experienced multiple surges in adoption, most notably following Twitter's acquisition by Elon Musk in 2022. It is part of a broader shift toward decentralized social networks, including Bluesky and Lemmy. Mastodon emphasizes user privacy and moderation flexibility, offering features such as granular post visibility controls, content warning options, and local community-driven moderation. The software is written in Ruby on Rails and Node.js, with a web interface built using React and Redux. It is interoperable with other ActivityPub-based platforms, such as Threads, and supports various third-party applications on desktop and mobile devices."
+  },
+  {
+    "n": 34,
+    "id": "boeing",
+    "answer": "Boeing",
+    "title": "Boeing",
+    "url": "https://en.wikipedia.org/wiki/Boeing",
+    "extract": "The Boeing Company ( BO-ing) is an American multinational corporation that designs and manufactures airplanes, rotorcraft, rockets, satellites, and missiles worldwide. The company also provides leasing and product support services. Boeing is among the largest global aerospace manufacturers; it is the fourth-largest defense contractor in the world based on 2022 revenue and is the largest exporter in the United States by dollar value. Boeing was founded in 1916 by William E. Boeing in Seattle, Washington. The present corporation is the result of the Boeing acquisition of McDonnell Douglas on August 1, 1997. The Boeing Company's corporate headquarters is located in the Crystal City neighborhood of Arlington County, Virginia, near Washington, DC. The company is organized into three primary divisions: Boeing Commercial Airplanes (BCA), Boeing Defense, Space & Security (BDS), and Boeing Global Services (BGS). In 2021, Boeing recorded $62.3 billion in sales. Boeing is ranked 54th on the Fortune 500 list (2020), and ranked 121st on the Fortune Global 500 list (2020)."
+  },
+  {
+    "n": 35,
+    "id": "oneplus",
+    "answer": "OnePlus",
+    "title": "OnePlus",
+    "url": "https://en.wikipedia.org/wiki/OnePlus",
+    "extract": "OnePlus Technology (Shenzhen) Co., Ltd. (Chinese: 一加科技; pinyin: Yījiā Kējì; lit. 'one plus technology'), doing business as OnePlus, is a Chinese consumer electronics manufacturer headquartered in Shenzhen, Guangdong, China. It is a subsidiary of Oppo. OnePlus was founded by Pete Lau and Carl Pei on 16 December 2013 to develop a high-end flagship smartphone running Cyanogen OS that would come to be known as the OnePlus One. OnePlus would continue to release smartphones afterwards. In 2020, OnePlus released the OnePlus Nord, its first mid-range smartphone since the OnePlus X in 2015. Pei would oversee the design and marketing of OnePlus' products until his departure from the company in October 2020, going on to found the consumer electronics manufacturer Nothing."
+  },
+  {
+    "n": 36,
+    "id": "corsair",
+    "answer": "Corsair",
+    "title": "Corsair Gaming",
+    "url": "https://en.wikipedia.org/wiki/Corsair_Gaming",
+    "extract": "Corsair Gaming, Inc. (stylized as CORSAIR) is an American computer peripherals and gaming brand headquartered in Milpitas, California. Previously known as Corsair Components and Corsair Memory, it was incorporated in California in January 1994 originally as Corsair Microsystems and reincorporated in Delaware in 2007. The company designs and sells a range of computer products, including high-speed DRAM modules, power supplies (PSUs), USB flash drives, CPU/GPU and case cooling, gaming peripherals (such as keyboards and computer mice), computer cases, solid-state drives (SSDs), and speakers. It leases a production facility in Taoyuan City, Taiwan, for assembly, testing and packaging of select products, with distribution centers in North America, Europe, and Asia and sales and marketing offices in major markets worldwide. It trades under the ticker symbol CRSR on the NASDAQ stock exchange. Lockdown orders associated with the COVID-19 pandemic, and a rise in demand for computing equipment, including the computer gaming sector, led to a significant short-term increase in Corsair's revenue."
+  },
+  {
+    "n": 37,
+    "id": "xiaomi",
+    "answer": "Xiaomi",
+    "title": "Xiaomi",
+    "url": "https://en.wikipedia.org/wiki/Xiaomi",
+    "extract": "Xiaomi Corporation (; Chinese: 小米; pinyin: Xiǎomǐ) is a Chinese multinational corporation and technology company headquartered in Beijing, China. It is best known for its consumer electronics, software, and electric vehicles. It is the third-largest smartphone seller in the world as of 2025, behind Apple and Samsung, most of which run on the Xiaomi HyperOS (former MIUI) operating system. It has 771.9 million global monthly active users, as of December 2026. The company is ranked 232nd and is the youngest company on the Fortune Global 500. It has been called the \"Apple of China\". Xiaomi was founded in 2010 in Beijing by Lei Jun along with six associates. Lei had worked at Kingsoft as an executive and been involved in the founding and management of Joyo.com, the latter of which was sold to Amazon for $75 million in 2004. In August 2011, Xiaomi released its first smartphone and by 2014 it had the largest market share of smartphones sold in China. Initially the company only sold its products online; however, it later opened brick and mortar stores. By 2015, it was developing a wide range of consumer electronics. In 2020, the company sold 149.4 million smartphones and MIUI had over 500 million monthly active users. As of August 2024, Xiaomi is the second-largest seller of smartphones worldwide, with a market share of about 12%, according to Counterpoint. It has come up with its own range of wearable items. It also is a major manufacturer of appliances including televisions, flashl"
+  },
+  {
+    "n": 38,
+    "id": "raspberrypi",
+    "answer": "Raspberry Pi",
+    "title": "Raspberry Pi",
+    "url": "https://en.wikipedia.org/wiki/Raspberry_Pi",
+    "extract": "Raspberry Pi ( PY) is a series of small single-board computers (SBCs) originally developed in the United Kingdom by the Raspberry Pi Foundation in collaboration with Broadcom. To commercialize the product and support its growing demand, the Foundation established a commercial entity, now known as Raspberry Pi Holdings. The Raspberry Pi was originally created to help teach computer science in schools worldwide, but gained popularity for many other uses for its low cost, high performance, compact size, and flexibility. It is now used in areas such as industrial automation, robotics, home automation, IoT devices, and hobbyist projects. The company's products range from simple microcontrollers to computers that the company markets as being powerful enough to be used as a general purpose PC. Computers are built around a custom designed system on a chip and offer features such as HDMI video/audio output, USB ports, wireless networking, GPIO pins, and up to 16 GB of RAM. Storage is typically provided via microSD cards. In 2015, the Raspberry Pi surpassed the ZX Spectrum as the best-selling British computer of all time. As of March 2026, over 75 million units had been sold. "
+  },
+  {
+    "n": 39,
+    "id": "justeat",
+    "answer": "Just Eat",
+    "title": "Just Eat",
+    "url": "https://en.wikipedia.org/wiki/Just_Eat",
+    "extract": "Just Eat is an online food order and delivery platform. It was founded in 2001 in Kolding, Denmark, as a food delivery company, and later headquartered in London, United Kingdom, from 2006 (as Just Eat plc) until it was purchased by Netherlands-based Takeaway.com in 2020 forming Just Eat Takeaway.com. Just Eat acts as an intermediary between independent takeaway food outlets and customers. The service operates under the Just Eat brand name in seven countries. The platform enables customers to search for local takeaway restaurants, place orders and pay online, and to choose from pick-up or delivery options. The company Just Eat acquired SkipTheDishes in Canada and Menulog in Australia and New Zealand."
+  },
+  {
+    "n": 40,
+    "id": "dribbble",
+    "answer": "Dribbble",
+    "title": "Dribbble",
+    "url": "https://en.wikipedia.org/wiki/Dribbble",
+    "extract": "Dribbble is a self-promotion and social networking platform for digital designers. It serves as a design portfolio platform, jobs and recruiting site, and a platform for designers to share their work online. While Dribbble is a geographically distributed company with all employees being remote workers, its headquarters is located at Walnut Creek, California."
+  }
+]

@@ -1,0 +1,1805 @@
+{
+  "source": "deezer",
+  "from": [
+    "Billboard Year-End Hot 100 singles of 1995",
+    "Billboard Year-End Hot 100 singles of 1993",
+    "Billboard Year-End Hot 100 singles of 1997",
+    "Billboard Year-End Hot 100 singles of 1998",
+    "Billboard Year-End Hot 100 singles of 1999"
+  ],
+  "built": "2026-12-22",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Fix a tier that is clearly off with qp pool-edit.",
+  "items": [
+    {
+      "id": "i-swear",
+      "answer": "I Swear",
+      "tier": 1,
+      "wiki": "I Swear (film)",
+      "views": 107717,
+      "key": "4086654",
+      "artist": "All-4-One"
+    },
+    {
+      "id": "iris",
+      "answer": "Iris",
+      "tier": 1,
+      "wiki": "Iris (song)",
+      "views": 54085,
+      "key": "4290138",
+      "artist": "The Goo Goo Dolls"
+    },
+    {
+      "id": "gangsta-s-paradise",
+      "answer": "Gangsta's Paradise",
+      "tier": 1,
+      "wiki": "Gangsta's Paradise",
+      "views": 45183,
+      "key": "1584416372",
+      "artist": "Coolio"
+    },
+    {
+      "id": "bitter-sweet-symphony",
+      "answer": "Bitter Sweet Symphony",
+      "tier": 1,
+      "wiki": "Bitter Sweet Symphony",
+      "views": 43985,
+      "key": "398570642",
+      "artist": "The Verve"
+    },
+    {
+      "id": "baby-one-more-time",
+      "answer": "...Baby One More Time",
+      "tier": 1,
+      "wiki": "...Baby One More Time",
+      "views": 40422,
+      "key": "540175",
+      "artist": "Britney Spears"
+    },
+    {
+      "id": "kiss-me",
+      "answer": "Kiss Me",
+      "tier": 1,
+      "wiki": "Kiss Me (Sixpence None the Richer song)",
+      "views": 40377,
+      "key": "134116940",
+      "artist": "Sixpence None The Richer"
+    },
+    {
+      "id": "what-s-up",
+      "answer": "What's Up?",
+      "tier": 1,
+      "wiki": "What's Up? (4 Non Blondes song)",
+      "views": 38358,
+      "key": "2184743",
+      "artist": "4 Non Blondes"
+    },
+    {
+      "id": "macarena",
+      "answer": "Macarena",
+      "tier": 1,
+      "wiki": "Macarena",
+      "views": 37171,
+      "key": "990761",
+      "artist": "Los Del Río"
+    },
+    {
+      "id": "tears-in-heaven",
+      "answer": "Tears in Heaven",
+      "tier": 1,
+      "wiki": "Tears in Heaven",
+      "views": 35075,
+      "key": "1933842237",
+      "artist": "Eric Clapton"
+    },
+    {
+      "id": "wind-of-change",
+      "answer": "Wind of Change",
+      "tier": 1,
+      "wiki": "Wind of Change (Scorpions song)",
+      "views": 34061,
+      "key": "927900",
+      "artist": "Scorpions"
+    },
+    {
+      "id": "kiss-from-a-rose",
+      "answer": "Kiss from a Rose",
+      "tier": 1,
+      "wiki": "Kiss from a Rose",
+      "views": 32689,
+      "key": "730428",
+      "artist": "Seal"
+    },
+    {
+      "id": "november-rain",
+      "answer": "November Rain",
+      "tier": 1,
+      "wiki": "November Rain",
+      "views": 31571,
+      "key": "1999223997",
+      "artist": "Guns N' Roses"
+    },
+    {
+      "id": "nothing-compares-2-u",
+      "answer": "Nothing Compares 2 U",
+      "tier": 1,
+      "wiki": "Nothing Compares 2 U",
+      "views": 30692,
+      "key": "1787569267",
+      "artist": "Sinéad O'Connor"
+    },
+    {
+      "id": "blue-da-ba-dee",
+      "answer": "Blue (Da Ba Dee)",
+      "tier": 1,
+      "wiki": "Blue (Da Ba Dee)",
+      "views": 28477,
+      "key": "89629797",
+      "artist": "Eiffel 65"
+    },
+    {
+      "id": "my-heart-will-go-on",
+      "answer": "My Heart Will Go On",
+      "tier": 1,
+      "wiki": "My Heart Will Go On",
+      "views": 27448,
+      "key": "14552280",
+      "artist": "Céline Dion"
+    },
+    {
+      "id": "ordinary-world",
+      "answer": "Ordinary World",
+      "tier": 2,
+      "wiki": "Ordinary World (song)",
+      "views": 26888,
+      "key": "3130430",
+      "artist": "Duran Duran"
+    },
+    {
+      "id": "black-or-white",
+      "answer": "Black or White",
+      "tier": 1,
+      "wiki": "Black or White",
+      "views": 25679,
+      "key": "15593566",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "i-don-t-want-to-miss-a-thing",
+      "answer": "I Don't Want to Miss a Thing",
+      "tier": 1,
+      "wiki": "I Don't Want to Miss a Thing",
+      "views": 24528,
+      "key": "624823",
+      "artist": "Aerosmith"
+    },
+    {
+      "id": "return-of-the-mack",
+      "answer": "Return of the Mack",
+      "tier": 1,
+      "wiki": "Return of the Mack",
+      "views": 24359,
+      "key": "703748",
+      "artist": "Mark Morrison"
+    },
+    {
+      "id": "torn",
+      "answer": "Torn",
+      "tier": 1,
+      "wiki": "Torn (song)",
+      "views": 24256,
+      "key": "992131",
+      "artist": "Natalie Imbruglia"
+    },
+    {
+      "id": "i-want-it-that-way",
+      "answer": "I Want It That Way",
+      "tier": 1,
+      "wiki": "I Want It That Way",
+      "views": 24199,
+      "key": "13141170",
+      "artist": "Backstreet Boys"
+    },
+    {
+      "id": "don-t-look-back-in-anger",
+      "answer": "Don't Look Back in Anger",
+      "tier": 1,
+      "wiki": "Don't Look Back in Anger",
+      "views": 24120,
+      "key": "985722002",
+      "artist": "Oasis"
+    },
+    {
+      "id": "what-is-love",
+      "answer": "What Is Love",
+      "tier": 1,
+      "wiki": "What Is Love",
+      "views": 23785,
+      "key": "3786149242",
+      "artist": "Haddaway"
+    },
+    {
+      "id": "everything-i-do-i-do-it-for-you",
+      "answer": "(Everything I Do) I Do It for You",
+      "tier": 1,
+      "wiki": "(Everything I Do) I Do It for You",
+      "views": 22755,
+      "key": "457273802",
+      "artist": "Bryan Adams"
+    },
+    {
+      "id": "mmm-mmm-mmm-mmm",
+      "answer": "Mmm Mmm Mmm Mmm",
+      "tier": 2,
+      "wiki": "Mmm Mmm Mmm Mmm",
+      "views": 22608,
+      "key": "15606414",
+      "artist": "Crash Test Dummies"
+    },
+    {
+      "id": "california-love",
+      "answer": "California Love",
+      "tier": 2,
+      "wiki": "California Love",
+      "views": 22278,
+      "key": "87960517",
+      "artist": "2Pac"
+    },
+    {
+      "id": "enjoy-the-silence",
+      "answer": "Enjoy the Silence",
+      "tier": 2,
+      "wiki": "Enjoy the Silence",
+      "views": 22137,
+      "key": "68515055",
+      "artist": "Depeche Mode"
+    },
+    {
+      "id": "i-will-always-love-you",
+      "answer": "I Will Always Love You",
+      "tier": 1,
+      "wiki": "I Will Always Love You (Whitney Houston recording)",
+      "views": 21906,
+      "key": "7675403",
+      "artist": "Whitney Houston"
+    },
+    {
+      "id": "ice-ice-baby",
+      "answer": "Ice Ice Baby",
+      "tier": 1,
+      "wiki": "Ice Ice Baby",
+      "views": 21859,
+      "key": "2397026",
+      "artist": "Vanilla Ice"
+    },
+    {
+      "id": "losing-my-religion",
+      "answer": "Losing My Religion",
+      "tier": 1,
+      "wiki": "Losing My Religion",
+      "views": 21791,
+      "key": "136334560",
+      "artist": "R.E.M."
+    },
+    {
+      "id": "you-oughta-know",
+      "answer": "You Oughta Know",
+      "tier": 1,
+      "wiki": "You Oughta Know",
+      "views": 21569,
+      "key": "109843288",
+      "artist": "Alanis Morissette"
+    },
+    {
+      "id": "all-star",
+      "answer": "All Star",
+      "tier": 1,
+      "wiki": "All Star (song)",
+      "views": 21562,
+      "key": "917717",
+      "artist": "Smash Mouth"
+    },
+    {
+      "id": "no-scrubs",
+      "answer": "No Scrubs",
+      "tier": 1,
+      "wiki": "No Scrubs",
+      "views": 20740,
+      "key": "1075781",
+      "artist": "TLC"
+    },
+    {
+      "id": "under-the-bridge",
+      "answer": "Under the Bridge",
+      "tier": 1,
+      "wiki": "Under the Bridge",
+      "views": 20579,
+      "key": "785176",
+      "artist": "Red Hot Chili Peppers"
+    },
+    {
+      "id": "black-hole-sun",
+      "answer": "Black Hole Sun",
+      "tier": 1,
+      "wiki": "Black Hole Sun",
+      "views": 20507,
+      "key": "78631539",
+      "artist": "Soundgarden"
+    },
+    {
+      "id": "the-boy-is-mine",
+      "answer": "The Boy Is Mine",
+      "tier": 1,
+      "wiki": "The Boy Is Mine (Brandy and Monica song)",
+      "views": 20443,
+      "key": "662355",
+      "artist": "Brandy"
+    },
+    {
+      "id": "everybody-backstreet-s-back",
+      "answer": "Everybody (Backstreet's Back)",
+      "tier": 1,
+      "wiki": "Everybody (Backstreet's Back)",
+      "views": 20349,
+      "key": "15608663",
+      "artist": "Backstreet Boys"
+    },
+    {
+      "id": "wannabe",
+      "answer": "Wannabe",
+      "tier": 1,
+      "wiki": "Wannabe",
+      "views": 19408,
+      "key": "3133738",
+      "artist": "Spice Girls"
+    },
+    {
+      "id": "barbie-girl",
+      "answer": "Barbie Girl",
+      "tier": 1,
+      "wiki": "Barbie Girl",
+      "views": 19378,
+      "key": "1115044",
+      "artist": "Aqua"
+    },
+    {
+      "id": "life-is-a-highway",
+      "answer": "Life Is a Highway",
+      "tier": 2,
+      "wiki": "Life Is a Highway",
+      "views": 19368,
+      "key": "3182179",
+      "artist": "Tom Cochrane"
+    },
+    {
+      "id": "groove-is-in-the-heart",
+      "answer": "Groove Is in the Heart",
+      "tier": 1,
+      "wiki": "Groove Is in the Heart",
+      "views": 19320,
+      "key": "75070408",
+      "artist": "Deee-Lite"
+    },
+    {
+      "id": "u-can-t-touch-this",
+      "answer": "U Can't Touch This",
+      "tier": 1,
+      "wiki": "U Can't Touch This",
+      "views": 18895,
+      "key": "3136389",
+      "artist": "MC Hammer"
+    },
+    {
+      "id": "it-must-have-been-love",
+      "answer": "It Must Have Been Love",
+      "tier": 1,
+      "wiki": "It Must Have Been Love",
+      "views": 18781,
+      "key": "3098301",
+      "artist": "Roxette"
+    },
+    {
+      "id": "freedom-90",
+      "answer": "Freedom! '90",
+      "tier": 1,
+      "wiki": "Freedom! '90",
+      "views": 18759,
+      "key": "10392088",
+      "artist": "George Michael"
+    },
+    {
+      "id": "don-t-speak",
+      "answer": "Don't Speak",
+      "tier": 1,
+      "wiki": "Don't Speak",
+      "views": 18652,
+      "key": "24246391",
+      "artist": "No Doubt"
+    },
+    {
+      "id": "semi-charmed-life",
+      "answer": "Semi-Charmed Life",
+      "tier": 1,
+      "wiki": "Semi-Charmed Life",
+      "views": 17832,
+      "key": "685709",
+      "artist": "Third Eye Blind"
+    },
+    {
+      "id": "jump-around",
+      "answer": "Jump Around",
+      "tier": 1,
+      "wiki": "Jump Around",
+      "views": 17720,
+      "key": "1584589772",
+      "artist": "House Of Pain"
+    },
+    {
+      "id": "the-power-of-love",
+      "answer": "The Power of Love",
+      "tier": 2,
+      "wiki": "The Power of Love (Frankie Goes to Hollywood song)",
+      "views": 17691,
+      "key": "70627953",
+      "artist": "Céline Dion"
+    },
+    {
+      "id": "i-can-see-clearly-now",
+      "answer": "I Can See Clearly Now",
+      "tier": 2,
+      "wiki": "I Can See Clearly Now",
+      "views": 16704,
+      "key": "1023566",
+      "artist": "Jimmy Cliff"
+    },
+    {
+      "id": "livin-la-vida-loca",
+      "answer": "Livin' la Vida Loca",
+      "tier": 1,
+      "wiki": "Livin' la Vida Loca",
+      "views": 16598,
+      "key": "13704591",
+      "artist": "Ricky Martin"
+    },
+    {
+      "id": "1979",
+      "answer": "1979",
+      "tier": 2,
+      "wiki": "1979 (song)",
+      "views": 15953,
+      "key": "68976286",
+      "artist": "The Smashing Pumpkins"
+    },
+    {
+      "id": "the-rhythm-of-the-night",
+      "answer": "The Rhythm of the Night",
+      "tier": 1,
+      "wiki": "The Rhythm of the Night",
+      "views": 15883,
+      "key": "3413806581",
+      "artist": "Corona"
+    },
+    {
+      "id": "i-ll-be-there-for-you",
+      "answer": "I'll Be There for You",
+      "tier": 1,
+      "wiki": "I'll Be There for You (The Rembrandts song)",
+      "views": 15878,
+      "key": "6161511",
+      "artist": "The Rembrandts"
+    },
+    {
+      "id": "pretty-fly-for-a-white-guy",
+      "answer": "Pretty Fly (for a White Guy)",
+      "tier": 1,
+      "wiki": "Pretty Fly (For a White Guy)",
+      "views": 15208,
+      "key": "137233982",
+      "artist": "The Offspring"
+    },
+    {
+      "id": "it-was-a-good-day",
+      "answer": "It Was a Good Day",
+      "tier": 1,
+      "wiki": "It Was a Good Day",
+      "views": 15121,
+      "key": "3099876",
+      "artist": "Ice Cube"
+    },
+    {
+      "id": "more-than-words",
+      "answer": "More Than Words",
+      "tier": 1,
+      "wiki": "More Than Words",
+      "views": 14994,
+      "key": "1579730",
+      "artist": "Extreme"
+    },
+    {
+      "id": "genie-in-a-bottle",
+      "answer": "Genie in a Bottle",
+      "tier": 1,
+      "wiki": "Genie in a Bottle",
+      "views": 14946,
+      "key": "15627386",
+      "artist": "Christina Aguilera"
+    },
+    {
+      "id": "steal-my-sunshine",
+      "answer": "Steal My Sunshine",
+      "tier": 2,
+      "wiki": "Steal My Sunshine",
+      "views": 14755,
+      "key": "82682432",
+      "artist": "LEN"
+    },
+    {
+      "id": "you-are-not-alone",
+      "answer": "You Are Not Alone",
+      "tier": 2,
+      "wiki": "You Are Not Alone",
+      "views": 14505,
+      "key": "8164649",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "cotton-eye-joe",
+      "answer": "Cotton Eye Joe",
+      "tier": 2,
+      "wiki": "Cotton Eye Joe (Rednex song)",
+      "views": 14492,
+      "key": "419139102",
+      "artist": "Rednex"
+    },
+    {
+      "id": "that-s-the-way-love-goes",
+      "answer": "That's the Way Love Goes",
+      "tier": 2,
+      "wiki": "That's the Way Love Goes (Janet Jackson song)",
+      "views": 14442,
+      "key": "3501645",
+      "artist": "Janet Jackson"
+    },
+    {
+      "id": "return-to-innocence",
+      "answer": "Return to Innocence",
+      "tier": 2,
+      "wiki": "Return to Innocence",
+      "views": 13931,
+      "key": "3132752",
+      "artist": "Enigma"
+    },
+    {
+      "id": "runaway-train",
+      "answer": "Runaway Train",
+      "tier": 2,
+      "wiki": "Runaway Train (Soul Asylum song)",
+      "views": 13632,
+      "key": "857997",
+      "artist": "Soul Asylum"
+    },
+    {
+      "id": "i-can-t-make-you-love-me",
+      "answer": "I Can't Make You Love Me",
+      "tier": 2,
+      "wiki": "I Can't Make You Love Me",
+      "views": 13333,
+      "key": "3151933",
+      "artist": "Bonnie Raitt"
+    },
+    {
+      "id": "one-of-us",
+      "answer": "One of Us",
+      "tier": 2,
+      "wiki": "One of Us (Joan Osborne song)",
+      "views": 13304,
+      "key": "2463249",
+      "artist": "Joan Osborne"
+    },
+    {
+      "id": "i-m-too-sexy",
+      "answer": "I'm Too Sexy",
+      "tier": 1,
+      "wiki": "I'm Too Sexy",
+      "views": 13273,
+      "key": "2625962812",
+      "artist": "Right Said Fred"
+    },
+    {
+      "id": "how-do-i-live",
+      "answer": "How Do I Live",
+      "tier": 1,
+      "wiki": "How Do I Live",
+      "views": 13146,
+      "key": "75778882",
+      "artist": "LeAnn Rimes"
+    },
+    {
+      "id": "shiny-happy-people",
+      "answer": "Shiny Happy People",
+      "tier": 2,
+      "wiki": "Shiny Happy People",
+      "views": 12996,
+      "key": "136339500",
+      "artist": "R.E.M."
+    },
+    {
+      "id": "all-the-small-things",
+      "answer": "All the Small Things",
+      "tier": 1,
+      "wiki": "All the Small Things",
+      "views": 12803,
+      "key": "127354207",
+      "artist": "blink-182"
+    },
+    {
+      "id": "save-the-best-for-last",
+      "answer": "Save the Best for Last",
+      "tier": 2,
+      "wiki": "Save the Best for Last",
+      "views": 12726,
+      "key": "1121716",
+      "artist": "Vanessa Williams"
+    },
+    {
+      "id": "friday-i-m-in-love",
+      "answer": "Friday I'm in Love",
+      "tier": 2,
+      "wiki": "Friday I'm in Love",
+      "views": 12669,
+      "key": "409670382",
+      "artist": "The Cure"
+    },
+    {
+      "id": "ironic",
+      "answer": "Ironic",
+      "tier": 1,
+      "wiki": "Ironic (song)",
+      "views": 12580,
+      "key": "789250",
+      "artist": "Alanis Morissette"
+    },
+    {
+      "id": "your-woman",
+      "answer": "Your Woman",
+      "tier": 2,
+      "wiki": "Your Woman",
+      "views": 12573,
+      "key": "3802592782",
+      "artist": "White Town"
+    },
+    {
+      "id": "baby-i-love-your-way",
+      "answer": "Baby, I Love Your Way",
+      "tier": 2,
+      "wiki": "Baby, I Love Your Way",
+      "views": 12425,
+      "key": "846215",
+      "artist": "Big Mountain"
+    },
+    {
+      "id": "i-don-t-want-to-wait",
+      "answer": "I Don't Want to Wait",
+      "tier": 2,
+      "wiki": "I Don't Want to Wait",
+      "views": 12248,
+      "key": "3667834",
+      "artist": "Paula Cole"
+    },
+    {
+      "id": "achy-breaky-heart",
+      "answer": "Achy Breaky Heart",
+      "tier": 1,
+      "wiki": "Achy Breaky Heart",
+      "views": 12188,
+      "key": "921154",
+      "artist": "Billy Ray Cyrus"
+    },
+    {
+      "id": "rhythm-is-a-dancer",
+      "answer": "Rhythm Is a Dancer",
+      "tier": 2,
+      "wiki": "Rhythm Is a Dancer",
+      "views": 12159,
+      "key": "3785942552",
+      "artist": "SNAP!"
+    },
+    {
+      "id": "hold-on",
+      "answer": "Hold On",
+      "tier": 2,
+      "wiki": "Hold On (Wilson Phillips song)",
+      "views": 12085,
+      "key": "3090950",
+      "artist": "Wilson Phillips"
+    },
+    {
+      "id": "always",
+      "answer": "Always",
+      "tier": 2,
+      "wiki": "Always (Bon Jovi song)",
+      "views": 11967,
+      "key": "538586982",
+      "artist": "Bon Jovi"
+    },
+    {
+      "id": "don-t-let-go-love",
+      "answer": "Don't Let Go (Love)",
+      "tier": 2,
+      "wiki": "Don't Let Go (Love)",
+      "views": 11945,
+      "key": "772257",
+      "artist": "En Vogue"
+    },
+    {
+      "id": "heart-shaped-box",
+      "answer": "Heart-Shaped Box",
+      "tier": 2,
+      "wiki": "Heart-Shaped Box",
+      "views": 11887,
+      "key": "70466227",
+      "artist": "Nirvana"
+    },
+    {
+      "id": "you-re-still-the-one",
+      "answer": "You're Still the One",
+      "tier": 1,
+      "wiki": "You're Still the One",
+      "views": 11851,
+      "key": "731732292",
+      "artist": "Shania Twain"
+    },
+    {
+      "id": "closing-time",
+      "answer": "Closing Time",
+      "tier": 2,
+      "wiki": "Closing Time (Semisonic song)",
+      "views": 11810,
+      "key": "546248912",
+      "artist": "Semisonic"
+    },
+    {
+      "id": "no-diggity",
+      "answer": "No Diggity",
+      "tier": 1,
+      "wiki": "No Diggity",
+      "views": 11608,
+      "key": "916496",
+      "artist": "Blackstreet"
+    },
+    {
+      "id": "come-undone",
+      "answer": "Come Undone",
+      "tier": 2,
+      "wiki": "Come Undone (Duran Duran song)",
+      "views": 11562,
+      "key": "3166606",
+      "artist": "Duran Duran"
+    },
+    {
+      "id": "how-bizarre",
+      "answer": "How Bizarre",
+      "tier": 2,
+      "wiki": "How Bizarre",
+      "views": 11506,
+      "key": "83924705",
+      "artist": "OMC"
+    },
+    {
+      "id": "regulate",
+      "answer": "Regulate",
+      "tier": 2,
+      "wiki": "Regulate (song)",
+      "views": 11485,
+      "key": "953902",
+      "artist": "Warren G"
+    },
+    {
+      "id": "the-sign",
+      "answer": "The Sign",
+      "tier": 1,
+      "wiki": "The Sign (song)",
+      "views": 11447,
+      "key": "93851026",
+      "artist": "Ace of Base"
+    },
+    {
+      "id": "praise-you",
+      "answer": "Praise You",
+      "tier": 2,
+      "wiki": "Praise You",
+      "views": 11259,
+      "key": "15686777",
+      "artist": "Fatboy Slim"
+    },
+    {
+      "id": "i-got-5-on-it",
+      "answer": "I Got 5 on It",
+      "tier": 2,
+      "wiki": "I Got 5 on It",
+      "views": 11090,
+      "key": "3638823802",
+      "artist": "Luniz"
+    },
+    {
+      "id": "all-i-wanna-do",
+      "answer": "All I Wanna Do",
+      "tier": 2,
+      "wiki": "All I Wanna Do (Sheryl Crow song)",
+      "views": 11067,
+      "key": "922014",
+      "artist": "Sheryl Crow"
+    },
+    {
+      "id": "streets-of-philadelphia",
+      "answer": "Streets of Philadelphia",
+      "tier": 2,
+      "wiki": "Streets of Philadelphia",
+      "views": 10956,
+      "key": "552942362",
+      "artist": "Bruce Springsteen"
+    },
+    {
+      "id": "i-touch-myself",
+      "answer": "I Touch Myself",
+      "tier": 2,
+      "wiki": "I Touch Myself",
+      "views": 10950,
+      "key": "3152715",
+      "artist": "Divinyls"
+    },
+    {
+      "id": "fields-of-gold",
+      "answer": "Fields of Gold",
+      "tier": 2,
+      "wiki": "Fields of Gold",
+      "views": 10754,
+      "key": "2525867",
+      "artist": "Sting"
+    },
+    {
+      "id": "o-p-p",
+      "answer": "O.P.P.",
+      "tier": 2,
+      "wiki": "O.P.P. (song)",
+      "views": 10740,
+      "key": "1584432772",
+      "artist": "Naughty By Nature"
+    },
+    {
+      "id": "can-you-feel-the-love-tonight",
+      "answer": "Can You Feel the Love Tonight",
+      "tier": 1,
+      "wiki": "Can You Feel the Love Tonight",
+      "views": 10703,
+      "key": "81105460",
+      "artist": "Elton John"
+    },
+    {
+      "id": "hypnotize",
+      "answer": "Hypnotize",
+      "tier": 2,
+      "wiki": "Hypnotize (The Notorious B.I.G. song)",
+      "views": 10497,
+      "key": "3616651",
+      "artist": "The Notorious B.I.G."
+    },
+    {
+      "id": "all-that-she-wants",
+      "answer": "All That She Wants",
+      "tier": 2,
+      "wiki": "All That She Wants",
+      "views": 10495,
+      "key": "94676692",
+      "artist": "Ace of Base"
+    },
+    {
+      "id": "show-me-love",
+      "answer": "Show Me Love",
+      "tier": 2,
+      "wiki": "Show Me Love (Robin S. song)",
+      "views": 10392,
+      "key": "6628158",
+      "artist": "Robin S"
+    },
+    {
+      "id": "stay-i-missed-you",
+      "answer": "Stay (I Missed You)",
+      "tier": 2,
+      "wiki": "Stay (I Missed You)",
+      "views": 10239,
+      "key": "393731742",
+      "artist": "Lisa Loeb"
+    },
+    {
+      "id": "missing",
+      "answer": "Missing",
+      "tier": 2,
+      "wiki": "Missing (Everything but the Girl song)",
+      "views": 10141,
+      "key": "1787737867",
+      "artist": "Everything But The Girl"
+    },
+    {
+      "id": "un-break-my-heart",
+      "answer": "Un-Break My Heart",
+      "tier": 2,
+      "wiki": "Un-Break My Heart",
+      "views": 10140,
+      "key": "67163992",
+      "artist": "Toni Braxton"
+    },
+    {
+      "id": "fastlove",
+      "answer": "Fastlove",
+      "tier": 2,
+      "wiki": "Fastlove",
+      "views": 10000,
+      "key": "1837587107",
+      "artist": "George Michael"
+    },
+    {
+      "id": "i-have-nothing",
+      "answer": "I Have Nothing",
+      "tier": 2,
+      "wiki": "I Have Nothing",
+      "views": 9644,
+      "key": "7675404",
+      "artist": "Whitney Houston"
+    },
+    {
+      "id": "end-of-the-road",
+      "answer": "End of the Road",
+      "tier": 2,
+      "wiki": "End of the Road (Boyz II Men song)",
+      "views": 9611,
+      "key": "2426056",
+      "artist": "Boyz II Men"
+    },
+    {
+      "id": "breakfast-at-tiffany-s",
+      "answer": "Breakfast at Tiffany's",
+      "tier": 2,
+      "wiki": "Breakfast at Tiffany's (song)",
+      "views": 9608,
+      "key": "2315711",
+      "artist": "Deep Blue Something"
+    },
+    {
+      "id": "just-a-girl",
+      "answer": "Just a Girl",
+      "tier": 2,
+      "wiki": "Just a Girl",
+      "views": 9579,
+      "key": "24246271",
+      "artist": "No Doubt"
+    },
+    {
+      "id": "here-comes-the-hotstepper",
+      "answer": "Here Comes the Hotstepper",
+      "tier": 2,
+      "wiki": "Here Comes the Hotstepper",
+      "views": 9553,
+      "key": "13211888",
+      "artist": "Ini Kamoze"
+    },
+    {
+      "id": "man-i-feel-like-a-woman",
+      "answer": "Man! I Feel Like a Woman!",
+      "tier": 1,
+      "wiki": "Man! I Feel Like a Woman!",
+      "views": 9552,
+      "key": "537991732",
+      "artist": "Shania Twain"
+    },
+    {
+      "id": "basket-case",
+      "answer": "Basket Case",
+      "tier": 1,
+      "wiki": "Basket Case (song)",
+      "views": 9391,
+      "key": "678044",
+      "artist": "Green Day"
+    },
+    {
+      "id": "lightning-crashes",
+      "answer": "Lightning Crashes",
+      "tier": 2,
+      "wiki": "Lightning Crashes",
+      "views": 9343,
+      "key": "2523713",
+      "artist": "Live"
+    },
+    {
+      "id": "the-one-and-only",
+      "answer": "The One and Only",
+      "tier": 4,
+      "wiki": "The One and Only (song)",
+      "views": 9340,
+      "key": "1787674467",
+      "artist": "Chesney Hawkes"
+    },
+    {
+      "id": "ready-or-not",
+      "answer": "Ready or Not",
+      "tier": 2,
+      "wiki": "Ready or Not (Fugees song)",
+      "views": 9333,
+      "key": "869547",
+      "artist": "Fugees"
+    },
+    {
+      "id": "one-headlight",
+      "answer": "One Headlight",
+      "tier": 2,
+      "wiki": "One Headlight",
+      "views": 9245,
+      "key": "2193499",
+      "artist": "The Wallflowers"
+    },
+    {
+      "id": "she-s-so-high",
+      "answer": "She's So High",
+      "tier": 2,
+      "wiki": "She's So High",
+      "views": 9190,
+      "key": "623469",
+      "artist": "Tal Bachman"
+    },
+    {
+      "id": "i-love-you-always-forever",
+      "answer": "I Love You Always Forever",
+      "tier": 2,
+      "wiki": "I Love You Always Forever",
+      "views": 9171,
+      "key": "846048",
+      "artist": "Donna Lewis"
+    },
+    {
+      "id": "one-week",
+      "answer": "One Week",
+      "tier": 2,
+      "wiki": "One Week (song)",
+      "views": 9117,
+      "key": "13805977",
+      "artist": "Barenaked Ladies"
+    },
+    {
+      "id": "the-humpty-dance",
+      "answer": "The Humpty Dance",
+      "tier": 2,
+      "wiki": "The Humpty Dance",
+      "views": 9003,
+      "key": "1584428782",
+      "artist": "Digital Underground"
+    },
+    {
+      "id": "epic",
+      "answer": "Epic",
+      "tier": 3,
+      "wiki": "Epic (Faith No More song)",
+      "views": 8948,
+      "key": "3590156",
+      "artist": "Faith No More"
+    },
+    {
+      "id": "truly-madly-deeply",
+      "answer": "Truly Madly Deeply",
+      "tier": 2,
+      "wiki": "Truly Madly Deeply (song)",
+      "views": 8689,
+      "key": "2167986",
+      "artist": "Savage Garden"
+    },
+    {
+      "id": "good-vibrations",
+      "answer": "Good Vibrations",
+      "tier": 3,
+      "wiki": "Good Vibrations (Marky Mark and the Funky Bunch song)",
+      "views": 8613,
+      "key": "720608682",
+      "artist": "Marky Mark And The Funky Bunch"
+    },
+    {
+      "id": "always-be-my-baby",
+      "answer": "Always Be My Baby",
+      "tier": 2,
+      "wiki": "Always Be My Baby",
+      "views": 8588,
+      "key": "1012940",
+      "artist": "Mariah Carey"
+    },
+    {
+      "id": "it-ain-t-over-til-it-s-over",
+      "answer": "It Ain't Over 'til It's Over",
+      "tier": 3,
+      "wiki": "It Ain't Over 'til It's Over",
+      "views": 8578,
+      "key": "3151232",
+      "artist": "Lenny Kravitz"
+    },
+    {
+      "id": "i-ll-stand-by-you",
+      "answer": "I'll Stand by You",
+      "tier": 3,
+      "wiki": "I'll Stand by You",
+      "views": 8544,
+      "key": "3590282",
+      "artist": "Pretenders"
+    },
+    {
+      "id": "be-my-lover",
+      "answer": "Be My Lover",
+      "tier": 3,
+      "wiki": "Be My Lover (La Bouche song)",
+      "views": 8489,
+      "key": "4096754",
+      "artist": "La Bouche"
+    },
+    {
+      "id": "two-princes",
+      "answer": "Two Princes",
+      "tier": 2,
+      "wiki": "Two Princes",
+      "views": 8470,
+      "key": "831294",
+      "artist": "Spin Doctors"
+    },
+    {
+      "id": "i-want-you-back",
+      "answer": "I Want You Back",
+      "tier": 3,
+      "wiki": "I Want You Back (NSYNC song)",
+      "views": 8296,
+      "key": "1022536",
+      "artist": "*NSYNC"
+    },
+    {
+      "id": "would-i-lie-to-you",
+      "answer": "Would I Lie to You?",
+      "tier": 4,
+      "wiki": "Would I Lie to You? (Charles & Eddie song)",
+      "views": 8219,
+      "key": "1806786907",
+      "artist": "Charles & Eddie"
+    },
+    {
+      "id": "shine",
+      "answer": "Shine",
+      "tier": 3,
+      "wiki": "Shine (Collective Soul song)",
+      "views": 8151,
+      "key": "1444387612",
+      "artist": "Collective Soul"
+    },
+    {
+      "id": "ray-of-light",
+      "answer": "Ray of Light",
+      "tier": 3,
+      "wiki": "Ray of Light (song)",
+      "views": 8018,
+      "key": "778704",
+      "artist": "Madonna"
+    },
+    {
+      "id": "back-for-good",
+      "answer": "Back for Good",
+      "tier": 3,
+      "wiki": "Back for Good (song)",
+      "views": 7947,
+      "key": "848836952",
+      "artist": "Take That"
+    },
+    {
+      "id": "tha-crossroads",
+      "answer": "Tha Crossroads",
+      "tier": 3,
+      "wiki": "Tha Crossroads",
+      "views": 7946,
+      "key": "134651738",
+      "artist": "Bone Thugs-N-Harmony"
+    },
+    {
+      "id": "come-out-and-play",
+      "answer": "Come Out and Play",
+      "tier": 3,
+      "wiki": "Come Out and Play (The Offspring song)",
+      "views": 7754,
+      "key": "378299591",
+      "artist": "The Offspring"
+    },
+    {
+      "id": "my-own-worst-enemy",
+      "answer": "My Own Worst Enemy",
+      "tier": 3,
+      "wiki": "My Own Worst Enemy (song)",
+      "views": 7708,
+      "key": "967040",
+      "artist": "Lit"
+    },
+    {
+      "id": "too-close",
+      "answer": "Too Close",
+      "tier": 3,
+      "wiki": "Too Close (Next song)",
+      "views": 7626,
+      "key": "1043576",
+      "artist": "Next"
+    },
+    {
+      "id": "slide",
+      "answer": "Slide",
+      "tier": 3,
+      "wiki": "Slide (Goo Goo Dolls song)",
+      "views": 7596,
+      "key": "2680857",
+      "artist": "The Goo Goo Dolls"
+    },
+    {
+      "id": "only-wanna-be-with-you",
+      "answer": "Only Wanna Be with You",
+      "tier": 3,
+      "wiki": "Only Wanna Be with You",
+      "views": 7595,
+      "key": "4086676",
+      "artist": "Hootie & The Blowfish"
+    },
+    {
+      "id": "doo-wop-that-thing",
+      "answer": "Doo Wop (That Thing)",
+      "tier": 3,
+      "wiki": "Doo Wop (That Thing)",
+      "views": 7535,
+      "key": "15586242",
+      "artist": "Lauryn Hill"
+    },
+    {
+      "id": "poison",
+      "answer": "Poison",
+      "tier": 3,
+      "wiki": "Poison (Bell Biv DeVoe song)",
+      "views": 7507,
+      "key": "765887552",
+      "artist": "Bell Biv DeVoe"
+    },
+    {
+      "id": "the-freshmen",
+      "answer": "The Freshmen",
+      "tier": 3,
+      "wiki": "The Freshmen (song)",
+      "views": 7500,
+      "key": "15397348",
+      "artist": "The Verve Pipe"
+    },
+    {
+      "id": "boom-boom-boom-boom",
+      "answer": "Boom, Boom, Boom, Boom!!",
+      "tier": 3,
+      "wiki": "Boom, Boom, Boom, Boom!!",
+      "views": 7482,
+      "key": "1802253167",
+      "artist": "Vengaboys"
+    },
+    {
+      "id": "big-poppa",
+      "answer": "Big Poppa",
+      "tier": 3,
+      "wiki": "Big Poppa",
+      "views": 7463,
+      "key": "3616650",
+      "artist": "The Notorious B.I.G."
+    },
+    {
+      "id": "to-be-with-you",
+      "answer": "To Be with You",
+      "tier": 3,
+      "wiki": "To Be with You",
+      "views": 7459,
+      "key": "394510092",
+      "artist": "Mr. Big"
+    },
+    {
+      "id": "this-is-how-we-do-it",
+      "answer": "This Is How We Do It",
+      "tier": 2,
+      "wiki": "This Is How We Do It",
+      "views": 7452,
+      "key": "2522953",
+      "artist": "Montell Jordan"
+    },
+    {
+      "id": "jump",
+      "answer": "Jump",
+      "tier": 2,
+      "wiki": "Jump (Kris Kross song)",
+      "views": 7427,
+      "key": "1056838",
+      "artist": "Kris Kross"
+    },
+    {
+      "id": "if-you-had-my-love",
+      "answer": "If You Had My Love",
+      "tier": 3,
+      "wiki": "If You Had My Love",
+      "views": 7358,
+      "key": "15475926",
+      "artist": "Jennifer Lopez"
+    },
+    {
+      "id": "c-est-la-vie",
+      "answer": "C'est la Vie",
+      "tier": 3,
+      "wiki": "C'est la Vie (B*Witched song)",
+      "views": 7314,
+      "key": "13146474",
+      "artist": "B*Witched"
+    },
+    {
+      "id": "crush",
+      "answer": "Crush",
+      "tier": 3,
+      "wiki": "Crush (Jennifer Paige song)",
+      "views": 7105,
+      "key": "67576433",
+      "artist": "Jennifer Paige"
+    },
+    {
+      "id": "no-rain",
+      "answer": "No Rain",
+      "tier": 3,
+      "wiki": "No Rain",
+      "views": 7087,
+      "key": "3364368",
+      "artist": "Blind Melon"
+    },
+    {
+      "id": "say-you-ll-be-there",
+      "answer": "Say You'll Be There",
+      "tier": 2,
+      "wiki": "Say You'll Be There",
+      "views": 7076,
+      "key": "3133739",
+      "artist": "Spice Girls"
+    },
+    {
+      "id": "men-in-black",
+      "answer": "Men in Black",
+      "tier": 2,
+      "wiki": "Men in Black (song)",
+      "views": 7030,
+      "key": "626417",
+      "artist": "Will Smith"
+    },
+    {
+      "id": "together-again",
+      "answer": "Together Again",
+      "tier": 3,
+      "wiki": "Together Again (Janet Jackson song)",
+      "views": 6989,
+      "key": "1939641407",
+      "artist": "Janet Jackson"
+    },
+    {
+      "id": "walkin-on-the-sun",
+      "answer": "Walkin' on the Sun",
+      "tier": 3,
+      "wiki": "Walkin' on the Sun",
+      "views": 6981,
+      "key": "917719",
+      "artist": "Smash Mouth"
+    },
+    {
+      "id": "push",
+      "answer": "Push",
+      "tier": 3,
+      "wiki": "Push (Matchbox Twenty song)",
+      "views": 6940,
+      "key": "72189644",
+      "artist": "Matchbox Twenty"
+    },
+    {
+      "id": "sometimes",
+      "answer": "Sometimes",
+      "tier": 3,
+      "wiki": "Sometimes (Britney Spears song)",
+      "views": 6887,
+      "key": "540177",
+      "artist": "Britney Spears"
+    },
+    {
+      "id": "fly-away",
+      "answer": "Fly Away",
+      "tier": 3,
+      "wiki": "Fly Away (Lenny Kravitz song)",
+      "views": 6782,
+      "key": "3129589",
+      "artist": "Lenny Kravitz"
+    },
+    {
+      "id": "gettin-jiggy-wit-it",
+      "answer": "Gettin' Jiggy wit It",
+      "tier": 3,
+      "wiki": "Gettin' Jiggy wit It",
+      "views": 6639,
+      "key": "626418",
+      "artist": "Will Smith"
+    },
+    {
+      "id": "stay",
+      "answer": "Stay",
+      "tier": 4,
+      "wiki": "Stay (Shakespears Sister song)",
+      "views": 6609,
+      "key": "432716472",
+      "artist": "Shakespears Sister"
+    },
+    {
+      "id": "i-love-your-smile",
+      "answer": "I Love Your Smile",
+      "tier": 3,
+      "wiki": "I Love Your Smile",
+      "views": 6390,
+      "key": "7331640",
+      "artist": "Shanice"
+    },
+    {
+      "id": "learn-to-fly",
+      "answer": "Learn to Fly",
+      "tier": 3,
+      "wiki": "Learn to Fly",
+      "views": 6239,
+      "key": "4311599",
+      "artist": "Foo Fighters"
+    },
+    {
+      "id": "mr-vain",
+      "answer": "Mr. Vain",
+      "tier": 4,
+      "wiki": "Mr. Vain",
+      "views": 6207,
+      "key": "17347911",
+      "artist": "Culture Beat"
+    },
+    {
+      "id": "gin-and-juice",
+      "answer": "Gin and Juice",
+      "tier": 3,
+      "wiki": "Gin and Juice",
+      "views": 6123,
+      "key": "2182691847",
+      "artist": "Snoop Dogg"
+    },
+    {
+      "id": "where-have-all-the-cowboys-gone",
+      "answer": "Where Have All the Cowboys Gone?",
+      "tier": 3,
+      "wiki": "Where Have All the Cowboys Gone?",
+      "views": 5997,
+      "key": "767861",
+      "artist": "Paula Cole"
+    },
+    {
+      "id": "the-impression-that-i-get",
+      "answer": "The Impression That I Get",
+      "tier": 3,
+      "wiki": "The Impression That I Get",
+      "views": 5982,
+      "key": "2485997701",
+      "artist": "The Mighty Mighty Bosstones"
+    },
+    {
+      "id": "change-the-world",
+      "answer": "Change the World",
+      "tier": 3,
+      "wiki": "Change the World",
+      "views": 5887,
+      "key": "1940201257",
+      "artist": "Eric Clapton"
+    },
+    {
+      "id": "just-another-day",
+      "answer": "Just Another Day",
+      "tier": 4,
+      "wiki": "Just Another Day (Jon Secada song)",
+      "views": 5880,
+      "key": "3359659",
+      "artist": "Jon Secada"
+    },
+    {
+      "id": "save-tonight",
+      "answer": "Save Tonight",
+      "tier": 2,
+      "wiki": "Save Tonight",
+      "views": 5862,
+      "key": "15598892",
+      "artist": "Eagle-Eye Cherry"
+    },
+    {
+      "id": "scar-tissue",
+      "answer": "Scar Tissue",
+      "tier": 3,
+      "wiki": "Scar Tissue",
+      "views": 5850,
+      "key": "725254",
+      "artist": "Red Hot Chili Peppers"
+    },
+    {
+      "id": "i-wish",
+      "answer": "I Wish",
+      "tier": 4,
+      "wiki": "I Wish (Skee-Lo song)",
+      "views": 5674,
+      "key": "73219987",
+      "artist": "Skee-Lo"
+    },
+    {
+      "id": "i-wanna-sex-you-up",
+      "answer": "I Wanna Sex You Up",
+      "tier": 4,
+      "wiki": "I Wanna Sex You Up",
+      "views": 5662,
+      "key": "846226",
+      "artist": "Color Me Badd"
+    },
+    {
+      "id": "insane-in-the-brain",
+      "answer": "Insane in the Brain",
+      "tier": 4,
+      "wiki": "Insane in the Brain",
+      "views": 5611,
+      "key": "1015862",
+      "artist": "Cypress Hill"
+    },
+    {
+      "id": "i-want-you",
+      "answer": "I Want You",
+      "tier": 4,
+      "wiki": "I Want You (Savage Garden song)",
+      "views": 5606,
+      "key": "117262948",
+      "artist": "Savage Garden"
+    },
+    {
+      "id": "bills-bills-bills",
+      "answer": "Bills, Bills, Bills",
+      "tier": 4,
+      "wiki": "Bills, Bills, Bills",
+      "views": 5504,
+      "key": "580889",
+      "artist": "Destiny's Child"
+    },
+    {
+      "id": "another-night",
+      "answer": "Another Night",
+      "tier": 4,
+      "wiki": "Another Night (song)",
+      "views": 5266,
+      "key": "1042543",
+      "artist": "Real McCoy"
+    },
+    {
+      "id": "i-ll-be",
+      "answer": "I'll Be",
+      "tier": 4,
+      "wiki": "I'll Be (Edwin McCain song)",
+      "views": 5263,
+      "key": "6461705",
+      "artist": "Edwin McCain"
+    },
+    {
+      "id": "give-me-one-reason",
+      "answer": "Give Me One Reason",
+      "tier": 4,
+      "wiki": "Give Me One Reason",
+      "views": 5223,
+      "key": "2477838",
+      "artist": "Tracy Chapman"
+    },
+    {
+      "id": "mysterious-ways",
+      "answer": "Mysterious Ways",
+      "tier": 4,
+      "wiki": "Mysterious Ways (song)",
+      "views": 5191,
+      "key": "14343287",
+      "artist": "U2"
+    },
+    {
+      "id": "if-it-makes-you-happy",
+      "answer": "If It Makes You Happy",
+      "tier": 4,
+      "wiki": "If It Makes You Happy",
+      "views": 5143,
+      "key": "104621822",
+      "artist": "Sheryl Crow"
+    },
+    {
+      "id": "lump",
+      "answer": "Lump",
+      "tier": 4,
+      "wiki": "Lump (song)",
+      "views": 5135,
+      "key": "3719301132",
+      "artist": "The Presidents of the United States of America"
+    },
+    {
+      "id": "blaze-of-glory",
+      "answer": "Blaze of Glory",
+      "tier": 4,
+      "wiki": "Blaze of Glory (Jon Bon Jovi song)",
+      "views": 5019,
+      "key": "1104054",
+      "artist": "Jon Bon Jovi"
+    },
+    {
+      "id": "this-kiss",
+      "answer": "This Kiss",
+      "tier": 4,
+      "wiki": "This Kiss (Faith Hill song)",
+      "views": 4961,
+      "key": "2680838",
+      "artist": "Faith Hill"
+    },
+    {
+      "id": "baby-baby",
+      "answer": "Baby Baby",
+      "tier": 4,
+      "wiki": "Baby Baby (Amy Grant song)",
+      "views": 4902,
+      "key": "3145500",
+      "artist": "Amy Grant"
+    },
+    {
+      "id": "never-ever",
+      "answer": "Never Ever",
+      "tier": 4,
+      "wiki": "Never Ever (All Saints song)",
+      "views": 4881,
+      "key": "706847",
+      "artist": "All Saints"
+    },
+    {
+      "id": "hey-jealousy",
+      "answer": "Hey Jealousy",
+      "tier": 4,
+      "wiki": "Hey Jealousy",
+      "views": 4875,
+      "key": "2448344",
+      "artist": "Gin Blossoms"
+    },
+    {
+      "id": "i-can-t-dance",
+      "answer": "I Can't Dance",
+      "tier": 4,
+      "wiki": "I Can't Dance",
+      "views": 4867,
+      "key": "14637544",
+      "artist": "Genesis"
+    },
+    {
+      "id": "you-gotta-be",
+      "answer": "You Gotta Be",
+      "tier": 4,
+      "wiki": "You Gotta Be",
+      "views": 4856,
+      "key": "866837",
+      "artist": "Des'ree"
+    },
+    {
+      "id": "dreamlover",
+      "answer": "Dreamlover",
+      "tier": 4,
+      "wiki": "Dreamlover",
+      "views": 4828,
+      "key": "2442224765",
+      "artist": "Mariah Carey"
+    },
+    {
+      "id": "finally",
+      "answer": "Finally",
+      "tier": 4,
+      "wiki": "Finally (CeCe Peniston song)",
+      "views": 4691,
+      "key": "712071792",
+      "artist": "CeCe Peniston"
+    },
+    {
+      "id": "you-were-meant-for-me",
+      "answer": "You Were Meant for Me",
+      "tier": 4,
+      "wiki": "You Were Meant for Me (Jewel song)",
+      "views": 4689,
+      "key": "1444389232",
+      "artist": "Jewel"
+    },
+    {
+      "id": "sweat-a-la-la-la-la-long",
+      "answer": "Sweat (A La La La La Long)",
+      "tier": 4,
+      "wiki": "Sweat (A La La La La Long)",
+      "views": 4633,
+      "key": "2557399742",
+      "artist": "Inner Circle"
+    },
+    {
+      "id": "hold-my-hand",
+      "answer": "Hold My Hand",
+      "tier": 4,
+      "wiki": "Hold My Hand (Hootie & the Blowfish song)",
+      "views": 4594,
+      "key": "4086674",
+      "artist": "Hootie & The Blowfish"
+    },
+    {
+      "id": "rush-rush",
+      "answer": "Rush Rush",
+      "tier": 4,
+      "wiki": "Rush Rush (Paula Abdul song)",
+      "views": 4574,
+      "key": "3311534",
+      "artist": "Paula Abdul"
+    },
+    {
+      "id": "i-ve-been-thinking-about-you",
+      "answer": "I've Been Thinking About You",
+      "tier": 4,
+      "wiki": "I've Been Thinking About You",
+      "views": 4573,
+      "key": "992292",
+      "artist": "Londonbeat"
+    },
+    {
+      "id": "sunny-came-home",
+      "answer": "Sunny Came Home",
+      "tier": 4,
+      "wiki": "Sunny Came Home",
+      "views": 4570,
+      "key": "13176748",
+      "artist": "Shawn Colvin"
+    },
+    {
+      "id": "i-ll-make-love-to-you",
+      "answer": "I'll Make Love to You",
+      "tier": 2,
+      "wiki": "I'll Make Love to You",
+      "views": 4556,
+      "key": "7314701",
+      "artist": "Boyz II Men"
+    },
+    {
+      "id": "barely-breathing",
+      "answer": "Barely Breathing",
+      "tier": 4,
+      "wiki": "Barely Breathing",
+      "views": 4491,
+      "key": "3820033",
+      "artist": "Duncan Sheik"
+    },
+    {
+      "id": "what-it-s-like",
+      "answer": "What It's Like",
+      "tier": 4,
+      "wiki": "What It's Like",
+      "views": 4452,
+      "key": "1586973152",
+      "artist": "Everlast"
+    },
+    {
+      "id": "jumper",
+      "answer": "Jumper",
+      "tier": 4,
+      "wiki": "Jumper (Third Eye Blind song)",
+      "views": 4445,
+      "key": "4111781",
+      "artist": "Third Eye Blind"
+    },
+    {
+      "id": "fly",
+      "answer": "Fly",
+      "tier": 4,
+      "wiki": "Fly (Sugar Ray song)",
+      "views": 4440,
+      "key": "6586787",
+      "artist": "Sugar Ray"
+    }
+  ]
+}

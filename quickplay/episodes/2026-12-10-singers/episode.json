@@ -1,0 +1,725 @@
+{
+  "id": "2026-12-10-singers",
+  "date": "2026-12-10",
+  "format": "singers",
+  "title": {
+    "lead": "guess the",
+    "highlight": "singer"
+  },
+  "noun": "singers",
+  "copy": {
+    "titles": [
+      "Guess the Singer | 50 Music Stars from Easy to Impossible",
+      "Singer Quiz: Can You Name These 50 Famous Singers?",
+      "Guess 50 Famous Singers from One Photo | Easy to Impossible"
+    ],
+    "title": "Guess the Singer | 50 Music Stars from Easy to Impossible",
+    "description": "Fifty of the best-selling and most-streamed singers, one photo each. It opens with pop stars everyone knows and works up to country legends and global stars only big music fans will name. Keep score and see how far you get before the impossible round.",
+    "tags": [
+      "guess the singer",
+      "singer quiz",
+      "music quiz",
+      "famous singers",
+      "pop music quiz",
+      "celebrity quiz",
+      "guess the celebrity",
+      "music trivia",
+      "pop trivia",
+      "picture quiz",
+      "face quiz",
+      "easy to impossible quiz",
+      "quiz game"
+    ],
+    "short": {
+      "title": "Can you name these 8 singers before the timer runs out? #shorts",
+      "description": "Eight famous singers, a few seconds each. How many did you get? #singers #music #quiz"
+    },
+    "pinnedComment": "How many of the 50 singers did you name? Drop your score, and the singer who stumped you."
+  },
+  "prompt": [
+    "which",
+    "singer*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 5
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "selena-gomez",
+      "answer": "Selena Gomez",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/selena-gomez.jpg",
+        "aspect": 0.742
+      },
+      "credit": "Frank Sun (CC BY-SA 4.0)"
+    },
+    {
+      "id": "frank-sinatra",
+      "answer": "Frank Sinatra",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/frank-sinatra.jpg",
+        "aspect": 0.76
+      }
+    },
+    {
+      "id": "katy-perry",
+      "answer": "Katy Perry",
+      "fact": "At 16, Katy Perry released a gospel album called Katy Hudson, and it flopped.",
+      "factSource": "https://en.wikipedia.org/wiki/Katy_Perry",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/katy-perry.jpg",
+        "aspect": 0.704
+      },
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "prince",
+      "answer": "Prince",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/prince.png",
+        "aspect": 0.784
+      }
+    },
+    {
+      "id": "madonna",
+      "answer": "Madonna",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/madonna.jpg",
+        "aspect": 0.625
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "david-bowie",
+      "answer": "David Bowie",
+      "fact": "David Bowie was born David Robert Jones.",
+      "factSource": "https://en.wikipedia.org/wiki/David_Bowie",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/david-bowie.jpg",
+        "aspect": 0.855
+      },
+      "credit": "Adam Bielawski (CC BY-SA 3.0)"
+    },
+    {
+      "id": "ariana-grande",
+      "answer": "Ariana Grande",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ariana-grande.jpg",
+        "aspect": 0.667
+      },
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ed-sheeran",
+      "answer": "Ed Sheeran",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ed-sheeran.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Number 10 (CC BY 2.0)"
+    },
+    {
+      "id": "cher",
+      "answer": "Cher",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cher.jpg",
+        "aspect": 0.743
+      },
+      "credit": "Raph_PH (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lana-del-rey",
+      "answer": "Lana Del Rey",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lana-del-rey.jpg",
+        "aspect": 0.709
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "harry-styles",
+      "answer": "Harry Styles",
+      "fact": "Harry Styles and the rest of One Direction were each knocked out of The X Factor as solo acts.",
+      "factSource": "https://en.wikipedia.org/wiki/Harry_Styles",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/harry-styles.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "rihanna",
+      "answer": "Rihanna",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rihanna.png",
+        "aspect": 0.751
+      },
+      "credit": "SIGMA (CC BY 3.0)"
+    },
+    {
+      "id": "elton-john",
+      "answer": "Elton John",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/elton-john.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "bruno-mars",
+      "answer": "Bruno Mars",
+      "fact": "As a child in Honolulu, Bruno Mars was known for his Elvis Presley impression.",
+      "factSource": "https://en.wikipedia.org/wiki/Bruno_Mars",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bruno-mars.jpg",
+        "aspect": 0.731
+      },
+      "credit": "slgckgc (CC BY 4.0)"
+    },
+    {
+      "id": "paul-mccartney",
+      "answer": "Paul McCartney",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/paul-mccartney.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "janet-jackson",
+      "answer": "Janet Jackson",
+      "fact": "Janet Jackson is the tenth and youngest child of the Jackson family.",
+      "factSource": "https://en.wikipedia.org/wiki/Janet_Jackson",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/janet-jackson.jpg",
+        "aspect": 0.787
+      },
+      "credit": "Rich Esteban (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bruce-springsteen",
+      "answer": "Bruce Springsteen",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bruce-springsteen.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "whitney-houston",
+      "answer": "Whitney Houston",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/whitney-houston.jpeg",
+        "aspect": 0.704
+      }
+    },
+    {
+      "id": "billy-joel",
+      "answer": "Billy Joel",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/billy-joel.jpg",
+        "aspect": 0.731
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "sabrina-carpenter",
+      "answer": "Sabrina Carpenter",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sabrina-carpenter.jpg",
+        "aspect": 0.696
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "johnny-cash",
+      "answer": "Johnny Cash",
+      "fact": "Johnny Cash was born J. R. Cash.",
+      "factSource": "https://en.wikipedia.org/wiki/Johnny_Cash",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/johnny-cash.jpg",
+        "aspect": 0.752
+      }
+    },
+    {
+      "id": "eric-clapton",
+      "answer": "Eric Clapton",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/eric-clapton.jpg",
+        "aspect": 0.654
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "robbie-williams",
+      "answer": "Robbie Williams",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/robbie-williams.jpg",
+        "aspect": 0.731
+      },
+      "credit": "Kevin Payravi (CC BY-SA 4.0)"
+    },
+    {
+      "id": "justin-bieber",
+      "answer": "Justin Bieber",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/justin-bieber.jpg",
+        "aspect": 0.618
+      }
+    },
+    {
+      "id": "neil-diamond",
+      "answer": "Neil Diamond",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/neil-diamond.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Angela George (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pink",
+      "answer": "Pink",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/pink.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "christina-aguilera",
+      "answer": "Christina Aguilera",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/christina-aguilera.jpg",
+        "aspect": 0.7
+      },
+      "credit": "nagi usano from Tokyo, Japan (CC BY-SA 2.0)"
+    },
+    {
+      "id": "aretha-franklin",
+      "answer": "Aretha Franklin",
+      "fact": "Rolling Stone twice named Aretha Franklin the greatest singer of all time.",
+      "factSource": "https://en.wikipedia.org/wiki/Aretha_Franklin",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/aretha-franklin.jpg",
+        "aspect": 0.849
+      }
+    },
+    {
+      "id": "beyonce",
+      "answer": "Beyoncé",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/beyonce.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "tim-mcgraw",
+      "answer": "Tim McGraw",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tim-mcgraw.jpg",
+        "aspect": 0.747
+      },
+      "credit": "Steve Kwak (CC BY 2.0)"
+    },
+    {
+      "id": "cliff-richard",
+      "answer": "Cliff Richard",
+      "fact": "His 1958 hit Move It is often called Britain's first authentic rock and roll song.",
+      "factSource": "https://en.wikipedia.org/wiki/Cliff_Richard",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cliff-richard.jpg",
+        "aspect": 0.737
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "barry-manilow",
+      "answer": "Barry Manilow",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/barry-manilow.jpg",
+        "aspect": 0.667
+      },
+      "credit": "PhilipRomanoPhoto (CC BY 4.0)"
+    },
+    {
+      "id": "meat-loaf",
+      "answer": "Meat Loaf",
+      "fact": "Meat Loaf's Bat Out of Hell stayed on the charts for more than nine years.",
+      "factSource": "https://en.wikipedia.org/wiki/Meat_Loaf",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/meat-loaf.jpg",
+        "aspect": 0.777
+      }
+    },
+    {
+      "id": "andrea-bocelli",
+      "answer": "Andrea Bocelli",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/andrea-bocelli.jpg",
+        "aspect": 0.747
+      }
+    },
+    {
+      "id": "garth-brooks",
+      "answer": "Garth Brooks",
+      "fact": "Garth Brooks is the only artist with nine albums certified Diamond in the US.",
+      "factSource": "https://en.wikipedia.org/wiki/Garth_Brooks",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/garth-brooks.jpg",
+        "aspect": 0.809
+      }
+    },
+    {
+      "id": "diljit-dosanjh",
+      "answer": "Diljit Dosanjh",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/diljit-dosanjh.jpg",
+        "aspect": 0.799
+      },
+      "credit": "Prime Minister's Office (GODL-India)"
+    },
+    {
+      "id": "enya",
+      "answer": "Enya",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/enya.jpg",
+        "aspect": 0.892
+      }
+    },
+    {
+      "id": "usher",
+      "answer": "Usher",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/usher.jpg",
+        "aspect": 0.78
+      }
+    },
+    {
+      "id": "shawn-mendes",
+      "answer": "Shawn Mendes",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shawn-mendes.png",
+        "aspect": 0.655
+      },
+      "credit": "Cosmopolitan UK (CC BY 3.0)"
+    },
+    {
+      "id": "lionel-richie",
+      "answer": "Lionel Richie",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lionel-richie.jpg",
+        "aspect": 0.749
+      }
+    },
+    {
+      "id": "shania-twain",
+      "answer": "Shania Twain",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shania-twain.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "alicia-keys",
+      "answer": "Alicia Keys",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/alicia-keys.jpg",
+        "aspect": 0.75
+      },
+      "credit": "PhilipRomanoPhoto (CC BY 4.0)"
+    },
+    {
+      "id": "peso-pluma",
+      "answer": "Peso Pluma",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/peso-pluma.png",
+        "aspect": 0.715
+      },
+      "credit": "Villa Records México (CC BY 3.0)"
+    },
+    {
+      "id": "george-strait",
+      "answer": "George Strait",
+      "fact": "George Strait holds the RIAA record for the most certified albums, with 33.",
+      "factSource": "https://en.wikipedia.org/wiki/George_Strait",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/george-strait.jpg",
+        "aspect": 0.701
+      },
+      "credit": "Bede735 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "maluma",
+      "answer": "Maluma",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/maluma.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Junta de Andalucía (CC BY-SA 2.0)"
+    },
+    {
+      "id": "luke-bryan",
+      "answer": "Luke Bryan",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/luke-bryan.jpg",
+        "aspect": 0.741
+      }
+    },
+    {
+      "id": "atif-aslam",
+      "answer": "Atif Aslam",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/atif-aslam.jpg",
+        "aspect": 0.845
+      },
+      "credit": "Bollywood Hungama (CC BY 3.0)"
+    },
+    {
+      "id": "j-balvin",
+      "answer": "J Balvin",
+      "fact": "At 17, J Balvin moved to the United States to learn English, living in Oklahoma.",
+      "factSource": "https://en.wikipedia.org/wiki/J_Balvin",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/j-balvin.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Jeff Pinilla (CC BY 3.0)"
+    },
+    {
+      "id": "julio-iglesias",
+      "answer": "Julio Iglesias",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/julio-iglesias.jpg",
+        "aspect": 0.734
+      }
+    },
+    {
+      "id": "khalid",
+      "answer": "Khalid",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/khalid.jpg",
+        "aspect": 0.715
+      },
+      "credit": "Thesavagenorwegian (CC BY 4.0)"
+    }
+  ],
+  "short": {
+    "seconds": 5,
+    "picks": [
+      2,
+      4,
+      16,
+      20,
+      21,
+      36,
+      40,
+      42
+    ],
+    "loop": true
+  },
+  "teaser": [
+    27,
+    17,
+    32
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "barbra-streisand",
+      "olivia-rodrigo",
+      "phil-collins",
+      "george-michael",
+      "elvis-presley",
+      "lady-gaga",
+      "stevie-wonder",
+      "michael-jackson"
+    ],
+    "medium": [
+      "the-weeknd",
+      "olivia-newton-john",
+      "celine-dion",
+      "rod-stewart",
+      "tina-turner",
+      "kelly-clarkson",
+      "adele"
+    ],
+    "hard": [
+      "sia",
+      "karol-g",
+      "kenny-rogers",
+      "sza"
+    ],
+    "impossible": [
+      "ozuna",
+      "marilia-mendonca"
+    ]
+  },
+  "log": [
+    "2026-12-07T16:29:49.186Z created with 50 questions",
+    "2026-12-07T16:30:17.214Z swap Q36: Ed Sheeran -> Diljit Dosanjh",
+    "2026-12-07T16:30:18.452Z swap Q8: Bob Dylan -> Ed Sheeran",
+    "2026-12-07T16:30:19.699Z swap Q23: Tom Petty -> Robbie Williams",
+    "2026-12-07T16:30:20.813Z swap Q33: Shreya Ghoshal -> Meat Loaf",
+    "2026-12-07T16:30:22.017Z swap Q45: Arijit Singh -> Maluma",
+    "2026-12-07T16:30:23.141Z swap Q49: Ayumi Hamasaki -> Julio Iglesias",
+    "2026-12-07T16:34:32.405Z rendered",
+    "2026-12-07T16:35:02.944Z packaged",
+    "2026-12-07T16:35:34.154Z uploaded long: https://youtu.be/doDTrwVsKlk",
+    "2026-12-07T16:35:44.043Z uploaded short: https://youtube.com/shorts/RsoUpRDEJ6g",
+    "2026-12-07T16:36:27.659Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    }
+  ]
+}

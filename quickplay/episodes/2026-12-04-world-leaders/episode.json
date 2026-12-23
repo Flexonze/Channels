@@ -1,0 +1,733 @@
+{
+  "id": "2026-12-04-world-leaders",
+  "date": "2026-12-04",
+  "format": "world-leaders",
+  "title": {
+    "lead": "guess the",
+    "highlight": "world leader"
+  },
+  "noun": "world leaders",
+  "prompt": [
+    "which",
+    "leader*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 5
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "volodymyr-zelenskyy",
+      "answer": "Volodymyr Zelenskyy",
+      "level": "easy",
+      "fact": "He played a fictional Ukrainian president on TV before he became the real one.",
+      "factSource": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/volodymyr-zelenskyy.jpg",
+        "aspect": 0.772
+      },
+      "credit": "Press Service of the President of Ukraine (CC BY 4.0)"
+    },
+    {
+      "id": "emmanuel-macron",
+      "answer": "Emmanuel Macron",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/emmanuel-macron.jpg",
+        "aspect": 0.723
+      }
+    },
+    {
+      "id": "xi-jinping",
+      "answer": "Xi Jinping",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/xi-jinping.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Simon Dawson / No 10 Downing Street (CC BY 4.0)"
+    },
+    {
+      "id": "pope-leo-xiv",
+      "answer": "Pope Leo XIV",
+      "level": "easy",
+      "fact": "He is the first pope from the United States, and he is also a citizen of Peru.",
+      "factSource": "https://en.wikipedia.org/wiki/Pope_Leo_XIV",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/pope-leo-xiv.png",
+        "aspect": 0.749
+      },
+      "credit": "Edgar Beltrán, The Pillar (CC BY-SA 4.0)"
+    },
+    {
+      "id": "andy-burnham",
+      "answer": "Andy Burnham",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/andy-burnham.jpg",
+        "aspect": 0.751
+      },
+      "credit": "Prime Minister's Office (OGL 3)"
+    },
+    {
+      "id": "mohamed-bin-zayed",
+      "answer": "Mohamed bin Zayed",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mohamed-bin-zayed.jpg",
+        "aspect": 0.778
+      },
+      "credit": "Press Service of the President of the Republic of Azerbaijan (CC BY 4.0)"
+    },
+    {
+      "id": "friedrich-merz",
+      "answer": "Friedrich Merz",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/friedrich-merz.jpg",
+        "aspect": 0.716
+      },
+      "credit": "Steffen Prößdorf (CC BY-SA 4.0)"
+    },
+    {
+      "id": "vladimir-putin",
+      "answer": "Vladimir Putin",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/vladimir-putin.jpg",
+        "aspect": 0.726
+      },
+      "credit": "Kremlin.ru (CC BY 4.0)"
+    },
+    {
+      "id": "donald-trump",
+      "answer": "Donald Trump",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/donald-trump.jpg",
+        "aspect": 0.8
+      }
+    },
+    {
+      "id": "lula-da-silva",
+      "answer": "Lula da Silva",
+      "level": "easy",
+      "fact": "He quit school after second grade and didn't learn to read until he was 10.",
+      "factSource": "https://en.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lula-da-silva.jpg",
+        "aspect": 0.698
+      },
+      "credit": "Palácio do Planalto from Brasilia, Brasil (CC BY 2.0)"
+    },
+    {
+      "id": "narendra-modi",
+      "answer": "Narendra Modi",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/narendra-modi.jpg",
+        "aspect": 0.801
+      },
+      "credit": "Prime Minister's Office (GODL-India)"
+    },
+    {
+      "id": "sanae-takaichi",
+      "answer": "Sanae Takaichi",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sanae-takaichi.jpg",
+        "aspect": 0.774
+      },
+      "credit": "Immediate source: MOFA/Japanese Embassy to South Africa, pro (CC BY 4.0)"
+    },
+    {
+      "id": "king-salman",
+      "answer": "King Salman",
+      "level": "easy",
+      "fact": "He was governor of Riyadh for 48 years before he became king.",
+      "factSource": "https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/king-salman.jpg",
+        "aspect": 0.669
+      }
+    },
+    {
+      "id": "king-charles-iii",
+      "answer": "King Charles III",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/king-charles-iii.jpg",
+        "aspect": 0.709
+      }
+    },
+    {
+      "id": "kim-jong-un",
+      "answer": "Kim Jong Un",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kim-jong-un.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Владимир Смирнов / ТАСС (CC BY 4.0)"
+    },
+    {
+      "id": "king-carl-xvi-gustaf",
+      "answer": "King Carl XVI Gustaf",
+      "level": "medium",
+      "fact": "He has been king since 1973, the longest reign in Swedish history.",
+      "factSource": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/king-carl-xvi-gustaf.jpg",
+        "aspect": 0.744
+      },
+      "credit": "Lula Oficial (CC BY-SA 4.0)"
+    },
+    {
+      "id": "king-mohammed-vi",
+      "answer": "King Mohammed VI",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/king-mohammed-vi.jpg",
+        "aspect": 0.797
+      },
+      "credit": "Pool Moncloa/Borja Puig de la Bellacasa (Attribution)"
+    },
+    {
+      "id": "sebastien-lecornu",
+      "answer": "Sébastien Lecornu",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sebastien-lecornu.jpg",
+        "aspect": 0.75
+      },
+      "credit": "© Patrice Normand/Leextra via opale (CC BY-SA 4.0)"
+    },
+    {
+      "id": "masoud-pezeshkian",
+      "answer": "Masoud Pezeshkian",
+      "level": "medium",
+      "fact": "He's a heart surgeon who worked as a doctor for soldiers in the Iran–Iraq War.",
+      "factSource": "https://en.wikipedia.org/wiki/Masoud_Pezeshkian",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/masoud-pezeshkian.jpg",
+        "aspect": 0.747
+      },
+      "credit": "khamenei.ir (CC BY 4.0)"
+    },
+    {
+      "id": "asif-ali-zardari",
+      "answer": "Asif Ali Zardari",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/asif-ali-zardari.jpg",
+        "aspect": 0.749
+      },
+      "credit": "Press Service of the President of the Republic of Azerbaijan (CC BY 4.0)"
+    },
+    {
+      "id": "abiy-ahmed",
+      "answer": "Abiy Ahmed",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/abiy-ahmed.jpg",
+        "aspect": 0.783
+      }
+    },
+    {
+      "id": "lawrence-wong",
+      "answer": "Lawrence Wong",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lawrence-wong.jpg",
+        "aspect": 0.752
+      }
+    },
+    {
+      "id": "jose-antonio-kast",
+      "answer": "José Antonio Kast",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jose-antonio-kast.png",
+        "aspect": 0.76
+      },
+      "credit": "Unknown authorUnknown author (CC BY 3.0 cl)"
+    },
+    {
+      "id": "sultan-haitham-of-oman",
+      "answer": "Sultan Haitham of Oman",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sultan-haitham-of-oman.jpg",
+        "aspect": 0.766
+      },
+      "credit": "Foreign Ministry of Oman (OGL-om 1.0)"
+    },
+    {
+      "id": "cyril-ramaphosa",
+      "answer": "Cyril Ramaphosa",
+      "level": "medium",
+      "fact": "He was once an owner of McDonald's South Africa.",
+      "factSource": "https://en.wikipedia.org/wiki/Cyril_Ramaphosa",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cyril-ramaphosa.jpg",
+        "aspect": 0.74
+      },
+      "credit": "Lula Oficial (CC BY-SA 4.0)"
+    },
+    {
+      "id": "christopher-luxon",
+      "answer": "Christopher Luxon",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/christopher-luxon.png",
+        "aspect": 0.749
+      },
+      "credit": "New Zealand National Party (CC BY-SA 4.0)"
+    },
+    {
+      "id": "shehbaz-sharif",
+      "answer": "Shehbaz Sharif",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shehbaz-sharif.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Press Service of the President of the Republic of Azerbaijan (CC BY 4.0)"
+    },
+    {
+      "id": "ilham-aliyev",
+      "answer": "Ilham Aliyev",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ilham-aliyev.jpg",
+        "aspect": 0.772
+      },
+      "credit": "Press Service of the President of the Republic of Azerbaijan (CC BY 4.0)"
+    },
+    {
+      "id": "lee-jae-myung",
+      "answer": "Lee Jae Myung",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lee-jae-myung.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Republic of Korea/플리커 / 대한민국 청와대 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "min-aung-hlaing",
+      "answer": "Min Aung Hlaing",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/min-aung-hlaing.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Zawzawaungthwin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "rumen-radev",
+      "answer": "Rumen Radev",
+      "level": "hard",
+      "fact": "He is the first person in Bulgaria to serve as both president and prime minister.",
+      "factSource": "https://en.wikipedia.org/wiki/Rumen_Radev",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rumen-radev.jpg",
+        "aspect": 0.747
+      },
+      "credit": "Government of Bulgaria (CC BY 4.0)"
+    },
+    {
+      "id": "sergio-mattarella",
+      "answer": "Sergio Mattarella",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sergio-mattarella.jpg",
+        "aspect": 0.799
+      },
+      "credit": "Official Photo (Attribution)"
+    },
+    {
+      "id": "ulf-kristersson",
+      "answer": "Ulf Kristersson",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ulf-kristersson.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Lowe Lilliehorn (CC BY 4.0)"
+    },
+    {
+      "id": "frank-walter-steinmeier",
+      "answer": "Frank-Walter Steinmeier",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/frank-walter-steinmeier.jpeg",
+        "aspect": 0.707
+      },
+      "credit": "The President's Office, Maldives (CC BY 4.0)"
+    },
+    {
+      "id": "andrej-babis",
+      "answer": "Andrej Babiš",
+      "level": "hard",
+      "fact": "He was born in Bratislava, and Czech is not his native language.",
+      "factSource": "https://en.wikipedia.org/wiki/Andrej_Babi%C5%A1",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/andrej-babis.jpg",
+        "aspect": 0.749
+      }
+    },
+    {
+      "id": "kyriakos-mitsotakis",
+      "answer": "Kyriakos Mitsotakis",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kyriakos-mitsotakis.jpg",
+        "aspect": 0.759
+      },
+      "credit": "Yorgos Karahalis (CC BY 4.0)"
+    },
+    {
+      "id": "daniel-noboa",
+      "answer": "Daniel Noboa",
+      "level": "hard",
+      "fact": "His father ran for president of Ecuador five times and never won.",
+      "factSource": "https://en.wikipedia.org/wiki/Daniel_Noboa",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/daniel-noboa.jpg",
+        "aspect": 0.726
+      }
+    },
+    {
+      "id": "king-hamad-of-bahrain",
+      "answer": "King Hamad of Bahrain",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/king-hamad-of-bahrain.jpg",
+        "aspect": 0.8
+      }
+    },
+    {
+      "id": "daniel-ortega",
+      "answer": "Daniel Ortega",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/daniel-ortega.jpg",
+        "aspect": 0.791
+      },
+      "credit": "State Duma of the Russian Federation (CC BY 4.0)"
+    },
+    {
+      "id": "yamandu-orsi",
+      "answer": "Yamandú Orsi",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/yamandu-orsi.jpg",
+        "aspect": 0.697
+      }
+    },
+    {
+      "id": "prince-albert-ii",
+      "answer": "Prince Albert II",
+      "level": "hard",
+      "fact": "He competed in bobsleigh at the Winter Olympics from 1988 to 2002.",
+      "factSource": "https://en.wikipedia.org/wiki/Albert_II_of_Monaco",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/prince-albert-ii.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Lula Oficial (CC BY-SA 2.0)"
+    },
+    {
+      "id": "mikhail-mishustin",
+      "answer": "Mikhail Mishustin",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mikhail-mishustin.jpg",
+        "aspect": 0.8
+      },
+      "credit": "duma.gov.ru (CC BY 4.0)"
+    },
+    {
+      "id": "nikol-pashinyan",
+      "answer": "Nikol Pashinyan",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/nikol-pashinyan.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Stenbocki maja (CC BY 4.0)"
+    },
+    {
+      "id": "bart-de-wever",
+      "answer": "Bart De Wever",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bart-de-wever.jpg",
+        "aspect": 0.666
+      },
+      "credit": "European Union (Attribution)"
+    },
+    {
+      "id": "john-mahama",
+      "answer": "John Mahama",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/john-mahama.jpeg",
+        "aspect": 0.793
+      },
+      "credit": "Republic of Korea (CC BY-SA 4.0)"
+    },
+    {
+      "id": "hun-sen",
+      "answer": "Hun Sen",
+      "level": "impossible",
+      "fact": "At 26 he was the world's youngest foreign minister.",
+      "factSource": "https://en.wikipedia.org/wiki/Hun_Sen",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/hun-sen.jpg",
+        "aspect": 0.664
+      },
+      "credit": "World Trade Organization from Switzerland (proccession made  (CC BY-SA 2.0)"
+    },
+    {
+      "id": "ulle-madise",
+      "answer": "Ülle Madise",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ulle-madise.jpg",
+        "aspect": 0.693
+      },
+      "credit": "Saeima (CC BY-SA 4.0)"
+    },
+    {
+      "id": "irfaan-ali",
+      "answer": "Irfaan Ali",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/irfaan-ali.jpg",
+        "aspect": 0.774
+      },
+      "credit": "Foreign, Commonwealth & Development Office (CC BY 4.0)"
+    },
+    {
+      "id": "mia-mottley",
+      "answer": "Mia Mottley",
+      "level": "impossible",
+      "fact": "Her party has won all 30 seats in parliament in three elections in a row.",
+      "factSource": "https://en.wikipedia.org/wiki/Mia_Mottley",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mia-mottley.jpg",
+        "aspect": 0.749
+      },
+      "credit": "Foreign, Commonwealth & Development Office (CC BY 4.0)"
+    },
+    {
+      "id": "abdel-fattah-al-burhan",
+      "answer": "Abdel Fattah al-Burhan",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/abdel-fattah-al-burhan.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Press Service of the President of the Republic of Azerbaijan (CC BY 4.0)"
+    }
+  ],
+  "short": {
+    "seconds": 5,
+    "picks": [
+      7,
+      9,
+      24,
+      26,
+      28,
+      33,
+      37,
+      48
+    ],
+    "loop": true
+  },
+  "teaser": [
+    15,
+    36,
+    34
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "giorgia-meloni",
+      "nayib-bukele",
+      "mohammed-bin-salman",
+      "claudia-sheinbaum",
+      "king-felipe-vi",
+      "karol-nawrocki",
+      "anthony-albanese"
+    ],
+    "medium": [
+      "alexander-lukashenko",
+      "balen-shah",
+      "pedro-alliana",
+      "delcy-rodriguez",
+      "mahmoud-abbas",
+      "lai-ching-te",
+      "emir-tamim-of-qatar",
+      "rob-jetten"
+    ],
+    "hard": [
+      "catherine-connolly",
+      "tharman-shanmugaratnam",
+      "to-lam",
+      "mette-frederiksen",
+      "micheal-martin",
+      "serdar-berdimuhamedow"
+    ],
+    "impossible": [
+      "hassan-sheikh-mohamud",
+      "laura-fernandez",
+      "ibrahim-iskandar",
+      "kristrun-frostadottir"
+    ]
+  },
+  "log": [
+    "2026-12-01T16:06:28.889Z created with 50 questions",
+    "2026-12-01T16:07:11.150Z swap Q9: Isaac Herzog -> Donald Trump",
+    "2026-12-01T16:07:11.895Z swap Q11: Mohammed bin Rashid -> Narendra Modi",
+    "2026-12-01T16:07:12.662Z swap Q15: Mojtaba Khamenei -> Kim Jong Un",
+    "2026-12-01T16:07:13.448Z swap Q25: Isaias Afwerki -> Cyril Ramaphosa",
+    "2026-12-01T16:11:30.426Z rendered",
+    "2026-12-01T16:15:34.533Z packaged",
+    "2026-12-01T16:16:29.112Z uploaded long: https://youtu.be/md5KH5jtoGc",
+    "2026-12-01T16:16:37.346Z uploaded short: https://youtube.com/shorts/cYucTDCDd00",
+    "2026-12-01T16:17:21.049Z uploaded"
+  ],
+  "copy": {
+    "titles": [
+      "Guess the World Leader | 50 Presidents, Kings and Prime Ministers",
+      "World Leaders Quiz: Can You Name These 50 Leaders?",
+      "How Many World Leaders Can You Name? 50 Faces, Easy to Impossible"
+    ],
+    "title": "Guess the World Leader | 50 Presidents, Kings and Prime Ministers",
+    "description": "Fifty presidents, prime ministers and monarchs in office right now, one photo each. It starts with the faces on every front page and ends with leaders most people have never seen. Keep score and see how far you get.",
+    "tags": [
+      "world leaders quiz",
+      "guess the world leader",
+      "world leaders",
+      "presidents quiz",
+      "prime ministers quiz",
+      "heads of state",
+      "politics quiz",
+      "guess the face",
+      "current events quiz",
+      "general knowledge quiz",
+      "trivia",
+      "quiz",
+      "easy to impossible"
+    ],
+    "short": {
+      "title": "Name these 8 world leaders before the timer runs out #shorts",
+      "description": "Eight world leaders, five seconds each. How many can you name? #quiz #worldleaders #politics"
+    },
+    "pinnedComment": "How many of the 50 world leaders did you get? Which face stumped you?"
+  },
+  "music": [
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    }
+  ]
+}

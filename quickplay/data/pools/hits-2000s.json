@@ -1,0 +1,2010 @@
+{
+  "source": "deezer",
+  "from": [
+    "List of Billboard Hot 100 number-one singles of the 2000s"
+  ],
+  "built": "2026-12-08",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "mr-brightside",
+      "answer": "Mr. Brightside",
+      "tier": 1,
+      "wiki": "Mr. Brightside",
+      "views": 62386,
+      "key": "71955234",
+      "year": 2005,
+      "artist": "The Killers"
+    },
+    {
+      "id": "hey-there-delilah",
+      "answer": "Hey There Delilah",
+      "tier": 1,
+      "wiki": "Hey There Delilah",
+      "views": 54544,
+      "key": "921959412",
+      "year": 2007,
+      "artist": "Plain White T's"
+    },
+    {
+      "id": "bring-me-to-life",
+      "answer": "Bring Me to Life",
+      "tier": 1,
+      "wiki": "Bring Me to Life",
+      "views": 51710,
+      "key": "80274512",
+      "year": 2003,
+      "artist": "Evanescence"
+    },
+    {
+      "id": "lady-marmalade",
+      "answer": "Lady Marmalade",
+      "tier": 1,
+      "wiki": "Lady Marmalade",
+      "views": 36496,
+      "key": "1750207697",
+      "year": 2001,
+      "artist": "Christina Aguilera"
+    },
+    {
+      "id": "viva-la-vida",
+      "answer": "Viva la Vida",
+      "tier": 1,
+      "wiki": "Viva la Vida",
+      "views": 32765,
+      "key": "3157972",
+      "year": 2008,
+      "artist": "Coldplay"
+    },
+    {
+      "id": "you-re-beautiful",
+      "answer": "You're Beautiful",
+      "tier": 1,
+      "wiki": "You're Beautiful",
+      "views": 32498,
+      "key": "784321",
+      "year": 2006,
+      "artist": "James Blunt"
+    },
+    {
+      "id": "low",
+      "answer": "Low",
+      "tier": 1,
+      "wiki": "Low (Flo Rida song)",
+      "views": 28756,
+      "key": "717358",
+      "year": 2008,
+      "artist": "Flo Rida"
+    },
+    {
+      "id": "lose-yourself",
+      "answer": "Lose Yourself",
+      "tier": 1,
+      "wiki": "Lose Yourself",
+      "views": 28472,
+      "key": "1109731",
+      "year": 2002,
+      "artist": "Eminem"
+    },
+    {
+      "id": "a-thousand-miles",
+      "answer": "A Thousand Miles",
+      "tier": 1,
+      "wiki": "A Thousand Miles",
+      "views": 27227,
+      "key": "983832",
+      "year": 2002,
+      "artist": "Vanessa Carlton"
+    },
+    {
+      "id": "hey-ya",
+      "answer": "Hey Ya!",
+      "tier": 1,
+      "wiki": "Hey Ya!",
+      "views": 26351,
+      "key": "628266",
+      "year": 2003,
+      "artist": "OutKast"
+    },
+    {
+      "id": "toxic",
+      "answer": "Toxic",
+      "tier": 1,
+      "wiki": "Toxic (song)",
+      "views": 25995,
+      "key": "15391618",
+      "year": 2004,
+      "artist": "Britney Spears"
+    },
+    {
+      "id": "empire-state-of-mind",
+      "answer": "Empire State of Mind",
+      "tier": 1,
+      "wiki": "Empire State of Mind",
+      "views": 24306,
+      "key": "90533119",
+      "year": 2009,
+      "artist": "JAŸ-Z"
+    },
+    {
+      "id": "it-wasn-t-me",
+      "answer": "It Wasn't Me",
+      "tier": 1,
+      "wiki": "It Wasn't Me",
+      "views": 21095,
+      "key": "620264642",
+      "year": 2001,
+      "artist": "Shaggy"
+    },
+    {
+      "id": "feel-good-inc",
+      "answer": "Feel Good Inc.",
+      "tier": 1,
+      "wiki": "Feel Good Inc.",
+      "views": 21041,
+      "key": "3129407",
+      "year": 2005,
+      "artist": "Gorillaz"
+    },
+    {
+      "id": "can-t-get-you-out-of-my-head",
+      "answer": "Can't Get You Out of My Head",
+      "tier": 1,
+      "wiki": "Can't Get You Out of My Head",
+      "views": 20585,
+      "key": "3098100",
+      "year": 2002,
+      "artist": "Kylie Minogue"
+    },
+    {
+      "id": "in-the-end",
+      "answer": "In the End",
+      "tier": 1,
+      "wiki": "In the End",
+      "views": 20582,
+      "key": "649768332",
+      "year": 2002,
+      "artist": "Tommee Profitt"
+    },
+    {
+      "id": "party-in-the-u-s-a",
+      "answer": "Party in the U.S.A.",
+      "tier": 1,
+      "wiki": "Party in the U.S.A.",
+      "views": 19810,
+      "key": "24957851",
+      "year": 2009,
+      "artist": "Miley Cyrus"
+    },
+    {
+      "id": "i-m-with-you",
+      "answer": "I'm with You",
+      "tier": 1,
+      "wiki": "I'm with You (Avril Lavigne song)",
+      "views": 18563,
+      "key": "15587475",
+      "year": 2003,
+      "artist": "Avril Lavigne"
+    },
+    {
+      "id": "crank-that-soulja-boy",
+      "answer": "Crank That (Soulja Boy)",
+      "tier": 1,
+      "wiki": "Crank That (Soulja Boy)",
+      "views": 18184,
+      "key": "909969",
+      "year": 2007,
+      "artist": "Soulja Boy Tell'em"
+    },
+    {
+      "id": "poker-face",
+      "answer": "Poker Face",
+      "tier": 1,
+      "wiki": "Poker Face (song)",
+      "views": 17452,
+      "key": "734508762",
+      "year": 2009,
+      "artist": "Lady Gaga"
+    },
+    {
+      "id": "sexyback",
+      "answer": "SexyBack",
+      "tier": 1,
+      "wiki": "SexyBack",
+      "views": 17113,
+      "key": "15489383",
+      "year": 2006,
+      "artist": "Justin Timberlake"
+    },
+    {
+      "id": "complicated",
+      "answer": "Complicated",
+      "tier": 1,
+      "wiki": "Complicated (Avril Lavigne song)",
+      "views": 17106,
+      "key": "15587465",
+      "year": 2002,
+      "artist": "Avril Lavigne"
+    },
+    {
+      "id": "butterfly",
+      "answer": "Butterfly",
+      "tier": 1,
+      "wiki": "Butterfly (Crazy Town song)",
+      "views": 17088,
+      "key": "13144759",
+      "year": 2001,
+      "artist": "Crazy Town"
+    },
+    {
+      "id": "in-da-club",
+      "answer": "In da Club",
+      "tier": 1,
+      "wiki": "In da Club",
+      "views": 17017,
+      "key": "145429536",
+      "year": 2003,
+      "artist": "50 Cent"
+    },
+    {
+      "id": "i-gotta-feeling",
+      "answer": "I Gotta Feeling",
+      "tier": 1,
+      "wiki": "I Gotta Feeling",
+      "views": 16987,
+      "key": "7706035",
+      "year": 2009,
+      "artist": "The Black Eyed Peas"
+    },
+    {
+      "id": "how-to-save-a-life",
+      "answer": "How to Save a Life",
+      "tier": 1,
+      "wiki": "How to Save a Life",
+      "views": 16916,
+      "key": "7674865",
+      "year": 2007,
+      "artist": "The Fray"
+    },
+    {
+      "id": "bye-bye-bye",
+      "answer": "Bye Bye Bye",
+      "tier": 1,
+      "wiki": "Bye Bye Bye",
+      "views": 16738,
+      "key": "632447",
+      "year": 2000,
+      "artist": "*NSYNC"
+    },
+    {
+      "id": "where-is-the-love",
+      "answer": "Where Is the Love?",
+      "tier": 1,
+      "wiki": "Where Is the Love?",
+      "views": 16660,
+      "key": "1697351967",
+      "year": 2003,
+      "artist": "The Black Eyed Peas"
+    },
+    {
+      "id": "drops-of-jupiter-tell-me",
+      "answer": "Drops of Jupiter (Tell Me)",
+      "tier": 1,
+      "wiki": "Drops of Jupiter (Tell Me)",
+      "views": 16619,
+      "key": "68908956",
+      "year": 2001,
+      "artist": "Train"
+    },
+    {
+      "id": "unwritten",
+      "answer": "Unwritten",
+      "tier": 1,
+      "wiki": "Unwritten (song)",
+      "views": 16587,
+      "key": "1240000812",
+      "year": 2006,
+      "artist": "Natasha Bedingfield"
+    },
+    {
+      "id": "since-u-been-gone",
+      "answer": "Since U Been Gone",
+      "tier": 1,
+      "wiki": "Since U Been Gone",
+      "views": 16518,
+      "key": "62118993",
+      "year": 2005,
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "id": "thong-song",
+      "answer": "Thong Song",
+      "tier": 1,
+      "wiki": "Thong Song",
+      "views": 16486,
+      "key": "2548870",
+      "year": 2000,
+      "artist": "Sisqo"
+    },
+    {
+      "id": "crazy-in-love",
+      "answer": "Crazy in Love",
+      "tier": 1,
+      "wiki": "Crazy in Love",
+      "views": 16340,
+      "key": "609244",
+      "year": 2003,
+      "artist": "Beyoncé"
+    },
+    {
+      "id": "fireflies",
+      "answer": "Fireflies",
+      "tier": 1,
+      "wiki": "Fireflies (Owl City song)",
+      "views": 16334,
+      "key": "4188437",
+      "year": 2009,
+      "artist": "Owl City"
+    },
+    {
+      "id": "she-will-be-loved",
+      "answer": "She Will Be Loved",
+      "tier": 1,
+      "wiki": "She Will Be Loved",
+      "views": 16120,
+      "key": "1165303",
+      "year": 2004,
+      "artist": "Maroon 5"
+    },
+    {
+      "id": "single-ladies-put-a-ring-on-it",
+      "answer": "Single Ladies (Put a Ring on It)",
+      "tier": 1,
+      "wiki": "Single Ladies (Put a Ring on It)",
+      "views": 16015,
+      "key": "2485118",
+      "year": 2008,
+      "artist": "Beyoncé"
+    },
+    {
+      "id": "hips-don-t-lie",
+      "answer": "Hips Don't Lie",
+      "tier": 1,
+      "wiki": "Hips Don't Lie",
+      "views": 15933,
+      "key": "88897841",
+      "year": 2006,
+      "artist": "Shakira"
+    },
+    {
+      "id": "chasing-cars",
+      "answer": "Chasing Cars",
+      "tier": 1,
+      "wiki": "Chasing Cars",
+      "views": 15906,
+      "key": "607028642",
+      "year": 2006,
+      "artist": "Snow Patrol"
+    },
+    {
+      "id": "just-dance",
+      "answer": "Just Dance",
+      "tier": 1,
+      "wiki": "Just Dance (song)",
+      "views": 15589,
+      "key": "734508732",
+      "year": 2009,
+      "artist": "Lady Gaga"
+    },
+    {
+      "id": "numb",
+      "answer": "Numb",
+      "tier": 1,
+      "wiki": "Numb (Linkin Park song)",
+      "views": 15562,
+      "key": "14629005",
+      "year": 2004,
+      "artist": "Linkin Park"
+    },
+    {
+      "id": "paper-planes",
+      "answer": "Paper Planes",
+      "tier": 1,
+      "wiki": "Paper Planes",
+      "views": 15560,
+      "key": "943376",
+      "year": 2008,
+      "artist": "M.I.A."
+    },
+    {
+      "id": "wake-me-up-when-september-ends",
+      "answer": "Wake Me Up When September Ends",
+      "tier": 1,
+      "wiki": "Wake Me Up When September Ends",
+      "views": 15382,
+      "key": "787220",
+      "year": 2005,
+      "artist": "Green Day"
+    },
+    {
+      "id": "ms-jackson",
+      "answer": "Ms. Jackson",
+      "tier": 1,
+      "wiki": "Ms. Jackson",
+      "views": 15360,
+      "key": "963042",
+      "year": 2001,
+      "artist": "OutKast"
+    },
+    {
+      "id": "i-kissed-a-girl",
+      "answer": "I Kissed a Girl",
+      "tier": 1,
+      "wiki": "I Kissed a Girl",
+      "views": 14835,
+      "key": "3169173",
+      "year": 2008,
+      "artist": "Katy Perry"
+    },
+    {
+      "id": "lollipop",
+      "answer": "Lollipop",
+      "tier": 1,
+      "wiki": "Lollipop (Lil Wayne song)",
+      "views": 14315,
+      "key": "884266",
+      "year": 2008,
+      "artist": "Lil Wayne"
+    },
+    {
+      "id": "my-immortal",
+      "answer": "My Immortal",
+      "tier": 1,
+      "wiki": "My Immortal (song)",
+      "views": 14173,
+      "key": "80274516",
+      "year": 2004,
+      "artist": "Evanescence"
+    },
+    {
+      "id": "how-you-remind-me",
+      "answer": "How You Remind Me",
+      "tier": 1,
+      "wiki": "How You Remind Me",
+      "views": 14047,
+      "key": "71828723",
+      "year": 2001,
+      "artist": "Nickelback"
+    },
+    {
+      "id": "without-me",
+      "answer": "Without Me",
+      "tier": 1,
+      "wiki": "Without Me (Eminem song)",
+      "views": 14015,
+      "key": "916424",
+      "year": 2002,
+      "artist": "Eminem"
+    },
+    {
+      "id": "boulevard-of-broken-dreams",
+      "answer": "Boulevard of Broken Dreams",
+      "tier": 1,
+      "wiki": "Boulevard of Broken Dreams (Green Day song)",
+      "views": 14014,
+      "key": "6611231",
+      "year": 2005,
+      "artist": "Green Day"
+    },
+    {
+      "id": "crazy",
+      "answer": "Crazy",
+      "tier": 1,
+      "wiki": "Crazy (Gnarls Barkley song)",
+      "views": 13948,
+      "key": "2752209141",
+      "year": 2006,
+      "artist": "Gnarls Barkley"
+    },
+    {
+      "id": "all-the-small-things",
+      "answer": "All the Small Things",
+      "tier": 1,
+      "wiki": "All the Small Things",
+      "views": 13659,
+      "key": "127354207",
+      "year": 2000,
+      "artist": "blink-182"
+    },
+    {
+      "id": "girlfriend",
+      "answer": "Girlfriend",
+      "tier": 1,
+      "wiki": "Girlfriend (Avril Lavigne song)",
+      "views": 13548,
+      "key": "5495885",
+      "year": 2007,
+      "artist": "Avril Lavigne"
+    },
+    {
+      "id": "what-goes-around-comes-around",
+      "answer": "What Goes Around... Comes Around",
+      "tier": 1,
+      "wiki": "What Goes Around... Comes Around",
+      "views": 13514,
+      "key": "82299064",
+      "year": 2007,
+      "artist": "Justin Timberlake"
+    },
+    {
+      "id": "hollaback-girl",
+      "answer": "Hollaback Girl",
+      "tier": 1,
+      "wiki": "Hollaback Girl",
+      "views": 13444,
+      "key": "2426753",
+      "year": 2005,
+      "artist": "Gwen Stefani"
+    },
+    {
+      "id": "we-belong-together",
+      "answer": "We Belong Together",
+      "tier": 1,
+      "wiki": "We Belong Together",
+      "views": 13383,
+      "key": "1217611482",
+      "year": 2005,
+      "artist": "Mariah Carey"
+    },
+    {
+      "id": "say-my-name",
+      "answer": "Say My Name",
+      "tier": 1,
+      "wiki": "Say My Name",
+      "views": 13058,
+      "key": "580936",
+      "year": 2000,
+      "artist": "Destiny's Child"
+    },
+    {
+      "id": "stronger",
+      "answer": "Stronger",
+      "tier": 1,
+      "wiki": "Stronger (Kanye West song)",
+      "views": 12854,
+      "key": "630827242",
+      "year": 2007,
+      "artist": "Kanye West"
+    },
+    {
+      "id": "cry-me-a-river",
+      "answer": "Cry Me a River",
+      "tier": 1,
+      "wiki": "Cry Me a River (Justin Timberlake song)",
+      "views": 12790,
+      "key": "969494",
+      "year": 2003,
+      "artist": "Justin Timberlake"
+    },
+    {
+      "id": "thank-you",
+      "answer": "Thank You",
+      "tier": 1,
+      "wiki": "Thank You (Dido song)",
+      "views": 12371,
+      "key": "962173",
+      "year": 2001,
+      "artist": "Dido"
+    },
+    {
+      "id": "don-t-stop-the-music",
+      "answer": "Don't Stop the Music",
+      "tier": 1,
+      "wiki": "Don't Stop the Music (Rihanna song)",
+      "views": 11937,
+      "key": "925108",
+      "year": 2008,
+      "artist": "Rihanna"
+    },
+    {
+      "id": "gold-digger",
+      "answer": "Gold Digger",
+      "tier": 2,
+      "wiki": "Gold Digger (Kanye West song)",
+      "views": 11460,
+      "key": "1184309",
+      "year": 2005,
+      "artist": "Kanye West"
+    },
+    {
+      "id": "i-write-sins-not-tragedies",
+      "answer": "I Write Sins Not Tragedies",
+      "tier": 2,
+      "wiki": "I Write Sins Not Tragedies",
+      "views": 11353,
+      "key": "663233",
+      "year": 2006,
+      "artist": "Panic! At The Disco"
+    },
+    {
+      "id": "maria-maria",
+      "answer": "Maria Maria",
+      "tier": 2,
+      "wiki": "Maria Maria",
+      "views": 11196,
+      "key": "82241406",
+      "year": 2000,
+      "artist": "Santana"
+    },
+    {
+      "id": "bad-day",
+      "answer": "Bad Day",
+      "tier": 2,
+      "wiki": "Bad Day (Daniel Powter song)",
+      "views": 11130,
+      "key": "6685848",
+      "year": 2006,
+      "artist": "Daniel Powter"
+    },
+    {
+      "id": "white-flag",
+      "answer": "White Flag",
+      "tier": 2,
+      "wiki": "White Flag (Dido song)",
+      "views": 11077,
+      "key": "2654326",
+      "year": 2004,
+      "artist": "Dido"
+    },
+    {
+      "id": "beautiful",
+      "answer": "Beautiful",
+      "tier": 2,
+      "wiki": "Beautiful (Christina Aguilera song)",
+      "views": 11053,
+      "key": "967334",
+      "year": 2003,
+      "artist": "Christina Aguilera"
+    },
+    {
+      "id": "bleeding-love",
+      "answer": "Bleeding Love",
+      "tier": 2,
+      "wiki": "Bleeding Love",
+      "views": 10967,
+      "key": "365067",
+      "year": 2008,
+      "artist": "Leona Lewis"
+    },
+    {
+      "id": "everytime-we-touch",
+      "answer": "Everytime We Touch",
+      "tier": 2,
+      "wiki": "Everytime We Touch (Cascada song)",
+      "views": 10836,
+      "key": "79976878",
+      "year": 2006,
+      "artist": "Cascada"
+    },
+    {
+      "id": "what-i-ve-done",
+      "answer": "What I've Done",
+      "tier": 2,
+      "wiki": "What I've Done",
+      "views": 10721,
+      "key": "676847",
+      "year": 2007,
+      "artist": "Linkin Park"
+    },
+    {
+      "id": "promiscuous",
+      "answer": "Promiscuous",
+      "tier": 2,
+      "wiki": "Promiscuous (song)",
+      "views": 10617,
+      "key": "2430338",
+      "year": 2006,
+      "artist": "Nelly Furtado"
+    },
+    {
+      "id": "kryptonite",
+      "answer": "Kryptonite",
+      "tier": 2,
+      "wiki": "Kryptonite (3 Doors Down song)",
+      "views": 10544,
+      "key": "2511224",
+      "year": 2000,
+      "artist": "3 Doors Down"
+    },
+    {
+      "id": "american-boy",
+      "answer": "American Boy",
+      "tier": 2,
+      "wiki": "American Boy",
+      "views": 10504,
+      "key": "1855507607",
+      "year": 2008,
+      "artist": "Estelle"
+    },
+    {
+      "id": "let-me-love-you",
+      "answer": "Let Me Love You",
+      "tier": 2,
+      "wiki": "Let Me Love You (Mario song)",
+      "views": 10208,
+      "key": "597166",
+      "year": 2005,
+      "artist": "Mario"
+    },
+    {
+      "id": "don-t-cha",
+      "answer": "Don't Cha",
+      "tier": 2,
+      "wiki": "Don't Cha",
+      "views": 10168,
+      "key": "646310912",
+      "year": 2005,
+      "artist": "The Pussycat Dolls"
+    },
+    {
+      "id": "obsessed",
+      "answer": "Obsessed",
+      "tier": 2,
+      "wiki": "Obsessed (Mariah Carey song)",
+      "views": 10160,
+      "key": "3801816522",
+      "year": 2009,
+      "artist": "Gucci Mane"
+    },
+    {
+      "id": "you-belong-with-me",
+      "answer": "You Belong with Me",
+      "tier": 2,
+      "wiki": "You Belong with Me",
+      "views": 10052,
+      "key": "871665102",
+      "year": 2009,
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "whatcha-say",
+      "answer": "Whatcha Say",
+      "tier": 2,
+      "wiki": "Whatcha Say",
+      "views": 10010,
+      "key": "12785907",
+      "year": 2009,
+      "artist": "Jason Derulo"
+    },
+    {
+      "id": "hot-n-cold",
+      "answer": "Hot n Cold",
+      "tier": 2,
+      "wiki": "Hot n Cold",
+      "views": 9987,
+      "key": "3160142",
+      "year": 2008,
+      "artist": "Katy Perry"
+    },
+    {
+      "id": "wherever-you-will-go",
+      "answer": "Wherever You Will Go",
+      "tier": 2,
+      "wiki": "Wherever You Will Go",
+      "views": 9947,
+      "key": "82292818",
+      "year": 2002,
+      "artist": "The Calling"
+    },
+    {
+      "id": "womanizer",
+      "answer": "Womanizer",
+      "tier": 2,
+      "wiki": "Womanizer (song)",
+      "views": 9942,
+      "key": "82199332",
+      "year": 2008,
+      "artist": "Britney Spears"
+    },
+    {
+      "id": "pon-de-replay",
+      "answer": "Pon de Replay",
+      "tier": 2,
+      "wiki": "Pon de Replay",
+      "views": 9875,
+      "key": "2953166",
+      "year": 2005,
+      "artist": "Rihanna"
+    },
+    {
+      "id": "say-it-right",
+      "answer": "Say It Right",
+      "tier": 2,
+      "wiki": "Say It Right",
+      "views": 9821,
+      "key": "2430344",
+      "year": 2007,
+      "artist": "Nelly Furtado"
+    },
+    {
+      "id": "hot-in-herre",
+      "answer": "Hot in Herre",
+      "tier": 2,
+      "wiki": "Hot in Herre",
+      "views": 9693,
+      "key": "2447436",
+      "year": 2002,
+      "artist": "Nelly"
+    },
+    {
+      "id": "day-n-nite",
+      "answer": "Day 'n' Nite",
+      "tier": 2,
+      "wiki": "Day 'n' Nite",
+      "views": 9671,
+      "key": "929199652",
+      "year": 2009,
+      "artist": "Kid Cudi"
+    },
+    {
+      "id": "use-somebody",
+      "answer": "Use Somebody",
+      "tier": 2,
+      "wiki": "Use Somebody",
+      "views": 9625,
+      "key": "2924841",
+      "year": 2009,
+      "artist": "Kings Of Leon"
+    },
+    {
+      "id": "whenever-wherever",
+      "answer": "Whenever, Wherever",
+      "tier": 2,
+      "wiki": "Whenever, Wherever",
+      "views": 9614,
+      "key": "15211178",
+      "year": 2002,
+      "artist": "Shakira"
+    },
+    {
+      "id": "the-middle",
+      "answer": "The Middle",
+      "tier": 2,
+      "wiki": "The Middle (Jimmy Eat World song)",
+      "views": 9544,
+      "key": "623714212",
+      "year": 2002,
+      "artist": "Jimmy Eat World"
+    },
+    {
+      "id": "thnks-fr-th-mmrs",
+      "answer": "Thnks fr th Mmrs",
+      "tier": 2,
+      "wiki": "Thnks fr th Mmrs",
+      "views": 9500,
+      "key": "911496",
+      "year": 2007,
+      "artist": "Fall Out Boy"
+    },
+    {
+      "id": "right-round",
+      "answer": "Right Round",
+      "tier": 2,
+      "wiki": "Right Round",
+      "views": 9228,
+      "key": "4162078",
+      "year": 2009,
+      "artist": "Flo Rida"
+    },
+    {
+      "id": "family-affair",
+      "answer": "Family Affair",
+      "tier": 2,
+      "wiki": "Family Affair (Mary J. Blige song)",
+      "views": 9195,
+      "key": "1161679",
+      "year": 2001,
+      "artist": "Mary J. Blige"
+    },
+    {
+      "id": "rock-your-body",
+      "answer": "Rock Your Body",
+      "tier": 2,
+      "wiki": "Rock Your Body",
+      "views": 9153,
+      "key": "970410",
+      "year": 2003,
+      "artist": "Justin Timberlake"
+    },
+    {
+      "id": "smack-that",
+      "answer": "Smack That",
+      "tier": 2,
+      "wiki": "Smack That",
+      "views": 9145,
+      "key": "979041",
+      "year": 2007,
+      "artist": "Akon"
+    },
+    {
+      "id": "if-i-were-a-boy",
+      "answer": "If I Were a Boy",
+      "tier": 2,
+      "wiki": "If I Were a Boy",
+      "views": 8932,
+      "key": "2485106",
+      "year": 2009,
+      "artist": "Beyoncé"
+    },
+    {
+      "id": "boom-boom-pow",
+      "answer": "Boom Boom Pow",
+      "tier": 2,
+      "wiki": "Boom Boom Pow",
+      "views": 8883,
+      "key": "7706034",
+      "year": 2009,
+      "artist": "The Black Eyed Peas"
+    },
+    {
+      "id": "get-low",
+      "answer": "Get Low",
+      "tier": 2,
+      "wiki": "Get Low (Lil Jon & the East Side Boyz song)",
+      "views": 8859,
+      "key": "2591105",
+      "year": 2003,
+      "artist": "Lil Jon & The East Side Boyz"
+    },
+    {
+      "id": "4-minutes",
+      "answer": "4 Minutes",
+      "tier": 2,
+      "wiki": "4 Minutes",
+      "views": 8835,
+      "key": "794020",
+      "year": 2008,
+      "artist": "Madonna"
+    },
+    {
+      "id": "holiday",
+      "answer": "Holiday",
+      "tier": 2,
+      "wiki": "Holiday (Green Day song)",
+      "views": 8833,
+      "key": "715954",
+      "year": 2005,
+      "artist": "Green Day"
+    },
+    {
+      "id": "sugar-we-re-goin-down",
+      "answer": "Sugar, We're Goin Down",
+      "tier": 2,
+      "wiki": "Sugar, We're Goin Down",
+      "views": 8603,
+      "key": "1138247",
+      "year": 2005,
+      "artist": "Fall Out Boy"
+    },
+    {
+      "id": "pocketful-of-sunshine",
+      "answer": "Pocketful of Sunshine",
+      "tier": 2,
+      "wiki": "Pocketful of Sunshine",
+      "views": 8600,
+      "key": "15590338",
+      "year": 2008,
+      "artist": "Natasha Bedingfield"
+    },
+    {
+      "id": "try-again",
+      "answer": "Try Again",
+      "tier": 2,
+      "wiki": "Try Again (Aaliyah song)",
+      "views": 8589,
+      "key": "3380594501",
+      "year": 2000,
+      "artist": "Aaliyah"
+    },
+    {
+      "id": "dani-california",
+      "answer": "Dani California",
+      "tier": 2,
+      "wiki": "Dani California",
+      "views": 8379,
+      "key": "680516",
+      "year": 2006,
+      "artist": "Red Hot Chili Peppers"
+    },
+    {
+      "id": "this-love",
+      "answer": "This Love",
+      "tier": 2,
+      "wiki": "This Love (Maroon 5 song)",
+      "views": 8234,
+      "key": "1165301",
+      "year": 2004,
+      "artist": "Maroon 5"
+    },
+    {
+      "id": "the-way-i-are",
+      "answer": "The Way I Are",
+      "tier": 2,
+      "wiki": "The Way I Are",
+      "views": 8211,
+      "key": "4685514",
+      "year": 2007,
+      "artist": "Timbaland"
+    },
+    {
+      "id": "drop-it-like-it-s-hot",
+      "answer": "Drop It Like It's Hot",
+      "tier": 2,
+      "wiki": "Drop It Like It's Hot",
+      "views": 8184,
+      "key": "429125352",
+      "year": 2004,
+      "artist": "Snoop Dogg"
+    },
+    {
+      "id": "candy-shop",
+      "answer": "Candy Shop",
+      "tier": 2,
+      "wiki": "Candy Shop",
+      "views": 8181,
+      "key": "145429544",
+      "year": 2005,
+      "artist": "50 Cent"
+    },
+    {
+      "id": "the-sweet-escape",
+      "answer": "The Sweet Escape",
+      "tier": 2,
+      "wiki": "The Sweet Escape (song)",
+      "views": 8151,
+      "key": "7553575",
+      "year": 2007,
+      "artist": "Gwen Stefani"
+    },
+    {
+      "id": "slow-jamz",
+      "answer": "Slow Jamz",
+      "tier": 2,
+      "wiki": "Slow Jamz",
+      "views": 8132,
+      "key": "528869541",
+      "year": 2004,
+      "artist": "Twista"
+    },
+    {
+      "id": "all-for-you",
+      "answer": "All for You",
+      "tier": 2,
+      "wiki": "All for You (Janet Jackson song)",
+      "views": 8100,
+      "key": "3168996",
+      "year": 2001,
+      "artist": "Janet Jackson"
+    },
+    {
+      "id": "because-of-you",
+      "answer": "Because of You",
+      "tier": 2,
+      "wiki": "Because of You (Kelly Clarkson song)",
+      "views": 7880,
+      "key": "546130",
+      "year": 2006,
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "id": "rich-girl",
+      "answer": "Rich Girl",
+      "tier": 2,
+      "wiki": "Rich Girl (Gwen Stefani song)",
+      "views": 7722,
+      "key": "2426752",
+      "year": 2005,
+      "artist": "Gwen Stefani"
+    },
+    {
+      "id": "my-love",
+      "answer": "My Love",
+      "tier": 2,
+      "wiki": "My Love (Justin Timberlake song)",
+      "views": 7712,
+      "key": "15489385",
+      "year": 2006,
+      "artist": "Justin Timberlake"
+    },
+    {
+      "id": "our-song",
+      "answer": "Our Song",
+      "tier": 2,
+      "wiki": "Our Song",
+      "views": 7678,
+      "key": "3709408832",
+      "year": 2008,
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "buttons",
+      "answer": "Buttons",
+      "tier": 2,
+      "wiki": "Buttons (The Pussycat Dolls song)",
+      "views": 7587,
+      "key": "1659933822",
+      "year": 2006,
+      "artist": "The Pussycat Dolls"
+    },
+    {
+      "id": "survivor",
+      "answer": "Survivor",
+      "tier": 2,
+      "wiki": "Survivor (Destiny's Child song)",
+      "views": 7533,
+      "key": "5817089",
+      "year": 2001,
+      "artist": "Destiny's Child"
+    },
+    {
+      "id": "live-your-life",
+      "answer": "Live Your Life",
+      "tier": 2,
+      "wiki": "Live Your Life (T.I. song)",
+      "views": 7521,
+      "key": "383741911",
+      "year": 2008,
+      "artist": "T.I."
+    },
+    {
+      "id": "lips-of-an-angel",
+      "answer": "Lips of an Angel",
+      "tier": 2,
+      "wiki": "Lips of an Angel",
+      "views": 7463,
+      "key": "1138329",
+      "year": 2007,
+      "artist": "Hinder"
+    },
+    {
+      "id": "if-i-ain-t-got-you",
+      "answer": "If I Ain't Got You",
+      "tier": 2,
+      "wiki": "If I Ain't Got You",
+      "views": 7461,
+      "key": "629466",
+      "year": 2004,
+      "artist": "Alicia Keys"
+    },
+    {
+      "id": "fallin",
+      "answer": "Fallin'",
+      "tier": 2,
+      "wiki": "Fallin' (Alicia Keys song)",
+      "views": 7395,
+      "key": "959183",
+      "year": 2001,
+      "artist": "Alicia Keys"
+    },
+    {
+      "id": "i-m-like-a-bird",
+      "answer": "I'm Like a Bird",
+      "tier": 2,
+      "wiki": "I'm Like a Bird",
+      "views": 7352,
+      "key": "1110643332",
+      "year": 2001,
+      "artist": "Nelly Furtado"
+    },
+    {
+      "id": "p-i-m-p",
+      "answer": "P.I.M.P.",
+      "tier": 2,
+      "wiki": "P.I.M.P.",
+      "views": 7329,
+      "key": "790492162",
+      "year": 2003,
+      "artist": "50 Cent"
+    },
+    {
+      "id": "the-climb",
+      "answer": "The Climb",
+      "tier": 3,
+      "wiki": "The Climb (song)",
+      "views": 7159,
+      "key": "3068073",
+      "year": 2009,
+      "artist": "Miley Cyrus"
+    },
+    {
+      "id": "down",
+      "answer": "Down",
+      "tier": 3,
+      "wiki": "Down (Jay Sean song)",
+      "views": 7051,
+      "key": "4585472",
+      "year": 2009,
+      "artist": "Jay Sean"
+    },
+    {
+      "id": "with-arms-wide-open",
+      "answer": "With Arms Wide Open",
+      "tier": 3,
+      "wiki": "With Arms Wide Open",
+      "views": 6962,
+      "key": "113418274",
+      "year": 2000,
+      "artist": "Creed"
+    },
+    {
+      "id": "heartless",
+      "answer": "Heartless",
+      "tier": 3,
+      "wiki": "Heartless (Kanye West song)",
+      "views": 6913,
+      "key": "130412300",
+      "year": 2009,
+      "artist": "Kanye West"
+    },
+    {
+      "id": "love-song",
+      "answer": "Love Song",
+      "tier": 3,
+      "wiki": "Love Song (Sara Bareilles song)",
+      "views": 6865,
+      "key": "13132590",
+      "year": 2008,
+      "artist": "Sara Bareilles"
+    },
+    {
+      "id": "beautiful-girls",
+      "answer": "Beautiful Girls",
+      "tier": 3,
+      "wiki": "Beautiful Girls (Sean Kingston song)",
+      "views": 6769,
+      "key": "13705276",
+      "year": 2007,
+      "artist": "Sean Kingston"
+    },
+    {
+      "id": "hero",
+      "answer": "Hero",
+      "tier": 3,
+      "wiki": "Hero (Enrique Iglesias song)",
+      "views": 6768,
+      "key": "2279378",
+      "year": 2002,
+      "artist": "Enrique Iglesias"
+    },
+    {
+      "id": "it-s-been-awhile",
+      "answer": "It's Been Awhile",
+      "tier": 3,
+      "wiki": "It's Been Awhile",
+      "views": 6751,
+      "key": "3611374",
+      "year": 2001,
+      "artist": "Staind"
+    },
+    {
+      "id": "cleanin-out-my-closet",
+      "answer": "Cleanin' Out My Closet",
+      "tier": 3,
+      "wiki": "Cleanin' Out My Closet",
+      "views": 6703,
+      "key": "916414",
+      "year": 2002,
+      "artist": "Eminem"
+    },
+    {
+      "id": "before-he-cheats",
+      "answer": "Before He Cheats",
+      "tier": 3,
+      "wiki": "Before He Cheats",
+      "views": 6630,
+      "key": "90944585",
+      "year": 2007,
+      "artist": "Carrie Underwood"
+    },
+    {
+      "id": "my-humps",
+      "answer": "My Humps",
+      "tier": 3,
+      "wiki": "My Humps",
+      "views": 6605,
+      "key": "7375560",
+      "year": 2005,
+      "artist": "The Black Eyed Peas"
+    },
+    {
+      "id": "bootylicious",
+      "answer": "Bootylicious",
+      "tier": 3,
+      "wiki": "Bootylicious",
+      "views": 6571,
+      "key": "4006939",
+      "year": 2001,
+      "artist": "Destiny's Child"
+    },
+    {
+      "id": "work-it",
+      "answer": "Work It",
+      "tier": 3,
+      "wiki": "Work It (Missy Elliott song)",
+      "views": 6481,
+      "key": "663571",
+      "year": 2003,
+      "artist": "Missy Elliott"
+    },
+    {
+      "id": "get-ur-freak-on",
+      "answer": "Get Ur Freak On",
+      "tier": 3,
+      "wiki": "Get Ur Freak On",
+      "views": 6466,
+      "key": "671140",
+      "year": 2001,
+      "artist": "Missy Elliott"
+    },
+    {
+      "id": "give-it-to-me",
+      "answer": "Give It to Me",
+      "tier": 3,
+      "wiki": "Give It to Me (Timbaland song)",
+      "views": 6432,
+      "key": "4685512",
+      "year": 2007,
+      "artist": "Timbaland"
+    },
+    {
+      "id": "it-s-gonna-be-me",
+      "answer": "It's Gonna Be Me",
+      "tier": 3,
+      "wiki": "It's Gonna Be Me",
+      "views": 6285,
+      "key": "632488",
+      "year": 2000,
+      "artist": "*NSYNC"
+    },
+    {
+      "id": "so-sick",
+      "answer": "So Sick",
+      "tier": 3,
+      "wiki": "So Sick",
+      "views": 6246,
+      "key": "1575269",
+      "year": 2006,
+      "artist": "Ne-Yo"
+    },
+    {
+      "id": "the-way-you-move",
+      "answer": "The Way You Move",
+      "tier": 3,
+      "wiki": "The Way You Move",
+      "views": 6228,
+      "key": "628247",
+      "year": 2004,
+      "artist": "OutKast"
+    },
+    {
+      "id": "i-try",
+      "answer": "I Try",
+      "tier": 3,
+      "wiki": "I Try",
+      "views": 6223,
+      "key": "15175385",
+      "year": 2000,
+      "artist": "Macy Gray"
+    },
+    {
+      "id": "touch-my-body",
+      "answer": "Touch My Body",
+      "tier": 3,
+      "wiki": "Touch My Body",
+      "views": 6221,
+      "key": "1225539462",
+      "year": 2008,
+      "artist": "Mariah Carey"
+    },
+    {
+      "id": "no-one",
+      "answer": "No One",
+      "tier": 3,
+      "wiki": "No One (Alicia Keys song)",
+      "views": 6199,
+      "key": "2466262",
+      "year": 2007,
+      "artist": "Alicia Keys"
+    },
+    {
+      "id": "get-busy",
+      "answer": "Get Busy",
+      "tier": 3,
+      "wiki": "Get Busy",
+      "views": 6173,
+      "key": "364292561",
+      "year": 2003,
+      "artist": "Sean Paul"
+    },
+    {
+      "id": "hanging-by-a-moment",
+      "answer": "Hanging by a Moment",
+      "tier": 3,
+      "wiki": "Hanging by a Moment",
+      "views": 6149,
+      "key": "387222571",
+      "year": 2001,
+      "artist": "Lifehouse"
+    },
+    {
+      "id": "i-m-yours",
+      "answer": "I'm Yours",
+      "tier": 3,
+      "wiki": "I'm Yours (Jason Mraz song)",
+      "views": 6138,
+      "key": "2686140",
+      "year": 2008,
+      "artist": "Jason Mraz"
+    },
+    {
+      "id": "kiss-me-thru-the-phone",
+      "answer": "Kiss Me thru the Phone",
+      "tier": 3,
+      "wiki": "Kiss Me thru the Phone",
+      "views": 5964,
+      "key": "2675175",
+      "year": 2009,
+      "artist": "Soulja Boy Tell'em"
+    },
+    {
+      "id": "london-bridge",
+      "answer": "London Bridge",
+      "tier": 3,
+      "wiki": "London Bridge (Fergie song)",
+      "views": 5951,
+      "key": "882290",
+      "year": 2006,
+      "artist": "Fergie"
+    },
+    {
+      "id": "here-without-you",
+      "answer": "Here Without You",
+      "tier": 3,
+      "wiki": "Here Without You",
+      "views": 5910,
+      "key": "2172900",
+      "year": 2004,
+      "artist": "3 Doors Down"
+    },
+    {
+      "id": "run-this-town",
+      "answer": "Run This Town",
+      "tier": 3,
+      "wiki": "Run This Town",
+      "views": 5886,
+      "key": "90533115",
+      "year": 2009,
+      "artist": "JAŸ-Z"
+    },
+    {
+      "id": "take-a-bow",
+      "answer": "Take a Bow",
+      "tier": 3,
+      "wiki": "Take a Bow (Rihanna song)",
+      "views": 5879,
+      "key": "925119",
+      "year": 2008,
+      "artist": "Rihanna"
+    },
+    {
+      "id": "circus",
+      "answer": "Circus",
+      "tier": 3,
+      "wiki": "Circus (Britney Spears song)",
+      "views": 5870,
+      "key": "82199334",
+      "year": 2009,
+      "artist": "Britney Spears"
+    },
+    {
+      "id": "let-me-blow-ya-mind",
+      "answer": "Let Me Blow Ya Mind",
+      "tier": 3,
+      "wiki": "Let Me Blow Ya Mind",
+      "views": 5869,
+      "key": "1089861",
+      "year": 2001,
+      "artist": "Eve"
+    },
+    {
+      "id": "best-i-ever-had",
+      "answer": "Best I Ever Had",
+      "tier": 3,
+      "wiki": "Best I Ever Had",
+      "views": 5842,
+      "key": "633377802",
+      "year": 2009,
+      "artist": "Drake"
+    },
+    {
+      "id": "jesus-walks",
+      "answer": "Jesus Walks",
+      "tier": 3,
+      "wiki": "Jesus Walks",
+      "views": 5803,
+      "key": "528869491",
+      "year": 2004,
+      "artist": "Kanye West"
+    },
+    {
+      "id": "i-know-you-want-me-calle-ocho",
+      "answer": "I Know You Want Me (Calle Ocho)",
+      "tier": 3,
+      "wiki": "I Know You Want Me (Calle Ocho)",
+      "views": 5746,
+      "key": "4216277",
+      "year": 2009,
+      "artist": "Pitbull"
+    },
+    {
+      "id": "temperature",
+      "answer": "Temperature",
+      "tier": 3,
+      "wiki": "Temperature (Sean Paul song)",
+      "views": 5738,
+      "key": "662729",
+      "year": 2006,
+      "artist": "Sean Paul"
+    },
+    {
+      "id": "ride-wit-me",
+      "answer": "Ride wit Me",
+      "tier": 3,
+      "wiki": "Ride wit Me",
+      "views": 5680,
+      "key": "429125392",
+      "year": 2001,
+      "artist": "Nelly"
+    },
+    {
+      "id": "baby-boy",
+      "answer": "Baby Boy",
+      "tier": 3,
+      "wiki": "Baby Boy (Beyoncé song)",
+      "views": 5612,
+      "key": "609381",
+      "year": 2003,
+      "artist": "Beyoncé"
+    },
+    {
+      "id": "a-milli",
+      "answer": "A Milli",
+      "tier": 3,
+      "wiki": "A Milli",
+      "views": 5582,
+      "key": "2124739",
+      "year": 2008,
+      "artist": "Lil Wayne"
+    },
+    {
+      "id": "check-on-it",
+      "answer": "Check on It",
+      "tier": 3,
+      "wiki": "Check on It",
+      "views": 5470,
+      "key": "13132317",
+      "year": 2006,
+      "artist": "Beyoncé"
+    },
+    {
+      "id": "no-air",
+      "answer": "No Air",
+      "tier": 3,
+      "wiki": "No Air",
+      "views": 5445,
+      "key": "14876039",
+      "year": 2008,
+      "artist": "Jordin Sparks"
+    },
+    {
+      "id": "lovegame",
+      "answer": "LoveGame",
+      "tier": 3,
+      "wiki": "LoveGame",
+      "views": 5421,
+      "key": "734508742",
+      "year": 2009,
+      "artist": "Lady Gaga"
+    },
+    {
+      "id": "what-a-girl-wants",
+      "answer": "What a Girl Wants",
+      "tier": 3,
+      "wiki": "What a Girl Wants (Christina Aguilera song)",
+      "views": 5394,
+      "key": "15627387",
+      "year": 2000,
+      "artist": "Christina Aguilera"
+    },
+    {
+      "id": "breathe",
+      "answer": "Breathe",
+      "tier": 3,
+      "wiki": "Breathe (Faith Hill song)",
+      "views": 5325,
+      "key": "6641040",
+      "year": 2000,
+      "artist": "Faith Hill"
+    },
+    {
+      "id": "lean-back",
+      "answer": "Lean Back",
+      "tier": 3,
+      "wiki": "Lean Back",
+      "views": 5319,
+      "key": "2530363",
+      "year": 2004,
+      "artist": "Terror Squad"
+    },
+    {
+      "id": "dirty-little-secret",
+      "answer": "Dirty Little Secret",
+      "tier": 3,
+      "wiki": "Dirty Little Secret",
+      "views": 5214,
+      "key": "1048559972",
+      "year": 2006,
+      "artist": "The All-American Rejects"
+    },
+    {
+      "id": "behind-these-hazel-eyes",
+      "answer": "Behind These Hazel Eyes",
+      "tier": 3,
+      "wiki": "Behind These Hazel Eyes",
+      "views": 5156,
+      "key": "534078",
+      "year": 2005,
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "id": "hate-it-or-love-it",
+      "answer": "Hate It or Love It",
+      "tier": 3,
+      "wiki": "Hate It or Love It",
+      "views": 5125,
+      "key": "4586924",
+      "year": 2005,
+      "artist": "The Game"
+    },
+    {
+      "id": "love-lockdown",
+      "answer": "Love Lockdown",
+      "tier": 3,
+      "wiki": "Love Lockdown",
+      "views": 5066,
+      "key": "130412304",
+      "year": 2009,
+      "artist": "Kanye West"
+    },
+    {
+      "id": "dance-dance",
+      "answer": "Dance, Dance",
+      "tier": 4,
+      "wiki": "Dance, Dance (Fall Out Boy song)",
+      "views": 5063,
+      "key": "1138246",
+      "year": 2006,
+      "artist": "Fall Out Boy"
+    },
+    {
+      "id": "21-questions",
+      "answer": "21 Questions",
+      "tier": 4,
+      "wiki": "21 Questions",
+      "views": 5028,
+      "key": "145429538",
+      "year": 2003,
+      "artist": "50 Cent"
+    },
+    {
+      "id": "forever",
+      "answer": "Forever",
+      "tier": 4,
+      "wiki": "Forever (Chris Brown song)",
+      "views": 4992,
+      "key": "15590961",
+      "year": 2008,
+      "artist": "Chris Brown"
+    },
+    {
+      "id": "i-m-real",
+      "answer": "I'm Real",
+      "tier": 4,
+      "wiki": "I'm Real",
+      "views": 4979,
+      "key": "625530",
+      "year": 2001,
+      "artist": "Jennifer Lopez"
+    },
+    {
+      "id": "unwell",
+      "answer": "Unwell",
+      "tier": 4,
+      "wiki": "Unwell",
+      "views": 4917,
+      "key": "663165",
+      "year": 2003,
+      "artist": "Matchbox Twenty"
+    },
+    {
+      "id": "soak-up-the-sun",
+      "answer": "Soak Up the Sun",
+      "tier": 4,
+      "wiki": "Soak Up the Sun",
+      "views": 4899,
+      "key": "104621808",
+      "year": 2002,
+      "artist": "Sheryl Crow"
+    },
+    {
+      "id": "superman-it-s-not-easy",
+      "answer": "Superman (It's Not Easy)",
+      "tier": 4,
+      "wiki": "Superman (It's Not Easy)",
+      "views": 4841,
+      "key": "7635001",
+      "year": 2002,
+      "artist": "Five For Fighting"
+    },
+    {
+      "id": "run-it",
+      "answer": "Run It!",
+      "tier": 4,
+      "wiki": "Run It!",
+      "views": 4836,
+      "key": "13140203",
+      "year": 2005,
+      "artist": "Chris Brown"
+    },
+    {
+      "id": "my-boo",
+      "answer": "My Boo",
+      "tier": 4,
+      "wiki": "My Boo (Usher and Alicia Keys song)",
+      "views": 4808,
+      "key": "601626",
+      "year": 2004,
+      "artist": "USHER"
+    },
+    {
+      "id": "i-wanna-love-you",
+      "answer": "I Wanna Love You",
+      "tier": 4,
+      "wiki": "I Wanna Love You (Akon song)",
+      "views": 4793,
+      "key": "979042",
+      "year": 2006,
+      "artist": "Akon"
+    },
+    {
+      "id": "show-me-the-meaning-of-being-lonely",
+      "answer": "Show Me the Meaning of Being Lonely",
+      "tier": 4,
+      "wiki": "Show Me the Meaning of Being Lonely",
+      "views": 4723,
+      "key": "13141171",
+      "year": 2000,
+      "artist": "Backstreet Boys"
+    },
+    {
+      "id": "shake-it",
+      "answer": "Shake It",
+      "tier": 4,
+      "wiki": "Shake It",
+      "views": 4659,
+      "key": "1277448",
+      "year": 2008,
+      "artist": "Metro Station"
+    },
+    {
+      "id": "1-2-step",
+      "answer": "1, 2 Step",
+      "tier": 4,
+      "wiki": "1, 2 Step",
+      "views": 4637,
+      "key": "569213",
+      "year": 2005,
+      "artist": "Ciara"
+    },
+    {
+      "id": "all-i-have",
+      "answer": "All I Have",
+      "tier": 4,
+      "wiki": "All I Have (song)",
+      "views": 4584,
+      "key": "13145272",
+      "year": 2003,
+      "artist": "Jennifer Lopez"
+    },
+    {
+      "id": "lose-control",
+      "answer": "Lose Control",
+      "tier": 4,
+      "wiki": "Lose Control (Missy Elliott song)",
+      "views": 4558,
+      "key": "662589",
+      "year": 2005,
+      "artist": "Missy Elliott"
+    },
+    {
+      "id": "paralyzer",
+      "answer": "Paralyzer",
+      "tier": 4,
+      "wiki": "Paralyzer",
+      "views": 4502,
+      "key": "80275000",
+      "year": 2008,
+      "artist": "Finger Eleven"
+    },
+    {
+      "id": "doesn-t-really-matter",
+      "answer": "Doesn't Really Matter",
+      "tier": 4,
+      "wiki": "Doesn't Really Matter",
+      "views": 4498,
+      "key": "3169010",
+      "year": 2000,
+      "artist": "Janet Jackson"
+    },
+    {
+      "id": "naughty-girl",
+      "answer": "Naughty Girl",
+      "tier": 4,
+      "wiki": "Naughty Girl (Beyoncé song)",
+      "views": 4493,
+      "key": "13138699",
+      "year": 2004,
+      "artist": "Beyoncé"
+    },
+    {
+      "id": "over-my-head-cable-car",
+      "answer": "Over My Head (Cable Car)",
+      "tier": 4,
+      "wiki": "Over My Head (Cable Car)",
+      "views": 4450,
+      "key": "7674864",
+      "year": 2006,
+      "artist": "The Fray"
+    },
+    {
+      "id": "gives-you-hell",
+      "answer": "Gives You Hell",
+      "tier": 4,
+      "wiki": "Gives You Hell",
+      "views": 4437,
+      "key": "3976201",
+      "year": 2009,
+      "artist": "The All-American Rejects"
+    },
+    {
+      "id": "absolutely-story-of-a-girl",
+      "answer": "Absolutely (Story of a Girl)",
+      "tier": 4,
+      "wiki": "Absolutely (Story of a Girl)",
+      "views": 4402,
+      "key": "624080",
+      "year": 2000,
+      "artist": "Nine Days"
+    },
+    {
+      "id": "always-on-time",
+      "answer": "Always on Time",
+      "tier": 4,
+      "wiki": "Always on Time",
+      "views": 4376,
+      "key": "623714342",
+      "year": 2002,
+      "artist": "Ja Rule"
+    },
+    {
+      "id": "jumpin-jumpin",
+      "answer": "Jumpin', Jumpin'",
+      "tier": 4,
+      "wiki": "Jumpin', Jumpin'",
+      "views": 4345,
+      "key": "580931",
+      "year": 2000,
+      "artist": "Destiny's Child"
+    },
+    {
+      "id": "beverly-hills",
+      "answer": "Beverly Hills",
+      "tier": 4,
+      "wiki": "Beverly Hills (Weezer song)",
+      "views": 4341,
+      "key": "79779228",
+      "year": 2005,
+      "artist": "Weezer"
+    },
+    {
+      "id": "u-remind-me",
+      "answer": "U Remind Me",
+      "tier": 4,
+      "wiki": "U Remind Me",
+      "views": 4322,
+      "key": "969347",
+      "year": 2001,
+      "artist": "USHER"
+    },
+    {
+      "id": "where-d-you-go",
+      "answer": "Where'd You Go",
+      "tier": 4,
+      "wiki": "Where'd You Go (Fort Minor song)",
+      "views": 4288,
+      "key": "734267",
+      "year": 2006,
+      "artist": "Fort Minor"
+    },
+    {
+      "id": "my-life-would-suck-without-you",
+      "answer": "My Life Would Suck Without You",
+      "tier": 4,
+      "wiki": "My Life Would Suck Without You",
+      "views": 4171,
+      "key": "62118994",
+      "year": 2009,
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "id": "good-girls-go-bad",
+      "answer": "Good Girls Go Bad",
+      "tier": 4,
+      "wiki": "Good Girls Go Bad",
+      "views": 4137,
+      "key": "4116811",
+      "year": 2009,
+      "artist": "Cobra Starship"
+    },
+    {
+      "id": "kiss-kiss",
+      "answer": "Kiss Kiss",
+      "tier": 4,
+      "wiki": "Kiss Kiss (Chris Brown song)",
+      "views": 4125,
+      "key": "538352",
+      "year": 2007,
+      "artist": "Chris Brown"
+    },
+    {
+      "id": "what-would-you-do",
+      "answer": "What Would You Do?",
+      "tier": 4,
+      "wiki": "What Would You Do? (City High song)",
+      "views": 4113,
+      "key": "2233836",
+      "year": 2001,
+      "artist": "City High"
+    },
+    {
+      "id": "ain-t-it-funny",
+      "answer": "Ain't It Funny",
+      "tier": 4,
+      "wiki": "Ain't It Funny (Murder Remix)",
+      "views": 4097,
+      "key": "626006",
+      "year": 2002,
+      "artist": "Jennifer Lopez"
+    },
+    {
+      "id": "i-knew-i-loved-you",
+      "answer": "I Knew I Loved You",
+      "tier": 4,
+      "wiki": "I Knew I Loved You",
+      "views": 4079,
+      "key": "117262966",
+      "year": 2000,
+      "artist": "Savage Garden"
+    }
+  ]
+}

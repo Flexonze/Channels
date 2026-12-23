@@ -1,0 +1,56 @@
+{
+  "long": {
+    "id": "llhEhozQ3Dg",
+    "url": "https://youtu.be/llhEhozQ3Dg",
+    "uploadedAt": "2026-12-22T22:16:07.996Z",
+    "privacy": "private",
+    "publishAt": "2026-12-29T16:00:00.000Z",
+    "songs": true,
+    "processed": true,
+    "thumbnail": "out/thumb.png",
+    "playlists": [
+      "Speed Round Quizzes",
+      "Music Quizzes"
+    ]
+  },
+  "shorts": {
+    "mini": {
+      "id": "mH9dh7aiRLE",
+      "url": "https://youtube.com/shorts/mH9dh7aiRLE",
+      "uploadedAt": "2026-12-22T22:16:14.341Z",
+      "privacy": "private",
+      "publishAt": "2026-12-29T16:00:00.000Z",
+      "songs": true,
+      "processed": true,
+      "thumbnail": "out/thumb-mini.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "choices": {
+      "id": "vHbTg1qV6A0",
+      "url": "https://youtube.com/shorts/vHbTg1qV6A0",
+      "uploadedAt": "2026-12-22T22:16:19.812Z",
+      "privacy": "private",
+      "publishAt": "2026-12-29T20:00:00.000Z",
+      "songs": true,
+      "processed": true,
+      "thumbnail": "out/thumb-choices.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "missing-letters": {
+      "id": "93qMQewXufQ",
+      "url": "https://youtube.com/shorts/93qMQewXufQ",
+      "uploadedAt": "2026-12-22T22:16:24.777Z",
+      "privacy": "private",
+      "publishAt": "2026-12-30T00:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-missing-letters.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    }
+  }
+}

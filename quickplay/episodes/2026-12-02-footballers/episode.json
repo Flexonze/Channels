@@ -1,0 +1,725 @@
+{
+  "id": "2026-12-02-footballers",
+  "date": "2026-12-02",
+  "format": "footballers",
+  "title": {
+    "lead": "guess the",
+    "highlight": "footballer"
+  },
+  "noun": "footballers",
+  "prompt": [
+    "which",
+    "footballer*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 5
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "frank-lampard",
+      "answer": "Frank Lampard",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/frank-lampard.jpg",
+        "aspect": 0.697
+      },
+      "credit": "Mehdi Bolourian (CC BY 4.0)"
+    },
+    {
+      "id": "zlatan-ibrahimovic",
+      "answer": "Zlatan Ibrahimović",
+      "level": "easy",
+      "fact": "He scored in four straight decades, from the 1990s to the 2020s.",
+      "factSource": "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/zlatan-ibrahimovic.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lamine-yamal",
+      "answer": "Lamine Yamal",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lamine-yamal.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "sergio-ramos",
+      "answer": "Sergio Ramos",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sergio-ramos.jpg",
+        "aspect": 0.741
+      },
+      "credit": "Real Madrid (CC BY 3.0)"
+    },
+    {
+      "id": "kaka",
+      "answer": "Kaká",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kaka.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Евгений Асмолов (CC BY-SA 3.0)"
+    },
+    {
+      "id": "luka-modric",
+      "answer": "Luka Modrić",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/luka-modric.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "virgil-van-dijk",
+      "answer": "Virgil van Dijk",
+      "level": "easy",
+      "fact": "Liverpool paid £75 million for him in 2018, a world record for a defender at the time.",
+      "factSource": "https://en.wikipedia.org/wiki/Virgil_van_Dijk",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/virgil-van-dijk.jpg",
+        "aspect": 0.824
+      },
+      "credit": "Ailura (CC BY-SA 3.0 at)"
+    },
+    {
+      "id": "michael-owen",
+      "answer": "Michael Owen",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/michael-owen.jpg",
+        "aspect": 0.721
+      },
+      "credit": "David Seow (CC BY-SA 4.0)"
+    },
+    {
+      "id": "luis-suarez",
+      "answer": "Luis Suárez",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/luis-suarez.jpg",
+        "aspect": 0.746
+      }
+    },
+    {
+      "id": "zinedine-zidane",
+      "answer": "Zinedine Zidane",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/zinedine-zidane.jpg",
+        "aspect": 0.754
+      },
+      "credit": "Hadi Abyar (CC BY 4.0)"
+    },
+    {
+      "id": "wayne-rooney",
+      "answer": "Wayne Rooney",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/wayne-rooney.jpg",
+        "aspect": 0.657
+      },
+      "credit": "All-Pro Reels from District of Columbia, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "ronaldinho",
+      "answer": "Ronaldinho",
+      "level": "easy",
+      "fact": "He was the first Barcelona player since Maradona to get a standing ovation at the Bernabéu.",
+      "factSource": "https://en.wikipedia.org/wiki/Ronaldinho",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ronaldinho.jpg",
+        "aspect": 0.824
+      },
+      "credit": "Web Summit (CC BY 2.0)"
+    },
+    {
+      "id": "steven-gerrard",
+      "answer": "Steven Gerrard",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/steven-gerrard.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Эдгар Брещанов (CC BY-SA 3.0)"
+    },
+    {
+      "id": "ousmane-dembele",
+      "answer": "Ousmane Dembélé",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ousmane-dembele.jpg",
+        "aspect": 0.671
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "manuel-neuer",
+      "answer": "Manuel Neuer",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/manuel-neuer.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "miroslav-klose",
+      "answer": "Miroslav Klose",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/miroslav-klose.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Sven Mandel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lev-yashin",
+      "answer": "Lev Yashin",
+      "level": "medium",
+      "fact": "He's the only goalkeeper ever to win the Ballon d'Or.",
+      "factSource": "https://en.wikipedia.org/wiki/Lev_Yashin",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lev-yashin.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Kroon, Ron for Anefo (CC BY-SA 3.0 nl)"
+    },
+    {
+      "id": "edin-dzeko",
+      "answer": "Edin Džeko",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/edin-dzeko.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Ailura (CC BY-SA 3.0 at)"
+    },
+    {
+      "id": "roberto-baggio",
+      "answer": "Roberto Baggio",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/roberto-baggio.jpg",
+        "aspect": 0.788
+      },
+      "credit": "AbolfaZl0990 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "roberto-carlos",
+      "answer": "Roberto Carlos",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/roberto-carlos.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Web Summit (CC BY 2.0)"
+    },
+    {
+      "id": "franz-beckenbauer",
+      "answer": "Franz Beckenbauer",
+      "level": "medium",
+      "fact": "He lifted the World Cup as captain in 1974 and won it again as a manager in 1990.",
+      "factSource": "https://en.wikipedia.org/wiki/Franz_Beckenbauer",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/franz-beckenbauer.jpg",
+        "aspect": 0.731
+      }
+    },
+    {
+      "id": "didier-drogba",
+      "answer": "Didier Drogba",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/didier-drogba.jpg",
+        "aspect": 0.775
+      },
+      "credit": "Y.Leclercq© (CC BY-SA 4.0)"
+    },
+    {
+      "id": "andres-iniesta",
+      "answer": "Andrés Iniesta",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/andres-iniesta.jpg",
+        "aspect": 0.789
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ferenc-puskas",
+      "answer": "Ferenc Puskás",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ferenc-puskas.jpg",
+        "aspect": 0.775
+      }
+    },
+    {
+      "id": "antoine-griezmann",
+      "answer": "Antoine Griezmann",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/antoine-griezmann.jpg",
+        "aspect": 0.83
+      },
+      "credit": "Антон Зайцев (CC BY-SA 3.0)"
+    },
+    {
+      "id": "george-weah",
+      "answer": "George Weah",
+      "level": "medium",
+      "fact": "After football he became president of Liberia, from 2018 to 2024.",
+      "factSource": "https://en.wikipedia.org/wiki/George_Weah",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/george-weah.jpg",
+        "aspect": 0.749
+      }
+    },
+    {
+      "id": "marco-van-basten",
+      "answer": "Marco van Basten",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/marco-van-basten.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Paul Blank (CC BY 2.5)"
+    },
+    {
+      "id": "luis-figo",
+      "answer": "Luís Figo",
+      "level": "medium",
+      "fact": "His move from Barcelona to Real Madrid in 2000 set a world record fee of €62 million.",
+      "factSource": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/luis-figo.jpg",
+        "aspect": 0.641
+      }
+    },
+    {
+      "id": "andriy-shevchenko",
+      "answer": "Andriy Shevchenko",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/andriy-shevchenko.png",
+        "aspect": 0.773
+      },
+      "credit": "Міністерство молоді та спорту України (CC BY 4.0)"
+    },
+    {
+      "id": "gianluigi-buffon",
+      "answer": "Gianluigi Buffon",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/gianluigi-buffon.jpg",
+        "aspect": 0.793
+      },
+      "credit": "MichaelEmilio (CC BY 4.0)"
+    },
+    {
+      "id": "jan-koller",
+      "answer": "Jan Koller",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jan-koller.jpg",
+        "aspect": 0.7072310405643739
+      },
+      "credit": "David Sedlecký (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jean-pierre-papin",
+      "answer": "Jean-Pierre Papin",
+      "level": "hard",
+      "fact": "His trademark volleys and strikes from distance are known as Papinades.",
+      "factSource": "https://en.wikipedia.org/wiki/Jean-Pierre_Papin",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jean-pierre-papin.jpg",
+        "aspect": 0.699
+      },
+      "credit": "Leo Medvedev/Лев Леонидович Медведев (CC BY-SA 4.0)"
+    },
+    {
+      "id": "franco-baresi",
+      "answer": "Franco Baresi",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/franco-baresi.jpg",
+        "aspect": 0.805
+      }
+    },
+    {
+      "id": "mario-kempes",
+      "answer": "Mario Kempes",
+      "level": "hard",
+      "fact": "He scored twice in the 1978 World Cup final and was the tournament's top scorer.",
+      "factSource": "https://en.wikipedia.org/wiki/Mario_Kempes",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mario-kempes.jpg",
+        "aspect": 0.65
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "oleg-blokhin",
+      "answer": "Oleg Blokhin",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/oleg-blokhin.jpg",
+        "aspect": 0.66
+      },
+      "credit": "Илья Хохлов (CC BY-SA 3.0)"
+    },
+    {
+      "id": "david-villa",
+      "answer": "David Villa",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/david-villa.jpg",
+        "aspect": 0.679
+      },
+      "credit": "Tânia Rêgo/ABr (CC BY 3.0 br)"
+    },
+    {
+      "id": "jurgen-klinsmann",
+      "answer": "Jürgen Klinsmann",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jurgen-klinsmann.jpg",
+        "aspect": 0.76
+      },
+      "credit": "M. Sadegh Nikgostar (CC BY 4.0)"
+    },
+    {
+      "id": "hristo-stoichkov",
+      "answer": "Hristo Stoichkov",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/hristo-stoichkov.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Biser Todorov (CC BY-SA 4.0)"
+    },
+    {
+      "id": "deco",
+      "answer": "Deco",
+      "level": "hard",
+      "fact": "Born and raised in Brazil, he chose to play for Portugal's national team.",
+      "factSource": "https://en.wikipedia.org/wiki/Deco",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/deco.jpg",
+        "aspect": 0.674
+      },
+      "credit": "Fotos Flu (CC BY 2.0)"
+    },
+    {
+      "id": "frank-rijkaard",
+      "answer": "Frank Rijkaard",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/frank-rijkaard.jpg",
+        "aspect": 1.115
+      },
+      "credit": "Unknown author (CC BY-SA 3.0)"
+    },
+    {
+      "id": "raul",
+      "answer": "Raúl",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/raul.jpg",
+        "aspect": 1.094
+      },
+      "credit": "Barcex (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jimmy-greaves",
+      "answer": "Jimmy Greaves",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jimmy-greaves.jpg",
+        "aspect": 0.767
+      },
+      "credit": "Jack de Nijs for Anefo / Anefo (CC BY-SA 3.0 nl)"
+    },
+    {
+      "id": "carlos-alberto",
+      "answer": "Carlos Alberto",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/carlos-alberto.jpg",
+        "aspect": 0.651
+      }
+    },
+    {
+      "id": "paul-breitner",
+      "answer": "Paul Breitner",
+      "level": "impossible",
+      "fact": "He scored in two different World Cup finals, in 1974 and 1982.",
+      "factSource": "https://en.wikipedia.org/wiki/Paul_Breitner",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/paul-breitner.jpg",
+        "aspect": 0.782
+      }
+    },
+    {
+      "id": "johan-neeskens",
+      "answer": "Johan Neeskens",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/johan-neeskens.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Mieremet, Rob / Anefo (CC BY-SA 3.0 nl)"
+    },
+    {
+      "id": "uwe-seeler",
+      "answer": "Uwe Seeler",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/uwe-seeler.jpg",
+        "aspect": 0.743
+      }
+    },
+    {
+      "id": "sandor-kocsis",
+      "answer": "Sándor Kocsis",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sandor-kocsis.jpg",
+        "aspect": 0.671
+      },
+      "credit": "Fortepan/Faragó György (CC BY-SA 3.0)"
+    },
+    {
+      "id": "gigi-riva",
+      "answer": "Gigi Riva",
+      "level": "impossible",
+      "fact": "With 35 goals in 42 games, he's Italy's all-time top scorer.",
+      "factSource": "https://en.wikipedia.org/wiki/Gigi_Riva",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/gigi-riva.jpg",
+        "aspect": 0.759
+      }
+    },
+    {
+      "id": "younis-mahmoud",
+      "answer": "Younis Mahmoud",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/younis-mahmoud.jpg",
+        "aspect": 0.683
+      },
+      "credit": "Doha Stadium Plus Qatar (CC BY 2.0)"
+    },
+    {
+      "id": "predrag-mijatovic",
+      "answer": "Predrag Mijatović",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/predrag-mijatovic.jpg",
+        "aspect": 1.3702928870292888
+      },
+      "credit": "Мельников Александр (CC BY-SA 3.0)"
+    }
+  ],
+  "short": {
+    "seconds": 5,
+    "picks": [
+      10,
+      14,
+      20,
+      25,
+      26,
+      38,
+      41,
+      48
+    ],
+    "loop": true
+  },
+  "teaser": [
+    27,
+    22,
+    29
+  ],
+  "status": "uploaded",
+  "copy": {
+    "titles": [
+      "Football Quiz: Guess 50 Footballers from Easy to Impossible",
+      "Guess the Footballer | 50 Football Legends from Easy to Impossible",
+      "Can You Name These 50 Footballers? Soccer Quiz, Easy to Impossible"
+    ],
+    "title": "Football Quiz: Guess 50 Footballers from Easy to Impossible",
+    "description": "50 footballers, from today's stars to the legends of the 1950s. Each face stays on screen for a few seconds before the name appears. Keep score and see how far you get.\n\nEasy starts with players everyone knows. Impossible ends with record scorers that only real football fans will recognize. Some answers come with a quick fact about the player.",
+    "tags": [
+      "guess the footballer",
+      "football quiz",
+      "soccer quiz",
+      "guess the football player",
+      "footballer quiz",
+      "football trivia",
+      "soccer trivia",
+      "guess the player",
+      "football legends",
+      "quiz",
+      "trivia",
+      "brain games",
+      "quiz game",
+      "quickplay"
+    ],
+    "short": {
+      "title": "Name all 8 footballers before time runs out #shorts",
+      "description": "8 footballers, a few seconds each. All 50 are in the full quiz.\n#football #soccer #shorts"
+    },
+    "pinnedComment": "How many of the 50 footballers did you get? Which legend caught you out?"
+  },
+  "spares": {
+    "easy": [
+      "johan-cruyff",
+      "romelu-lukaku",
+      "ronaldo",
+      "vinicius-junior",
+      "thierry-henry",
+      "erling-haaland"
+    ],
+    "medium": [
+      "eric-cantona",
+      "sunil-chhetri",
+      "edinson-cavani",
+      "franck-ribery",
+      "paolo-maldini",
+      "robbie-keane",
+      "sadio-mane"
+    ],
+    "hard": [
+      "kazuyoshi-miura"
+    ],
+    "impossible": [
+      "giacinto-facchetti",
+      "almoez-ali",
+      "sardar-azmoun"
+    ]
+  },
+  "log": [
+    "2026-11-30T17:43:43.796Z created with 50 questions",
+    "2026-11-30T17:44:17.123Z swap Q10: Karim Benzema -> Zinedine Zidane",
+    "2026-11-30T17:44:19.698Z swap Q11: Alexis Sánchez -> Wayne Rooney",
+    "2026-11-30T17:44:20.540Z swap Q30: Kenny Dalglish -> Gianluigi Buffon",
+    "2026-11-30T17:44:21.342Z swap Q34: John Charles -> Mario Kempes",
+    "2026-11-30T17:44:22.153Z swap Q38: Garrincha -> Hristo Stoichkov",
+    "2026-11-30T18:15:05.888Z rendered",
+    "2026-11-30T18:15:30.028Z packaged",
+    "2026-11-30T18:16:03.049Z uploaded long: https://youtu.be/ZUrJxEm4THY",
+    "2026-11-30T18:16:13.341Z uploaded short: https://youtube.com/shorts/iAavY68xDiI",
+    "2026-11-30T18:17:21.253Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    }
+  ]
+}

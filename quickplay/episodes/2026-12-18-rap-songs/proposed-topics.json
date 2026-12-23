@@ -1,0 +1,58 @@
+{
+  "queue (add at the end)": ["animals", "movie-frames-80s", "hits-1980s", "horror-emoji", "foods"],
+  "topics (add after tv-themes)": {
+    "animals": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {"lead": "guess the", "highlight": "animal"},
+      "noun": "animals",
+      "prompt": ["which", "animal*", "|", "is", "this?"],
+      "from": ["List of animal names"],
+      "notes": "Single species or well-known animals with a clear photo. Skip dog breeds and broad groups like bony fish."
+    },
+    "movie-frames-80s": {
+      "kind": "screens",
+      "source": "filmgrab",
+      "title": {"lead": "guess the 80s", "highlight": "movie"},
+      "noun": "movies",
+      "prompt": ["what", "movie*", "|", "is", "this?"],
+      "from": ["List of Academy Award-winning films", "List of highest-grossing horror films"],
+      "wiki": {
+        "exact": ["{answer} ({year} film)", "{answer} (film)", "{answer}"],
+        "accept": "\\bfilm\\b|\\bmovie\\b",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|media) (series|franchise)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|animation) studio\\b"
+      },
+      "notes": "Films released 1980 to 1989 only. FILMGRAB can return a remake or an older film with the same title."
+    },
+    "hits-1980s": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {"lead": "guess the 80s", "highlight": "song"},
+      "noun": "songs",
+      "prompt": ["what", "song*", "|", "is", "this?"],
+      "from": ["List of Billboard Hot 100 number-one singles of the 1980s"]
+    },
+    "horror-emoji": {
+      "kind": "emoji",
+      "source": "fluent",
+      "title": {"lead": "guess the horror", "highlight": "movie"},
+      "noun": "movies",
+      "prompt": ["what", "movie*", "|", "is", "this?"],
+      "from": ["List of highest-grossing horror films"],
+      "wiki": {
+        "exact": ["{answer} ({year} film)", "{answer} (film)", "{answer}"],
+        "accept": "\\bfilm\\b|\\bmovie\\b",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|media) (series|franchise)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|animation) studio\\b"
+      }
+    },
+    "foods": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {"lead": "guess the", "highlight": "food"},
+      "noun": "foods",
+      "prompt": ["which", "food*", "|", "is", "this?"],
+      "from": ["National dish"],
+      "notes": "Dishes people know by name, with a photo of the dish itself."
+    }
+  }
+}

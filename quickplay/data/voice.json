@@ -1,0 +1,19 @@
+{
+  "note": "The host. paid is used when an ElevenLabs key is saved (qp voice-key) and the plan has characters left; qp voice-pick changes its voice. Otherwise, and whenever that fails, it's the free one: an open voice model (Ming-3.0-tts, MIT licence) run on this Mac. voice can be US_James, US_Emma, US_Stella, UK_George or UK_Charlotte. takes: recordings made of each line; the liveliest one that says the right words is kept. say fixes how a name is spoken, wherever it appears. For one question, set say on it in episode.json instead.",
+  "paid": {
+    "model": "eleven_v4_turbo",
+    "voice": "UgBBYS2sOqTuMpoF3BR0",
+    "stability": 0.4,
+    "similarity": 0.75,
+    "rate": 0.2,
+    "name": "Mark - Natural Conversations"
+  },
+  "model": "mlx-community/Ming-3.0-tts-0.5B-bf16",
+  "voice": "US_James",
+  "takes": 3,
+  "say": {
+    "MrBeast": "Mister Beast",
+    "PewDiePie": "Pyoo-dee-pie",
+    "JAY-Z": "Jay Zee"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "long": {
+    "id": "En0njIaEWfw",
+    "url": "https://youtu.be/En0njIaEWfw",
+    "uploadedAt": "2026-12-22T16:28:07.303Z",
+    "privacy": "private",
+    "publishAt": "2026-12-25T16:00:00.000Z",
+    "songs": true,
+    "processed": true,
+    "thumbnail": "out/thumb.png",
+    "playlists": [
+      "A, B, C or D Quizzes",
+      "Music Quizzes"
+    ]
+  },
+  "shorts": {
+    "mini": {
+      "id": "xiiA7jXKGz0",
+      "url": "https://youtube.com/shorts/xiiA7jXKGz0",
+      "uploadedAt": "2026-12-22T16:28:11.788Z",
+      "privacy": "private",
+      "publishAt": "2026-12-25T16:00:00.000Z",
+      "songs": true,
+      "processed": true,
+      "thumbnail": "out/thumb-mini.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "missing-letters": {
+      "id": "gV-L8AeXHFU",
+      "url": "https://youtube.com/shorts/gV-L8AeXHFU",
+      "uploadedAt": "2026-12-22T16:28:15.786Z",
+      "privacy": "private",
+      "publishAt": "2026-12-25T20:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-missing-letters.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    }
+  }
+}

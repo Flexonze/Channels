@@ -1,0 +1,4033 @@
+{
+  "id": "2026-12-29-hits-2010s",
+  "date": "2026-12-29",
+  "format": "hits-2010s",
+  "mode": "speed",
+  "style": "photo",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the 2010s",
+    "highlight": "song"
+  },
+  "noun": "songs",
+  "prompt": [
+    "what",
+    "song*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 26,
+      "seconds": 4
+    },
+    {
+      "key": "medium",
+      "count": 25,
+      "seconds": 4
+    },
+    {
+      "key": "hard",
+      "count": 15,
+      "seconds": 4
+    },
+    {
+      "key": "impossible",
+      "count": 6,
+      "seconds": 4
+    }
+  ],
+  "questions": [
+    {
+      "id": "get-lucky",
+      "line": "Get Lucky. Easy one, right?",
+      "answer": "Get Lucky",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/get-lucky.mp3",
+        "start": 15,
+        "seconds": 6,
+        "artist": "Daft Punk",
+        "art": "ep/audio/get-lucky.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Daft Punk"
+    },
+    {
+      "id": "party-rock-anthem",
+      "fact": "It's the best-selling single of all time in Australia.",
+      "factSource": "https://en.wikipedia.org/wiki/Party_Rock_Anthem",
+      "line": "Party Rock Anthem. The best-selling single ever, in Australia.",
+      "answer": "Party Rock Anthem",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/party-rock-anthem.mp3",
+        "start": 14,
+        "seconds": 6,
+        "artist": "LMFAO",
+        "art": "ep/audio/party-rock-anthem.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "LMFAO"
+    },
+    {
+      "id": "what-makes-you-beautiful",
+      "answer": "What Makes You Beautiful",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/what-makes-you-beautiful.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "One Direction",
+        "art": "ep/audio/what-makes-you-beautiful.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "One Direction"
+    },
+    {
+      "id": "just-give-me-a-reason",
+      "answer": "Just Give Me a Reason",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/just-give-me-a-reason.mp3",
+        "start": 10,
+        "seconds": 6,
+        "artist": "P!nk",
+        "art": "ep/audio/just-give-me-a-reason.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "P!nk"
+    },
+    {
+      "id": "shallow",
+      "answer": "Shallow",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/shallow.mp3",
+        "start": 23,
+        "seconds": 6,
+        "artist": "Lady Gaga",
+        "art": "ep/audio/shallow.jpg",
+        "checked": true
+      },
+      "year": 2019,
+      "byline": "Lady Gaga"
+    },
+    {
+      "id": "blank-space",
+      "answer": "Blank Space",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/blank-space.mp3",
+        "start": 2,
+        "seconds": 6,
+        "artist": "Taylor Swift",
+        "art": "ep/audio/blank-space.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Taylor Swift"
+    },
+    {
+      "id": "firework",
+      "fact": "In the music video, Katy Perry sings and dances around Budapest.",
+      "factSource": "https://en.wikipedia.org/wiki/Firework_(song)",
+      "line": "Firework. They shot that video in Budapest.",
+      "answer": "Firework",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/firework.mp3",
+        "start": 12.5,
+        "seconds": 6,
+        "artist": "Katy Perry",
+        "art": "ep/audio/firework.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Katy Perry"
+    },
+    {
+      "id": "shut-up-and-dance",
+      "answer": "Shut Up and Dance",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/shut-up-and-dance.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "WALK THE MOON",
+        "art": "ep/audio/shut-up-and-dance.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "WALK THE MOON"
+    },
+    {
+      "id": "titanium",
+      "answer": "Titanium",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/titanium.mp3",
+        "start": 13,
+        "seconds": 6,
+        "artist": "David Guetta",
+        "art": "ep/audio/titanium.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "David Guetta"
+    },
+    {
+      "id": "on-the-floor",
+      "answer": "On the Floor",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/on-the-floor.mp3",
+        "start": 12,
+        "seconds": 6,
+        "artist": "Jennifer Lopez",
+        "art": "ep/audio/on-the-floor.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Jennifer Lopez"
+    },
+    {
+      "id": "wrecking-ball",
+      "answer": "Wrecking Ball",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/wrecking-ball.mp3",
+        "start": 22.5,
+        "seconds": 6,
+        "artist": "Miley Cyrus",
+        "art": "ep/audio/wrecking-ball.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Miley Cyrus"
+    },
+    {
+      "id": "we-found-love",
+      "answer": "We Found Love",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/we-found-love.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Rihanna",
+        "art": "ep/audio/we-found-love.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "Rihanna"
+    },
+    {
+      "id": "bad-guy",
+      "answer": "Bad Guy",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/bad-guy.mp3",
+        "start": 1.5,
+        "seconds": 6,
+        "artist": "Billie Eilish",
+        "art": "ep/audio/bad-guy.jpg",
+        "checked": true
+      },
+      "year": 2019,
+      "byline": "Billie Eilish"
+    },
+    {
+      "id": "moves-like-jagger",
+      "answer": "Moves like Jagger",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/moves-like-jagger.mp3",
+        "start": 19.5,
+        "seconds": 6,
+        "artist": "Maroon 5",
+        "art": "ep/audio/moves-like-jagger.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Maroon 5"
+    },
+    {
+      "id": "mirrors",
+      "answer": "Mirrors",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/mirrors.mp3",
+        "start": 4,
+        "seconds": 6,
+        "artist": "Justin Timberlake",
+        "art": "ep/audio/mirrors.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Justin Timberlake"
+    },
+    {
+      "id": "fireflies",
+      "fact": "Adam Young wrote it about seeing fireflies while he had insomnia.",
+      "factSource": "https://en.wikipedia.org/wiki/Fireflies_(Owl_City_song)",
+      "line": "Fireflies. He wrote it because he couldn't sleep.",
+      "answer": "Fireflies",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/fireflies.mp3",
+        "start": 5.5,
+        "seconds": 6,
+        "artist": "Owl City",
+        "art": "ep/audio/fireflies.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Owl City"
+    },
+    {
+      "id": "telephone",
+      "answer": "Telephone",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/telephone.mp3",
+        "start": 9,
+        "seconds": 6,
+        "artist": "Lady Gaga",
+        "art": "ep/audio/telephone.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Lady Gaga"
+    },
+    {
+      "id": "bad-blood",
+      "answer": "Bad Blood",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/bad-blood.mp3",
+        "start": 22,
+        "seconds": 6,
+        "artist": "Taylor Swift",
+        "art": "ep/audio/bad-blood.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Taylor Swift"
+    },
+    {
+      "id": "pumped-up-kicks",
+      "fact": "Mark Foster wrote it while working as a commercial jingle writer.",
+      "factSource": "https://en.wikipedia.org/wiki/Pumped_Up_Kicks",
+      "line": "Pumped Up Kicks. By a guy who wrote jingles for a living.",
+      "answer": "Pumped Up Kicks",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/pumped-up-kicks.mp3",
+        "start": 4,
+        "seconds": 6,
+        "artist": "Foster The People",
+        "art": "ep/audio/pumped-up-kicks.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Foster The People"
+    },
+    {
+      "id": "roar",
+      "answer": "Roar",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/roar.mp3",
+        "start": 3,
+        "seconds": 6,
+        "artist": "Katy Perry",
+        "art": "ep/audio/roar.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Katy Perry"
+    },
+    {
+      "id": "i-love-it",
+      "answer": "I Love It",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-love-it.mp3",
+        "start": 8.5,
+        "seconds": 6,
+        "artist": "Icona Pop",
+        "art": "ep/audio/i-love-it.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Icona Pop"
+    },
+    {
+      "id": "i-took-a-pill-in-ibiza",
+      "answer": "I Took a Pill in Ibiza",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-took-a-pill-in-ibiza.mp3",
+        "start": 2,
+        "seconds": 6,
+        "artist": "Mike Posner",
+        "art": "ep/audio/i-took-a-pill-in-ibiza.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "Mike Posner"
+    },
+    {
+      "id": "bad-romance",
+      "answer": "Bad Romance",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/bad-romance.mp3",
+        "start": 18,
+        "seconds": 6,
+        "artist": "Lady Gaga",
+        "art": "ep/audio/bad-romance.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Lady Gaga"
+    },
+    {
+      "id": "california-gurls",
+      "answer": "California Gurls",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/california-gurls.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Katy Perry",
+        "art": "ep/audio/california-gurls.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Katy Perry"
+    },
+    {
+      "id": "wake-me-up",
+      "answer": "Wake Me Up",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/wake-me-up.mp3",
+        "start": 10.5,
+        "seconds": 6,
+        "artist": "Avicii",
+        "art": "ep/audio/wake-me-up.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Avicii"
+    },
+    {
+      "id": "hey-soul-sister",
+      "answer": "Hey, Soul Sister",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hey-soul-sister.mp3",
+        "start": 14.5,
+        "seconds": 6,
+        "artist": "Train",
+        "art": "ep/audio/hey-soul-sister.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Train"
+    },
+    {
+      "id": "stay-with-me",
+      "fact": "Tom Petty got a writing credit, because it sounds like I Won't Back Down.",
+      "factSource": "https://en.wikipedia.org/wiki/Stay_with_Me_(Sam_Smith_song)",
+      "line": "Stay With Me. Tom Petty has a writing credit on that.",
+      "answer": "Stay with Me",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/stay-with-me.mp3",
+        "start": 23.5,
+        "seconds": 5,
+        "artist": "Sam Smith",
+        "art": "ep/audio/stay-with-me.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "Sam Smith"
+    },
+    {
+      "id": "rude-boy",
+      "answer": "Rude Boy",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/rude-boy.mp3",
+        "start": 2.5,
+        "seconds": 5,
+        "artist": "Rihanna",
+        "art": "ep/audio/rude-boy.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Rihanna"
+    },
+    {
+      "id": "give-me-everything",
+      "answer": "Give Me Everything",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/give-me-everything.mp3",
+        "start": 16.5,
+        "seconds": 5,
+        "artist": "Pitbull",
+        "art": "ep/audio/give-me-everything.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Pitbull"
+    },
+    {
+      "id": "say-something",
+      "answer": "Say Something",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/say-something.mp3",
+        "start": 17.5,
+        "seconds": 5,
+        "artist": "A Great Big World",
+        "art": "ep/audio/say-something.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "A Great Big World"
+    },
+    {
+      "id": "this-is-what-you-came-for",
+      "answer": "This Is What You Came For",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/this-is-what-you-came-for.mp3",
+        "start": 20,
+        "seconds": 5,
+        "artist": "Calvin Harris",
+        "art": "ep/audio/this-is-what-you-came-for.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "Calvin Harris"
+    },
+    {
+      "id": "all-about-that-bass",
+      "answer": "All About That Bass",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/all-about-that-bass.mp3",
+        "start": 9.5,
+        "seconds": 5,
+        "artist": "Meghan Trainor",
+        "art": "ep/audio/all-about-that-bass.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "Meghan Trainor"
+    },
+    {
+      "id": "cheap-thrills",
+      "answer": "Cheap Thrills",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/cheap-thrills.mp3",
+        "start": 9,
+        "seconds": 5,
+        "artist": "Sia",
+        "art": "ep/audio/cheap-thrills.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "Sia"
+    },
+    {
+      "id": "scream-shout",
+      "answer": "Scream & Shout",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/scream-shout.mp3",
+        "start": 3,
+        "seconds": 5,
+        "artist": "will.i.am",
+        "art": "ep/audio/scream-shout.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "will.i.am"
+    },
+    {
+      "id": "love-me-like-you-do",
+      "answer": "Love Me Like You Do",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/love-me-like-you-do.mp3",
+        "start": 23.5,
+        "seconds": 5,
+        "artist": "Ellie Goulding",
+        "art": "ep/audio/love-me-like-you-do.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Ellie Goulding"
+    },
+    {
+      "id": "fight-song",
+      "answer": "Fight Song",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/fight-song.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Rachel Platten",
+        "art": "ep/audio/fight-song.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Rachel Platten"
+    },
+    {
+      "id": "centuries",
+      "answer": "Centuries",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/centuries.mp3",
+        "start": 4.5,
+        "seconds": 5,
+        "artist": "Fall Out Boy",
+        "art": "ep/audio/centuries.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Fall Out Boy"
+    },
+    {
+      "id": "redbone",
+      "fact": "Childish Gambino is the stage name of Donald Glover.",
+      "factSource": "https://en.wikipedia.org/wiki/Redbone_(song)",
+      "line": "Redbone. That's Donald Glover.",
+      "answer": "Redbone",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/redbone.mp3",
+        "start": 13.5,
+        "seconds": 5,
+        "artist": "Childish Gambino",
+        "art": "ep/audio/redbone.jpg",
+        "checked": true
+      },
+      "year": 2017,
+      "byline": "Childish Gambino"
+    },
+    {
+      "id": "bodak-yellow",
+      "answer": "Bodak Yellow",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/bodak-yellow.mp3",
+        "start": 7.5,
+        "seconds": 5,
+        "artist": "Cardi B",
+        "art": "ep/audio/bodak-yellow.jpg",
+        "checked": true
+      },
+      "year": 2017,
+      "byline": "Cardi B"
+    },
+    {
+      "id": "can-t-feel-my-face",
+      "answer": "Can't Feel My Face",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/can-t-feel-my-face.mp3",
+        "start": 14,
+        "seconds": 5,
+        "artist": "The Weeknd",
+        "art": "ep/audio/can-t-feel-my-face.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "The Weeknd"
+    },
+    {
+      "id": "nothin-on-you",
+      "line": "Nothin' on You.",
+      "answer": "Nothin' on You",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/nothin-on-you.mp3",
+        "start": 15.5,
+        "seconds": 5,
+        "artist": "B.o.B",
+        "art": "ep/audio/nothin-on-you.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "B.o.B"
+    },
+    {
+      "id": "havana",
+      "answer": "Havana",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/havana.mp3",
+        "start": 2,
+        "seconds": 5,
+        "artist": "Camila Cabello",
+        "art": "ep/audio/havana.jpg",
+        "checked": true
+      },
+      "year": 2018,
+      "byline": "Camila Cabello"
+    },
+    {
+      "id": "stronger-what-doesn-t-kill-you",
+      "answer": "Stronger (What Doesn't Kill You)",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/stronger-what-doesn-t-kill-you.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Kelly Clarkson",
+        "art": "ep/audio/stronger-what-doesn-t-kill-you.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "Kelly Clarkson"
+    },
+    {
+      "id": "lean-on",
+      "answer": "Lean On",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/lean-on.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Major Lazer",
+        "art": "ep/audio/lean-on.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Major Lazer"
+    },
+    {
+      "id": "sweet-but-psycho",
+      "answer": "Sweet but Psycho",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/sweet-but-psycho.mp3",
+        "start": 10,
+        "seconds": 5,
+        "artist": "Ava Max",
+        "art": "ep/audio/sweet-but-psycho.jpg",
+        "checked": true
+      },
+      "year": 2019,
+      "byline": "Ava Max"
+    },
+    {
+      "id": "teenage-dream",
+      "answer": "Teenage Dream",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/teenage-dream.mp3",
+        "start": 10.5,
+        "seconds": 5,
+        "artist": "Katy Perry",
+        "art": "ep/audio/teenage-dream.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Katy Perry"
+    },
+    {
+      "id": "what-do-you-mean",
+      "answer": "What Do You Mean?",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/what-do-you-mean.mp3",
+        "start": 12,
+        "seconds": 5,
+        "artist": "Justin Bieber",
+        "art": "ep/audio/what-do-you-mean.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Justin Bieber"
+    },
+    {
+      "id": "24k-magic",
+      "answer": "24K Magic",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/24k-magic.mp3",
+        "start": 21.5,
+        "seconds": 5,
+        "artist": "Bruno Mars",
+        "art": "ep/audio/24k-magic.jpg",
+        "checked": true
+      },
+      "year": 2017,
+      "byline": "Bruno Mars"
+    },
+    {
+      "id": "dynamite",
+      "answer": "Dynamite",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/dynamite.mp3",
+        "start": 18.5,
+        "seconds": 5,
+        "artist": "Taio Cruz",
+        "art": "ep/audio/dynamite.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Taio Cruz"
+    },
+    {
+      "id": "need-you-now",
+      "answer": "Need You Now",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/need-you-now.mp3",
+        "start": 18,
+        "seconds": 5,
+        "artist": "Lady A",
+        "art": "ep/audio/need-you-now.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Lady A"
+    },
+    {
+      "id": "high-hopes",
+      "answer": "High Hopes",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/high-hopes.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "Panic! At The Disco",
+        "art": "ep/audio/high-hopes.jpg",
+        "checked": true
+      },
+      "year": 2019,
+      "byline": "Panic! At The Disco"
+    },
+    {
+      "id": "when-i-was-your-man",
+      "answer": "When I Was Your Man",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/when-i-was-your-man.mp3",
+        "start": 16,
+        "seconds": 5,
+        "artist": "Bruno Mars",
+        "art": "ep/audio/when-i-was-your-man.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Bruno Mars"
+    },
+    {
+      "id": "the-lazy-song",
+      "answer": "The Lazy Song",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/the-lazy-song.mp3",
+        "start": 13.5,
+        "seconds": 5,
+        "artist": "Bruno Mars",
+        "art": "ep/audio/the-lazy-song.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Bruno Mars"
+    },
+    {
+      "id": "i-like-it",
+      "answer": "I Like It",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-like-it.mp3",
+        "start": 9,
+        "seconds": 5,
+        "artist": "Cardi B",
+        "art": "ep/audio/i-like-it.jpg",
+        "checked": true
+      },
+      "year": 2018,
+      "byline": "Cardi B"
+    },
+    {
+      "id": "don-t-let-me-down",
+      "answer": "Don't Let Me Down",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/don-t-let-me-down.mp3",
+        "start": 2.5,
+        "seconds": 5,
+        "artist": "The Chainsmokers",
+        "art": "ep/audio/don-t-let-me-down.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "The Chainsmokers"
+    },
+    {
+      "id": "new-rules",
+      "answer": "New Rules",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/new-rules.mp3",
+        "start": 3,
+        "seconds": 5,
+        "artist": "Dua Lipa",
+        "art": "ep/audio/new-rules.jpg",
+        "checked": true
+      },
+      "year": 2018,
+      "byline": "Dua Lipa"
+    },
+    {
+      "id": "harlem-shake",
+      "fact": "It has samples of growling lions in it.",
+      "factSource": "https://en.wikipedia.org/wiki/Harlem_Shake_(song)",
+      "line": "Harlem Shake. And yes, those are growling lions.",
+      "answer": "Harlem Shake",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/harlem-shake.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Baauer",
+        "art": "ep/audio/harlem-shake.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Baauer"
+    },
+    {
+      "id": "suit-tie",
+      "answer": "Suit & Tie",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/suit-tie.mp3",
+        "start": 3.5,
+        "seconds": 5,
+        "artist": "Justin Timberlake",
+        "art": "ep/audio/suit-tie.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Justin Timberlake"
+    },
+    {
+      "id": "heathens",
+      "answer": "Heathens",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/heathens.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Twenty One Pilots",
+        "art": "ep/audio/heathens.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "Twenty One Pilots"
+    },
+    {
+      "id": "wildest-dreams",
+      "answer": "Wildest Dreams",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/wildest-dreams.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "Taylor Swift",
+        "art": "ep/audio/wildest-dreams.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Taylor Swift"
+    },
+    {
+      "id": "no-tears-left-to-cry",
+      "answer": "No Tears Left to Cry",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/no-tears-left-to-cry.mp3",
+        "start": 23.5,
+        "seconds": 5,
+        "artist": "Ariana Grande",
+        "art": "ep/audio/no-tears-left-to-cry.jpg",
+        "checked": true
+      },
+      "year": 2018,
+      "byline": "Ariana Grande"
+    },
+    {
+      "id": "lights",
+      "fact": "It was inspired by Ellie Goulding's childhood fear of the dark.",
+      "factSource": "https://en.wikipedia.org/wiki/Lights_(Ellie_Goulding_song)",
+      "line": "Lights. It's about being scared of the dark as a kid.",
+      "answer": "Lights",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/lights.mp3",
+        "start": 16.5,
+        "seconds": 5,
+        "artist": "Ellie Goulding",
+        "art": "ep/audio/lights.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "Ellie Goulding"
+    },
+    {
+      "id": "cold-water",
+      "answer": "Cold Water",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/cold-water.mp3",
+        "start": 17,
+        "seconds": 5,
+        "artist": "Major Lazer",
+        "art": "ep/audio/cold-water.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "Major Lazer"
+    },
+    {
+      "id": "some-nights",
+      "answer": "Some Nights",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/some-nights.mp3",
+        "start": 23.5,
+        "seconds": 5,
+        "artist": "fun.",
+        "art": "ep/audio/some-nights.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "fun."
+    },
+    {
+      "id": "work-from-home",
+      "answer": "Work from Home",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/work-from-home.mp3",
+        "start": 23.5,
+        "seconds": 5,
+        "artist": "Fifth Harmony",
+        "art": "ep/audio/work-from-home.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "Fifth Harmony"
+    },
+    {
+      "id": "where-are-u-now",
+      "answer": "Where Are Ü Now",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/where-are-u-now.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Jack Ü",
+        "art": "ep/audio/where-are-u-now.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Jack Ü"
+    },
+    {
+      "id": "good-feeling",
+      "answer": "Good Feeling",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/good-feeling.mp3",
+        "start": 1.5,
+        "seconds": 4,
+        "artist": "Flo Rida",
+        "art": "ep/audio/good-feeling.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "Flo Rida"
+    },
+    {
+      "id": "thunder",
+      "answer": "Thunder",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/thunder.mp3",
+        "start": 6.5,
+        "seconds": 4,
+        "artist": "Imagine Dragons",
+        "art": "ep/audio/thunder.jpg",
+        "checked": true
+      },
+      "year": 2018,
+      "byline": "Imagine Dragons"
+    },
+    {
+      "id": "don-t-you-worry-child",
+      "answer": "Don't You Worry Child",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/don-t-you-worry-child.mp3",
+        "start": 9,
+        "seconds": 4,
+        "artist": "Swedish House Mafia",
+        "art": "ep/audio/don-t-you-worry-child.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Swedish House Mafia"
+    },
+    {
+      "id": "demons",
+      "answer": "Demons",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/demons.mp3",
+        "start": 8,
+        "seconds": 4,
+        "artist": "Imagine Dragons",
+        "art": "ep/audio/demons.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "Imagine Dragons"
+    },
+    {
+      "id": "without-me",
+      "answer": "Without Me",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/without-me.mp3",
+        "start": 1,
+        "seconds": 4,
+        "artist": "Halsey",
+        "art": "ep/audio/without-me.jpg",
+        "checked": true
+      },
+      "year": 2019,
+      "byline": "Halsey"
+    },
+    {
+      "id": "that-s-what-i-like",
+      "line": "And that's That's What I Like. Which is annoying to say.",
+      "answer": "That's What I Like",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/that-s-what-i-like.mp3",
+        "start": 15.5,
+        "seconds": 4,
+        "artist": "Bruno Mars",
+        "art": "ep/audio/that-s-what-i-like.jpg",
+        "checked": true
+      },
+      "year": 2017,
+      "byline": "Bruno Mars"
+    }
+  ],
+  "teaser": [
+    10,
+    19,
+    6
+  ],
+  "host": {
+    "intro": "72 songs from the 2010s, four seconds each. Turn it up.",
+    "level:2": "That was the easy stuff. Two points each now.",
+    "level:3": "Hard ones. Three points, and yes, still four seconds.",
+    "level:4": "Six left, and they're worth five. Go.",
+    "outro": "And breathe. A perfect score was 151. So, what'd you get? Tell me in the comments. And tell me which one you'd completely forgotten about.",
+    "subscribe": "Tomorrow, you might want to clean your glasses. Subscribe, and I'll see you then.",
+    "mini:answer:0": "Fireflies.",
+    "mini:answer:1": "Titanium.",
+    "mini:answer:2": "Wrecking Ball.",
+    "mini:answer:3": "Bad Guy.",
+    "mini:answer:4": "Blank Space.",
+    "mini:answer:5": "Telephone.",
+    "mini:answer:6": "24K Magic.",
+    "mini:answer:7": "And Hey, Soul Sister. All eight?",
+    "choices:answer:0": "A. Shut Up and Dance.",
+    "choices:answer:1": "That's D, Moves Like Jagger.",
+    "choices:answer:2": "B. Wake Me Up.",
+    "choices:answer:3": "C, Stay With Me.",
+    "choices:answer:4": "And All About That Bass. How many did you get?",
+    "missing-letters:answer:0": "California Gurls. With a U.",
+    "missing-letters:answer:1": "Bad Blood.",
+    "missing-letters:answer:2": "That's Bad Romance.",
+    "missing-letters:answer:3": "Telephone.",
+    "missing-letters:answer:4": "Dynamite.",
+    "missing-letters:answer:5": "And Lean On. Did you get all six?"
+  },
+  "copy": {
+    "titles": [
+      "Guess the 2010s Song in 4 Seconds | 72 Hits",
+      "2010s Music Quiz: 72 Songs, 4 Seconds Each",
+      "Name That 2010s Hit | Speed Round, 72 Songs"
+    ],
+    "title": "2010s Music Quiz: 72 Songs, 4 Seconds Each",
+    "description": "72 hits from the 2010s, and only four seconds to name each one.\n\nThis is the speed round, so there's no time to think: say it out loud and keep going. It starts with songs like Party Rock Anthem and Firework, and gets harder through four levels. Later songs are worth more points, and a perfect score is 151.",
+    "tags": [
+      "2010s music quiz",
+      "guess the song",
+      "guess the song 2010s",
+      "2010s songs",
+      "2010s hits",
+      "music quiz",
+      "name that tune",
+      "speed round",
+      "throwback songs",
+      "song quiz",
+      "pop music quiz",
+      "quiz",
+      "trivia"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Guess the 2010s song in 3 seconds #shorts",
+        "description": "Eight throwbacks, three seconds each. How many can you name?\n#2010s #musicquiz #throwback"
+      },
+      "choices": {
+        "title": "Guess the 2010s song: A, B, C or D? #shorts",
+        "description": "Five hits from the 2010s, four choices each.\n#2010smusic #musicquiz #quiz"
+      },
+      "missing-letters": {
+        "title": "Guess the 2010s song with most letters missing #shorts",
+        "description": "Six throwback hits, and most of the letters are gone.\n#2010s #musicquiz #quiz"
+      }
+    },
+    "pinnedComment": "What did you score out of 151? And which song had you completely forgotten?"
+  },
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "girls-like-you",
+      "someone-like-you",
+      "can-t-stop-the-feeling",
+      "sorry",
+      "blurred-lines",
+      "perfect",
+      "see-you-again",
+      "cake-by-the-ocean",
+      "let-it-go",
+      "born-this-way",
+      "just-the-way-you-are",
+      "happy"
+    ],
+    "medium": [
+      "style",
+      "we-can-t-stop",
+      "where-have-you-been",
+      "starships",
+      "elastic-heart",
+      "bang-bang",
+      "e-t",
+      "turn-down-for-what",
+      "love-yourself",
+      "all-of-me",
+      "7-years"
+    ],
+    "hard": [
+      "trap-queen",
+      "ho-hey",
+      "bedrock",
+      "till-the-world-ends",
+      "wide-awake",
+      "grenade",
+      "animals",
+      "lucid-dreams"
+    ],
+    "impossible": [
+      "set-fire-to-the-rain",
+      "safe-and-sound",
+      "dj-got-us-fallin-in-love"
+    ]
+  },
+  "log": [
+    "2026-12-22T21:58:18.003Z created with 72 questions",
+    "2026-12-22T21:59:00.439Z swap Q32: Watch Me (Whip/Nae Nae) -> All About That Bass",
+    "2026-12-22T21:59:06.531Z swap Q46: Super Bass -> Teenage Dream",
+    "2026-12-22T22:01:51.862Z voice: long 9:00",
+    "2026-12-22T22:02:14.460Z swap Q25: Shake It Off -> Wake Me Up",
+    "2026-12-22T22:03:06.782Z voice: long 9:00",
+    "2026-12-22T22:14:48.000Z rendered",
+    "2026-12-22T22:15:18.273Z packaged",
+    "2026-12-22T22:16:07.997Z uploaded long: https://youtu.be/llhEhozQ3Dg",
+    "2026-12-22T22:16:14.341Z uploaded short mini: https://youtube.com/shorts/mH9dh7aiRLE",
+    "2026-12-22T22:16:19.813Z uploaded short choices: https://youtube.com/shorts/vHbTg1qV6A0",
+    "2026-12-22T22:16:24.777Z uploaded short missing-letters: https://youtube.com/shorts/93qMQewXufQ",
+    "2026-12-22T22:17:19.914Z uploaded",
+    "2026-12-22T22:31:17.041Z rendered",
+    "2026-12-22T22:31:47.713Z new thumbnails on YouTube"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 3,
+      "items": [
+        {
+          "q": 15
+        },
+        {
+          "q": 8
+        },
+        {
+          "q": 10
+        },
+        {
+          "q": 12
+        },
+        {
+          "q": 5
+        },
+        {
+          "q": 16
+        },
+        {
+          "q": 47
+        },
+        {
+          "q": 25
+        }
+      ]
+    },
+    {
+      "kind": "choices",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 7,
+          "options": [
+            "Shut Up and Dance",
+            "See You Again",
+            "Uptown Funk",
+            "Cake by the Ocean"
+          ]
+        },
+        {
+          "q": 13,
+          "options": [
+            "Pumped Up Kicks",
+            "Fireflies",
+            "Hey, Soul Sister",
+            "Moves like Jagger"
+          ]
+        },
+        {
+          "q": 24,
+          "options": [
+            "Somebody That I Used to Know",
+            "Wake Me Up",
+            "Titanium",
+            "Radioactive"
+          ]
+        },
+        {
+          "q": 26,
+          "options": [
+            "Someone Like You",
+            "Say Something",
+            "Stay with Me",
+            "All of Me"
+          ]
+        },
+        {
+          "q": 31,
+          "options": [
+            "Fancy",
+            "All About That Bass",
+            "Roar",
+            "Fight Song"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "missing-letters",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 23
+        },
+        {
+          "q": 17
+        },
+        {
+          "q": 22
+        },
+        {
+          "q": 16
+        },
+        {
+          "q": 48
+        },
+        {
+          "q": 43
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/8265620113e087ef.wav",
+        "frames": 138,
+        "text": "72 songs from the 2010s, four seconds each. Turn it up.",
+        "turn": 80,
+        "words": [
+          [
+            "72",
+            0
+          ],
+          [
+            "songs",
+            12
+          ],
+          [
+            "from",
+            28
+          ],
+          [
+            "the",
+            37
+          ],
+          [
+            "2010s,",
+            40
+          ],
+          [
+            "four",
+            71
+          ],
+          [
+            "seconds",
+            80
+          ],
+          [
+            "each.",
+            91
+          ],
+          [
+            "Turn",
+            118
+          ],
+          [
+            "it",
+            125
+          ],
+          [
+            "up.",
+            129
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/49b4b67cfcff664d.wav",
+        "frames": 84,
+        "text": "That was the easy stuff. Two points each now.",
+        "turn": 50,
+        "words": [
+          [
+            "That",
+            0
+          ],
+          [
+            "was",
+            7
+          ],
+          [
+            "the",
+            12
+          ],
+          [
+            "easy",
+            16
+          ],
+          [
+            "stuff.",
+            24
+          ],
+          [
+            "Two",
+            50
+          ],
+          [
+            "points",
+            56
+          ],
+          [
+            "each",
+            64
+          ],
+          [
+            "now.",
+            71
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/8f2fdd2013934785.wav",
+        "frames": 129,
+        "text": "Hard ones. Three points, and yes, still four seconds.",
+        "turn": 32,
+        "words": [
+          [
+            "Hard",
+            0
+          ],
+          [
+            "ones.",
+            7
+          ],
+          [
+            "Three",
+            32
+          ],
+          [
+            "points,",
+            40
+          ],
+          [
+            "and",
+            62
+          ],
+          [
+            "yes,",
+            69
+          ],
+          [
+            "still",
+            89
+          ],
+          [
+            "four",
+            97
+          ],
+          [
+            "seconds.",
+            107
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/a523330ae42bff4a.wav",
+        "frames": 93,
+        "text": "Six left, and they're worth five. Go.",
+        "turn": 50,
+        "words": [
+          [
+            "Six",
+            0
+          ],
+          [
+            "left,",
+            8
+          ],
+          [
+            "and",
+            20
+          ],
+          [
+            "they're",
+            38
+          ],
+          [
+            "worth",
+            46
+          ],
+          [
+            "five.",
+            50
+          ],
+          [
+            "Go.",
+            76
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/b2c6fec409b7ab2d.wav",
+        "frames": 62,
+        "text": "Get Lucky. Easy one, right?",
+        "turn": 31,
+        "words": [
+          [
+            "Get",
+            0
+          ],
+          [
+            "Lucky.",
+            7
+          ],
+          [
+            "Easy",
+            31
+          ],
+          [
+            "one,",
+            40
+          ],
+          [
+            "right?",
+            50
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/edab6aa7bac7eb93.wav",
+        "frames": 135,
+        "text": "Party Rock Anthem. The best-selling single ever, in Australia.",
+        "turn": 49,
+        "words": [
+          [
+            "Party",
+            0
+          ],
+          [
+            "Rock",
+            8
+          ],
+          [
+            "Anthem.",
+            18
+          ],
+          [
+            "The",
+            49
+          ],
+          [
+            "best-selling",
+            52
+          ],
+          [
+            "single",
+            70
+          ],
+          [
+            "ever,",
+            82
+          ],
+          [
+            "in",
+            98
+          ],
+          [
+            "Australia.",
+            112
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/8097a93d77913629.wav",
+        "frames": 54,
+        "text": "It's What Makes You Beautiful.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "What",
+            10
+          ],
+          [
+            "Makes",
+            17
+          ],
+          [
+            "You",
+            26
+          ],
+          [
+            "Beautiful.",
+            30
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/df93b79f648b4afd.wav",
+        "frames": 45,
+        "text": "Just Give Me a Reason.",
+        "words": [
+          [
+            "Just",
+            0
+          ],
+          [
+            "Give",
+            8
+          ],
+          [
+            "Me",
+            17
+          ],
+          [
+            "a",
+            22
+          ],
+          [
+            "Reason.",
+            26
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/f1cc32324ca04bca.wav",
+        "frames": 22,
+        "text": "Shallow.",
+        "words": [
+          [
+            "Shallow.",
+            0
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/080418cac6a2f186.wav",
+        "frames": 32,
+        "text": "Blank Space.",
+        "words": [
+          [
+            "Blank",
+            0
+          ],
+          [
+            "Space.",
+            8
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/b416f60cb2395c8c.wav",
+        "frames": 93,
+        "text": "Firework. They shot that video in Budapest.",
+        "turn": 30,
+        "words": [
+          [
+            "Firework.",
+            0
+          ],
+          [
+            "They",
+            30
+          ],
+          [
+            "shot",
+            38
+          ],
+          [
+            "that",
+            46
+          ],
+          [
+            "video",
+            51
+          ],
+          [
+            "in",
+            62
+          ],
+          [
+            "Budapest.",
+            67
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/f3154a91ae08c030.wav",
+        "frames": 42,
+        "text": "Shut Up and Dance.",
+        "words": [
+          [
+            "Shut",
+            0
+          ],
+          [
+            "Up",
+            8
+          ],
+          [
+            "and",
+            14
+          ],
+          [
+            "Dance.",
+            18
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/bd6d5cd878ce11c1.wav",
+        "frames": 34,
+        "text": "It's Titanium.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Titanium.",
+            6
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/8abc6bf461f3c2ef.wav",
+        "frames": 30,
+        "text": "On the Floor.",
+        "words": [
+          [
+            "On",
+            0
+          ],
+          [
+            "the",
+            6
+          ],
+          [
+            "Floor.",
+            10
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/f5f2e6096dbf17b3.wav",
+        "frames": 38,
+        "text": "It's Wrecking Ball.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Wrecking",
+            7
+          ],
+          [
+            "Ball.",
+            22
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/3b470e99a3fc1734.wav",
+        "frames": 33,
+        "text": "We Found Love.",
+        "words": [
+          [
+            "We",
+            0
+          ],
+          [
+            "Found",
+            5
+          ],
+          [
+            "Love.",
+            13
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/e1798ab71d430149.wav",
+        "frames": 26,
+        "text": "Bad Guy.",
+        "words": [
+          [
+            "Bad",
+            0
+          ],
+          [
+            "Guy.",
+            8
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/59ecbf96e8619718.wav",
+        "frames": 45,
+        "text": "It's Moves like Jagger.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Moves",
+            7
+          ],
+          [
+            "like",
+            14
+          ],
+          [
+            "Jagger.",
+            22
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/622524a0a977b765.wav",
+        "frames": 33,
+        "text": "It's Mirrors.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Mirrors.",
+            7
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/41ed819c239b9a0f.wav",
+        "frames": 92,
+        "text": "Fireflies. He wrote it because he couldn't sleep.",
+        "turn": 33,
+        "words": [
+          [
+            "Fireflies.",
+            0
+          ],
+          [
+            "He",
+            33
+          ],
+          [
+            "wrote",
+            41
+          ],
+          [
+            "it",
+            49
+          ],
+          [
+            "because",
+            54
+          ],
+          [
+            "he",
+            62
+          ],
+          [
+            "couldn't",
+            68
+          ],
+          [
+            "sleep.",
+            77
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/c4e08c73c952fee9.wav",
+        "frames": 24,
+        "text": "Telephone.",
+        "words": [
+          [
+            "Telephone.",
+            0
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/cf8b09bba8bb666f.wav",
+        "frames": 29,
+        "text": "Bad Blood.",
+        "words": [
+          [
+            "Bad",
+            0
+          ],
+          [
+            "Blood.",
+            9
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/b32adc761ffdf9b6.wav",
+        "frames": 111,
+        "text": "Pumped Up Kicks. By a guy who wrote jingles for a living.",
+        "turn": 32,
+        "words": [
+          [
+            "Pumped",
+            0
+          ],
+          [
+            "Up",
+            12
+          ],
+          [
+            "Kicks.",
+            16
+          ],
+          [
+            "By",
+            32
+          ],
+          [
+            "a",
+            52
+          ],
+          [
+            "guy",
+            56
+          ],
+          [
+            "who",
+            61
+          ],
+          [
+            "wrote",
+            67
+          ],
+          [
+            "jingles",
+            72
+          ],
+          [
+            "for",
+            88
+          ],
+          [
+            "a",
+            93
+          ],
+          [
+            "living.",
+            96
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/682714146fb586b3.wav",
+        "frames": 26,
+        "text": "Roar.",
+        "words": [
+          [
+            "Roar.",
+            0
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/08e3f32efbc00da7.wav",
+        "frames": 35,
+        "text": "I Love It.",
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Love",
+            5
+          ],
+          [
+            "It.",
+            19
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/7ca5183513a1f44f.wav",
+        "frames": 51,
+        "text": "I Took a Pill in Ibiza.",
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Took",
+            4
+          ],
+          [
+            "a",
+            8
+          ],
+          [
+            "Pill",
+            13
+          ],
+          [
+            "in",
+            23
+          ],
+          [
+            "Ibiza.",
+            30
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/e847973cb869f2e5.wav",
+        "frames": 48,
+        "text": "It's Bad Romance.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Bad",
+            10
+          ],
+          [
+            "Romance.",
+            19
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/277f065c63daece2.wav",
+        "frames": 42,
+        "text": "It's California Gurls.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "California",
+            6
+          ],
+          [
+            "Gurls.",
+            19
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/042c23cdc3dea39c.wav",
+        "frames": 23,
+        "text": "Wake Me Up.",
+        "words": [
+          [
+            "Wake",
+            0
+          ],
+          [
+            "Me",
+            6
+          ],
+          [
+            "Up.",
+            12
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/8343a89e4c9fb1eb.wav",
+        "frames": 48,
+        "text": "It's Hey, Soul Sister.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Hey,",
+            8
+          ],
+          [
+            "Soul",
+            18
+          ],
+          [
+            "Sister.",
+            26
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/52d06af5c69edf35.wav",
+        "frames": 102,
+        "text": "Stay With Me. Tom Petty has a writing credit on that.",
+        "turn": 16,
+        "words": [
+          [
+            "Stay",
+            0
+          ],
+          [
+            "With",
+            9
+          ],
+          [
+            "Me.",
+            16
+          ],
+          [
+            "Tom",
+            38
+          ],
+          [
+            "Petty",
+            46
+          ],
+          [
+            "has",
+            59
+          ],
+          [
+            "a",
+            64
+          ],
+          [
+            "writing",
+            68
+          ],
+          [
+            "credit",
+            75
+          ],
+          [
+            "on",
+            84
+          ],
+          [
+            "that.",
+            91
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/e8341519141ab76a.wav",
+        "frames": 55,
+        "text": "Rude Boy, of course.",
+        "words": [
+          [
+            "Rude",
+            0
+          ],
+          [
+            "Boy,",
+            11
+          ],
+          [
+            "of",
+            27
+          ],
+          [
+            "course.",
+            31
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/2cf9f65860e85778.wav",
+        "frames": 40,
+        "text": "Give Me Everything.",
+        "words": [
+          [
+            "Give",
+            0
+          ],
+          [
+            "Me",
+            7
+          ],
+          [
+            "Everything.",
+            13
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/cd60335d14fe0fe0.wav",
+        "frames": 53,
+        "text": "Say Something, of course.",
+        "words": [
+          [
+            "Say",
+            0
+          ],
+          [
+            "Something,",
+            7
+          ],
+          [
+            "of",
+            29
+          ],
+          [
+            "course.",
+            33
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/011cdf7b9420c286.wav",
+        "frames": 43,
+        "text": "This Is What You Came For.",
+        "words": [
+          [
+            "This",
+            0
+          ],
+          [
+            "Is",
+            7
+          ],
+          [
+            "What",
+            11
+          ],
+          [
+            "You",
+            16
+          ],
+          [
+            "Came",
+            19
+          ],
+          [
+            "For.",
+            26
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/add165d37c1ceeb2.wav",
+        "frames": 68,
+        "text": "All About That Bass, of course.",
+        "words": [
+          [
+            "All",
+            0
+          ],
+          [
+            "About",
+            6
+          ],
+          [
+            "That",
+            14
+          ],
+          [
+            "Bass,",
+            22
+          ],
+          [
+            "of",
+            43
+          ],
+          [
+            "course.",
+            47
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/ab288e58991788c5.wav",
+        "frames": 56,
+        "text": "Cheap Thrills, of course.",
+        "words": [
+          [
+            "Cheap",
+            0
+          ],
+          [
+            "Thrills,",
+            10
+          ],
+          [
+            "of",
+            32
+          ],
+          [
+            "course.",
+            35
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/57e61d7d8a068543.wav",
+        "frames": 41,
+        "text": "It's Scream & Shout.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Scream",
+            7
+          ],
+          [
+            "&",
+            17
+          ],
+          [
+            "Shout.",
+            20
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/2d8e5df007ddbfb1.wav",
+        "frames": 46,
+        "text": "It's Love Me Like You Do.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Love",
+            7
+          ],
+          [
+            "Me",
+            13
+          ],
+          [
+            "Like",
+            19
+          ],
+          [
+            "You",
+            25
+          ],
+          [
+            "Do.",
+            29
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/b094b57bf7f48fdf.wav",
+        "frames": 26,
+        "text": "Fight Song.",
+        "words": [
+          [
+            "Fight",
+            0
+          ],
+          [
+            "Song.",
+            5
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/046d3296decfbb16.wav",
+        "frames": 54,
+        "text": "Centuries, of course.",
+        "words": [
+          [
+            "Centuries,",
+            0
+          ],
+          [
+            "of",
+            30
+          ],
+          [
+            "course.",
+            34
+          ]
+        ]
+      },
+      "answer:37": {
+        "src": "ep/voice/6e1b8a9b2d9a0ac1.wav",
+        "frames": 68,
+        "text": "Redbone. That's Donald Glover.",
+        "turn": 28,
+        "words": [
+          [
+            "Redbone.",
+            0
+          ],
+          [
+            "That's",
+            28
+          ],
+          [
+            "Donald",
+            40
+          ],
+          [
+            "Glover.",
+            47
+          ]
+        ]
+      },
+      "answer:38": {
+        "src": "ep/voice/e4378fa5418ff66e.wav",
+        "frames": 38,
+        "text": "It's Bodak Yellow.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Bodak",
+            7
+          ],
+          [
+            "Yellow.",
+            20
+          ]
+        ]
+      },
+      "answer:39": {
+        "src": "ep/voice/6005008e24793de8.wav",
+        "frames": 46,
+        "text": "Can't Feel My Face.",
+        "words": [
+          [
+            "Can't",
+            0
+          ],
+          [
+            "Feel",
+            10
+          ],
+          [
+            "My",
+            16
+          ],
+          [
+            "Face.",
+            22
+          ]
+        ]
+      },
+      "answer:40": {
+        "src": "ep/voice/045a0c7939911901.wav",
+        "frames": 31,
+        "text": "Nothin' on You.",
+        "words": [
+          [
+            "Nothin'",
+            0
+          ],
+          [
+            "on",
+            10
+          ],
+          [
+            "You.",
+            18
+          ]
+        ]
+      },
+      "answer:41": {
+        "src": "ep/voice/0c822ad0e14d2384.wav",
+        "frames": 32,
+        "text": "It's Havana.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Havana.",
+            8
+          ]
+        ]
+      },
+      "answer:42": {
+        "src": "ep/voice/2ad21519fe9291f3.wav",
+        "frames": 69,
+        "text": "Stronger (What Doesn't Kill You).",
+        "words": [
+          [
+            "Stronger",
+            0
+          ],
+          [
+            "(What",
+            35
+          ],
+          [
+            "Doesn't",
+            40
+          ],
+          [
+            "Kill",
+            52
+          ],
+          [
+            "You).",
+            56
+          ]
+        ]
+      },
+      "answer:43": {
+        "src": "ep/voice/b2ea3f9bab376b0b.wav",
+        "frames": 24,
+        "text": "Lean On.",
+        "words": [
+          [
+            "Lean",
+            0
+          ],
+          [
+            "On.",
+            8
+          ]
+        ]
+      },
+      "answer:44": {
+        "src": "ep/voice/3a6aa2d411816909.wav",
+        "frames": 54,
+        "text": "Sweet but Psycho.",
+        "words": [
+          [
+            "Sweet",
+            0
+          ],
+          [
+            "but",
+            24
+          ],
+          [
+            "Psycho.",
+            27
+          ]
+        ]
+      },
+      "answer:45": {
+        "src": "ep/voice/dc09e7871c9fee95.wav",
+        "frames": 37,
+        "text": "Teenage Dream.",
+        "words": [
+          [
+            "Teenage",
+            0
+          ],
+          [
+            "Dream.",
+            15
+          ]
+        ]
+      },
+      "answer:46": {
+        "src": "ep/voice/8bf6d865aeee0f24.wav",
+        "frames": 30,
+        "text": "What Do You Mean?",
+        "words": [
+          [
+            "What",
+            0
+          ],
+          [
+            "Do",
+            7
+          ],
+          [
+            "You",
+            11
+          ],
+          [
+            "Mean?",
+            13
+          ]
+        ]
+      },
+      "answer:47": {
+        "src": "ep/voice/82d4628041304bec.wav",
+        "frames": 52,
+        "text": "It's 24K Magic.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "24K",
+            7
+          ],
+          [
+            "Magic.",
+            29
+          ]
+        ]
+      },
+      "answer:48": {
+        "src": "ep/voice/a8586640e52f6890.wav",
+        "frames": 53,
+        "text": "Dynamite, of course.",
+        "words": [
+          [
+            "Dynamite,",
+            0
+          ],
+          [
+            "of",
+            26
+          ],
+          [
+            "course.",
+            31
+          ]
+        ]
+      },
+      "answer:49": {
+        "src": "ep/voice/371bdcc7bba44dbc.wav",
+        "frames": 43,
+        "text": "It's Need You Now.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Need",
+            8
+          ],
+          [
+            "You",
+            17
+          ],
+          [
+            "Now.",
+            23
+          ]
+        ]
+      },
+      "answer:50": {
+        "src": "ep/voice/0d9e46d2a91aff6b.wav",
+        "frames": 36,
+        "text": "It's High Hopes.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "High",
+            8
+          ],
+          [
+            "Hopes.",
+            14
+          ]
+        ]
+      },
+      "answer:51": {
+        "src": "ep/voice/ddb1b1c55929fe95.wav",
+        "frames": 36,
+        "text": "When I Was Your Man.",
+        "words": [
+          [
+            "When",
+            0
+          ],
+          [
+            "I",
+            5
+          ],
+          [
+            "Was",
+            9
+          ],
+          [
+            "Your",
+            14
+          ],
+          [
+            "Man.",
+            17
+          ]
+        ]
+      },
+      "answer:52": {
+        "src": "ep/voice/25307881a017f82e.wav",
+        "frames": 35,
+        "text": "The Lazy Song.",
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Lazy",
+            5
+          ],
+          [
+            "Song.",
+            16
+          ]
+        ]
+      },
+      "answer:53": {
+        "src": "ep/voice/7a9acf672d321448.wav",
+        "frames": 49,
+        "text": "I Like It, of course.",
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Like",
+            4
+          ],
+          [
+            "It,",
+            10
+          ],
+          [
+            "of",
+            25
+          ],
+          [
+            "course.",
+            28
+          ]
+        ]
+      },
+      "answer:54": {
+        "src": "ep/voice/fe0fdc2d75dafb9e.wav",
+        "frames": 47,
+        "text": "It's Don't Let Me Down.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Don't",
+            8
+          ],
+          [
+            "Let",
+            21
+          ],
+          [
+            "Me",
+            24
+          ],
+          [
+            "Down.",
+            28
+          ]
+        ]
+      },
+      "answer:55": {
+        "src": "ep/voice/57db02dddb264171.wav",
+        "frames": 35,
+        "text": "It's New Rules.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "New",
+            7
+          ],
+          [
+            "Rules.",
+            12
+          ]
+        ]
+      },
+      "answer:56": {
+        "src": "ep/voice/3175c086f5bc2771.wav",
+        "frames": 116,
+        "text": "Harlem Shake. And yes, those are growling lions.",
+        "turn": 38,
+        "words": [
+          [
+            "Harlem",
+            0
+          ],
+          [
+            "Shake.",
+            10
+          ],
+          [
+            "And",
+            38
+          ],
+          [
+            "yes,",
+            43
+          ],
+          [
+            "those",
+            62
+          ],
+          [
+            "are",
+            68
+          ],
+          [
+            "growling",
+            80
+          ],
+          [
+            "lions.",
+            95
+          ]
+        ]
+      },
+      "answer:57": {
+        "src": "ep/voice/cf575334f1de7918.wav",
+        "frames": 32,
+        "text": "Suit & Tie.",
+        "words": [
+          [
+            "Suit",
+            0
+          ],
+          [
+            "&",
+            8
+          ],
+          [
+            "Tie.",
+            14
+          ]
+        ]
+      },
+      "answer:58": {
+        "src": "ep/voice/736adc75c9bf0906.wav",
+        "frames": 27,
+        "text": "Heathens.",
+        "words": [
+          [
+            "Heathens.",
+            0
+          ]
+        ]
+      },
+      "answer:59": {
+        "src": "ep/voice/b1a1656b422d6725.wav",
+        "frames": 48,
+        "text": "It's Wildest Dreams.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Wildest",
+            7
+          ],
+          [
+            "Dreams.",
+            24
+          ]
+        ]
+      },
+      "answer:60": {
+        "src": "ep/voice/cdc16a8199ebbfea.wav",
+        "frames": 50,
+        "text": "No Tears Left to Cry.",
+        "words": [
+          [
+            "No",
+            0
+          ],
+          [
+            "Tears",
+            6
+          ],
+          [
+            "Left",
+            16
+          ],
+          [
+            "to",
+            26
+          ],
+          [
+            "Cry.",
+            32
+          ]
+        ]
+      },
+      "answer:61": {
+        "src": "ep/voice/eb8aea5a0a2535d2.wav",
+        "frames": 102,
+        "text": "Lights. It's about being scared of the dark as a kid.",
+        "turn": 27,
+        "words": [
+          [
+            "Lights.",
+            0
+          ],
+          [
+            "It's",
+            27
+          ],
+          [
+            "about",
+            36
+          ],
+          [
+            "being",
+            41
+          ],
+          [
+            "scared",
+            48
+          ],
+          [
+            "of",
+            59
+          ],
+          [
+            "the",
+            64
+          ],
+          [
+            "dark",
+            68
+          ],
+          [
+            "as",
+            77
+          ],
+          [
+            "a",
+            84
+          ],
+          [
+            "kid.",
+            86
+          ]
+        ]
+      },
+      "answer:62": {
+        "src": "ep/voice/6b31cf0f8850acae.wav",
+        "frames": 38,
+        "text": "It's Cold Water.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Cold",
+            7
+          ],
+          [
+            "Water.",
+            17
+          ]
+        ]
+      },
+      "answer:63": {
+        "src": "ep/voice/32b98a1696140fde.wav",
+        "frames": 30,
+        "text": "Some Nights.",
+        "words": [
+          [
+            "Some",
+            0
+          ],
+          [
+            "Nights.",
+            8
+          ]
+        ]
+      },
+      "answer:64": {
+        "src": "ep/voice/ad809fac05f480c1.wav",
+        "frames": 30,
+        "text": "Work from Home.",
+        "words": [
+          [
+            "Work",
+            0
+          ],
+          [
+            "from",
+            7
+          ],
+          [
+            "Home.",
+            13
+          ]
+        ]
+      },
+      "answer:65": {
+        "src": "ep/voice/0390ce6e0b5b74ff.wav",
+        "frames": 51,
+        "text": "It's Where Are Ü Now.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Where",
+            11
+          ],
+          [
+            "Are",
+            24
+          ],
+          [
+            "Ü",
+            34
+          ],
+          [
+            "Now.",
+            34
+          ]
+        ]
+      },
+      "answer:66": {
+        "src": "ep/voice/e5f3ae8b241e1166.wav",
+        "frames": 35,
+        "text": "It's Good Feeling.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Good",
+            7
+          ],
+          [
+            "Feeling.",
+            13
+          ]
+        ]
+      },
+      "answer:67": {
+        "src": "ep/voice/27b298366a79867c.wav",
+        "frames": 29,
+        "text": "It's Thunder.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Thunder.",
+            7
+          ]
+        ]
+      },
+      "answer:68": {
+        "src": "ep/voice/cd0e01b90cce3bb7.wav",
+        "frames": 44,
+        "text": "Don't You Worry Child.",
+        "words": [
+          [
+            "Don't",
+            0
+          ],
+          [
+            "You",
+            10
+          ],
+          [
+            "Worry",
+            13
+          ],
+          [
+            "Child.",
+            26
+          ]
+        ]
+      },
+      "answer:69": {
+        "src": "ep/voice/b83e7e0895d5a890.wav",
+        "frames": 51,
+        "text": "Demons, of course.",
+        "words": [
+          [
+            "Demons,",
+            0
+          ],
+          [
+            "of",
+            24
+          ],
+          [
+            "course.",
+            29
+          ]
+        ]
+      },
+      "answer:70": {
+        "src": "ep/voice/3efe85a52ae86182.wav",
+        "frames": 39,
+        "text": "It's Without Me.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Without",
+            10
+          ],
+          [
+            "Me.",
+            22
+          ]
+        ]
+      },
+      "answer:71": {
+        "src": "ep/voice/0f74e2c254a11117.wav",
+        "frames": 120,
+        "text": "And that's That's What I Like. Which is annoying to say.",
+        "turn": 76,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            4
+          ],
+          [
+            "That's",
+            6
+          ],
+          [
+            "What",
+            22
+          ],
+          [
+            "I",
+            44
+          ],
+          [
+            "Like.",
+            47
+          ],
+          [
+            "Which",
+            69
+          ],
+          [
+            "is",
+            76
+          ],
+          [
+            "annoying",
+            80
+          ],
+          [
+            "to",
+            93
+          ],
+          [
+            "say.",
+            102
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/8455492ad005ec39.wav",
+        "frames": 305,
+        "text": "And breathe. A perfect score was 151. So, what'd you get? Tell me in the comments. And tell me which one you'd completely forgotten about.",
+        "turn": 53,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "breathe.",
+            14
+          ],
+          [
+            "A",
+            53
+          ],
+          [
+            "perfect",
+            58
+          ],
+          [
+            "score",
+            68
+          ],
+          [
+            "was",
+            79
+          ],
+          [
+            "151.",
+            89
+          ],
+          [
+            "So,",
+            144
+          ],
+          [
+            "what'd",
+            161
+          ],
+          [
+            "you",
+            169
+          ],
+          [
+            "get?",
+            170
+          ],
+          [
+            "Tell",
+            189
+          ],
+          [
+            "me",
+            195
+          ],
+          [
+            "in",
+            199
+          ],
+          [
+            "the",
+            201
+          ],
+          [
+            "comments.",
+            203
+          ],
+          [
+            "And",
+            223
+          ],
+          [
+            "tell",
+            232
+          ],
+          [
+            "me",
+            237
+          ],
+          [
+            "which",
+            241
+          ],
+          [
+            "one",
+            246
+          ],
+          [
+            "you'd",
+            252
+          ],
+          [
+            "completely",
+            259
+          ],
+          [
+            "forgotten",
+            275
+          ],
+          [
+            "about.",
+            290
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/870847ae97616ffd.wav",
+        "frames": 153,
+        "text": "Tomorrow, you might want to clean your glasses. Subscribe, and I'll see you then.",
+        "turn": 61,
+        "words": [
+          [
+            "Tomorrow,",
+            0
+          ],
+          [
+            "you",
+            25
+          ],
+          [
+            "might",
+            32
+          ],
+          [
+            "want",
+            40
+          ],
+          [
+            "to",
+            46
+          ],
+          [
+            "clean",
+            49
+          ],
+          [
+            "your",
+            56
+          ],
+          [
+            "glasses.",
+            61
+          ],
+          [
+            "Subscribe,",
+            91
+          ],
+          [
+            "and",
+            118
+          ],
+          [
+            "I'll",
+            126
+          ],
+          [
+            "see",
+            133
+          ],
+          [
+            "you",
+            137
+          ],
+          [
+            "then.",
+            141
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/240532a4eab9b7f4.wav",
+        "frames": 102,
+        "text": "Guess the 2010s song. You've got three seconds.",
+        "turn": 29,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "2010s",
+            14
+          ],
+          [
+            "song.",
+            29
+          ],
+          [
+            "You've",
+            58
+          ],
+          [
+            "got",
+            65
+          ],
+          [
+            "three",
+            70
+          ],
+          [
+            "seconds.",
+            79
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/157a1f3a2a8989ae.wav",
+        "frames": 29,
+        "text": "Fireflies.",
+        "words": [
+          [
+            "Fireflies.",
+            0
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/05d976f6fb898d9d.wav",
+        "frames": 29,
+        "text": "Titanium.",
+        "words": [
+          [
+            "Titanium.",
+            0
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/f7f166081044b0ba.wav",
+        "frames": 30,
+        "text": "Wrecking Ball.",
+        "words": [
+          [
+            "Wrecking",
+            0
+          ],
+          [
+            "Ball.",
+            14
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/e1798ab71d430149.wav",
+        "frames": 26,
+        "text": "Bad Guy.",
+        "words": [
+          [
+            "Bad",
+            0
+          ],
+          [
+            "Guy.",
+            8
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/080418cac6a2f186.wav",
+        "frames": 32,
+        "text": "Blank Space.",
+        "words": [
+          [
+            "Blank",
+            0
+          ],
+          [
+            "Space.",
+            8
+          ]
+        ]
+      },
+      "mini:answer:5": {
+        "src": "ep/voice/c4e08c73c952fee9.wav",
+        "frames": 24,
+        "text": "Telephone.",
+        "words": [
+          [
+            "Telephone.",
+            0
+          ]
+        ]
+      },
+      "mini:answer:6": {
+        "src": "ep/voice/0c633275f917c622.wav",
+        "frames": 48,
+        "text": "24K Magic.",
+        "words": [
+          [
+            "24K",
+            0
+          ],
+          [
+            "Magic.",
+            23
+          ]
+        ]
+      },
+      "mini:answer:7": {
+        "src": "ep/voice/2fc409a086346977.wav",
+        "frames": 81,
+        "text": "And Hey, Soul Sister. All eight?",
+        "turn": 56,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Hey,",
+            9
+          ],
+          [
+            "Soul",
+            20
+          ],
+          [
+            "Sister.",
+            28
+          ],
+          [
+            "All",
+            56
+          ],
+          [
+            "eight?",
+            64
+          ]
+        ]
+      },
+      "choices:hook": {
+        "src": "ep/voice/34b3c53c6b49a270.wav",
+        "frames": 145,
+        "text": "Guess the 2010s song. A, B, C, or D?",
+        "turn": 30,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "2010s",
+            14
+          ],
+          [
+            "song.",
+            32
+          ],
+          [
+            "A,",
+            44
+          ],
+          [
+            "B,",
+            83
+          ],
+          [
+            "C,",
+            103
+          ],
+          [
+            "or",
+            127
+          ],
+          [
+            "D?",
+            129
+          ]
+        ]
+      },
+      "choices:answer:0": {
+        "src": "ep/voice/166d843af12ad9fd.wav",
+        "frames": 63,
+        "text": "A. Shut Up and Dance.",
+        "turn": 20,
+        "words": [
+          [
+            "A.",
+            20
+          ],
+          [
+            "Shut",
+            20
+          ],
+          [
+            "Up",
+            31
+          ],
+          [
+            "and",
+            35
+          ],
+          [
+            "Dance.",
+            38
+          ]
+        ]
+      },
+      "choices:answer:1": {
+        "src": "ep/voice/99271a9b0751c034.wav",
+        "frames": 70,
+        "text": "That's D, Moves Like Jagger.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "D,",
+            10
+          ],
+          [
+            "Moves",
+            31
+          ],
+          [
+            "Like",
+            44
+          ],
+          [
+            "Jagger.",
+            49
+          ]
+        ]
+      },
+      "choices:answer:2": {
+        "src": "ep/voice/e7db216b6dfc052d.wav",
+        "frames": 46,
+        "text": "B. Wake Me Up.",
+        "turn": 23,
+        "words": [
+          [
+            "B.",
+            0
+          ],
+          [
+            "Wake",
+            23
+          ],
+          [
+            "Me",
+            30
+          ],
+          [
+            "Up.",
+            37
+          ]
+        ]
+      },
+      "choices:answer:3": {
+        "src": "ep/voice/b98f996045f45589.wav",
+        "frames": 51,
+        "text": "C, Stay With Me.",
+        "words": [
+          [
+            "C,",
+            0
+          ],
+          [
+            "Stay",
+            23
+          ],
+          [
+            "With",
+            32
+          ],
+          [
+            "Me.",
+            39
+          ]
+        ]
+      },
+      "choices:answer:4": {
+        "src": "ep/voice/d95441ae22edbf7a.wav",
+        "frames": 97,
+        "text": "And All About That Bass. How many did you get?",
+        "turn": 64,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "All",
+            8
+          ],
+          [
+            "About",
+            22
+          ],
+          [
+            "That",
+            29
+          ],
+          [
+            "Bass.",
+            38
+          ],
+          [
+            "How",
+            64
+          ],
+          [
+            "many",
+            71
+          ],
+          [
+            "did",
+            76
+          ],
+          [
+            "you",
+            82
+          ],
+          [
+            "get?",
+            85
+          ]
+        ]
+      },
+      "missing-letters:hook": {
+        "src": "ep/voice/394db015532ff858.wav",
+        "frames": 89,
+        "text": "Guess the song. Most of the letters are missing.",
+        "turn": 40,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "song.",
+            16
+          ],
+          [
+            "Most",
+            40
+          ],
+          [
+            "of",
+            49
+          ],
+          [
+            "the",
+            54
+          ],
+          [
+            "letters",
+            58
+          ],
+          [
+            "are",
+            64
+          ],
+          [
+            "missing.",
+            73
+          ]
+        ]
+      },
+      "missing-letters:answer:0": {
+        "src": "ep/voice/8c3a7f3cae3dcbe7.wav",
+        "frames": 75,
+        "text": "California Gurls. With a U.",
+        "turn": 29,
+        "words": [
+          [
+            "California",
+            0
+          ],
+          [
+            "Gurls.",
+            15
+          ],
+          [
+            "With",
+            29
+          ],
+          [
+            "a",
+            52
+          ],
+          [
+            "U.",
+            57
+          ]
+        ]
+      },
+      "missing-letters:answer:1": {
+        "src": "ep/voice/cf8b09bba8bb666f.wav",
+        "frames": 29,
+        "text": "Bad Blood.",
+        "words": [
+          [
+            "Bad",
+            0
+          ],
+          [
+            "Blood.",
+            9
+          ]
+        ]
+      },
+      "missing-letters:answer:2": {
+        "src": "ep/voice/d587d8efabbdbe77.wav",
+        "frames": 48,
+        "text": "That's Bad Romance.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Bad",
+            10
+          ],
+          [
+            "Romance.",
+            20
+          ]
+        ]
+      },
+      "missing-letters:answer:3": {
+        "src": "ep/voice/c4e08c73c952fee9.wav",
+        "frames": 24,
+        "text": "Telephone.",
+        "words": [
+          [
+            "Telephone.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:4": {
+        "src": "ep/voice/3cb6ff01494cfb21.wav",
+        "frames": 30,
+        "text": "Dynamite.",
+        "words": [
+          [
+            "Dynamite.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:5": {
+        "src": "ep/voice/5fdfa11b663a6a8d.wav",
+        "frames": 85,
+        "text": "And Lean On. Did you get all six?",
+        "turn": 44,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Lean",
+            11
+          ],
+          [
+            "On.",
+            25
+          ],
+          [
+            "Did",
+            44
+          ],
+          [
+            "you",
+            55
+          ],
+          [
+            "get",
+            58
+          ],
+          [
+            "all",
+            62
+          ],
+          [
+            "six?",
+            67
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 22,
+  "score": [
+    "long",
+    "short-mini",
+    "short-choices",
+    "short-missing-letters"
+  ],
+  "scoreBy": "eleven-music"
+}

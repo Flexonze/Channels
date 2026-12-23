@@ -1,0 +1,706 @@
+{
+  "id": "2026-12-15-football-clubs",
+  "date": "2026-12-15",
+  "format": "football-clubs",
+  "title": {
+    "lead": "guess the football",
+    "highlight": "club"
+  },
+  "noun": "clubs",
+  "prompt": [
+    "which",
+    "club*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 5
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "fulham",
+      "answer": "Fulham",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/fulham.png",
+        "aspect": 0.75
+      }
+    },
+    {
+      "id": "sevilla",
+      "answer": "Sevilla",
+      "fact": "Its nickname, Los Hispalenses, comes from Hispalis, the Roman name for Seville.",
+      "factSource": "https://en.wikipedia.org/wiki/Sevilla_FC",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sevilla.png",
+        "aspect": 0.82
+      }
+    },
+    {
+      "id": "borussia-dortmund",
+      "answer": "Borussia Dortmund",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/borussia-dortmund.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "santos",
+      "answer": "Santos",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/santos.png",
+        "aspect": 0.804
+      }
+    },
+    {
+      "id": "benfica",
+      "answer": "Benfica",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/benfica.png",
+        "aspect": 1.049
+      }
+    },
+    {
+      "id": "inter-milan",
+      "answer": "Inter Milan",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/inter-milan.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "barcelona",
+      "answer": "Barcelona",
+      "fact": "It was founded in 1899 by a group of Swiss, Catalan, German and English footballers.",
+      "factSource": "https://en.wikipedia.org/wiki/FC_Barcelona",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/barcelona.png",
+        "aspect": 0.986
+      }
+    },
+    {
+      "id": "boca-juniors",
+      "answer": "Boca Juniors",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/boca-juniors.png",
+        "aspect": 0.844
+      }
+    },
+    {
+      "id": "real-sociedad",
+      "answer": "Real Sociedad",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/real-sociedad.png",
+        "aspect": 0.887
+      }
+    },
+    {
+      "id": "wolves",
+      "answer": "Wolves",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/wolves.png",
+        "aspect": 1.156
+      }
+    },
+    {
+      "id": "porto",
+      "answer": "Porto",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/porto.png",
+        "aspect": 0.75
+      }
+    },
+    {
+      "id": "river-plate",
+      "answer": "River Plate",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/river-plate.png",
+        "aspect": 0.807
+      }
+    },
+    {
+      "id": "atletico-madrid",
+      "answer": "Atlético Madrid",
+      "fact": "Its fans are nicknamed colchoneros, which means mattress makers.",
+      "factSource": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/atletico-madrid.png",
+        "aspect": 0.779
+      }
+    },
+    {
+      "id": "napoli",
+      "answer": "Napoli",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/napoli.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "real-madrid",
+      "answer": "Real Madrid",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/real-madrid.png",
+        "aspect": 0.744
+      }
+    },
+    {
+      "id": "eintracht-frankfurt",
+      "answer": "Eintracht Frankfurt",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/eintracht-frankfurt.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "hamburger-sv",
+      "answer": "Hamburger SV",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/hamburger-sv.png",
+        "aspect": 1.351
+      }
+    },
+    {
+      "id": "kaiserslautern",
+      "answer": "Kaiserslautern",
+      "fact": "In 1998 it became the only newly promoted team ever to win the German title.",
+      "factSource": "https://en.wikipedia.org/wiki/1._FC_Kaiserslautern",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kaiserslautern.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "sao-paulo",
+      "answer": "São Paulo",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sao-paulo.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "club-america",
+      "answer": "Club América",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/club-america.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "fiorentina",
+      "answer": "Fiorentina",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/fiorentina.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "newell-s-old-boys",
+      "answer": "Newell's Old Boys",
+      "fact": "It's named after Isaac Newell, an English teacher who pioneered football in Argentina.",
+      "factSource": "https://en.wikipedia.org/wiki/Newell%27s_Old_Boys",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/newell-s-old-boys.png",
+        "aspect": 0.813
+      }
+    },
+    {
+      "id": "vasco-da-gama",
+      "answer": "Vasco da Gama",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/vasco-da-gama.png",
+        "aspect": 0.789
+      }
+    },
+    {
+      "id": "pumas-unam",
+      "answer": "Pumas UNAM",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/pumas-unam.png",
+        "aspect": 1.064
+      }
+    },
+    {
+      "id": "leeds-united",
+      "answer": "Leeds United",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/leeds-united.png",
+        "aspect": 0.804
+      }
+    },
+    {
+      "id": "derby-county",
+      "answer": "Derby County",
+      "fact": "The club began in 1884 as an offshoot of Derbyshire County Cricket Club.",
+      "factSource": "https://en.wikipedia.org/wiki/Derby_County_F.C.",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/derby-county.png",
+        "aspect": 1.491
+      }
+    },
+    {
+      "id": "marseille",
+      "answer": "Marseille",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/marseille.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "monterrey",
+      "answer": "Monterrey",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/monterrey.png",
+        "aspect": 0.854
+      }
+    },
+    {
+      "id": "wolfsburg",
+      "answer": "Wolfsburg",
+      "fact": "It grew out of a multi-sports club for Volkswagen workers.",
+      "factSource": "https://en.wikipedia.org/wiki/VfL_Wolfsburg",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/wolfsburg.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "botafogo",
+      "answer": "Botafogo",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/botafogo.png",
+        "aspect": 0.887
+      }
+    },
+    {
+      "id": "nurnberg",
+      "answer": "Nürnberg",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/nurnberg.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "wydad-casablanca",
+      "answer": "Wydad Casablanca",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/wydad-casablanca.png",
+        "aspect": 0.776
+      }
+    },
+    {
+      "id": "legia-warsaw",
+      "answer": "Legia Warsaw",
+      "fact": "It was formed in 1916, during World War I, as the football club of the Polish Legions.",
+      "factSource": "https://en.wikipedia.org/wiki/Legia_Warsaw",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/legia-warsaw.png",
+        "aspect": 0.793
+      }
+    },
+    {
+      "id": "nacional",
+      "answer": "Nacional",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/nacional.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "rosario-central",
+      "answer": "Rosario Central",
+      "fact": "British railway workers founded it and named it after their railway company.",
+      "factSource": "https://en.wikipedia.org/wiki/Rosario_Central",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rosario-central.png",
+        "aspect": 0.87
+      }
+    },
+    {
+      "id": "djurgarden",
+      "answer": "Djurgården",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/djurgarden.png",
+        "aspect": 0.821
+      }
+    },
+    {
+      "id": "basel",
+      "answer": "Basel",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/basel.png",
+        "aspect": 0.924
+      }
+    },
+    {
+      "id": "hannover-96",
+      "answer": "Hannover 96",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/hannover-96.png",
+        "aspect": 1.134
+      }
+    },
+    {
+      "id": "penarol",
+      "answer": "Peñarol",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/penarol.png",
+        "aspect": 0.745
+      }
+    },
+    {
+      "id": "atlas",
+      "answer": "Atlas",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/atlas.png",
+        "aspect": 0.892
+      }
+    },
+    {
+      "id": "san-lorenzo",
+      "answer": "San Lorenzo",
+      "fact": "Its old stadium was expropriated in 1979, then sold to the supermarket chain Carrefour.",
+      "factSource": "https://en.wikipedia.org/wiki/San_Lorenzo_de_Almagro",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/san-lorenzo.png",
+        "aspect": 0.881
+      }
+    },
+    {
+      "id": "portland-timbers",
+      "answer": "Portland Timbers",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/portland-timbers.png",
+        "aspect": 0.96
+      }
+    },
+    {
+      "id": "talleres",
+      "answer": "Talleres",
+      "fact": "Its full name translates as Workshops Athletic Club.",
+      "factSource": "https://en.wikipedia.org/wiki/Talleres_de_C%C3%B3rdoba",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/talleres.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "ldu-quito",
+      "answer": "LDU Quito",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ldu-quito.png",
+        "aspect": 0.921
+      }
+    },
+    {
+      "id": "karlsruher-sc",
+      "answer": "Karlsruher SC",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/karlsruher-sc.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "universitario",
+      "answer": "Universitario",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/universitario.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "lanus",
+      "answer": "Lanús",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lanus.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "arminia-bielefeld",
+      "answer": "Arminia Bielefeld",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/arminia-bielefeld.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "universidad-catolica",
+      "answer": "Universidad Católica",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/universidad-catolica.png",
+        "aspect": 1
+      }
+    },
+    {
+      "id": "cerro-porteno",
+      "answer": "Cerro Porteño",
+      "fact": "Its 45,000-seat stadium is nicknamed La Nueva Olla, The New Boiler.",
+      "factSource": "https://en.wikipedia.org/wiki/Cerro_Porte%C3%B1o",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cerro-porteno.png",
+        "aspect": 0.927
+      }
+    }
+  ],
+  "short": {
+    "seconds": 5,
+    "picks": [
+      9,
+      14,
+      23,
+      26,
+      28,
+      36,
+      39,
+      44
+    ],
+    "loop": true
+  },
+  "teaser": [
+    6,
+    9,
+    20
+  ],
+  "copy": {
+    "titles": [
+      "Guess the Football Club by Its Crest | 50 Clubs, Easy to Impossible",
+      "Football Crest Quiz: Name 50 Clubs from Their Badge",
+      "Can You Name These 50 Football Clubs from the Badge Alone?"
+    ],
+    "title": "Guess the Football Club by Its Crest | 50 Clubs, Easy to Impossible",
+    "description": "50 football club crests from Europe, South America, North America and Africa. A few initials are the only help you get, so you have to know the badge. Each crest stays on screen for a few seconds before the answer appears.\n\nEasy starts with clubs every fan knows. Impossible ends with badges from Argentina, Peru, Ecuador and the German second division. Keep score and see how far you get.",
+    "tags": [
+      "guess the football club",
+      "football quiz",
+      "football crest quiz",
+      "football badge quiz",
+      "guess the club logo",
+      "football logo quiz",
+      "soccer quiz",
+      "guess the soccer team",
+      "football trivia",
+      "club badges",
+      "quiz",
+      "trivia",
+      "quiz game",
+      "quickplay"
+    ],
+    "short": {
+      "title": "8 football badges. How many clubs can you name? #shorts",
+      "description": "8 club crests, a few seconds each. All 50 are in the full quiz.\n#football #soccer #shorts"
+    },
+    "pinnedComment": "How many of the 50 clubs did you get? Post your score and the crest that caught you out."
+  },
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "derby-county",
+      "sheffield-wednesday",
+      "villarreal",
+      "al-hilal",
+      "flamengo",
+      "leeds-united"
+    ],
+    "medium": [
+      "fluminense",
+      "new-england-revolution",
+      "rayo-vallecano",
+      "levski-sofia",
+      "st-louis-city",
+      "aberdeen",
+      "nashville-sc"
+    ],
+    "hard": [
+      "mainz-05",
+      "real-salt-lake"
+    ],
+    "impossible": [
+      "alianza-lima",
+      "vitoria"
+    ]
+  },
+  "log": [
+    "2026-12-14T16:04:43.756Z created with 50 questions",
+    "2026-12-14T16:05:21.861Z swap Q3: Monaco -> Borussia Dortmund",
+    "2026-12-14T16:05:22.647Z swap Q15: Lyon -> Real Madrid",
+    "2026-12-14T16:05:23.340Z swap Q6: Sporting CP -> Inter Milan",
+    "2026-12-14T16:05:24.072Z swap Q13: Bolton Wanderers -> Atlético Madrid",
+    "2026-12-14T16:05:24.793Z swap Q10: AC Milan -> Wolves",
+    "2026-12-14T16:05:25.538Z swap Q16: Al Ahly -> Eintracht Frankfurt",
+    "2026-12-14T16:05:26.230Z swap Q19: Levante -> São Paulo",
+    "2026-12-14T16:05:26.955Z swap Q20: Hammarby -> Club América",
+    "2026-12-14T16:05:27.655Z swap Q21: Chapecoense -> Fiorentina",
+    "2026-12-14T16:05:28.365Z swap Q24: Bristol City -> Pumas UNAM",
+    "2026-12-14T16:05:29.144Z swap Q25: Atlético Mineiro -> Leeds United",
+    "2026-12-14T16:05:29.847Z swap Q26: LAFC -> LA Galaxy",
+    "2026-12-14T16:05:30.733Z swap Q27: Cruz Azul -> Marseille",
+    "2026-12-14T16:05:31.496Z swap Q37: Cruzeiro -> Basel",
+    "2026-12-14T16:05:32.262Z swap Q38: Dynamo Moscow -> Dynamo Dresden",
+    "2026-12-14T16:05:33.022Z swap Q40: Minnesota United -> Houston Dynamo",
+    "2026-12-14T16:05:33.730Z swap Q43: Belgrano -> Talleres",
+    "2026-12-14T16:05:34.474Z swap Q44: América de Cali -> Argentinos Juniors",
+    "2026-12-14T16:05:35.238Z swap Q47: IFK Göteborg -> Lanús",
+    "2026-12-14T16:05:36.025Z swap Q48: Gimnasia La Plata -> Arminia Bielefeld",
+    "2026-12-14T16:05:36.786Z swap Q50: Royal Antwerp -> Cerro Porteño",
+    "2026-12-14T16:05:54.107Z swap Q26: LA Galaxy -> Derby County",
+    "2026-12-14T16:05:54.879Z swap Q38: Dynamo Dresden -> Hannover 96",
+    "2026-12-14T16:05:55.645Z swap Q40: Houston Dynamo -> Sporting Kansas City",
+    "2026-12-14T16:05:56.389Z swap Q44: Argentinos Juniors -> LDU Quito",
+    "2026-12-14T16:06:22.999Z swap Q40: Sporting Kansas City -> Atlas",
+    "2026-12-14T16:09:49.020Z rendered",
+    "2026-12-14T16:10:53.447Z packaged",
+    "2026-12-14T16:11:19.480Z uploaded long: https://youtu.be/cQqHDA1pmYc",
+    "2026-12-14T16:11:27.972Z uploaded short: https://youtube.com/shorts/JxWLu9pOMU4",
+    "2026-12-14T16:12:11.860Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    }
+  ]
+}

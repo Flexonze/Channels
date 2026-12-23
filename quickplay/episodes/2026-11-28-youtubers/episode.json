@@ -1,0 +1,742 @@
+{
+  "id": "2026-11-28-youtubers",
+  "date": "2026-11-28",
+  "format": "youtubers",
+  "title": {
+    "lead": "guess the",
+    "highlight": "youtuber"
+  },
+  "noun": "youtubers",
+  "prompt": [
+    "which",
+    "youtuber*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 5
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "doctor-mike",
+      "answer": "Doctor Mike",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/doctor-mike.png",
+        "aspect": 0.751
+      },
+      "credit": "Brad Mondo (CC BY 3.0)",
+      "fact": "People magazine named him The Sexiest Doctor Alive in 2015.",
+      "factSource": "https://en.wikipedia.org/wiki/Doctor_Mike"
+    },
+    {
+      "id": "marques-brownlee",
+      "answer": "Marques Brownlee",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/marques-brownlee.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Marques Brownlee (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ludwig",
+      "answer": "Ludwig",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ludwig.jpg",
+        "aspect": 0.678
+      },
+      "credit": "State Farm (CC BY 2.0)"
+    },
+    {
+      "id": "pewdiepie",
+      "answer": "PewDiePie",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/pewdiepie.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Cold Ones Clips (CC BY 3.0)"
+    },
+    {
+      "id": "uncle-roger",
+      "answer": "Uncle Roger",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/uncle-roger.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Albin Olsson (CC BY-SA 4.0)",
+      "fact": "Uncle Roger is an alter ego played by Malaysian comedian Nigel Ng.",
+      "factSource": "https://en.wikipedia.org/wiki/Nigel_Ng"
+    },
+    {
+      "id": "emma-chamberlain",
+      "answer": "Emma Chamberlain",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/emma-chamberlain.png",
+        "aspect": 0.667
+      },
+      "credit": "John Park (CC BY 3.0)"
+    },
+    {
+      "id": "lilly-singh",
+      "answer": "Lilly Singh",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lilly-singh.jpg",
+        "aspect": 0.765
+      },
+      "credit": "Jay Dixit (CC BY 4.0)"
+    },
+    {
+      "id": "mrbeast",
+      "answer": "MrBeast",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mrbeast.png",
+        "aspect": 0.75
+      },
+      "credit": "Tyren Redd (CC BY 4.0)",
+      "fact": "His channel used to be called MrBeast6000.",
+      "factSource": "https://en.wikipedia.org/wiki/MrBeast"
+    },
+    {
+      "id": "logan-paul",
+      "answer": "Logan Paul",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/logan-paul.jpg",
+        "aspect": 0.749
+      }
+    },
+    {
+      "id": "ninja",
+      "answer": "Ninja",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ninja.jpg",
+        "aspect": 0.75
+      },
+      "credit": "State Farm (CC BY 2.0)"
+    },
+    {
+      "id": "markiplier",
+      "answer": "Markiplier",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/markiplier.png",
+        "aspect": 0.828
+      },
+      "credit": "Ethan Nestor (CC BY 3.0)"
+    },
+    {
+      "id": "kai-cenat",
+      "answer": "Kai Cenat",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kai-cenat.jpg",
+        "aspect": 0.719
+      },
+      "credit": "ImDavisss Live (CC BY 3.0)",
+      "fact": "As of 2026, he's the most-subscribed Twitch streamer in the world.",
+      "factSource": "https://en.wikipedia.org/wiki/Kai_Cenat"
+    },
+    {
+      "id": "jake-paul",
+      "answer": "Jake Paul",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jake-paul.jpg",
+        "aspect": 0.75
+      }
+    },
+    {
+      "id": "xqc",
+      "answer": "xQc",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/xqc.jpg",
+        "aspect": 0.838
+      },
+      "credit": "Esfand (CC BY 3.0)"
+    },
+    {
+      "id": "mark-rober",
+      "answer": "Mark Rober",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mark-rober.png",
+        "aspect": 1
+      },
+      "credit": "Newhcrossaint (CC BY-SA 4.0)",
+      "fact": "He spent seven years at NASA working on the Curiosity rover.",
+      "factSource": "https://en.wikipedia.org/wiki/Mark_Rober"
+    },
+    {
+      "id": "lucas-cruikshank",
+      "answer": "Lucas Cruikshank",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lucas-cruikshank.jpg",
+        "aspect": 0.762
+      },
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "hannah-stocking",
+      "answer": "Hannah Stocking",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/hannah-stocking.png",
+        "aspect": 0.77
+      },
+      "credit": "Rudy Mancuso (CC BY 3.0)"
+    },
+    {
+      "id": "niko-omilana",
+      "answer": "Niko Omilana",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/niko-omilana.png",
+        "aspect": 0.679
+      },
+      "credit": "Soccer Aid (CC BY 3.0)",
+      "fact": "He ran for Mayor of London in 2021 as an independent.",
+      "factSource": "https://en.wikipedia.org/wiki/Niko_Omilana"
+    },
+    {
+      "id": "moistcr1tikal",
+      "answer": "MoistCr1tikal",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/moistcr1tikal.png",
+        "aspect": 0.75
+      },
+      "credit": "Mike Clum (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jynxzi",
+      "answer": "Jynxzi",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jynxzi.png",
+        "aspect": 0.801
+      },
+      "credit": "ohnepixel (CC BY 4.0)"
+    },
+    {
+      "id": "gothamchess",
+      "answer": "GothamChess",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/gothamchess.jpg",
+        "aspect": 0.788
+      },
+      "credit": "Collision Conf (CC BY 2.0)",
+      "fact": "He's a chess international master, often called the Internet's Chess Teacher.",
+      "factSource": "https://en.wikipedia.org/wiki/Levy_Rozman"
+    },
+    {
+      "id": "atrioc",
+      "answer": "Atrioc",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/atrioc.png",
+        "aspect": 0.752
+      },
+      "credit": "Atrioc (CC BY 3.0)"
+    },
+    {
+      "id": "rick-beato",
+      "answer": "Rick Beato",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rick-beato.jpg",
+        "aspect": 0.73
+      },
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "valkyrae",
+      "answer": "Valkyrae",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/valkyrae.png",
+        "aspect": 0.785
+      },
+      "credit": "Gymshark (CC BY 3.0)"
+    },
+    {
+      "id": "harley-morenstein",
+      "answer": "Harley Morenstein",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/harley-morenstein.jpg",
+        "aspect": 0.688
+      },
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "trisha-paytas",
+      "answer": "Trisha Paytas",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/trisha-paytas.jpg",
+        "aspect": 0.829
+      },
+      "credit": "APK (CC BY 4.0)"
+    },
+    {
+      "id": "rosanna-pansino",
+      "answer": "Rosanna Pansino",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rosanna-pansino.jpg",
+        "aspect": 0.867
+      },
+      "credit": "Vlogbrothers (CC BY 3.0)",
+      "fact": "Her baking show Nerdy Nummies has run on YouTube since 2011.",
+      "factSource": "https://en.wikipedia.org/wiki/Rosanna_Pansino"
+    },
+    {
+      "id": "lindsey-stirling",
+      "answer": "Lindsey Stirling",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lindsey-stirling.jpg",
+        "aspect": 0.714
+      },
+      "credit": "Justin Higuchi from Los Angeles, CA, USA (CC BY 2.0)"
+    },
+    {
+      "id": "jenna-marbles",
+      "answer": "Jenna Marbles",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jenna-marbles.jpg",
+        "aspect": 0.801
+      },
+      "credit": "RISE (CC BY 2.0)"
+    },
+    {
+      "id": "tana-mongeau",
+      "answer": "Tana Mongeau",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tana-mongeau.png",
+        "aspect": 0.832
+      },
+      "credit": "Six Feet Above with Trevi Moran and Kate Lavrentios (CC BY 3.0)"
+    },
+    {
+      "id": "keemstar",
+      "answer": "Keemstar",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/keemstar.png",
+        "aspect": 0.75
+      },
+      "credit": "Mike Clum (CC BY-SA 4.0)"
+    },
+    {
+      "id": "grace-helbig",
+      "answer": "Grace Helbig",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/grace-helbig.jpg",
+        "aspect": 1
+      },
+      "credit": "Gracehelbig (CC BY-SA 3.0)"
+    },
+    {
+      "id": "lindsay-ellis",
+      "answer": "Lindsay Ellis",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lindsay-ellis.jpg",
+        "aspect": 0.771
+      },
+      "credit": "SWinxy (CC BY 4.0)",
+      "fact": "Her debut novel, Axiom's End, became a New York Times Best Seller.",
+      "factSource": "https://en.wikipedia.org/wiki/Lindsay_Ellis"
+    },
+    {
+      "id": "dan-howell",
+      "answer": "Dan Howell",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dan-howell.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Daniel Schultz / Fusion Magazine (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jacob-geller",
+      "answer": "Jacob Geller",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jacob-geller.jpg",
+        "aspect": 0.819
+      },
+      "credit": "Yacobg42 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jerma985",
+      "answer": "Jerma985",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jerma985.png",
+        "aspect": 0.764
+      },
+      "credit": "Jerma (Copyrighted free use)"
+    },
+    {
+      "id": "dj-vlad",
+      "answer": "DJ Vlad",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dj-vlad.png",
+        "aspect": 0.789
+      },
+      "credit": "Brilliant Idiots (CC BY 3.0)"
+    },
+    {
+      "id": "tom-scott",
+      "answer": "Tom Scott",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tom-scott.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Mateusz Malta (CC BY-SA 4.0)"
+    },
+    {
+      "id": "asmongold",
+      "answer": "Asmongold",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/zack-hoyt.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Esfand (CC BY 3.0)",
+      "fact": "Asmongold got his start streaming World of Warcraft.",
+      "factSource": "https://en.wikipedia.org/wiki/Asmongold"
+    },
+    {
+      "id": "alex-o-connor",
+      "answer": "Alex O'Connor",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/alex-o-connor.png",
+        "aspect": 0.751
+      },
+      "credit": "Modern-Day Debate (CC BY 3.0)"
+    },
+    {
+      "id": "cody-ko",
+      "answer": "Cody Ko",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cody-ko.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Collision Conf (CC BY 2.0)",
+      "fact": "He majored in computer science at Duke University.",
+      "factSource": "https://en.wikipedia.org/wiki/Cody_Ko"
+    },
+    {
+      "id": "jschlatt",
+      "answer": "Jschlatt",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jschlatt.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Esfand (CC BY 3.0)"
+    },
+    {
+      "id": "arin-hanson",
+      "answer": "Arin Hanson",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/arin-hanson.png",
+        "aspect": 0.75
+      },
+      "credit": "Esfand (CC BY 3.0)",
+      "fact": "He co-founded the Let's Play series Game Grumps.",
+      "factSource": "https://en.wikipedia.org/wiki/Arin_Hanson"
+    },
+    {
+      "id": "anna-akana",
+      "answer": "Anna Akana",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/anna-akana.jpg",
+        "aspect": 0.839
+      },
+      "credit": "Kevin Payravi (CC BY-SA 4.0)"
+    },
+    {
+      "id": "amanda-cerny",
+      "answer": "Amanda Cerny",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/amanda-cerny.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Drifta Beatz (CC BY-SA 2.0)"
+    },
+    {
+      "id": "joe-santagato",
+      "answer": "Joe Santagato",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/joe-santagato.png",
+        "aspect": 1.033
+      },
+      "credit": "Jsantagato (CC BY-SA 4.0)"
+    },
+    {
+      "id": "zach-hadel",
+      "answer": "Zach Hadel",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/zach-hadel.jpg",
+        "aspect": 0.784
+      },
+      "credit": "Gage Skidmore (CC BY-SA 3.0)",
+      "fact": "He co-created the Adult Swim series Smiling Friends.",
+      "factSource": "https://en.wikipedia.org/wiki/Zach_Hadel"
+    },
+    {
+      "id": "michelle-khare",
+      "answer": "Michelle Khare",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/michelle-khare.jpg",
+        "aspect": 0.667
+      },
+      "credit": "User9501XX (CC BY 4.0)"
+    },
+    {
+      "id": "philip-defranco",
+      "answer": "Philip DeFranco",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/philip-defranco.jpg",
+        "aspect": 0.662
+      },
+      "credit": "Philip Defranco (CC BY 3.0)"
+    },
+    {
+      "id": "masahiro-sakurai",
+      "answer": "Masahiro Sakurai",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/masahiro-sakurai.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Katsuhiro Harada (CC BY 3.0)",
+      "fact": "He created both the Kirby and Super Smash Bros. series.",
+      "factSource": "https://en.wikipedia.org/wiki/Masahiro_Sakurai"
+    }
+  ],
+  "short": {
+    "seconds": 5,
+    "picks": [
+      10,
+      14,
+      22,
+      25,
+      29,
+      33,
+      36,
+      42
+    ],
+    "loop": true
+  },
+  "teaser": [
+    28,
+    17,
+    26
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "liza-koshy",
+      "jacksepticeye",
+      "matpat",
+      "casey-neistat",
+      "lele-pons",
+      "jojo-siwa",
+      "ryan-higa",
+      "pokimane"
+    ],
+    "medium": [
+      "sssniperwolf",
+      "joe-sugg",
+      "vivienne-medrano",
+      "flula-borg",
+      "lizzie-velasquez",
+      "andrew-callaghan",
+      "ddg"
+    ],
+    "hard": [
+      "chunkz",
+      "vsauce",
+      "prozd"
+    ],
+    "impossible": [
+      "amazingphil",
+      "eugene-lee-yang"
+    ]
+  },
+  "log": [
+    "2026-11-26T19:44:35.891Z created with 50 questions",
+    "2026-11-26T19:44:53.190Z swap Q49: Northernlion -> Philip DeFranco",
+    "2026-11-26T19:44:53.884Z swap Q50: Tobuscus -> Masahiro Sakurai",
+    "2026-11-26T19:45:28.563Z swap Q22: Wifiskeleton -> Atrioc",
+    "2026-11-26T19:45:29.369Z swap Q34: Gaspi -> Brandon Herrera",
+    "2026-11-26T19:45:30.155Z swap Q36: JiDion -> Jerma985",
+    "2026-11-26T19:45:43.543Z swap Q34: Brandon Herrera -> Dan Howell",
+    "2026-11-26T19:49:14.143Z rendered",
+    "2026-11-26T19:50:53.227Z rendered",
+    "2026-11-26T19:51:25.626Z rendered",
+    "2026-11-26T19:51:46.941Z packaged",
+    "2026-11-27T22:00:05.980Z uploaded long: https://youtu.be/XgSc6_0yYSM",
+    "2026-11-27T22:00:13.841Z uploaded short: https://youtube.com/shorts/yZY--Vd7wyk",
+    "2026-11-27T22:00:56.863Z uploaded"
+  ],
+  "copy": {
+    "titles": [
+      "Guess the YouTuber | 50 YouTubers from Easy to Impossible",
+      "Can You Name These 50 YouTubers? Easy to Impossible",
+      "YouTuber Quiz: Name 50 Creators from One Photo"
+    ],
+    "title": "Guess the YouTuber | 50 YouTubers from Easy to Impossible",
+    "description": "Fifty YouTubers, from the biggest names on the platform to creators only longtime viewers will recognize. Each face is on screen for a few seconds, and every level is harder than the last. Keep score and see how far you get.",
+    "tags": [
+      "guess the youtuber",
+      "youtuber quiz",
+      "youtube quiz",
+      "guess the face",
+      "celebrity quiz",
+      "internet quiz",
+      "quiz",
+      "trivia",
+      "mrbeast",
+      "pewdiepie",
+      "markiplier",
+      "easy to impossible",
+      "guess who"
+    ],
+    "short": {
+      "title": "Can you name all 8 YouTubers? #shorts",
+      "description": "Name every YouTuber before the timer runs out. #quiz #youtuber"
+    },
+    "pinnedComment": "How many YouTubers did you get out of 50? Tell us your score."
+  },
+  "music": [
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    }
+  ]
+}

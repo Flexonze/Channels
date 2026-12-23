@@ -1,0 +1,61 @@
+{
+  "id": "2026-11-24-movies",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:35",
+    "title": "Movie Quiz: Guess 50 Movies from Emoji, Easy to Impossible",
+    "titleOptions": [
+      "Movie Quiz: Guess 50 Movies from Emoji, Easy to Impossible",
+      "Guess the Movie from Emoji | 50 Movies from Easy to Impossible",
+      "Can You Name These 50 Movies from Just Emoji?"
+    ],
+    "description": "50 movies told in emoji, four levels, a few seconds each. Keep score and see how far you get.\n\nEasy starts with Disney and Pixar favorites. Impossible ends with crime classics and Oscar winners squeezed into three or four emoji. Some answers come with a quick fact about the film.\n\nChapters\n0:00 Level 1: Easy\n2:26 Level 2: Medium\n5:04 Level 3: Hard\n7:24 Level 4: Impossible\n9:07 How did you do?\n\nCredits\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Funkorama\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Carefree\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nEmoji: Microsoft Fluent Emoji (MIT). Movie titles belong to their owners.",
+    "tags": [
+      "guess the movie",
+      "movie quiz",
+      "emoji quiz",
+      "guess the movie by emoji",
+      "emoji movie quiz",
+      "film quiz",
+      "movie trivia",
+      "emoji challenge",
+      "quiz",
+      "trivia",
+      "brain games",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 50 movies did you get? Which emoji puzzle stumped you?"
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:46",
+    "title": "Can you guess all 6 movies from emoji? #shorts",
+    "description": "6 emoji puzzles, 4 seconds each. All 50 are in the full quiz.\n#moviequiz #emojiquiz #shorts\n\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nEmoji: Microsoft Fluent Emoji (MIT). Movie titles belong to their owners.",
+    "tags": [
+      "guess the movie",
+      "movie quiz",
+      "emoji quiz",
+      "guess the movie by emoji",
+      "emoji movie quiz",
+      "film quiz",
+      "movie trivia",
+      "emoji challenge",
+      "quiz",
+      "trivia",
+      "brain games",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

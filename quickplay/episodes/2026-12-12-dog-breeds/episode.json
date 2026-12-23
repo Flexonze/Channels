@@ -1,0 +1,740 @@
+{
+  "id": "2026-12-12-dog-breeds",
+  "date": "2026-12-12",
+  "format": "dog-breeds",
+  "title": {
+    "lead": "guess the",
+    "highlight": "dog breed"
+  },
+  "noun": "dog breeds",
+  "prompt": [
+    "which",
+    "breed*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 5
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "weimaraner",
+      "answer": "Weimaraner",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/weimaraner.jpg",
+        "aspect": 0.826
+      },
+      "credit": "Rufus46 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "siberian-husky",
+      "answer": "Siberian Husky",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/siberian-husky.jpg",
+        "aspect": 1.382
+      },
+      "credit": "xJaM (talk · contribs) (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pug",
+      "answer": "Pug",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/pug.jpg",
+        "aspect": 1.255
+      },
+      "credit": "Mops_oct09.jpg: Dagur Brynjólfsson from Hafnarfjordur, Icela (CC BY-SA 2.0)"
+    },
+    {
+      "id": "great-pyrenees",
+      "answer": "Great Pyrenees",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/great-pyrenees.png",
+        "aspect": 1.5
+      },
+      "credit": "HeartSpoon (CC BY-SA 4.0)"
+    },
+    {
+      "id": "chihuahua",
+      "answer": "Chihuahua",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/chihuahua.jpg",
+        "aspect": 1.149
+      },
+      "credit": "Bonnie van den Born, http://www.bonfoto.nl. The original upl (CC BY-SA 3.0)",
+      "fact": "It's the smallest recognized dog breed in the world.",
+      "factSource": "https://en.wikipedia.org/wiki/Chihuahua_(dog_breed)"
+    },
+    {
+      "id": "golden-retriever",
+      "answer": "Golden Retriever",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/golden-retriever.jpg",
+        "aspect": 1.266
+      }
+    },
+    {
+      "id": "yorkshire-terrier",
+      "answer": "Yorkshire Terrier",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/yorkshire-terrier.jpg",
+        "aspect": 0.805
+      },
+      "credit": "Svenska Mässan from Sweden (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bloodhound",
+      "answer": "Bloodhound",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bloodhound.jpg",
+        "aspect": 1.413
+      },
+      "credit": "User:Erland22 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "labrador-retriever",
+      "answer": "Labrador Retriever",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/labrador-retriever.jpg",
+        "aspect": 1.535
+      },
+      "credit": "IDS.photos from Tiverton, UK (CC BY-SA 2.0)"
+    },
+    {
+      "id": "shiba-inu",
+      "answer": "Shiba Inu",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shiba-inu.jpg",
+        "aspect": 1.333
+      },
+      "fact": "The name literally translates to \"brushwood dog\".",
+      "factSource": "https://en.wikipedia.org/wiki/Shiba_Inu"
+    },
+    {
+      "id": "staffordshire-bull-terrier",
+      "answer": "Staffordshire Bull Terrier",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/staffordshire-bull-terrier.jpg",
+        "aspect": 0.752
+      },
+      "credit": "Or Logassi (CC BY-SA 4.0)"
+    },
+    {
+      "id": "australian-cattle-dog",
+      "answer": "Australian Cattle Dog",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/australian-cattle-dog.jpg",
+        "aspect": 1.25
+      },
+      "credit": "Zingpix (CC BY 3.0)",
+      "fact": "It was created by crossing blue-speckled Highland Collies with dingoes.",
+      "factSource": "https://en.wikipedia.org/wiki/Australian_Cattle_Dog"
+    },
+    {
+      "id": "german-shepherd",
+      "answer": "German Shepherd",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/german-shepherd.jpg",
+        "aspect": 1.202
+      },
+      "credit": "gomagoti (CC BY-SA 2.5)"
+    },
+    {
+      "id": "shih-tzu",
+      "answer": "Shih Tzu",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shih-tzu.jpg",
+        "aspect": 1.249
+      }
+    },
+    {
+      "id": "dalmatian",
+      "answer": "Dalmatian",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dalmatian.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Bradlien (CC BY-SA 4.0)",
+      "fact": "Firefighters once used it as a carriage dog on horse-drawn fire carriages.",
+      "factSource": "https://en.wikipedia.org/wiki/Dalmatian_dog"
+    },
+    {
+      "id": "boxer",
+      "answer": "Boxer",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/boxer.jpg",
+        "aspect": 1.357
+      },
+      "credit": "Mood210 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "flat-coated-retriever",
+      "answer": "Flat-coated Retriever",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/flat-coated-retriever.jpg",
+        "aspect": 1.335
+      },
+      "credit": "Gunnandreassen (CC BY-SA 3.0)"
+    },
+    {
+      "id": "italian-greyhound",
+      "answer": "Italian Greyhound",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/italian-greyhound.jpg",
+        "aspect": 0.751
+      },
+      "credit": "christina (CC BY 2.0)"
+    },
+    {
+      "id": "west-highland-white-terrier",
+      "answer": "West Highland White Terrier",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/west-highland-white-terrier.jpg",
+        "aspect": 1.193
+      },
+      "credit": "Christopher Walker from Krakow, Poland (CC BY 2.0)"
+    },
+    {
+      "id": "pembroke-welsh-corgi",
+      "answer": "Pembroke Welsh Corgi",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/pembroke-welsh-corgi.jpg",
+        "aspect": 1.335
+      },
+      "credit": "Dog breed facts (CC BY-SA 4.0)",
+      "fact": "Corgi is Welsh for \"dwarf dog\". Queen Elizabeth II owned more than 30 of them.",
+      "factSource": "https://en.wikipedia.org/wiki/Pembroke_Welsh_Corgi"
+    },
+    {
+      "id": "portuguese-water-dog",
+      "answer": "Portuguese Water Dog",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/portuguese-water-dog.jpg",
+        "aspect": 1.171
+      },
+      "credit": "Silke Hollje-Schumacher (CC BY-SA 3.0)"
+    },
+    {
+      "id": "chinese-crested-dog",
+      "answer": "Chinese Crested Dog",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/chinese-crested-dog.jpg",
+        "aspect": 1.504
+      },
+      "credit": "Tommy Gildseth (CC BY 3.0)",
+      "fact": "Hairless and fully furred puppies can be born in the same litter.",
+      "factSource": "https://en.wikipedia.org/wiki/Chinese_Crested_Dog"
+    },
+    {
+      "id": "tibetan-terrier",
+      "answer": "Tibetan Terrier",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tibetan-terrier.jpg",
+        "aspect": 0.923
+      }
+    },
+    {
+      "id": "pointer",
+      "answer": "Pointer",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/pointer.jpg",
+        "aspect": 1.292
+      },
+      "credit": "Canarian (CC BY-SA 3.0)"
+    },
+    {
+      "id": "english-mastiff",
+      "answer": "English Mastiff",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/english-mastiff.jpg",
+        "aspect": 1.456
+      },
+      "credit": "Radovan Rohovsky (CC BY-SA 3.0)",
+      "fact": "It's the largest living canine, outweighing the wolf by up to 50 kg on average.",
+      "factSource": "https://en.wikipedia.org/wiki/English_Mastiff"
+    },
+    {
+      "id": "english-cocker-spaniel",
+      "answer": "English Cocker Spaniel",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/english-cocker-spaniel.jpg",
+        "aspect": 1.5
+      },
+      "credit": "Jean-Pol GRANDMONT (CC BY 4.0)"
+    },
+    {
+      "id": "boston-terrier",
+      "answer": "Boston Terrier",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/boston-terrier.jpg",
+        "aspect": 1.333
+      },
+      "credit": "Andreas Schlaugat (CC BY 3.0)"
+    },
+    {
+      "id": "rough-collie",
+      "answer": "Rough Collie",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rough-collie.jpg",
+        "aspect": 1.5
+      },
+      "credit": "Yasu w (CC BY-SA 4.0)"
+    },
+    {
+      "id": "american-bulldog",
+      "answer": "American Bulldog",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/american-bulldog.jpg",
+        "aspect": 1
+      },
+      "credit": "Photo by sannse (CC BY-SA 3.0)"
+    },
+    {
+      "id": "dogue-de-bordeaux",
+      "answer": "Dogue de Bordeaux",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dogue-de-bordeaux.jpg",
+        "aspect": 1.294
+      },
+      "credit": "Canarian (CC BY-SA 4.0)"
+    },
+    {
+      "id": "eurasier",
+      "answer": "Eurasier",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/eurasier.jpg",
+        "aspect": 1.259
+      }
+    },
+    {
+      "id": "finnish-lapphund",
+      "answer": "Finnish Lapphund",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/finnish-lapphund.jpg",
+        "aspect": 1.132
+      },
+      "credit": "Apdevries [2] (CC BY-SA 2.5)"
+    },
+    {
+      "id": "dandie-dinmont-terrier",
+      "answer": "Dandie Dinmont Terrier",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dandie-dinmont-terrier.jpg",
+        "aspect": 1.405
+      },
+      "credit": "en:User:Sannse (CC BY-SA 3.0)",
+      "fact": "It's named after a character in Walter Scott's novel Guy Mannering.",
+      "factSource": "https://en.wikipedia.org/wiki/Dandie_Dinmont_Terrier"
+    },
+    {
+      "id": "greater-swiss-mountain-dog",
+      "answer": "Greater Swiss Mountain Dog",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/greater-swiss-mountain-dog.jpg",
+        "aspect": 1.389
+      },
+      "credit": "Canarian (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bearded-collie",
+      "answer": "Bearded Collie",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bearded-collie.jpg",
+        "aspect": 1.111
+      },
+      "credit": "Unknown author (CC BY-SA 3.0)"
+    },
+    {
+      "id": "black-russian-terrier",
+      "answer": "Black Russian Terrier",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/black-russian-terrier.jpg",
+        "aspect": 1.41
+      },
+      "credit": "Pleple2000 (CC BY-SA 3.0)",
+      "fact": "Bred as a Soviet military dog from about seventeen breeds, the Rottweiler among them.",
+      "factSource": "https://en.wikipedia.org/wiki/Black_Russian_Terrier"
+    },
+    {
+      "id": "lakeland-terrier",
+      "answer": "Lakeland Terrier",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lakeland-terrier.jpg",
+        "aspect": 1.179
+      },
+      "credit": "sannse (CC BY-SA 3.0)"
+    },
+    {
+      "id": "ibizan-hound",
+      "answer": "Ibizan Hound",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ibizan-hound.jpg",
+        "aspect": 1.124
+      },
+      "credit": "Jan Eduard, corrected by Pleple2000 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "norfolk-terrier",
+      "answer": "Norfolk Terrier",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/norfolk-terrier.jpg",
+        "aspect": 1.226
+      },
+      "credit": "Nutak at Dutch Wikipedia (Original text: NTCN, mw.G. Hajnova (CC BY-SA 3.0)"
+    },
+    {
+      "id": "norwegian-lundehund",
+      "answer": "Norwegian Lundehund",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/norwegian-lundehund.jpg",
+        "aspect": 1.361
+      },
+      "credit": "Karen Elise Dahlmo (CC BY-SA 3.0)",
+      "fact": "Lundehund means \"puffin dog\": it was bred to hunt puffins on cliffs and in caves.",
+      "factSource": "https://en.wikipedia.org/wiki/Norwegian_Lundehund"
+    },
+    {
+      "id": "norwegian-elkhound",
+      "answer": "Norwegian Elkhound",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/norwegian-elkhound.jpg",
+        "aspect": 0.699
+      },
+      "credit": "HawkNightingale175 (CC BY 4.0)"
+    },
+    {
+      "id": "basset-fauve-de-bretagne",
+      "answer": "Basset Fauve de Bretagne",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/basset-fauve-de-bretagne.jpg",
+        "aspect": 1.5
+      },
+      "credit": "Unknown author (CC BY-SA 3.0)"
+    },
+    {
+      "id": "berger-picard",
+      "answer": "Berger Picard",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/berger-picard.jpg",
+        "aspect": 1.395
+      },
+      "credit": "Cufleadh (CC BY-SA 3.0)"
+    },
+    {
+      "id": "thai-ridgeback",
+      "answer": "Thai Ridgeback",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/thai-ridgeback.jpg",
+        "aspect": 1.452
+      },
+      "credit": "HiSa Hiller, Schweiz (CC BY-SA 3.0)"
+    },
+    {
+      "id": "kerry-blue-terrier",
+      "answer": "Kerry Blue Terrier",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kerry-blue-terrier.jpg",
+        "aspect": 1.027
+      },
+      "credit": "Peter Kumpert, Germany (CC BY-SA 3.0 de)"
+    },
+    {
+      "id": "icelandic-sheepdog",
+      "answer": "Icelandic Sheepdog",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/icelandic-sheepdog.jpg",
+        "aspect": 1
+      },
+      "credit": "Veronica Druk (CC BY-SA 3.0)",
+      "fact": "It descends from dogs brought to Iceland by Viking settlers in the ninth century.",
+      "factSource": "https://en.wikipedia.org/wiki/Icelandic_Sheepdog"
+    },
+    {
+      "id": "japanese-chin",
+      "answer": "Japanese Chin",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/japanese-chin.jpg",
+        "aspect": 0.974
+      },
+      "credit": "Joliot (CC BY-SA 3.0)"
+    },
+    {
+      "id": "american-water-spaniel",
+      "answer": "American Water Spaniel",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/american-water-spaniel.jpg",
+        "aspect": 1.213
+      },
+      "credit": "Awsguy1 (CC BY-SA 3.0)",
+      "fact": "It's the state dog of Wisconsin, where it was developed in the 19th century.",
+      "factSource": "https://en.wikipedia.org/wiki/American_Water_Spaniel"
+    },
+    {
+      "id": "azawakh",
+      "answer": "Azawakh",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/azawakh.jpg",
+        "aspect": 1
+      },
+      "credit": "Cristian.vantu (CC BY-SA 4.0)"
+    },
+    {
+      "id": "hokkaido",
+      "answer": "Hokkaido",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/hokkaido.jpg",
+        "aspect": 1.037
+      },
+      "credit": "しでん at Japanese Wikipedia (CC BY-SA 3.0)"
+    }
+  ],
+  "copy": {
+    "titles": [
+      "Guess the Dog Breed | 50 Dogs from Easy to Impossible",
+      "Dog Breed Quiz: Can You Name These 50 Dogs from a Photo?",
+      "Name the Dog Breed in 5 Seconds | 50 Breeds, Easy to Impossible"
+    ],
+    "title": "Guess the Dog Breed | 50 Dogs from Easy to Impossible",
+    "description": "50 dog breeds, from the Golden Retriever and the Dalmatian to the Azawakh and the Norwegian Lundehund. Each photo stays up for a few seconds, and the breeds get rarer as the levels go up. Keep score and see how many you can name.",
+    "tags": [
+      "dog breed quiz",
+      "guess the dog breed",
+      "dog quiz",
+      "dog breeds",
+      "guess the dog",
+      "dog breed trivia",
+      "name the dog breed",
+      "animal quiz",
+      "dog trivia",
+      "picture quiz",
+      "guess the breed",
+      "trivia quiz",
+      "quiz"
+    ],
+    "short": {
+      "title": "Can you name all 8 of these dog breeds? #shorts",
+      "description": "Eight dog breeds, a few seconds each. How many can you name? #dogs #dogbreeds #quiz"
+    },
+    "pinnedComment": "How many of the 50 dog breeds did you get? Post your score, and the breed that stumped you."
+  },
+  "short": {
+    "seconds": 5,
+    "picks": [
+      6,
+      9,
+      17,
+      19,
+      28,
+      33,
+      36,
+      48
+    ],
+    "loop": true
+  },
+  "teaser": [
+    15,
+    35,
+    31
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "newfoundland",
+      "kangal",
+      "boerboel",
+      "american-bully",
+      "leonberger",
+      "rottweiler",
+      "bull-terrier",
+      "basenji"
+    ],
+    "medium": [
+      "american-eskimo-dog",
+      "old-english-sheepdog",
+      "plott-hound",
+      "bluetick-coonhound",
+      "presa-canario",
+      "rat-terrier",
+      "keeshond",
+      "cairn-terrier"
+    ],
+    "hard": [
+      "wire-fox-terrier",
+      "puli",
+      "fila-brasileiro",
+      "redbone-coonhound",
+      "manchester-terrier",
+      "pharaoh-hound"
+    ],
+    "impossible": [
+      "english-foxhound",
+      "lancashire-heeler"
+    ]
+  },
+  "log": [
+    "2026-12-09T16:24:31.469Z created with 50 questions",
+    "2026-12-09T16:25:13.963Z swap Q6: Xoloitzcuintle -> Golden Retriever",
+    "2026-12-09T16:25:16.178Z swap Q13: Akita -> German Shepherd",
+    "2026-12-09T16:25:17.029Z swap Q15: Tibetan Mastiff -> Dalmatian",
+    "2026-12-09T16:25:17.984Z swap Q16: Boykin Spaniel -> Boxer",
+    "2026-12-09T16:25:18.845Z swap Q19: Black and Tan Coonhound -> West Highland White Terrier",
+    "2026-12-09T16:25:19.720Z swap Q20: German Pinscher -> Pembroke Welsh Corgi",
+    "2026-12-09T16:25:20.648Z swap Q28: Biewer Terrier -> Rough Collie",
+    "2026-12-09T16:25:21.721Z swap Q47: Entlebucher Mountain Dog -> Japanese Chin",
+    "2026-12-09T16:25:22.593Z swap Q49: Welsh Terrier -> Azawakh",
+    "2026-12-09T16:29:44.894Z rendered",
+    "2026-12-09T16:30:21.627Z packaged",
+    "2026-12-09T16:31:01.301Z uploaded long: https://youtu.be/MBtQjAOP3jg",
+    "2026-12-09T16:31:08.500Z uploaded short: https://youtube.com/shorts/faQZxF5HmtM",
+    "2026-12-09T16:31:54.727Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    }
+  ]
+}

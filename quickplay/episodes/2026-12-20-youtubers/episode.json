@@ -1,0 +1,4552 @@
+{
+  "id": "2026-12-20-youtubers",
+  "date": "2026-12-20",
+  "format": "youtubers",
+  "mode": "higher-lower",
+  "style": "minimal",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the",
+    "highlight": "youtuber"
+  },
+  "noun": "youtubers",
+  "prompt": [
+    "which",
+    "youtuber*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 14,
+      "seconds": 6
+    },
+    {
+      "key": "medium",
+      "count": 14,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 8,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 2,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "john-green",
+      "answer": "John Green",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/john-green.png",
+        "aspect": 0.75
+      },
+      "credit": "vlogbrothers (CC BY 3.0)",
+      "fact": "His books have more than 50 million copies in print worldwide.",
+      "factSource": "https://en.wikipedia.org/wiki/John_Green",
+      "line": "John Green. Yep, the same guy who wrote The Fault in Our Stars. There are over fifty million copies of his books out there.",
+      "aside": "These are Wikipedia visits, last sixty days.",
+      "value": 88254,
+      "rival": {
+        "id": "casey-neistat",
+        "answer": "Casey Neistat",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/casey-neistat.jpg",
+          "aspect": 0.8
+        },
+        "value": 26794,
+        "credit": "Tessa Bury (CC BY 4.0)"
+      }
+    },
+    {
+      "id": "liza-koshy",
+      "answer": "Liza Koshy",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/liza-koshy.jpg",
+        "aspect": 0.746
+      },
+      "credit": "Gage Skidmore (CC BY-SA 2.0)",
+      "fact": "She got her start on Vine in 2013, before YouTube.",
+      "factSource": "https://en.wikipedia.org/wiki/Liza_Koshy",
+      "line": "Liza Koshy. She goes all the way back to Vine.",
+      "value": 128785,
+      "rival": {
+        "id": "joe-sugg",
+        "answer": "Joe Sugg",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/joe-sugg.jpg",
+          "aspect": 0.72
+        },
+        "value": 33676,
+        "credit": "Gage Skidmore (CC BY-SA 3.0)"
+      }
+    },
+    {
+      "id": "jojo-siwa",
+      "answer": "JoJo Siwa",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jojo-siwa.jpg",
+        "aspect": 0.753
+      },
+      "credit": "KLHam01 (CC BY-SA 4.0)",
+      "fact": "The video for her song Boomerang has over 1 billion views.",
+      "factSource": "https://en.wikipedia.org/wiki/JoJo_Siwa",
+      "line": "{JoJo Siwa|Jojo Seewah}. The Boomerang video alone has more than a billion views. And now it's in your head.",
+      "value": 237150,
+      "rival": {
+        "id": "pokimane",
+        "answer": "Pokimane",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/pokimane.jpg",
+          "aspect": 0.598
+        },
+        "value": 60915
+      }
+    },
+    {
+      "id": "gothamchess",
+      "answer": "GothamChess",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/gothamchess.jpg",
+        "aspect": 0.788
+      },
+      "credit": "Collision Conf (CC BY 2.0)",
+      "fact": "His was the first chess channel to pass one billion views.",
+      "factSource": "https://en.wikipedia.org/wiki/Levy_Rozman",
+      "line": "{GothamChess|Gotham Chess}. First chess channel ever to hit a billion views. A billion. For chess.",
+      "value": 122739,
+      "rival": {
+        "id": "lizzie-velasquez",
+        "answer": "Lizzie Velásquez",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/lizzie-velasquez.jpg",
+          "aspect": 0.667
+        },
+        "value": 33798,
+        "credit": "Larry D. Moore (CC BY 4.0)"
+      }
+    },
+    {
+      "id": "matpat",
+      "answer": "MatPat",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/matpat.jpg",
+        "aspect": 0.748
+      },
+      "fact": "In November 2026 he came back to YouTube with a new channel, PatChat.",
+      "factSource": "https://en.wikipedia.org/wiki/MatPat",
+      "line": "{MatPat|Mat Pat}. And he's back, by the way. He just started a new channel with his wife.",
+      "value": 93652,
+      "rival": {
+        "id": "lele-pons",
+        "answer": "Lele Pons",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/lele-pons.jpg",
+          "aspect": 0.793
+        },
+        "value": 23202,
+        "credit": "Toglenn (CC BY-SA 4.0)"
+      }
+    },
+    {
+      "id": "mrbeast",
+      "answer": "MrBeast",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mrbeast.png",
+        "aspect": 0.75
+      },
+      "credit": "Tyren Redd (CC BY 4.0)",
+      "fact": "His main channel has over 528 million subscribers, the most on YouTube.",
+      "factSource": "https://en.wikipedia.org/wiki/MrBeast",
+      "line": "MrBeast, by a mile. Over five hundred million people are subscribed to him. Nobody on YouTube has more.",
+      "aside": "I'm not helping you with this one.",
+      "value": 438999,
+      "rival": {
+        "id": "ddg",
+        "answer": "DDG",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/ddg.jpg",
+          "aspect": 0.783
+        },
+        "value": 46872,
+        "credit": "Mr Jay Hill Network (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "trisha-paytas",
+      "answer": "Trisha Paytas",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/trisha-paytas.jpg",
+        "aspect": 0.829
+      },
+      "credit": "APK (CC BY 4.0)",
+      "line": "Trisha Paytas. And it wasn't even close.",
+      "value": 287657,
+      "rival": {
+        "id": "ryan-higa",
+        "answer": "Ryan Higa",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/ryan-higa.jpg",
+          "aspect": 0.748
+        },
+        "value": 39910,
+        "credit": "KristoferYee (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "mark-rober",
+      "answer": "Mark Rober",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mark-rober.png",
+        "aspect": 1
+      },
+      "credit": "Newhcrossaint (CC BY-SA 4.0)",
+      "fact": "He spent seven years working on NASA's Curiosity rover.",
+      "factSource": "https://en.wikipedia.org/wiki/Mark_Rober",
+      "line": "Mark Rober. Before all the gadgets, he spent seven years working on a NASA rover. You know, as a warm-up.",
+      "value": 108649,
+      "rival": {
+        "id": "sssniperwolf",
+        "answer": "SSSniperWolf",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/sssniperwolf.jpg",
+          "aspect": 0.8
+        },
+        "value": 34524,
+        "credit": "Sssniperwolf Shorts (CC-BY-3.0)"
+      }
+    },
+    {
+      "id": "jake-paul",
+      "answer": "Jake Paul",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jake-paul.jpg",
+        "aspect": 0.75
+      },
+      "fact": "In 2024 he beat Mike Tyson by unanimous decision.",
+      "factSource": "https://en.wikipedia.org/wiki/Jake_Paul",
+      "line": "Jake Paul. Say what you want about him, he did beat Mike Tyson.",
+      "value": 200095,
+      "rival": {
+        "id": "flula-borg",
+        "answer": "Flula Borg",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/flula-borg.jpg",
+          "aspect": 0.719
+        },
+        "value": 59918,
+        "credit": "Hank Green (vlogbrothers) (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "ishowspeed",
+      "answer": "IShowSpeed",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ishowspeed.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Chin Yu Chu (CC BY-SA 2.0)",
+      "fact": "His song Champions is on the official album of the 2026 World Cup.",
+      "factSource": "https://en.wikipedia.org/wiki/IShowSpeed",
+      "line": "{IShowSpeed|I Show Speed}. And this year, he got a song on the official World Cup album.",
+      "value": 324042,
+      "rival": {
+        "id": "vivienne-medrano",
+        "answer": "Vivienne Medrano",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/vivienne-medrano.jpg",
+          "aspect": 0.75
+        },
+        "value": 52114,
+        "credit": "John Manard (CC BY-SA 4.0)"
+      }
+    },
+    {
+      "id": "harley-morenstein",
+      "answer": "Harley Morenstein",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/harley-morenstein.jpg",
+        "aspect": 0.688
+      },
+      "credit": "Gage Skidmore (CC BY-SA 3.0)",
+      "line": "That's Harley Morenstein. The Epic Meal Time guy.",
+      "aside": "Just go with your gut.",
+      "value": 150213,
+      "rival": {
+        "id": "andrew-callaghan",
+        "answer": "Andrew Callaghan",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/andrew-callaghan.jpg",
+          "aspect": 0.748
+        },
+        "value": 48024,
+        "credit": "Neal Brennan (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "kai-cenat",
+      "answer": "Kai Cenat",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kai-cenat.jpg",
+        "aspect": 0.719
+      },
+      "credit": "ImDavisss Live (CC BY 3.0)",
+      "fact": "In 2025 he became the first Twitch streamer with 1 million subscribers.",
+      "factSource": "https://en.wikipedia.org/wiki/Kai_Cenat",
+      "line": "{Kai Cenat|Kai Sennat}. First person on Twitch to ever reach a million subscribers.",
+      "value": 117301,
+      "rival": {
+        "id": "caleb-hammer",
+        "answer": "Caleb Hammer",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/caleb-hammer.png",
+          "aspect": 0.98
+        },
+        "value": 36283,
+        "credit": "Mike Clum (CC BY-SA 4.0)"
+      }
+    },
+    {
+      "id": "logan-paul",
+      "answer": "Logan Paul",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/logan-paul.jpg",
+        "aspect": 0.749
+      },
+      "line": "Logan Paul. So that's both brothers through.",
+      "value": 115716,
+      "rival": {
+        "id": "marques-brownlee",
+        "answer": "Marques Brownlee",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/marques-brownlee.jpg",
+          "aspect": 0.75
+        },
+        "value": 33786,
+        "credit": "Marques Brownlee (CC BY-SA 4.0)"
+      }
+    },
+    {
+      "id": "asmongold",
+      "answer": "Asmongold",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/asmongold.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Esfand (CC BY 3.0)",
+      "line": "{Asmongold|Azmongold}.",
+      "value": 180201,
+      "rival": {
+        "id": "amanda-cerny",
+        "answer": "Amanda Cerny",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/amanda-cerny.jpg",
+          "aspect": 0.75
+        },
+        "value": 26631,
+        "credit": "Drifta Beatz (CC BY-SA 2.0)"
+      }
+    },
+    {
+      "id": "markiplier",
+      "answer": "Markiplier",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/markiplier.png",
+        "aspect": 0.828
+      },
+      "credit": "Ethan Nestor (CC BY 3.0)",
+      "fact": "He wrote, directed and starred in the 2026 horror film Iron Lung.",
+      "factSource": "https://en.wikipedia.org/wiki/Markiplier",
+      "line": "Markiplier. He put out a horror movie this year. Wrote it, directed it, and he's the star.",
+      "aside": "Ooh. Good luck picking on this one.",
+      "value": 89339,
+      "rival": {
+        "id": "jacksepticeye",
+        "answer": "Jacksepticeye",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/jacksepticeye.jpg",
+          "aspect": 0.75
+        },
+        "value": 44621,
+        "credit": "Gage Skidmore (CC BY-SA 3.0)"
+      }
+    },
+    {
+      "id": "qtcinderella",
+      "answer": "QTCinderella",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/qtcinderella.jpg",
+        "aspect": 0.726
+      },
+      "credit": "LeahBeahReah (CC BY-SA 4.0)",
+      "fact": "She created The Streamer Awards, and she hosts them too.",
+      "factSource": "https://en.wikipedia.org/wiki/QTCinderella",
+      "line": "{QTCinderella|Q T Cinderella}. You know The Streamer Awards? She came up with those.",
+      "value": 72698,
+      "rival": {
+        "id": "ninja",
+        "answer": "Ninja",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/ninja.jpg",
+          "aspect": 0.75
+        },
+        "value": 30966,
+        "credit": "State Farm (CC BY 2.0)"
+      }
+    },
+    {
+      "id": "ludwig",
+      "answer": "Ludwig",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ludwig.jpg",
+        "aspect": 0.678
+      },
+      "credit": "State Farm (CC BY 2.0)",
+      "fact": "In 2021 he broke Ninja's record for most Twitch subscribers.",
+      "factSource": "https://en.wikipedia.org/wiki/Ludwig_Ahgren",
+      "line": "Ludwig. Back in 2021, he broke Ninja's record for most Twitch subscribers. And Ninja just lost the last round, too. Sorry, Ninja.",
+      "value": 78297,
+      "rival": {
+        "id": "hannah-stocking",
+        "answer": "Hannah Stocking",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/hannah-stocking.png",
+          "aspect": 0.77
+        },
+        "value": 33161,
+        "credit": "Rudy Mancuso (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "pewdiepie",
+      "answer": "PewDiePie",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/pewdiepie.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Cold Ones Clips (CC BY 3.0)",
+      "line": "PewDiePie. Still got it.",
+      "value": 79651,
+      "rival": {
+        "id": "lucas-cruikshank",
+        "answer": "Lucas Cruikshank",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/lucas-cruikshank.jpg",
+          "aspect": 0.762
+        },
+        "value": 39341,
+        "credit": "Gage Skidmore (CC BY-SA 3.0)"
+      }
+    },
+    {
+      "id": "ohnepixel",
+      "answer": "OhnePixel",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ohnepixel.png",
+        "aspect": 0.751
+      },
+      "credit": "ohnepixel (CC BY 4.0)",
+      "line": "{OhnePixel|Ohna Pixel}. He knows way too much about Counter-Strike skins.",
+      "value": 53702,
+      "rival": {
+        "id": "amazingphil",
+        "answer": "AmazingPhil",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/amazingphil.jpg",
+          "aspect": 0.735
+        },
+        "value": 24384,
+        "credit": "Daniel Schultz / Fusion Magazine (CC BY-SA 4.0)"
+      }
+    },
+    {
+      "id": "lex-fridman",
+      "answer": "Lex Fridman",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lex-fridman.png",
+        "aspect": 0.821
+      },
+      "fact": "Since 2022 he has worked as a research scientist at MIT.",
+      "factSource": "https://en.wikipedia.org/wiki/Lex_Fridman",
+      "line": "Lex Fridman. The podcast isn't even his only job. He's a research scientist at MIT.",
+      "value": 51888,
+      "rival": {
+        "id": "tyler-oliveira",
+        "answer": "Tyler Oliveira",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/tyler-oliveira.jpg",
+          "aspect": 0.75
+        },
+        "value": 24846
+      }
+    },
+    {
+      "id": "lindsey-stirling",
+      "answer": "Lindsey Stirling",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lindsey-stirling.jpg",
+        "aspect": 0.714
+      },
+      "credit": "Justin Higuchi from Los Angeles, CA, USA (CC BY 2.0)",
+      "fact": "She was a quarter-finalist on America's Got Talent in 2010.",
+      "factSource": "https://en.wikipedia.org/wiki/Lindsey_Stirling",
+      "line": "Lindsey Stirling. She went out in the quarter-finals of America's Got Talent. I think she's doing okay.",
+      "aside": "One of these two plays the violin.",
+      "value": 79177,
+      "rival": {
+        "id": "idubbbz",
+        "answer": "iDubbbz",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/idubbbz.png",
+          "aspect": 0.749
+        },
+        "value": 36704,
+        "credit": "Esfand (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "moistcr1tikal",
+      "answer": "MoistCr1tikal",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/moistcr1tikal.png",
+        "aspect": 0.75
+      },
+      "credit": "Mike Clum (CC BY-SA 4.0)",
+      "line": "{MoistCr1tikal|Moist Critical}. He'd read that out in the exact same voice.",
+      "value": 65482,
+      "rival": {
+        "id": "vsauce",
+        "answer": "Vsauce",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/vsauce.jpg",
+          "aspect": 0.752
+        },
+        "value": 29254,
+        "credit": "阿謙 (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "chunkz",
+      "answer": "Chunkz",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/chunkz.png",
+        "aspect": 0.839
+      },
+      "credit": "Soccer Aid for UNICEF (CC BY 3.0)",
+      "line": "{Chunkz|Chunks}. From Beta Squad.",
+      "value": 41797,
+      "rival": {
+        "id": "grace-helbig",
+        "answer": "Grace Helbig",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/grace-helbig.jpg",
+          "aspect": 1
+        },
+        "value": 15974,
+        "credit": "Gracehelbig (CC BY-SA 3.0)"
+      }
+    },
+    {
+      "id": "adin-ross",
+      "answer": "Adin Ross",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/adin-ross.png",
+        "aspect": 0.651
+      },
+      "credit": "LOU WOP (CC BY 3.0)",
+      "line": "{Adin Ross|Aiden Ross}.",
+      "value": 57964,
+      "rival": {
+        "id": "eugene-lee-yang",
+        "answer": "Eugene Lee Yang",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/eugene-lee-yang.jpg",
+          "aspect": 0.651
+        },
+        "value": 27077,
+        "credit": "Fidias on YouTube (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "david-dobrik",
+      "answer": "David Dobrik",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/david-dobrik.jpg",
+        "aspect": 0.728
+      },
+      "credit": "America's Most Musical Family (CC BY 3.0)",
+      "line": "David Dobrik. Another one from Vine. They're everywhere.",
+      "value": 54413,
+      "rival": {
+        "id": "celine-dept",
+        "answer": "Céline Dept",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/celine-dept.jpg",
+          "aspect": 0.75
+        },
+        "value": 24717,
+        "credit": "Edward van Cuilenborg (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "rosanna-pansino",
+      "answer": "Rosanna Pansino",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rosanna-pansino.jpg",
+        "aspect": 0.867
+      },
+      "credit": "Vlogbrothers (CC BY 3.0)",
+      "line": "Rosanna Pansino. Nerdy Nummies. Say that three times fast.",
+      "value": 61406,
+      "rival": {
+        "id": "mizkif",
+        "answer": "Mizkif",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/mizkif.jpg",
+          "aspect": 0.741
+        },
+        "value": 23902,
+        "credit": "Knut (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "emma-chamberlain",
+      "answer": "Emma Chamberlain",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/emma-chamberlain.png",
+        "aspect": 0.667
+      },
+      "credit": "John Park (CC BY 3.0)",
+      "fact": "In 2019 she launched her own coffee company, Chamberlain Coffee.",
+      "factSource": "https://en.wikipedia.org/wiki/Emma_Chamberlain",
+      "line": "Emma Chamberlain. She's got her own coffee company. She started it when she was eighteen.",
+      "value": 54882,
+      "rival": {
+        "id": "prozd",
+        "answer": "ProZD",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/prozd.jpeg",
+          "aspect": 0.741
+        },
+        "value": 24385,
+        "credit": "dmgice (CC BY 2.0)"
+      }
+    },
+    {
+      "id": "jynxzi",
+      "answer": "Jynxzi",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jynxzi.png",
+        "aspect": 0.801
+      },
+      "credit": "ohnepixel (CC BY 4.0)",
+      "line": "That's {Jynxzi|Jinksee}.",
+      "value": 62214,
+      "rival": {
+        "id": "harry-mack",
+        "answer": "Harry Mack",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/harry-mack.jpg",
+          "aspect": 0.75
+        },
+        "value": 30413,
+        "credit": "Løken (CC BY-SA 4.0)"
+      }
+    },
+    {
+      "id": "dream",
+      "answer": "Dream",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dream.webp",
+        "aspect": 1
+      },
+      "line": "Dream. And yes, I'm counting that as a photo.",
+      "aside": "Only one of them showed up for picture day.",
+      "value": 41911,
+      "rival": {
+        "id": "lindsay-ellis",
+        "answer": "Lindsay Ellis",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/lindsay-ellis.jpg",
+          "aspect": 0.771
+        },
+        "value": 24841,
+        "credit": "SWinxy (CC BY 4.0)"
+      }
+    },
+    {
+      "id": "rick-beato",
+      "answer": "Rick Beato",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rick-beato.jpg",
+        "aspect": 0.73
+      },
+      "credit": "Raph_PH (CC BY 4.0)",
+      "fact": "He has worked in music since the early 1980s.",
+      "factSource": "https://en.wikipedia.org/wiki/Rick_Beato",
+      "line": "{Rick Beato|Rick Bee-ahto}. He's been working in music since the early eighties. So he's earned those opinions.",
+      "value": 58896,
+      "rival": {
+        "id": "tanmay-bhat",
+        "answer": "Tanmay Bhat",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/tanmay-bhat.png",
+          "aspect": 0.926
+        },
+        "value": 30771,
+        "credit": "All India Bakchod (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "xqc",
+      "answer": "xQc",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/xqc.jpg",
+        "aspect": 0.838
+      },
+      "credit": "Esfand (CC BY 3.0)",
+      "fact": "He first got known as a professional Overwatch player.",
+      "factSource": "https://en.wikipedia.org/wiki/XQc",
+      "line": "{xQc|X Q C}. He used to play Overwatch for a living. Now he just plays everything.",
+      "value": 46943,
+      "rival": {
+        "id": "cody-ko",
+        "answer": "Cody Ko",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/cody-ko.jpg",
+          "aspect": 0.75
+        },
+        "value": 29120,
+        "credit": "Collision Conf (CC BY 2.0)"
+      }
+    },
+    {
+      "id": "valkyrae",
+      "answer": "Valkyrae",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/valkyrae.png",
+        "aspect": 0.785
+      },
+      "credit": "Gymshark (CC BY 3.0)",
+      "line": "{Valkyrae|Valkuh-ray}. Did you get that one?",
+      "value": 47114,
+      "rival": {
+        "id": "tom-scott",
+        "answer": "Tom Scott",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/tom-scott.jpg",
+          "aspect": 0.75
+        },
+        "value": 23679,
+        "credit": "Mateusz Malta (CC BY-SA 4.0)"
+      }
+    },
+    {
+      "id": "tana-mongeau",
+      "answer": "Tana Mongeau",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tana-mongeau.png",
+        "aspect": 0.832
+      },
+      "credit": "Six Feet Above with Trevi Moran and Kate Lavrentios (CC BY 3.0)",
+      "line": "{Tana Mongeau|Tanna Mohjo}. If you went with Dan, I don't blame you.",
+      "value": 49021,
+      "rival": {
+        "id": "dan-howell",
+        "answer": "Dan Howell",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/dan-howell.jpg",
+          "aspect": 0.667
+        },
+        "value": 29467,
+        "credit": "Daniel Schultz / Fusion Magazine (CC BY-SA 4.0)"
+      }
+    },
+    {
+      "id": "lilly-singh",
+      "answer": "Lilly Singh",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lilly-singh.jpg",
+        "aspect": 0.765
+      },
+      "credit": "Jay Dixit (CC BY 4.0)",
+      "fact": "She went on to host her own late-night talk show on NBC.",
+      "factSource": "https://en.wikipedia.org/wiki/Lilly_Singh",
+      "line": "Lilly Singh. She went from YouTube to her own late-night show on NBC.",
+      "value": 45839,
+      "rival": {
+        "id": "ryan-trahan",
+        "answer": "Ryan Trahan",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/ryan-trahan.png",
+          "aspect": 0.901
+        },
+        "value": 25279,
+        "credit": "jade darmawangsa (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "uncle-roger",
+      "answer": "Uncle Roger",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/uncle-roger.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Albin Olsson (CC BY-SA 4.0)",
+      "line": "Uncle Roger. Who is judging your rice right now.",
+      "value": 51350,
+      "rival": {
+        "id": "boogie2988",
+        "answer": "Boogie2988",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/boogie2988.png",
+          "aspect": 0.75
+        },
+        "value": 26484,
+        "credit": "Mike Clum (CC BY-SA 4.0)"
+      }
+    },
+    {
+      "id": "niko-omilana",
+      "answer": "Niko Omilana",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/niko-omilana.png",
+        "aspect": 0.679
+      },
+      "credit": "Soccer Aid (CC BY 3.0)",
+      "fact": "In 2021 he ran for mayor of London, and lost.",
+      "factSource": "https://en.wikipedia.org/wiki/Niko_Omilana",
+      "line": "{Niko Omilana|Neeko Omi-lahna}. He actually ran for mayor of London. He did not become mayor of London.",
+      "value": 53936,
+      "rival": {
+        "id": "jerma985",
+        "answer": "Jerma985",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/jerma985.png",
+          "aspect": 0.764
+        },
+        "value": 31707,
+        "credit": "Jerma (Copyrighted free use)"
+      }
+    },
+    {
+      "id": "jenna-marbles",
+      "answer": "Jenna Marbles",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jenna-marbles.jpg",
+        "aspect": 0.801
+      },
+      "credit": "RISE (CC BY 2.0)",
+      "fact": "She announced an indefinite break from YouTube in 2020.",
+      "factSource": "https://en.wikipedia.org/wiki/Jenna_Marbles",
+      "line": "Jenna Marbles. She walked away from YouTube in 2020, and people are still looking her up.",
+      "aside": "Which one would you look up?",
+      "value": 56464,
+      "rival": {
+        "id": "jschlatt",
+        "answer": "Jschlatt",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/jschlatt.jpg",
+          "aspect": 0.75
+        },
+        "value": 38209,
+        "credit": "Esfand (CC BY 3.0)"
+      }
+    },
+    {
+      "id": "michelle-khare",
+      "answer": "Michelle Khare",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/michelle-khare.jpg",
+        "aspect": 0.667
+      },
+      "credit": "User9501XX (CC BY 4.0)",
+      "fact": "She is a stunt performer and a former professional cyclist.",
+      "factSource": "https://en.wikipedia.org/wiki/Michelle_Khare",
+      "line": "And the last one is {Michelle Khare|Michelle Kuh-ray}. She's a stunt performer, and she used to be a professional cyclist. I get tired on stairs.",
+      "value": 32901,
+      "rival": {
+        "id": "tobuscus",
+        "answer": "Tobuscus",
+        "media": {
+          "kind": "image",
+          "src": "ep/photos/tobuscus.jpg",
+          "aspect": 0.722
+        },
+        "value": 24295,
+        "credit": "Gage Skidmore from Peoria, AZ, United States of America (CC BY-SA 2.0)"
+      }
+    }
+  ],
+  "teaser": [
+    5,
+    9,
+    8
+  ],
+  "host": {
+    "intro": "Two YouTubers. Which one gets looked up more? Wikipedia kept count.",
+    "level:2": "Okay, now the gaps get smaller. Two points each.",
+    "level:3": "Getting tight now. These are worth three.",
+    "level:4": "Just two left, and they're close. Five points each.",
+    "outro": "And that's all of them. A perfect score was 76. So, what'd you get? Tell me in the comments. And tell me who surprised you.",
+    "subscribe": "Tomorrow's a whole different quiz. Subscribe so you don't miss it, and I'll see you then.",
+    "mini:answer:0": "MrBeast, by a mile.",
+    "mini:answer:1": "Jake Paul.",
+    "mini:answer:2": "{JoJo Siwa|Jojo Seewah}. Not even close.",
+    "mini:answer:3": "That's Mark Rober.",
+    "mini:answer:4": "And it's Markiplier. So, how many out of five?",
+    "real-or-fake:answer:0": "Yep, that's {Kai Cenat|Kai Sennat}.",
+    "real-or-fake:answer:1": "Nope. That's Logan Paul.",
+    "real-or-fake:answer:2": "Fake. It's {GothamChess|Gotham Chess}.",
+    "real-or-fake:answer:3": "It is! David Dobrik.",
+    "real-or-fake:answer:4": "That one's real. So, how many times did I get you?",
+    "choices:answer:0": "Trisha Paytas. You can't miss the pink.",
+    "choices:answer:1": "That's {MatPat|Mat Pat}.",
+    "choices:answer:2": "{IShowSpeed|I Show Speed}, of course.",
+    "choices:answer:3": "Rosanna Pansino.",
+    "choices:answer:4": "And that's PewDiePie. Did you get all five?"
+  },
+  "copy": {
+    "titles": [
+      "Which YouTuber Gets Looked Up More? | Higher or Lower",
+      "Higher or Lower: YouTubers | 38 Head-to-Heads",
+      "Who's More Famous? 38 YouTuber Matchups"
+    ],
+    "title": "Which YouTuber Gets Looked Up More? | Higher or Lower",
+    "description": "Two YouTubers, side by side, and one question: which one do people look up more? The answer is the number of views each one's Wikipedia page got over the last 60 days, so there's a real winner every time.\n\nThere are 38 matchups in four levels. The gaps are huge at first and get smaller as you go, and the later rounds are worth more points. Keep score and see who surprises you.",
+    "tags": [
+      "higher or lower",
+      "higher or lower youtubers",
+      "youtuber quiz",
+      "guess the youtuber",
+      "who is more famous",
+      "who is more popular",
+      "youtubers",
+      "mrbeast quiz",
+      "higher or lower game",
+      "quiz",
+      "trivia",
+      "quiz game",
+      "this or that"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Which YouTuber gets looked up more? #shorts",
+        "description": "Five matchups, five seconds each. Pick the one with more Wikipedia views.\n#youtubers #higherorlower #quiz"
+      },
+      "real-or-fake": {
+        "title": "Real or fake? 5 YouTubers, 5 names #shorts",
+        "description": "Is that really their name, or did I make it up?\n#youtubers #realorfake #quiz"
+      },
+      "choices": {
+        "title": "Guess the YouTuber: A, B, C or D? #shorts",
+        "description": "Five YouTubers, four options each. How many can you get?\n#guesstheyoutuber #youtubers #quiz"
+      }
+    },
+    "pinnedComment": "What did you score? A perfect game is 76 points. And which result surprised you the most?"
+  },
+  "status": "uploaded",
+  "spares": {},
+  "log": [
+    "2026-12-17T16:13:14.938Z created with 38 questions",
+    "2026-12-17T16:14:02.258Z swap Q34: Atrioc and Keemstar -> Lilly Singh and Ryan Trahan",
+    "2026-12-17T16:14:27.650Z swap Q35: Jacob Geller and Alex O'Connor -> Uncle Roger and Boogie2988",
+    "2026-12-17T16:15:01.518Z swap Q14: Bryant Moreland and Ian Hecox -> Asmongold and Amanda Cerny",
+    "2026-12-17T16:15:08.188Z flip Q12",
+    "2026-12-17T16:15:08.968Z flip Q18",
+    "2026-12-17T16:20:11.750Z voice: long 9:00",
+    "2026-12-17T16:31:37.364Z rendered",
+    "2026-12-17T16:31:59.971Z packaged",
+    "2026-12-17T16:32:46.206Z uploaded long: https://youtu.be/6QTYJa8Zp9w",
+    "2026-12-17T16:32:50.971Z uploaded short mini: https://youtube.com/shorts/dT3I_FKPyWg",
+    "2026-12-17T16:32:55.069Z uploaded short real-or-fake: https://youtube.com/shorts/M38QBqfKdvo",
+    "2026-12-17T16:32:59.396Z uploaded short choices: https://youtube.com/shorts/nR8YOrjH3eo",
+    "2026-12-17T16:33:55.551Z uploaded"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 5
+        },
+        {
+          "q": 8
+        },
+        {
+          "q": 2
+        },
+        {
+          "q": 7
+        },
+        {
+          "q": 14
+        }
+      ]
+    },
+    {
+      "kind": "real-or-fake",
+      "seconds": 4,
+      "items": [
+        {
+          "q": 11,
+          "claim": "Kai Cenat"
+        },
+        {
+          "q": 12,
+          "claim": "Mark Rober"
+        },
+        {
+          "q": 3,
+          "claim": "John Green"
+        },
+        {
+          "q": 24,
+          "claim": "David Dobrik"
+        },
+        {
+          "q": 20,
+          "claim": "Lindsey Stirling"
+        }
+      ]
+    },
+    {
+      "kind": "choices",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 6,
+          "options": [
+            "Valkyrae",
+            "Trisha Paytas",
+            "SSSniperWolf",
+            "Tana Mongeau"
+          ]
+        },
+        {
+          "q": 4,
+          "options": [
+            "Mark Rober",
+            "Ninja",
+            "Ryan Higa",
+            "MatPat"
+          ]
+        },
+        {
+          "q": 9,
+          "options": [
+            "IShowSpeed",
+            "Marques Brownlee",
+            "Markiplier",
+            "MrBeast"
+          ]
+        },
+        {
+          "q": 25,
+          "options": [
+            "Lindsey Stirling",
+            "SSSniperWolf",
+            "Rosanna Pansino",
+            "Trisha Paytas"
+          ]
+        },
+        {
+          "q": 17,
+          "options": [
+            "Ninja",
+            "PewDiePie",
+            "Jacksepticeye",
+            "Doctor Mike"
+          ]
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/622cdf31b75894d6.wav",
+        "frames": 140,
+        "text": "Two YouTubers. Which one gets looked up more? Wikipedia kept count.",
+        "turn": 40,
+        "words": [
+          [
+            "Two",
+            0
+          ],
+          [
+            "YouTubers.",
+            6
+          ],
+          [
+            "Which",
+            40
+          ],
+          [
+            "one",
+            50
+          ],
+          [
+            "gets",
+            56
+          ],
+          [
+            "looked",
+            62
+          ],
+          [
+            "up",
+            67
+          ],
+          [
+            "more?",
+            73
+          ],
+          [
+            "Wikipedia",
+            94
+          ],
+          [
+            "kept",
+            107
+          ],
+          [
+            "count.",
+            121
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/d3db515395c298ac.wav",
+        "frames": 117,
+        "text": "Okay, now the gaps get smaller. Two points each.",
+        "turn": 84,
+        "words": [
+          [
+            "Okay,",
+            0
+          ],
+          [
+            "now",
+            23
+          ],
+          [
+            "the",
+            31
+          ],
+          [
+            "gaps",
+            37
+          ],
+          [
+            "get",
+            44
+          ],
+          [
+            "smaller.",
+            51
+          ],
+          [
+            "Two",
+            84
+          ],
+          [
+            "points",
+            91
+          ],
+          [
+            "each.",
+            100
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/42129979671d116c.wav",
+        "frames": 85,
+        "text": "Getting tight now. These are worth three.",
+        "turn": 17,
+        "words": [
+          [
+            "Getting",
+            0
+          ],
+          [
+            "tight",
+            7
+          ],
+          [
+            "now.",
+            17
+          ],
+          [
+            "These",
+            42
+          ],
+          [
+            "are",
+            49
+          ],
+          [
+            "worth",
+            55
+          ],
+          [
+            "three.",
+            61
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/8edf866352138145.wav",
+        "frames": 111,
+        "text": "Just two left, and they're close. Five points each.",
+        "turn": 45,
+        "words": [
+          [
+            "Just",
+            0
+          ],
+          [
+            "two",
+            7
+          ],
+          [
+            "left,",
+            16
+          ],
+          [
+            "and",
+            26
+          ],
+          [
+            "they're",
+            40
+          ],
+          [
+            "close.",
+            45
+          ],
+          [
+            "Five",
+            72
+          ],
+          [
+            "points",
+            83
+          ],
+          [
+            "each.",
+            94
+          ]
+        ]
+      },
+      "aside:0": {
+        "src": "ep/voice/67b04548d7648fb0.wav",
+        "frames": 95,
+        "text": "These are Wikipedia visits, last sixty days.",
+        "words": [
+          [
+            "These",
+            0
+          ],
+          [
+            "are",
+            8
+          ],
+          [
+            "Wikipedia",
+            13
+          ],
+          [
+            "visits,",
+            26
+          ],
+          [
+            "last",
+            56
+          ],
+          [
+            "sixty",
+            63
+          ],
+          [
+            "days.",
+            77
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/1ec1b3094add58b7.wav",
+        "frames": 230,
+        "text": "John Green. Yep, the same guy who wrote The Fault in Our Stars. There are over fifty million copies of his books out there.",
+        "turn": 38,
+        "words": [
+          [
+            "John",
+            0
+          ],
+          [
+            "Green.",
+            10
+          ],
+          [
+            "Yep,",
+            38
+          ],
+          [
+            "the",
+            56
+          ],
+          [
+            "same",
+            59
+          ],
+          [
+            "guy",
+            67
+          ],
+          [
+            "who",
+            74
+          ],
+          [
+            "wrote",
+            79
+          ],
+          [
+            "The",
+            83
+          ],
+          [
+            "Fault",
+            88
+          ],
+          [
+            "in",
+            95
+          ],
+          [
+            "Our",
+            98
+          ],
+          [
+            "Stars.",
+            102
+          ],
+          [
+            "There",
+            129
+          ],
+          [
+            "are",
+            135
+          ],
+          [
+            "over",
+            139
+          ],
+          [
+            "fifty",
+            146
+          ],
+          [
+            "million",
+            161
+          ],
+          [
+            "copies",
+            178
+          ],
+          [
+            "of",
+            191
+          ],
+          [
+            "his",
+            199
+          ],
+          [
+            "books",
+            202
+          ],
+          [
+            "out",
+            209
+          ],
+          [
+            "there.",
+            215
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/c0cf066a801c45d3.wav",
+        "frames": 99,
+        "text": "Liza Koshy. She goes all the way back to Vine.",
+        "turn": 35,
+        "words": [
+          [
+            "Liza",
+            0
+          ],
+          [
+            "Koshy.",
+            10
+          ],
+          [
+            "She",
+            35
+          ],
+          [
+            "goes",
+            43
+          ],
+          [
+            "all",
+            48
+          ],
+          [
+            "the",
+            61
+          ],
+          [
+            "way",
+            65
+          ],
+          [
+            "back",
+            68
+          ],
+          [
+            "to",
+            74
+          ],
+          [
+            "Vine.",
+            80
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/40c931a44f340ba3.wav",
+        "frames": 206,
+        "text": "{JoJo Siwa|Jojo Seewah}. The Boomerang video alone has more than a billion views. And now it's in your head.",
+        "turn": 45,
+        "words": [
+          [
+            "JoJo",
+            0
+          ],
+          [
+            "Siwa.",
+            14
+          ],
+          [
+            "The",
+            45
+          ],
+          [
+            "Boomerang",
+            48
+          ],
+          [
+            "video",
+            63
+          ],
+          [
+            "alone",
+            72
+          ],
+          [
+            "has",
+            88
+          ],
+          [
+            "more",
+            98
+          ],
+          [
+            "than",
+            105
+          ],
+          [
+            "a",
+            109
+          ],
+          [
+            "billion",
+            113
+          ],
+          [
+            "views.",
+            126
+          ],
+          [
+            "And",
+            158
+          ],
+          [
+            "now",
+            163
+          ],
+          [
+            "it's",
+            170
+          ],
+          [
+            "in",
+            184
+          ],
+          [
+            "your",
+            187
+          ],
+          [
+            "head.",
+            191
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/a0f82df6b3a07852.wav",
+        "frames": 219,
+        "text": "{GothamChess|Gotham Chess}. First chess channel ever to hit a billion views. A billion. For chess.",
+        "turn": 43,
+        "words": [
+          [
+            "GothamChess.",
+            0
+          ],
+          [
+            "First",
+            43
+          ],
+          [
+            "chess",
+            52
+          ],
+          [
+            "channel",
+            60
+          ],
+          [
+            "ever",
+            72
+          ],
+          [
+            "to",
+            86
+          ],
+          [
+            "hit",
+            95
+          ],
+          [
+            "a",
+            100
+          ],
+          [
+            "billion",
+            104
+          ],
+          [
+            "views.",
+            119
+          ],
+          [
+            "A",
+            151
+          ],
+          [
+            "billion.",
+            155
+          ],
+          [
+            "For",
+            189
+          ],
+          [
+            "chess.",
+            195
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/712ea62b09f962b9.wav",
+        "frames": 141,
+        "text": "{MatPat|Mat Pat}. And he's back, by the way. He just started a new channel with his wife.",
+        "turn": 26,
+        "words": [
+          [
+            "MatPat.",
+            2
+          ],
+          [
+            "And",
+            26
+          ],
+          [
+            "he's",
+            34
+          ],
+          [
+            "back,",
+            42
+          ],
+          [
+            "by",
+            55
+          ],
+          [
+            "the",
+            59
+          ],
+          [
+            "way.",
+            62
+          ],
+          [
+            "He",
+            80
+          ],
+          [
+            "just",
+            84
+          ],
+          [
+            "started",
+            89
+          ],
+          [
+            "a",
+            97
+          ],
+          [
+            "new",
+            103
+          ],
+          [
+            "channel",
+            108
+          ],
+          [
+            "with",
+            118
+          ],
+          [
+            "his",
+            124
+          ],
+          [
+            "wife.",
+            127
+          ]
+        ]
+      },
+      "aside:5": {
+        "src": "ep/voice/a09a830e0d558882.wav",
+        "frames": 53,
+        "text": "I'm not helping you with this one.",
+        "words": [
+          [
+            "I'm",
+            0
+          ],
+          [
+            "not",
+            6
+          ],
+          [
+            "helping",
+            11
+          ],
+          [
+            "you",
+            23
+          ],
+          [
+            "with",
+            29
+          ],
+          [
+            "this",
+            34
+          ],
+          [
+            "one.",
+            39
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/1729fbe90e1cc934.wav",
+        "frames": 221,
+        "text": "MrBeast, by a mile. Over five hundred million people are subscribed to him. Nobody on YouTube has more.",
+        "turn": 79,
+        "words": [
+          [
+            "MrBeast,",
+            0
+          ],
+          [
+            "by",
+            32
+          ],
+          [
+            "a",
+            40
+          ],
+          [
+            "mile.",
+            44
+          ],
+          [
+            "Over",
+            72
+          ],
+          [
+            "five",
+            79
+          ],
+          [
+            "hundred",
+            86
+          ],
+          [
+            "million",
+            98
+          ],
+          [
+            "people",
+            115
+          ],
+          [
+            "are",
+            128
+          ],
+          [
+            "subscribed",
+            134
+          ],
+          [
+            "to",
+            143
+          ],
+          [
+            "him.",
+            153
+          ],
+          [
+            "Nobody",
+            172
+          ],
+          [
+            "on",
+            184
+          ],
+          [
+            "YouTube",
+            191
+          ],
+          [
+            "has",
+            199
+          ],
+          [
+            "more.",
+            206
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/8a751cb99a20fe67.wav",
+        "frames": 90,
+        "text": "Trisha Paytas. And it wasn't even close.",
+        "turn": 38,
+        "words": [
+          [
+            "Trisha",
+            0
+          ],
+          [
+            "Paytas.",
+            12
+          ],
+          [
+            "And",
+            38
+          ],
+          [
+            "it",
+            48
+          ],
+          [
+            "wasn't",
+            50
+          ],
+          [
+            "even",
+            61
+          ],
+          [
+            "close.",
+            64
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/195c7aaad771e754.wav",
+        "frames": 214,
+        "text": "Mark Rober. Before all the gadgets, he spent seven years working on a NASA rover. You know, as a warm-up.",
+        "turn": 38,
+        "words": [
+          [
+            "Mark",
+            0
+          ],
+          [
+            "Rober.",
+            8
+          ],
+          [
+            "Before",
+            38
+          ],
+          [
+            "all",
+            47
+          ],
+          [
+            "the",
+            54
+          ],
+          [
+            "gadgets,",
+            57
+          ],
+          [
+            "he",
+            80
+          ],
+          [
+            "spent",
+            85
+          ],
+          [
+            "seven",
+            92
+          ],
+          [
+            "years",
+            105
+          ],
+          [
+            "working",
+            117
+          ],
+          [
+            "on",
+            128
+          ],
+          [
+            "a",
+            134
+          ],
+          [
+            "NASA",
+            137
+          ],
+          [
+            "rover.",
+            145
+          ],
+          [
+            "You",
+            173
+          ],
+          [
+            "know,",
+            178
+          ],
+          [
+            "as",
+            190
+          ],
+          [
+            "a",
+            197
+          ],
+          [
+            "warm-up.",
+            200
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/2996f6f0900dc939.wav",
+        "frames": 129,
+        "text": "Jake Paul. Say what you want about him, he did beat Mike Tyson.",
+        "turn": 37,
+        "words": [
+          [
+            "Jake",
+            0
+          ],
+          [
+            "Paul.",
+            8
+          ],
+          [
+            "Say",
+            37
+          ],
+          [
+            "what",
+            46
+          ],
+          [
+            "you",
+            51
+          ],
+          [
+            "want",
+            54
+          ],
+          [
+            "about",
+            61
+          ],
+          [
+            "him,",
+            66
+          ],
+          [
+            "he",
+            83
+          ],
+          [
+            "did",
+            87
+          ],
+          [
+            "beat",
+            95
+          ],
+          [
+            "Mike",
+            103
+          ],
+          [
+            "Tyson.",
+            110
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/ff1dd50ef392eede.wav",
+        "frames": 152,
+        "text": "{IShowSpeed|I Show Speed}. And this year, he got a song on the official World Cup album.",
+        "turn": 40,
+        "words": [
+          [
+            "IShowSpeed.",
+            0
+          ],
+          [
+            "And",
+            40
+          ],
+          [
+            "this",
+            49
+          ],
+          [
+            "year,",
+            56
+          ],
+          [
+            "he",
+            64
+          ],
+          [
+            "got",
+            75
+          ],
+          [
+            "a",
+            79
+          ],
+          [
+            "song",
+            83
+          ],
+          [
+            "on",
+            90
+          ],
+          [
+            "the",
+            95
+          ],
+          [
+            "official",
+            99
+          ],
+          [
+            "World",
+            113
+          ],
+          [
+            "Cup",
+            124
+          ],
+          [
+            "album.",
+            132
+          ]
+        ]
+      },
+      "aside:10": {
+        "src": "ep/voice/e0558f50b8ecd55b.wav",
+        "frames": 41,
+        "text": "Just go with your gut.",
+        "words": [
+          [
+            "Just",
+            0
+          ],
+          [
+            "go",
+            7
+          ],
+          [
+            "with",
+            17
+          ],
+          [
+            "your",
+            23
+          ],
+          [
+            "gut.",
+            26
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/13b66d269e8b8fe0.wav",
+        "frames": 99,
+        "text": "That's Harley Morenstein. The Epic Meal Time guy.",
+        "turn": 52,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Harley",
+            11
+          ],
+          [
+            "Morenstein.",
+            19
+          ],
+          [
+            "The",
+            52
+          ],
+          [
+            "Epic",
+            59
+          ],
+          [
+            "Meal",
+            67
+          ],
+          [
+            "Time",
+            76
+          ],
+          [
+            "guy.",
+            84
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/306cdc8ec97ef458.wav",
+        "frames": 146,
+        "text": "{Kai Cenat|Kai Sennat}. First person on Twitch to ever reach a million subscribers.",
+        "turn": 38,
+        "words": [
+          [
+            "Kai",
+            0
+          ],
+          [
+            "Cenat.",
+            8
+          ],
+          [
+            "First",
+            38
+          ],
+          [
+            "person",
+            46
+          ],
+          [
+            "on",
+            58
+          ],
+          [
+            "Twitch",
+            62
+          ],
+          [
+            "to",
+            70
+          ],
+          [
+            "ever",
+            77
+          ],
+          [
+            "reach",
+            88
+          ],
+          [
+            "a",
+            98
+          ],
+          [
+            "million",
+            103
+          ],
+          [
+            "subscribers.",
+            114
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/23138cef2ee84881.wav",
+        "frames": 99,
+        "text": "Logan Paul. So that's both brothers through.",
+        "turn": 40,
+        "words": [
+          [
+            "Logan",
+            0
+          ],
+          [
+            "Paul.",
+            10
+          ],
+          [
+            "So",
+            40
+          ],
+          [
+            "that's",
+            50
+          ],
+          [
+            "both",
+            62
+          ],
+          [
+            "brothers",
+            71
+          ],
+          [
+            "through.",
+            82
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/cb1da6d28aed50ce.wav",
+        "frames": 26,
+        "text": "{Asmongold|Azmongold}.",
+        "words": [
+          [
+            "Asmongold.",
+            0
+          ]
+        ]
+      },
+      "aside:14": {
+        "src": "ep/voice/2d477876ca7ab598.wav",
+        "frames": 74,
+        "text": "Ooh. Good luck picking on this one.",
+        "turn": 25,
+        "words": [
+          [
+            "Ooh.",
+            0
+          ],
+          [
+            "Good",
+            25
+          ],
+          [
+            "luck",
+            33
+          ],
+          [
+            "picking",
+            39
+          ],
+          [
+            "on",
+            47
+          ],
+          [
+            "this",
+            53
+          ],
+          [
+            "one.",
+            60
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/f010f18890a3db01.wav",
+        "frames": 175,
+        "text": "Markiplier. He put out a horror movie this year. Wrote it, directed it, and he's the star.",
+        "turn": 29,
+        "words": [
+          [
+            "Markiplier.",
+            0
+          ],
+          [
+            "He",
+            29
+          ],
+          [
+            "put",
+            39
+          ],
+          [
+            "out",
+            44
+          ],
+          [
+            "a",
+            48
+          ],
+          [
+            "horror",
+            51
+          ],
+          [
+            "movie",
+            59
+          ],
+          [
+            "this",
+            68
+          ],
+          [
+            "year.",
+            74
+          ],
+          [
+            "Wrote",
+            91
+          ],
+          [
+            "it,",
+            101
+          ],
+          [
+            "directed",
+            114
+          ],
+          [
+            "it,",
+            123
+          ],
+          [
+            "and",
+            137
+          ],
+          [
+            "he's",
+            146
+          ],
+          [
+            "the",
+            154
+          ],
+          [
+            "star.",
+            158
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/a005c8af40d73a07.wav",
+        "frames": 140,
+        "text": "{QTCinderella|Q T Cinderella}. You know The Streamer Awards? She came up with those.",
+        "turn": 53,
+        "words": [
+          [
+            "QTCinderella.",
+            0
+          ],
+          [
+            "You",
+            53
+          ],
+          [
+            "know",
+            59
+          ],
+          [
+            "The",
+            62
+          ],
+          [
+            "Streamer",
+            66
+          ],
+          [
+            "Awards?",
+            80
+          ],
+          [
+            "She",
+            103
+          ],
+          [
+            "came",
+            110
+          ],
+          [
+            "up",
+            115
+          ],
+          [
+            "with",
+            121
+          ],
+          [
+            "those.",
+            126
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/63a7a06750abc80a.wav",
+        "frames": 284,
+        "text": "Ludwig. Back in 2021, he broke Ninja's record for most Twitch subscribers. And Ninja just lost the last round, too. Sorry, Ninja.",
+        "turn": 29,
+        "words": [
+          [
+            "Ludwig.",
+            0
+          ],
+          [
+            "Back",
+            29
+          ],
+          [
+            "in",
+            35
+          ],
+          [
+            "2021,",
+            41
+          ],
+          [
+            "he",
+            76
+          ],
+          [
+            "broke",
+            79
+          ],
+          [
+            "Ninja's",
+            86
+          ],
+          [
+            "record",
+            103
+          ],
+          [
+            "for",
+            112
+          ],
+          [
+            "most",
+            119
+          ],
+          [
+            "Twitch",
+            129
+          ],
+          [
+            "subscribers.",
+            137
+          ],
+          [
+            "And",
+            174
+          ],
+          [
+            "Ninja",
+            181
+          ],
+          [
+            "just",
+            188
+          ],
+          [
+            "lost",
+            195
+          ],
+          [
+            "the",
+            205
+          ],
+          [
+            "last",
+            211
+          ],
+          [
+            "round,",
+            221
+          ],
+          [
+            "too.",
+            230
+          ],
+          [
+            "Sorry,",
+            253
+          ],
+          [
+            "Ninja.",
+            268
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/dfae7f6b323c67b3.wav",
+        "frames": 71,
+        "text": "PewDiePie. Still got it.",
+        "turn": 34,
+        "words": [
+          [
+            "PewDiePie.",
+            0
+          ],
+          [
+            "Still",
+            34
+          ],
+          [
+            "got",
+            49
+          ],
+          [
+            "it.",
+            58
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/533e1ededae4c854.wav",
+        "frames": 122,
+        "text": "{OhnePixel|Ohna Pixel}. He knows way too much about Counter-Strike skins.",
+        "turn": 40,
+        "words": [
+          [
+            "OhnePixel.",
+            0
+          ],
+          [
+            "He",
+            40
+          ],
+          [
+            "knows",
+            44
+          ],
+          [
+            "way",
+            50
+          ],
+          [
+            "too",
+            64
+          ],
+          [
+            "much",
+            71
+          ],
+          [
+            "about",
+            79
+          ],
+          [
+            "Counter-Strike",
+            83
+          ],
+          [
+            "skins.",
+            103
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/b418814a00b56679.wav",
+        "frames": 182,
+        "text": "Lex Fridman. The podcast isn't even his only job. He's a research scientist at MIT.",
+        "turn": 39,
+        "words": [
+          [
+            "Lex",
+            0
+          ],
+          [
+            "Fridman.",
+            8
+          ],
+          [
+            "The",
+            39
+          ],
+          [
+            "podcast",
+            43
+          ],
+          [
+            "isn't",
+            55
+          ],
+          [
+            "even",
+            69
+          ],
+          [
+            "his",
+            73
+          ],
+          [
+            "only",
+            79
+          ],
+          [
+            "job.",
+            88
+          ],
+          [
+            "He's",
+            115
+          ],
+          [
+            "a",
+            122
+          ],
+          [
+            "research",
+            124
+          ],
+          [
+            "scientist",
+            134
+          ],
+          [
+            "at",
+            151
+          ],
+          [
+            "MIT.",
+            155
+          ]
+        ]
+      },
+      "aside:20": {
+        "src": "ep/voice/d7bacf121d6348d3.wav",
+        "frames": 62,
+        "text": "One of these two plays the violin.",
+        "words": [
+          [
+            "One",
+            0
+          ],
+          [
+            "of",
+            6
+          ],
+          [
+            "these",
+            10
+          ],
+          [
+            "two",
+            16
+          ],
+          [
+            "plays",
+            25
+          ],
+          [
+            "the",
+            35
+          ],
+          [
+            "violin.",
+            41
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/1fab3fcd4d072394.wav",
+        "frames": 174,
+        "text": "Lindsey Stirling. She went out in the quarter-finals of America's Got Talent. I think she's doing okay.",
+        "turn": 38,
+        "words": [
+          [
+            "Lindsey",
+            0
+          ],
+          [
+            "Stirling.",
+            10
+          ],
+          [
+            "She",
+            38
+          ],
+          [
+            "went",
+            47
+          ],
+          [
+            "out",
+            52
+          ],
+          [
+            "in",
+            56
+          ],
+          [
+            "the",
+            59
+          ],
+          [
+            "quarter-finals",
+            62
+          ],
+          [
+            "of",
+            85
+          ],
+          [
+            "America's",
+            88
+          ],
+          [
+            "Got",
+            102
+          ],
+          [
+            "Talent.",
+            107
+          ],
+          [
+            "I",
+            132
+          ],
+          [
+            "think",
+            137
+          ],
+          [
+            "she's",
+            142
+          ],
+          [
+            "doing",
+            149
+          ],
+          [
+            "okay.",
+            154
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/b74172636f1da808.wav",
+        "frames": 122,
+        "text": "{MoistCr1tikal|Moist Critical}. He'd read that out in the exact same voice.",
+        "turn": 45,
+        "words": [
+          [
+            "MoistCr1tikal.",
+            0
+          ],
+          [
+            "He'd",
+            45
+          ],
+          [
+            "read",
+            55
+          ],
+          [
+            "that",
+            59
+          ],
+          [
+            "out",
+            64
+          ],
+          [
+            "in",
+            69
+          ],
+          [
+            "the",
+            74
+          ],
+          [
+            "exact",
+            78
+          ],
+          [
+            "same",
+            91
+          ],
+          [
+            "voice.",
+            100
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/1723382de4425597.wav",
+        "frames": 58,
+        "text": "{Chunkz|Chunks}. From Beta Squad.",
+        "turn": 12,
+        "words": [
+          [
+            "Chunkz.",
+            0
+          ],
+          [
+            "From",
+            12
+          ],
+          [
+            "Beta",
+            33
+          ],
+          [
+            "Squad.",
+            41
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/519d07c42da00ef8.wav",
+        "frames": 31,
+        "text": "{Adin Ross|Aiden Ross}.",
+        "words": [
+          [
+            "Adin",
+            0
+          ],
+          [
+            "Ross.",
+            8
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/9bf9bc7cb2292205.wav",
+        "frames": 116,
+        "text": "David Dobrik. Another one from Vine. They're everywhere.",
+        "turn": 38,
+        "words": [
+          [
+            "David",
+            0
+          ],
+          [
+            "Dobrik.",
+            10
+          ],
+          [
+            "Another",
+            38
+          ],
+          [
+            "one",
+            49
+          ],
+          [
+            "from",
+            55
+          ],
+          [
+            "Vine.",
+            61
+          ],
+          [
+            "They're",
+            80
+          ],
+          [
+            "everywhere.",
+            88
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/c7262adc87c7f78a.wav",
+        "frames": 138,
+        "text": "Rosanna Pansino. Nerdy Nummies. Say that three times fast.",
+        "turn": 48,
+        "words": [
+          [
+            "Rosanna",
+            0
+          ],
+          [
+            "Pansino.",
+            15
+          ],
+          [
+            "Nerdy",
+            48
+          ],
+          [
+            "Nummies.",
+            64
+          ],
+          [
+            "Say",
+            91
+          ],
+          [
+            "that",
+            99
+          ],
+          [
+            "three",
+            106
+          ],
+          [
+            "times",
+            112
+          ],
+          [
+            "fast.",
+            119
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/ada708e53a8437f0.wav",
+        "frames": 157,
+        "text": "Emma Chamberlain. She's got her own coffee company. She started it when she was eighteen.",
+        "turn": 38,
+        "words": [
+          [
+            "Emma",
+            0
+          ],
+          [
+            "Chamberlain.",
+            6
+          ],
+          [
+            "She's",
+            38
+          ],
+          [
+            "got",
+            47
+          ],
+          [
+            "her",
+            50
+          ],
+          [
+            "own",
+            55
+          ],
+          [
+            "coffee",
+            58
+          ],
+          [
+            "company.",
+            68
+          ],
+          [
+            "She",
+            95
+          ],
+          [
+            "started",
+            101
+          ],
+          [
+            "it",
+            112
+          ],
+          [
+            "when",
+            117
+          ],
+          [
+            "she",
+            121
+          ],
+          [
+            "was",
+            125
+          ],
+          [
+            "eighteen.",
+            130
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/71e66361603076b1.wav",
+        "frames": 37,
+        "text": "That's {Jynxzi|Jinksee}.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Jynxzi.",
+            11
+          ]
+        ]
+      },
+      "aside:28": {
+        "src": "ep/voice/a498a700bbc66138.wav",
+        "frames": 68,
+        "text": "Only one of them showed up for picture day.",
+        "words": [
+          [
+            "Only",
+            0
+          ],
+          [
+            "one",
+            8
+          ],
+          [
+            "of",
+            19
+          ],
+          [
+            "them",
+            23
+          ],
+          [
+            "showed",
+            28
+          ],
+          [
+            "up",
+            35
+          ],
+          [
+            "for",
+            40
+          ],
+          [
+            "picture",
+            44
+          ],
+          [
+            "day.",
+            52
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/6f8008c1034f7209.wav",
+        "frames": 101,
+        "text": "Dream. And yes, I'm counting that as a photo.",
+        "turn": 32,
+        "words": [
+          [
+            "Dream.",
+            0
+          ],
+          [
+            "And",
+            32
+          ],
+          [
+            "yes,",
+            36
+          ],
+          [
+            "I'm",
+            56
+          ],
+          [
+            "counting",
+            62
+          ],
+          [
+            "that",
+            68
+          ],
+          [
+            "as",
+            76
+          ],
+          [
+            "a",
+            80
+          ],
+          [
+            "photo.",
+            82
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/906d9d3459f15421.wav",
+        "frames": 181,
+        "text": "{Rick Beato|Rick Bee-ahto}. He's been working in music since the early eighties. So he's earned those opinions.",
+        "turn": 46,
+        "words": [
+          [
+            "Rick",
+            0
+          ],
+          [
+            "Beato.",
+            9
+          ],
+          [
+            "He's",
+            46
+          ],
+          [
+            "been",
+            55
+          ],
+          [
+            "working",
+            58
+          ],
+          [
+            "in",
+            65
+          ],
+          [
+            "music",
+            71
+          ],
+          [
+            "since",
+            79
+          ],
+          [
+            "the",
+            87
+          ],
+          [
+            "early",
+            93
+          ],
+          [
+            "eighties.",
+            102
+          ],
+          [
+            "So",
+            128
+          ],
+          [
+            "he's",
+            136
+          ],
+          [
+            "earned",
+            148
+          ],
+          [
+            "those",
+            154
+          ],
+          [
+            "opinions.",
+            159
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/6a644220231469da.wav",
+        "frames": 165,
+        "text": "{xQc|X Q C}. He used to play Overwatch for a living. Now he just plays everything.",
+        "turn": 46,
+        "words": [
+          [
+            "xQc.",
+            0
+          ],
+          [
+            "He",
+            46
+          ],
+          [
+            "used",
+            52
+          ],
+          [
+            "to",
+            56
+          ],
+          [
+            "play",
+            61
+          ],
+          [
+            "Overwatch",
+            65
+          ],
+          [
+            "for",
+            79
+          ],
+          [
+            "a",
+            89
+          ],
+          [
+            "living.",
+            92
+          ],
+          [
+            "Now",
+            113
+          ],
+          [
+            "he",
+            121
+          ],
+          [
+            "just",
+            132
+          ],
+          [
+            "plays",
+            137
+          ],
+          [
+            "everything.",
+            143
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/95307faf536cae20.wav",
+        "frames": 69,
+        "text": "{Valkyrae|Valkuh-ray}. Did you get that one?",
+        "turn": 34,
+        "words": [
+          [
+            "Valkyrae.",
+            0
+          ],
+          [
+            "Did",
+            34
+          ],
+          [
+            "you",
+            45
+          ],
+          [
+            "get",
+            48
+          ],
+          [
+            "that",
+            52
+          ],
+          [
+            "one?",
+            57
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/47a065fbdba2693d.wav",
+        "frames": 111,
+        "text": "{Tana Mongeau|Tanna Mohjo}. If you went with Dan, I don't blame you.",
+        "turn": 35,
+        "words": [
+          [
+            "Tana",
+            0
+          ],
+          [
+            "Mongeau.",
+            10
+          ],
+          [
+            "If",
+            35
+          ],
+          [
+            "you",
+            44
+          ],
+          [
+            "went",
+            49
+          ],
+          [
+            "with",
+            53
+          ],
+          [
+            "Dan,",
+            58
+          ],
+          [
+            "I",
+            80
+          ],
+          [
+            "don't",
+            86
+          ],
+          [
+            "blame",
+            92
+          ],
+          [
+            "you.",
+            97
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/44c942969884aaa4.wav",
+        "frames": 143,
+        "text": "Lilly Singh. She went from YouTube to her own late-night show on NBC.",
+        "turn": 34,
+        "words": [
+          [
+            "Lilly",
+            0
+          ],
+          [
+            "Singh.",
+            8
+          ],
+          [
+            "She",
+            34
+          ],
+          [
+            "went",
+            42
+          ],
+          [
+            "from",
+            47
+          ],
+          [
+            "YouTube",
+            52
+          ],
+          [
+            "to",
+            67
+          ],
+          [
+            "her",
+            77
+          ],
+          [
+            "own",
+            83
+          ],
+          [
+            "late-night",
+            90
+          ],
+          [
+            "show",
+            106
+          ],
+          [
+            "on",
+            115
+          ],
+          [
+            "NBC.",
+            120
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/df6daa71f26a7f63.wav",
+        "frames": 107,
+        "text": "Uncle Roger. Who is judging your rice right now.",
+        "turn": 47,
+        "words": [
+          [
+            "Uncle",
+            0
+          ],
+          [
+            "Roger.",
+            10
+          ],
+          [
+            "Who",
+            47
+          ],
+          [
+            "is",
+            55
+          ],
+          [
+            "judging",
+            59
+          ],
+          [
+            "your",
+            70
+          ],
+          [
+            "rice",
+            77
+          ],
+          [
+            "right",
+            86
+          ],
+          [
+            "now.",
+            93
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/2d3a01db8b508a0a.wav",
+        "frames": 182,
+        "text": "{Niko Omilana|Neeko Omi-lahna}. He actually ran for mayor of London. He did not become mayor of London.",
+        "turn": 46,
+        "words": [
+          [
+            "Niko",
+            0
+          ],
+          [
+            "Omilana.",
+            10
+          ],
+          [
+            "He",
+            46
+          ],
+          [
+            "actually",
+            53
+          ],
+          [
+            "ran",
+            62
+          ],
+          [
+            "for",
+            73
+          ],
+          [
+            "mayor",
+            78
+          ],
+          [
+            "of",
+            88
+          ],
+          [
+            "London.",
+            94
+          ],
+          [
+            "He",
+            121
+          ],
+          [
+            "did",
+            126
+          ],
+          [
+            "not",
+            130
+          ],
+          [
+            "become",
+            139
+          ],
+          [
+            "mayor",
+            149
+          ],
+          [
+            "of",
+            159
+          ],
+          [
+            "London.",
+            164
+          ]
+        ]
+      },
+      "aside:36": {
+        "src": "ep/voice/d13b9dce9e98fad7.wav",
+        "frames": 38,
+        "text": "Which one would you look up?",
+        "words": [
+          [
+            "Which",
+            0
+          ],
+          [
+            "one",
+            7
+          ],
+          [
+            "would",
+            13
+          ],
+          [
+            "you",
+            17
+          ],
+          [
+            "look",
+            22
+          ],
+          [
+            "up?",
+            27
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/ded30afbb8773c35.wav",
+        "frames": 174,
+        "text": "Jenna Marbles. She walked away from YouTube in 2020, and people are still looking her up.",
+        "turn": 38,
+        "words": [
+          [
+            "Jenna",
+            0
+          ],
+          [
+            "Marbles.",
+            8
+          ],
+          [
+            "She",
+            38
+          ],
+          [
+            "walked",
+            47
+          ],
+          [
+            "away",
+            53
+          ],
+          [
+            "from",
+            61
+          ],
+          [
+            "YouTube",
+            68
+          ],
+          [
+            "in",
+            77
+          ],
+          [
+            "2020,",
+            84
+          ],
+          [
+            "and",
+            112
+          ],
+          [
+            "people",
+            119
+          ],
+          [
+            "are",
+            130
+          ],
+          [
+            "still",
+            136
+          ],
+          [
+            "looking",
+            147
+          ],
+          [
+            "her",
+            156
+          ],
+          [
+            "up.",
+            163
+          ]
+        ]
+      },
+      "answer:37": {
+        "src": "ep/voice/41d25420602e205e.wav",
+        "frames": 254,
+        "text": "And the last one is {Michelle Khare|Michelle Kuh-ray}. She's a stunt performer, and she used to be a professional cyclist. I get tired on stairs.",
+        "turn": 85,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "the",
+            4
+          ],
+          [
+            "last",
+            7
+          ],
+          [
+            "one",
+            15
+          ],
+          [
+            "is",
+            22
+          ],
+          [
+            "Michelle",
+            32
+          ],
+          [
+            "Khare.",
+            47
+          ],
+          [
+            "She's",
+            85
+          ],
+          [
+            "a",
+            92
+          ],
+          [
+            "stunt",
+            95
+          ],
+          [
+            "performer,",
+            102
+          ],
+          [
+            "and",
+            124
+          ],
+          [
+            "she",
+            130
+          ],
+          [
+            "used",
+            136
+          ],
+          [
+            "to",
+            142
+          ],
+          [
+            "be",
+            146
+          ],
+          [
+            "a",
+            149
+          ],
+          [
+            "professional",
+            152
+          ],
+          [
+            "cyclist.",
+            163
+          ],
+          [
+            "I",
+            200
+          ],
+          [
+            "get",
+            208
+          ],
+          [
+            "tired",
+            212
+          ],
+          [
+            "on",
+            224
+          ],
+          [
+            "stairs.",
+            230
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/f27024c255fdc6c4.wav",
+        "frames": 258,
+        "text": "And that's all of them. A perfect score was 76. So, what'd you get? Tell me in the comments. And tell me who surprised you.",
+        "turn": 44,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            8
+          ],
+          [
+            "all",
+            19
+          ],
+          [
+            "of",
+            23
+          ],
+          [
+            "them.",
+            28
+          ],
+          [
+            "A",
+            44
+          ],
+          [
+            "perfect",
+            47
+          ],
+          [
+            "score",
+            58
+          ],
+          [
+            "was",
+            70
+          ],
+          [
+            "76.",
+            80
+          ],
+          [
+            "So,",
+            123
+          ],
+          [
+            "what'd",
+            131
+          ],
+          [
+            "you",
+            148
+          ],
+          [
+            "get?",
+            148
+          ],
+          [
+            "Tell",
+            169
+          ],
+          [
+            "me",
+            172
+          ],
+          [
+            "in",
+            176
+          ],
+          [
+            "the",
+            178
+          ],
+          [
+            "comments.",
+            180
+          ],
+          [
+            "And",
+            203
+          ],
+          [
+            "tell",
+            212
+          ],
+          [
+            "me",
+            220
+          ],
+          [
+            "who",
+            224
+          ],
+          [
+            "surprised",
+            229
+          ],
+          [
+            "you.",
+            241
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/2c99a67a86126f3e.wav",
+        "frames": 149,
+        "text": "Tomorrow's a whole different quiz. Subscribe so you don't miss it, and I'll see you then.",
+        "turn": 40,
+        "words": [
+          [
+            "Tomorrow's",
+            0
+          ],
+          [
+            "a",
+            16
+          ],
+          [
+            "whole",
+            20
+          ],
+          [
+            "different",
+            30
+          ],
+          [
+            "quiz.",
+            40
+          ],
+          [
+            "Subscribe",
+            64
+          ],
+          [
+            "so",
+            74
+          ],
+          [
+            "you",
+            86
+          ],
+          [
+            "don't",
+            88
+          ],
+          [
+            "miss",
+            95
+          ],
+          [
+            "it,",
+            100
+          ],
+          [
+            "and",
+            112
+          ],
+          [
+            "I'll",
+            117
+          ],
+          [
+            "see",
+            127
+          ],
+          [
+            "you",
+            133
+          ],
+          [
+            "then.",
+            137
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/e8387e9b9789e13b.wav",
+        "frames": 75,
+        "text": "Which one gets looked up more? Pick one.",
+        "turn": 31,
+        "words": [
+          [
+            "Which",
+            0
+          ],
+          [
+            "one",
+            6
+          ],
+          [
+            "gets",
+            13
+          ],
+          [
+            "looked",
+            19
+          ],
+          [
+            "up",
+            25
+          ],
+          [
+            "more?",
+            31
+          ],
+          [
+            "Pick",
+            53
+          ],
+          [
+            "one.",
+            61
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/5dd101c3a8f41665.wav",
+        "frames": 70,
+        "text": "MrBeast, by a mile.",
+        "words": [
+          [
+            "MrBeast,",
+            0
+          ],
+          [
+            "by",
+            35
+          ],
+          [
+            "a",
+            43
+          ],
+          [
+            "mile.",
+            47
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/fe799b2c2a87ea07.wav",
+        "frames": 29,
+        "text": "Jake Paul.",
+        "words": [
+          [
+            "Jake",
+            0
+          ],
+          [
+            "Paul.",
+            8
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/ea50349164e70679.wav",
+        "frames": 86,
+        "text": "{JoJo Siwa|Jojo Seewah}. Not even close.",
+        "turn": 42,
+        "words": [
+          [
+            "JoJo",
+            0
+          ],
+          [
+            "Siwa.",
+            14
+          ],
+          [
+            "Not",
+            42
+          ],
+          [
+            "even",
+            53
+          ],
+          [
+            "close.",
+            59
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/ce593df98e69bd0e.wav",
+        "frames": 39,
+        "text": "That's Mark Rober.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Mark",
+            10
+          ],
+          [
+            "Rober.",
+            17
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/8373a172fb4a494b.wav",
+        "frames": 116,
+        "text": "And it's Markiplier. So, how many out of five?",
+        "turn": 58,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "it's",
+            10
+          ],
+          [
+            "Markiplier.",
+            23
+          ],
+          [
+            "So,",
+            58
+          ],
+          [
+            "how",
+            79
+          ],
+          [
+            "many",
+            85
+          ],
+          [
+            "out",
+            91
+          ],
+          [
+            "of",
+            97
+          ],
+          [
+            "five?",
+            101
+          ]
+        ]
+      },
+      "real-or-fake:hook": {
+        "src": "ep/voice/1ccbe5e98939d5bd.wav",
+        "frames": 42,
+        "text": "Real, or fake?",
+        "words": [
+          [
+            "Real,",
+            0
+          ],
+          [
+            "or",
+            11
+          ],
+          [
+            "fake?",
+            25
+          ]
+        ]
+      },
+      "real-or-fake:claim:0": {
+        "src": "ep/voice/5229545f725ca0f0.wav",
+        "frames": 39,
+        "text": "Is this Kai Cenat?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Kai",
+            10
+          ],
+          [
+            "Cenat?",
+            19
+          ]
+        ]
+      },
+      "real-or-fake:answer:0": {
+        "src": "ep/voice/2cfd9d6ddcf625ed.wav",
+        "frames": 53,
+        "text": "Yep, that's {Kai Cenat|Kai Sennat}.",
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "that's",
+            19
+          ],
+          [
+            "Kai",
+            28
+          ],
+          [
+            "Cenat.",
+            34
+          ]
+        ]
+      },
+      "real-or-fake:claim:1": {
+        "src": "ep/voice/4f6a721e926b0f81.wav",
+        "frames": 39,
+        "text": "Is this Mark Rober?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Mark",
+            10
+          ],
+          [
+            "Rober?",
+            19
+          ]
+        ]
+      },
+      "real-or-fake:answer:1": {
+        "src": "ep/voice/d25e18674ac043b7.wav",
+        "frames": 57,
+        "text": "Nope. That's Logan Paul.",
+        "turn": 23,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            23
+          ],
+          [
+            "Logan",
+            30
+          ],
+          [
+            "Paul.",
+            38
+          ]
+        ]
+      },
+      "real-or-fake:claim:2": {
+        "src": "ep/voice/c29c16a536db8784.wav",
+        "frames": 43,
+        "text": "Is this John Green?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "John",
+            11
+          ],
+          [
+            "Green?",
+            23
+          ]
+        ]
+      },
+      "real-or-fake:answer:2": {
+        "src": "ep/voice/d00bd61bba11658d.wav",
+        "frames": 63,
+        "text": "Fake. It's {GothamChess|Gotham Chess}.",
+        "turn": 20,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "It's",
+            20
+          ],
+          [
+            "GothamChess.",
+            29
+          ]
+        ]
+      },
+      "real-or-fake:claim:3": {
+        "src": "ep/voice/e169dca9da9e5034.wav",
+        "frames": 44,
+        "text": "Is this David Dobrik?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "David",
+            11
+          ],
+          [
+            "Dobrik?",
+            24
+          ]
+        ]
+      },
+      "real-or-fake:answer:3": {
+        "src": "ep/voice/fdd0d6f0d230ebc9.wav",
+        "frames": 57,
+        "text": "It is! David Dobrik.",
+        "turn": 13,
+        "words": [
+          [
+            "It",
+            0
+          ],
+          [
+            "is!",
+            4
+          ],
+          [
+            "David",
+            13
+          ],
+          [
+            "Dobrik.",
+            35
+          ]
+        ]
+      },
+      "real-or-fake:claim:4": {
+        "src": "ep/voice/7e648ec8ff7a5902.wav",
+        "frames": 46,
+        "text": "Is this Lindsey Stirling?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Lindsey",
+            10
+          ],
+          [
+            "Stirling?",
+            22
+          ]
+        ]
+      },
+      "real-or-fake:answer:4": {
+        "src": "ep/voice/f8780a0516d51862.wav",
+        "frames": 109,
+        "text": "That one's real. So, how many times did I get you?",
+        "turn": 38,
+        "words": [
+          [
+            "That",
+            0
+          ],
+          [
+            "one's",
+            8
+          ],
+          [
+            "real.",
+            16
+          ],
+          [
+            "So,",
+            38
+          ],
+          [
+            "how",
+            49
+          ],
+          [
+            "many",
+            66
+          ],
+          [
+            "times",
+            71
+          ],
+          [
+            "did",
+            80
+          ],
+          [
+            "I",
+            86
+          ],
+          [
+            "get",
+            89
+          ],
+          [
+            "you?",
+            95
+          ]
+        ]
+      },
+      "choices:hook": {
+        "src": "ep/voice/d929441d098b3bc0.wav",
+        "frames": 122,
+        "text": "Guess the youtuber. A, B, C, or D?",
+        "turn": 43,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            7
+          ],
+          [
+            "youtuber.",
+            14
+          ],
+          [
+            "A,",
+            43
+          ],
+          [
+            "B,",
+            61
+          ],
+          [
+            "C,",
+            81
+          ],
+          [
+            "or",
+            106
+          ],
+          [
+            "D?",
+            107
+          ]
+        ]
+      },
+      "choices:answer:0": {
+        "src": "ep/voice/68af127de6ecdf55.wav",
+        "frames": 86,
+        "text": "Trisha Paytas. You can't miss the pink.",
+        "turn": 32,
+        "words": [
+          [
+            "Trisha",
+            0
+          ],
+          [
+            "Paytas.",
+            10
+          ],
+          [
+            "You",
+            32
+          ],
+          [
+            "can't",
+            43
+          ],
+          [
+            "miss",
+            54
+          ],
+          [
+            "the",
+            63
+          ],
+          [
+            "pink.",
+            70
+          ]
+        ]
+      },
+      "choices:answer:1": {
+        "src": "ep/voice/bde675bb9637ac80.wav",
+        "frames": 31,
+        "text": "That's {MatPat|Mat Pat}.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "MatPat.",
+            10
+          ]
+        ]
+      },
+      "choices:answer:2": {
+        "src": "ep/voice/f65b62324f3b9515.wav",
+        "frames": 57,
+        "text": "{IShowSpeed|I Show Speed}, of course.",
+        "words": [
+          [
+            "IShowSpeed,",
+            0
+          ],
+          [
+            "of",
+            33
+          ],
+          [
+            "course.",
+            37
+          ]
+        ]
+      },
+      "choices:answer:3": {
+        "src": "ep/voice/2cba504db1630fc2.wav",
+        "frames": 41,
+        "text": "Rosanna Pansino.",
+        "words": [
+          [
+            "Rosanna",
+            0
+          ],
+          [
+            "Pansino.",
+            13
+          ]
+        ]
+      },
+      "choices:answer:4": {
+        "src": "ep/voice/b3204715b3ee2574.wav",
+        "frames": 86,
+        "text": "And that's PewDiePie. Did you get all five?",
+        "turn": 49,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            5
+          ],
+          [
+            "PewDiePie.",
+            18
+          ],
+          [
+            "Did",
+            49
+          ],
+          [
+            "you",
+            58
+          ],
+          [
+            "get",
+            61
+          ],
+          [
+            "all",
+            66
+          ],
+          [
+            "five?",
+            70
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 2,
+  "score": [
+    "long",
+    "short-mini",
+    "short-real-or-fake",
+    "short-choices"
+  ],
+  "scoreBy": "eleven-music"
+}

@@ -1,0 +1,735 @@
+{
+  "source": "wiki-image",
+  "from": [
+    "List of most-followed Instagram accounts",
+    "Time 100"
+  ],
+  "built": "2026-11-26",
+  "note": "Built by qp pool, tiers from Wikipedia pageviews over 60 days. Reviewed 2026-11-26: the most famous faces moved to easy, stars known mostly in one region moved down.",
+  "items": [
+    {
+      "id": "cristiano-ronaldo",
+      "answer": "Cristiano Ronaldo",
+      "tier": 1,
+      "wiki": "Cristiano Ronaldo",
+      "views": 1606980,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/1280px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "michael-jackson",
+      "answer": "Michael Jackson",
+      "tier": 1,
+      "wiki": "Michael Jackson",
+      "views": 1194332,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/1280px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.752
+    },
+    {
+      "id": "lionel-messi",
+      "answer": "Lionel Messi",
+      "tier": 1,
+      "wiki": "Lionel Messi",
+      "views": 1098264,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/1280px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "zendaya",
+      "answer": "Zendaya",
+      "tier": 1,
+      "wiki": "Zendaya",
+      "views": 987380,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Zendaya-byPhilipRomano.jpg/1280px-Zendaya-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.665,
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lebron-james",
+      "answer": "LeBron James",
+      "tier": 1,
+      "wiki": "LeBron James",
+      "views": 925284,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.863,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "miley-cyrus",
+      "answer": "Miley Cyrus",
+      "tier": 1,
+      "wiki": "Miley Cyrus",
+      "views": 858664,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Miley_Cyrus_Grammy_Awards_2024_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "TNT Brasil (CC BY 3.0)"
+    },
+    {
+      "id": "katy-perry",
+      "answer": "Katy Perry",
+      "tier": 1,
+      "wiki": "Katy Perry",
+      "views": 851235,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Katy_Perry_2026_Tribeca_Film_Festival_%28cropped%29.jpg/1280px-Katy_Perry_2026_Tribeca_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.704,
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "taylor-swift",
+      "answer": "Taylor Swift",
+      "tier": 1,
+      "wiki": "Taylor Swift",
+      "views": 805090,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/1280px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.703,
+      "credit": "iHeartRadioCA (CC BY 3.0)"
+    },
+    {
+      "id": "dua-lipa",
+      "answer": "Dua Lipa",
+      "tier": 1,
+      "wiki": "Dua Lipa",
+      "views": 745397,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Dua_Lipa-69798_%28cropped%29.jpg/1280px-Dua_Lipa-69798_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.65,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kim-kardashian",
+      "answer": "Kim Kardashian",
+      "tier": 1,
+      "wiki": "Kim Kardashian",
+      "views": 712828,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Kim_Kardashian_West_2014.jpg/1280px-Kim_Kardashian_West_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Eva Rinaldi (CC BY-SA 2.0)"
+    },
+    {
+      "id": "kylie-jenner",
+      "answer": "Kylie Jenner",
+      "tier": 1,
+      "wiki": "Kylie Jenner",
+      "views": 664011,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Kylie_Jenner2_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.816,
+      "credit": "Hayu (CC BY 3.0)"
+    },
+    {
+      "id": "ariana-grande",
+      "answer": "Ariana Grande",
+      "tier": 1,
+      "wiki": "Ariana Grande",
+      "views": 626149,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg/1280px-ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kylian-mbappe",
+      "answer": "Kylian Mbappé",
+      "tier": 1,
+      "wiki": "Kylian Mbappé",
+      "views": 596123,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/1280px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "dwayne-johnson",
+      "answer": "Dwayne Johnson",
+      "tier": 1,
+      "wiki": "Dwayne Johnson",
+      "views": 563655,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg/1280px-Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jackie-chan",
+      "answer": "Jackie Chan",
+      "tier": 1,
+      "wiki": "Jackie Chan",
+      "views": 529873,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Jackie_Chan_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Segolene Liger (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jennifer-lopez",
+      "answer": "Jennifer Lopez",
+      "tier": 1,
+      "wiki": "Jennifer Lopez",
+      "views": 528949,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.779,
+      "credit": "Everwest (CC BY 4.0)"
+    },
+    {
+      "id": "mrbeast",
+      "answer": "MrBeast",
+      "tier": 1,
+      "wiki": "MrBeast",
+      "views": 514283,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/MrBeast_in_2026_%28cropped_4%29.png/1280px-MrBeast_in_2026_%28cropped_4%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Tyren Redd (CC BY 4.0)"
+    },
+    {
+      "id": "eminem",
+      "answer": "Eminem",
+      "tier": 1,
+      "wiki": "Eminem",
+      "views": 491564,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Eminem_2021_Color_Corrected.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.756
+    },
+    {
+      "id": "rihanna",
+      "answer": "Rihanna",
+      "tier": 1,
+      "wiki": "Rihanna",
+      "views": 422455,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Rihanna_Fenty_2018.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751,
+      "credit": "SIGMA (CC BY 3.0)"
+    },
+    {
+      "id": "lady-gaga",
+      "answer": "Lady Gaga",
+      "tier": 1,
+      "wiki": "Lady Gaga",
+      "views": 421354,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg/1280px-Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.682,
+      "credit": "Carlos M. Vazquez II (CC BY 2.0)"
+    },
+    {
+      "id": "selena-gomez",
+      "answer": "Selena Gomez",
+      "tier": 1,
+      "wiki": "Selena Gomez",
+      "views": 388804,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg/1280px-Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.742,
+      "credit": "Frank Sun (CC BY-SA 4.0)"
+    },
+    {
+      "id": "will-smith",
+      "answer": "Will Smith",
+      "tier": 1,
+      "wiki": "Will Smith",
+      "views": 382298,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg/1280px-TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.739,
+      "credit": "TechCrunch (CC BY 2.0)"
+    },
+    {
+      "id": "justin-bieber",
+      "answer": "Justin Bieber",
+      "tier": 1,
+      "wiki": "Justin Bieber",
+      "views": 365219,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.618
+    },
+    {
+      "id": "beyonce",
+      "answer": "Beyoncé",
+      "tier": 1,
+      "wiki": "Beyoncé",
+      "views": 353898,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "neymar",
+      "answer": "Neymar",
+      "tier": 1,
+      "wiki": "Neymar",
+      "views": 341518,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg/1280px-Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "billie-eilish",
+      "answer": "Billie Eilish",
+      "tier": 1,
+      "wiki": "Billie Eilish",
+      "views": 339694,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "david-beckham",
+      "answer": "David Beckham",
+      "tier": 1,
+      "wiki": "David Beckham",
+      "views": 295534,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.74,
+      "credit": "Soccer Aid for Unicef (CC BY 3.0)"
+    },
+    {
+      "id": "lamine-yamal",
+      "answer": "Lamine Yamal",
+      "tier": 2,
+      "wiki": "Lamine Yamal",
+      "views": 700646,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lamine_Yamal_France_v_Spain_7.24.26-142.jpg/1280px-Lamine_Yamal_France_v_Spain_7.24.26-142.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "virat-kohli",
+      "answer": "Virat Kohli",
+      "tier": 2,
+      "wiki": "Virat Kohli",
+      "views": 544389,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.801,
+      "credit": "Prime Minister's Office (GODL-India)"
+    },
+    {
+      "id": "jason-statham",
+      "answer": "Jason Statham",
+      "tier": 2,
+      "wiki": "Jason Statham",
+      "views": 532776,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Jason_Statham_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.778,
+      "credit": "MTV International (CC BY 3.0)"
+    },
+    {
+      "id": "kendall-jenner",
+      "answer": "Kendall Jenner",
+      "tier": 2,
+      "wiki": "Kendall Jenner",
+      "views": 446065,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kendall_Jenner_Venice_Film_Festival_2_%28cropped%29.jpg/1280px-Kendall_Jenner_Venice_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.738,
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "britney-spears",
+      "answer": "Britney Spears",
+      "tier": 2,
+      "wiki": "Britney Spears",
+      "views": 403671,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Britney_Spears_2013_%28Straighten_Crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.629,
+      "credit": "Glenn Francis (CC BY-SA 4.0)"
+    },
+    {
+      "id": "shakira",
+      "answer": "Shakira",
+      "tier": 2,
+      "wiki": "Shakira",
+      "views": 365280,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Junta de Andalucía (CC BY-SA 2.0)"
+    },
+    {
+      "id": "justin-timberlake",
+      "answer": "Justin Timberlake",
+      "tier": 2,
+      "wiki": "Justin Timberlake",
+      "views": 357487,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Justin_Timberlake_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.62,
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "cardi-b",
+      "answer": "Cardi B",
+      "tier": 2,
+      "wiki": "Cardi B",
+      "views": 341492,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Cardi_B_at_2026_Essence_Festival_of_Culture_02_%28cropped%29_%28cropped%29.jpg/1280px-Cardi_B_at_2026_Essence_Festival_of_Culture_02_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.738,
+      "credit": "Runawaymo (CC BY-SA 4.0)"
+    },
+    {
+      "id": "drake",
+      "answer": "Drake",
+      "tier": 2,
+      "wiki": "Drake (musician)",
+      "views": 335354,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.722,
+      "credit": "GabboT (CC BY-SA 2.0)"
+    },
+    {
+      "id": "kourtney-kardashian",
+      "answer": "Kourtney Kardashian",
+      "tier": 2,
+      "wiki": "Kourtney Kardashian",
+      "views": 293338,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kourtney_Kardashian_2_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.666,
+      "credit": "Toglenn (CC BY-SA 3.0)"
+    },
+    {
+      "id": "bob-marley",
+      "answer": "Bob Marley",
+      "tier": 2,
+      "wiki": "Bob Marley",
+      "views": 288076,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bob_Marley_circa_1976_%28cropped%29.jpg/1280px-Bob_Marley_circa_1976_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75
+    },
+    {
+      "id": "adele",
+      "answer": "Adele",
+      "tier": 2,
+      "wiki": "Adele",
+      "views": 280404,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Adele_2016.jpg/1280px-Adele_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.753,
+      "credit": "Marc E. (CC BY 2.0)"
+    },
+    {
+      "id": "gal-gadot",
+      "answer": "Gal Gadot",
+      "tier": 2,
+      "wiki": "Gal Gadot",
+      "views": 277247,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Gal_Gadot_by_Gage_Skidmore_3.jpg/1280px-Gal_Gadot_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.719,
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "ellen-degeneres",
+      "answer": "Ellen DeGeneres",
+      "tier": 2,
+      "wiki": "Ellen DeGeneres",
+      "views": 268411,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Ellen_DeGeneres_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.671,
+      "credit": "Toglenn (CC BY-SA 4.0)"
+    },
+    {
+      "id": "snoop-dogg",
+      "answer": "Snoop Dogg",
+      "tier": 2,
+      "wiki": "Snoop Dogg",
+      "views": 261349,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Snoop_Dogg%2C_WrestleMania_XL_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.779,
+      "credit": "Diego Serrano (CC BY 2.0)"
+    },
+    {
+      "id": "vin-diesel",
+      "answer": "Vin Diesel",
+      "tier": 2,
+      "wiki": "Vin Diesel",
+      "views": 250474,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vin_Diesel_by_Gage_Skidmore_2.jpg/1280px-Vin_Diesel_by_Gage_Skidmore_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.886,
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "kevin-hart",
+      "answer": "Kevin Hart",
+      "tier": 2,
+      "wiki": "Kevin Hart",
+      "views": 171528,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Kevin_Hart_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.74,
+      "credit": "Eva Rinaldi (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jimmy-fallon",
+      "answer": "Jimmy Fallon",
+      "tier": 2,
+      "wiki": "Jimmy Fallon",
+      "views": 157623,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Jimmy_Fallon-TTL_4575_%2811046141004%29_%285x7_cropped_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.714,
+      "credit": "Montclair Film (CC BY 2.0)"
+    },
+    {
+      "id": "lisa",
+      "answer": "Lisa",
+      "tier": 3,
+      "wiki": "Lisa (rapper)",
+      "views": 446919,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/20240314_Lisa_Manoban_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.731,
+      "credit": "티비텐 (CC BY 3.0)"
+    },
+    {
+      "id": "amitabh-bachchan",
+      "answer": "Amitabh Bachchan",
+      "tier": 3,
+      "wiki": "Amitabh Bachchan",
+      "views": 391267,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Indian_actor_Amitabh_Bachchan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.721,
+      "credit": "File:Amitabh Bacchan and Shrinivas Kulkarni.jpg: Shrinivasku (CC BY-SA 4.0)"
+    },
+    {
+      "id": "shah-rukh-khan",
+      "answer": "Shah Rukh Khan",
+      "tier": 3,
+      "wiki": "Shah Rukh Khan",
+      "views": 387508,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.698,
+      "credit": "Bollywood Hungama (CC BY 3.0)"
+    },
+    {
+      "id": "ishowspeed",
+      "answer": "IShowSpeed",
+      "tier": 3,
+      "wiki": "IShowSpeed",
+      "views": 246039,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg/1280px-IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Chin Yu Chu (CC BY-SA 2.0)"
+    },
+    {
+      "id": "khloe-kardashian",
+      "answer": "Khloé Kardashian",
+      "tier": 3,
+      "wiki": "Khloé Kardashian",
+      "views": 232782,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Khloe_Kardashian_Glamour_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.719,
+      "credit": "Eric Longden (CC BY 3.0)"
+    },
+    {
+      "id": "akshay-kumar",
+      "answer": "Akshay Kumar",
+      "tier": 3,
+      "wiki": "Akshay Kumar",
+      "views": 208768,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Akshay_Kumar_National_Award_for_Padman_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.941,
+      "credit": "Vice President's Secretariat (GODL-India)"
+    },
+    {
+      "id": "demi-lovato",
+      "answer": "Demi Lovato",
+      "tier": 3,
+      "wiki": "Demi Lovato",
+      "views": 193370,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Demi_Lovato_%28Red_carpet%29_-_Global_Citizen_Festival_Hamburg_06.jpg/1280px-Demi_Lovato_%28Red_carpet%29_-_Global_Citizen_Festival_Hamburg_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.848,
+      "credit": "Frank Schwichtenberg (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jennie",
+      "answer": "Jennie",
+      "tier": 3,
+      "wiki": "Jennie (singer)",
+      "views": 182028,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/20260526_Jennie_Kim_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.785,
+      "credit": "티비텐 (CC BY 4.0)"
+    },
+    {
+      "id": "rose",
+      "answer": "Rosé",
+      "tier": 3,
+      "wiki": "Rosé (singer)",
+      "views": 166913,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Blackpink_Ros%C3%A9_Rimowa_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.715,
+      "credit": "TV10 (CC BY 3.0)"
+    },
+    {
+      "id": "karol-g",
+      "answer": "Karol G",
+      "tier": 3,
+      "wiki": "Karol G",
+      "views": 150931,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2023-11-16_Gala_de_los_Latin_Grammy%2C_15.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Junta de Andalucía (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jason-derulo",
+      "answer": "Jason Derulo",
+      "tier": 3,
+      "wiki": "Jason Derulo",
+      "views": 124275,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Jason_Derulo_2.0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.685,
+      "credit": "Amy Martin Photography (CC BY-SA 4.0)"
+    },
+    {
+      "id": "addison-rae",
+      "answer": "Addison Rae",
+      "tier": 3,
+      "wiki": "Addison Rae",
+      "views": 107802,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/LanaWembley030725-3_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749,
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "charli-d-amelio",
+      "answer": "Charli D'Amelio",
+      "tier": 3,
+      "wiki": "Charli D'Amelio",
+      "views": 92888,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Charli_D%27Amelio_at_KCA_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.743,
+      "credit": "NickRewind (CC BY 3.0)"
+    },
+    {
+      "id": "khaby-lame",
+      "answer": "Khaby Lame",
+      "tier": 3,
+      "wiki": "Khaby Lame",
+      "views": 53776,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Khaby_Lame%2C_Nov_2025_%28cropped1%29.jpg/1280px-Khaby_Lame%2C_Nov_2025_%28cropped1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Web Summit (CC BY 4.0)"
+    },
+    {
+      "id": "bella-poarch",
+      "answer": "Bella Poarch",
+      "tier": 3,
+      "wiki": "Bella Poarch",
+      "views": 45924,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Bella_Poarch_-_Pink_Aura_Tour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.668,
+      "credit": "Angie Freems (CC BY 3.0)"
+    },
+    {
+      "id": "alia-bhatt",
+      "answer": "Alia Bhatt",
+      "tier": 4,
+      "wiki": "Alia Bhatt",
+      "views": 256139,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Alia_Bhatt_attends_at_the_2026_Cannes_Film_Festival_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.659,
+      "credit": "Gabriel Hutchinson (CC BY-SA 4.0)"
+    },
+    {
+      "id": "shraddha-kapoor",
+      "answer": "Shraddha Kapoor",
+      "tier": 4,
+      "wiki": "Shraddha Kapoor",
+      "views": 142328,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Shraddha_Kapoor_promoting_Street_Dancer_3D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.681,
+      "credit": "Bollywood Hungama (CC BY 3.0)"
+    },
+    {
+      "id": "dixie-d-amelio",
+      "answer": "Dixie D'Amelio",
+      "tier": 4,
+      "wiki": "Dixie D'Amelio",
+      "views": 30115,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Dixie_D%27Amelio_Performing_in_Chicago.jpg/1280px-Dixie_D%27Amelio_Performing_in_Chicago.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Photobra (CC BY 4.0)"
+    },
+    {
+      "id": "zach-king",
+      "answer": "Zach King",
+      "tier": 4,
+      "wiki": "Zach King",
+      "views": 16330,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Zach_King_Photo.jpg/1280px-Zach_King_Photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.767,
+      "credit": "Muhammad Ali Khalid (CC BY-SA 3.0)"
+    },
+    {
+      "id": "brent-rivera",
+      "answer": "Brent Rivera",
+      "tier": 4,
+      "wiki": "Brent Rivera",
+      "views": 12374,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Brent_Rivera_2020_%28cropped%29_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.892,
+      "credit": "Stokes Twins (CC BY 3.0)"
+    },
+    {
+      "id": "loren-gray",
+      "answer": "Loren Gray",
+      "tier": 4,
+      "wiki": "Loren Gray",
+      "views": 12183,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Loren_Gray_-_Girl_Group_-_TIFF_2026.jpg/1280px-Loren_Gray_-_Girl_Group_-_TIFF_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.751,
+      "credit": "Sarran Hamilton (CC BY-SA 4.0)"
+    },
+    {
+      "id": "czn-burak",
+      "answer": "CZN Burak",
+      "tier": 4,
+      "wiki": "CZN Burak",
+      "views": 5393,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/CZN_Burak_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.755,
+      "credit": "Tuba Geçkil (CC BY 3.0)"
+    },
+    {
+      "id": "kimberly-loaiza",
+      "answer": "Kimberly Loaiza",
+      "tier": 4,
+      "wiki": "Kimberly Loaiza",
+      "views": 3501,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Kimberly_Loaiza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.666,
+      "credit": "Juan De Dios Pantoja OFICIAL (CC BY 3.0)"
+    },
+    {
+      "id": "domelipa",
+      "answer": "Domelipa",
+      "tier": 4,
+      "wiki": "Domelipa",
+      "views": 2032,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Domelipa_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.872,
+      "credit": "JuanFe Castro (CC BY 4.0)"
+    },
+    {
+      "id": "younes-zarou",
+      "answer": "Younes Zarou",
+      "tier": 4,
+      "wiki": "Younes Zarou",
+      "views": 1600,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Younes_Zarou_in_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.666,
+      "credit": "Xbox México (CC BY 3.0)"
+    },
+    {
+      "id": "spencer-x",
+      "answer": "Spencer X",
+      "tier": 4,
+      "wiki": "Spencer X",
+      "views": 1298,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Spencer_X_2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.773
+    },
+    {
+      "id": "michael-le",
+      "answer": "Michael Le",
+      "tier": 4,
+      "wiki": "Michael Le",
+      "views": 1095,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Justmaiko_2019_Michael_Le.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.742
+    },
+    {
+      "id": "ria-ricis",
+      "answer": "Ria Ricis",
+      "tier": 4,
+      "wiki": "Ria Ricis",
+      "views": 704,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ria_Ricis_%282020%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751,
+      "credit": "Harrisvriza (CC BY 3.0)"
+    }
+  ]
+}

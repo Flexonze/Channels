@@ -1,0 +1,715 @@
+{
+  "source": "filmgrab",
+  "from": [
+    "List of American films of 2026",
+    "2026 in film"
+  ],
+  "built": "2026-12-22",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Fix a tier that is clearly off with qp pool-edit.",
+  "items": [
+    {
+      "id": "avengers-doomsday",
+      "answer": "Avengers: Doomsday",
+      "tier": 1,
+      "wiki": "Avengers: Doomsday",
+      "views": 11045166,
+      "year": 2026
+    },
+    {
+      "id": "the-hunger-games-sunrise-on-the-reaping",
+      "answer": "The Hunger Games: Sunrise on the Reaping",
+      "tier": 1,
+      "wiki": "The Hunger Games: Sunrise on the Reaping",
+      "views": 3246584,
+      "year": 2026
+    },
+    {
+      "id": "dune-part-three",
+      "answer": "Dune: Part Three",
+      "tier": 1,
+      "wiki": "Dune: Part Three",
+      "views": 2979088,
+      "year": 2026
+    },
+    {
+      "id": "clayface",
+      "answer": "Clayface",
+      "tier": 1,
+      "wiki": "Clayface (film)",
+      "views": 2795740,
+      "year": 2026
+    },
+    {
+      "id": "the-odyssey",
+      "answer": "The Odyssey",
+      "tier": 1,
+      "wiki": "The Odyssey (2026 film)",
+      "views": 2196953,
+      "year": 2026
+    },
+    {
+      "id": "wildwood",
+      "answer": "Wildwood",
+      "tier": 1,
+      "wiki": "Wildwood (film)",
+      "views": 2164246,
+      "year": 2026
+    },
+    {
+      "id": "spider-man-brand-new-day",
+      "answer": "Spider-Man: Brand New Day",
+      "tier": 1,
+      "wiki": "Spider-Man: Brand New Day",
+      "views": 1795935,
+      "year": 2026
+    },
+    {
+      "id": "obsession",
+      "answer": "Obsession",
+      "tier": 1,
+      "wiki": "Obsession (2025 film)",
+      "views": 1570546,
+      "year": 2026
+    },
+    {
+      "id": "street-fighter",
+      "answer": "Street Fighter",
+      "tier": 1,
+      "wiki": "Street Fighter (2026 film)",
+      "views": 1203721,
+      "year": 2026
+    },
+    {
+      "id": "primetime",
+      "answer": "Primetime",
+      "tier": 2,
+      "wiki": "Primetime (film)",
+      "views": 1190649,
+      "year": 2026
+    },
+    {
+      "id": "i-play-rocky",
+      "answer": "I Play Rocky",
+      "tier": 2,
+      "wiki": "I Play Rocky",
+      "views": 1184082,
+      "year": 2026
+    },
+    {
+      "id": "backrooms",
+      "answer": "Backrooms",
+      "tier": 1,
+      "wiki": "Backrooms (film)",
+      "views": 962288,
+      "year": 2026
+    },
+    {
+      "id": "hexed",
+      "answer": "Hexed",
+      "tier": 1,
+      "wiki": "Hexed (2026 film)",
+      "views": 959116,
+      "year": 2026
+    },
+    {
+      "id": "verity",
+      "answer": "Verity",
+      "tier": 1,
+      "wiki": "Verity (film)",
+      "views": 922329,
+      "year": 2026
+    },
+    {
+      "id": "the-end-of-oak-street",
+      "answer": "The End of Oak Street",
+      "tier": 1,
+      "wiki": "The End of Oak Street",
+      "views": 864874,
+      "year": 2026
+    },
+    {
+      "id": "heart-of-the-beast",
+      "answer": "Heart of the Beast",
+      "tier": 3,
+      "wiki": "Heart of the Beast",
+      "views": 836565,
+      "year": 2026
+    },
+    {
+      "id": "the-invite",
+      "answer": "The Invite",
+      "tier": 2,
+      "wiki": "The Invite",
+      "views": 766061,
+      "year": 2026
+    },
+    {
+      "id": "werwulf",
+      "answer": "Werwulf",
+      "tier": 2,
+      "wiki": "Werwulf",
+      "views": 750417,
+      "year": 2026
+    },
+    {
+      "id": "ray-gunn",
+      "answer": "Ray Gunn",
+      "tier": 2,
+      "wiki": "Ray Gunn",
+      "views": 681982,
+      "year": 2026
+    },
+    {
+      "id": "project-hail-mary",
+      "answer": "Project Hail Mary",
+      "tier": 1,
+      "wiki": "Project Hail Mary (film)",
+      "views": 660517,
+      "year": 2026
+    },
+    {
+      "id": "digger",
+      "answer": "Digger",
+      "tier": 2,
+      "wiki": "Digger (2026 film)",
+      "views": 652429,
+      "year": 2026
+    },
+    {
+      "id": "other-mommy",
+      "answer": "Other Mommy",
+      "tier": 3,
+      "wiki": "Other Mommy",
+      "views": 650308,
+      "year": 2026
+    },
+    {
+      "id": "disclosure-day",
+      "answer": "Disclosure Day",
+      "tier": 1,
+      "wiki": "Disclosure Day",
+      "views": 579275,
+      "year": 2026
+    },
+    {
+      "id": "the-cat-in-the-hat",
+      "answer": "The Cat in the Hat",
+      "tier": 1,
+      "wiki": "The Cat in the Hat (2026 film)",
+      "views": 577042,
+      "year": 2026
+    },
+    {
+      "id": "whalefall",
+      "answer": "Whalefall",
+      "tier": 3,
+      "wiki": "Whalefall (film)",
+      "views": 553416,
+      "year": 2026
+    },
+    {
+      "id": "the-dog-stars",
+      "answer": "The Dog Stars",
+      "tier": 2,
+      "wiki": "The Dog Stars (film)",
+      "views": 546014,
+      "year": 2026
+    },
+    {
+      "id": "madden",
+      "answer": "Madden",
+      "tier": 2,
+      "wiki": "Madden (film)",
+      "views": 498244,
+      "year": 2026
+    },
+    {
+      "id": "jumanji-open-world",
+      "answer": "Jumanji: Open World",
+      "tier": 2,
+      "wiki": "Jumanji: Open World",
+      "views": 461095,
+      "year": 2026
+    },
+    {
+      "id": "klara-and-the-sun",
+      "answer": "Klara and the Sun",
+      "tier": 2,
+      "wiki": "Klara and the Sun (film)",
+      "views": 451195,
+      "year": 2026
+    },
+    {
+      "id": "sense-and-sensibility",
+      "answer": "Sense and Sensibility",
+      "tier": 2,
+      "wiki": "Sense and Sensibility (2026 film)",
+      "views": 449987,
+      "year": 2026
+    },
+    {
+      "id": "the-drama",
+      "answer": "The Drama",
+      "tier": 2,
+      "wiki": "The Drama (film)",
+      "views": 434148,
+      "year": 2026
+    },
+    {
+      "id": "coyote-vs-acme",
+      "answer": "Coyote vs. Acme",
+      "tier": 2,
+      "wiki": "Coyote vs. Acme",
+      "views": 397444,
+      "year": 2026
+    },
+    {
+      "id": "forgotten-island",
+      "answer": "Forgotten Island",
+      "tier": 2,
+      "wiki": "Forgotten Island",
+      "views": 395829,
+      "year": 2026
+    },
+    {
+      "id": "violent-night-2",
+      "answer": "Violent Night 2",
+      "tier": 2,
+      "wiki": "Violent Night 2",
+      "views": 378369,
+      "year": 2026
+    },
+    {
+      "id": "focker-in-law",
+      "answer": "Focker In-Law",
+      "tier": 2,
+      "wiki": "Focker In-Law",
+      "views": 373132,
+      "year": 2026
+    },
+    {
+      "id": "michael",
+      "answer": "Michael",
+      "tier": 1,
+      "wiki": "Michael (2026 film)",
+      "views": 371307,
+      "year": 2026
+    },
+    {
+      "id": "the-social-reckoning",
+      "answer": "The Social Reckoning",
+      "tier": 2,
+      "wiki": "The Social Reckoning",
+      "views": 369669,
+      "year": 2026
+    },
+    {
+      "id": "practical-magic-2",
+      "answer": "Practical Magic 2",
+      "tier": 2,
+      "wiki": "Practical Magic 2",
+      "views": 325475,
+      "year": 2026
+    },
+    {
+      "id": "toy-story-5",
+      "answer": "Toy Story 5",
+      "tier": 1,
+      "wiki": "Toy Story 5",
+      "views": 288295,
+      "year": 2026
+    },
+    {
+      "id": "the-death-of-robin-hood",
+      "answer": "The Death of Robin Hood",
+      "tier": 2,
+      "wiki": "The Death of Robin Hood",
+      "views": 285749,
+      "year": 2026
+    },
+    {
+      "id": "insidious-out-of-the-further",
+      "answer": "Insidious: Out of the Further",
+      "tier": 2,
+      "wiki": "Insidious: Out of the Further",
+      "views": 275999,
+      "year": 2026
+    },
+    {
+      "id": "the-angry-birds-movie-3",
+      "answer": "The Angry Birds Movie 3",
+      "tier": 2,
+      "wiki": "The Angry Birds Movie 3",
+      "views": 273792,
+      "year": 2026
+    },
+    {
+      "id": "supergirl",
+      "answer": "Supergirl",
+      "tier": 1,
+      "wiki": "Supergirl (2026 film)",
+      "views": 270908,
+      "year": 2026
+    },
+    {
+      "id": "masters-of-the-universe",
+      "answer": "Masters of the Universe",
+      "tier": 2,
+      "wiki": "Masters of the Universe (2026 film)",
+      "views": 265633,
+      "year": 2026
+    },
+    {
+      "id": "the-sheep-detectives",
+      "answer": "The Sheep Detectives",
+      "tier": 2,
+      "wiki": "The Sheep Detectives",
+      "views": 264366,
+      "year": 2026
+    },
+    {
+      "id": "evil-dead-burn",
+      "answer": "Evil Dead Burn",
+      "tier": 2,
+      "wiki": "Evil Dead Burn",
+      "views": 253327,
+      "year": 2026
+    },
+    {
+      "id": "28-years-later-the-bone-temple",
+      "answer": "28 Years Later: The Bone Temple",
+      "tier": 2,
+      "wiki": "28 Years Later: The Bone Temple",
+      "views": 227711,
+      "year": 2026
+    },
+    {
+      "id": "moana",
+      "answer": "Moana",
+      "tier": 1,
+      "wiki": "Moana (2026 film)",
+      "views": 226969,
+      "year": 2026
+    },
+    {
+      "id": "the-super-mario-galaxy-movie",
+      "answer": "The Super Mario Galaxy Movie",
+      "tier": 1,
+      "wiki": "The Super Mario Galaxy Movie",
+      "views": 223503,
+      "year": 2026
+    },
+    {
+      "id": "the-devil-wears-prada-2",
+      "answer": "The Devil Wears Prada 2",
+      "tier": 1,
+      "wiki": "The Devil Wears Prada 2",
+      "views": 211627,
+      "year": 2026
+    },
+    {
+      "id": "the-mandalorian-and-grogu",
+      "answer": "The Mandalorian and Grogu",
+      "tier": 1,
+      "wiki": "The Mandalorian and Grogu",
+      "views": 200709,
+      "year": 2026
+    },
+    {
+      "id": "send-help",
+      "answer": "Send Help",
+      "tier": 3,
+      "wiki": "Send Help",
+      "views": 194451,
+      "year": 2026
+    },
+    {
+      "id": "in-the-grey",
+      "answer": "In the Grey",
+      "tier": 3,
+      "wiki": "In the Grey",
+      "views": 190141,
+      "year": 2026
+    },
+    {
+      "id": "minions-monsters",
+      "answer": "Minions & Monsters",
+      "tier": 2,
+      "wiki": "Minions & Monsters",
+      "views": 179094,
+      "year": 2026
+    },
+    {
+      "id": "one-night-only",
+      "answer": "One Night Only",
+      "tier": 3,
+      "wiki": "One Night Only (2026 film)",
+      "views": 168067,
+      "year": 2026
+    },
+    {
+      "id": "reminders-of-him",
+      "answer": "Reminders of Him",
+      "tier": 3,
+      "wiki": "Reminders of Him",
+      "views": 166376,
+      "year": 2026
+    },
+    {
+      "id": "war-machine",
+      "answer": "War Machine",
+      "tier": 3,
+      "wiki": "War Machine (2026 film)",
+      "views": 157488,
+      "year": 2026
+    },
+    {
+      "id": "mutiny",
+      "answer": "Mutiny",
+      "tier": 3,
+      "wiki": "Mutiny (2026 film)",
+      "views": 153243,
+      "year": 2026
+    },
+    {
+      "id": "scary-movie",
+      "answer": "Scary Movie",
+      "tier": 2,
+      "wiki": "Scary Movie (2026 film)",
+      "views": 149887,
+      "year": 2026
+    },
+    {
+      "id": "hoppers",
+      "answer": "Hoppers",
+      "tier": 2,
+      "wiki": "Hoppers (film)",
+      "views": 143921,
+      "year": 2026
+    },
+    {
+      "id": "the-love-hypothesis",
+      "answer": "The Love Hypothesis",
+      "tier": 3,
+      "wiki": "The Love Hypothesis (film)",
+      "views": 137068,
+      "year": 2026
+    },
+    {
+      "id": "ready-or-not-2-here-i-come",
+      "answer": "Ready or Not 2: Here I Come",
+      "tier": 3,
+      "wiki": "Ready or Not 2: Here I Come",
+      "views": 134833,
+      "year": 2026
+    },
+    {
+      "id": "swapped",
+      "answer": "Swapped",
+      "tier": 3,
+      "wiki": "Swapped",
+      "views": 132294,
+      "year": 2026
+    },
+    {
+      "id": "the-bride",
+      "answer": "The Bride!",
+      "tier": 3,
+      "wiki": "The Bride!",
+      "views": 125200,
+      "year": 2026
+    },
+    {
+      "id": "crime-101",
+      "answer": "Crime 101",
+      "tier": 3,
+      "wiki": "Crime 101 (2026 film)",
+      "views": 114617,
+      "year": 2026
+    },
+    {
+      "id": "apex",
+      "answer": "Apex",
+      "tier": 3,
+      "wiki": "Apex (2026 film)",
+      "views": 113888,
+      "year": 2026
+    },
+    {
+      "id": "the-rip",
+      "answer": "The Rip",
+      "tier": 3,
+      "wiki": "The Rip (film)",
+      "views": 113552,
+      "year": 2026
+    },
+    {
+      "id": "mother-mary",
+      "answer": "Mother Mary",
+      "tier": 3,
+      "wiki": "Mother Mary (2026 film)",
+      "views": 110460,
+      "year": 2026
+    },
+    {
+      "id": "i-love-boosters",
+      "answer": "I Love Boosters",
+      "tier": 3,
+      "wiki": "I Love Boosters",
+      "views": 104229,
+      "year": 2026
+    },
+    {
+      "id": "cold-storage",
+      "answer": "Cold Storage",
+      "tier": 3,
+      "wiki": "Cold Storage (film)",
+      "views": 97542,
+      "year": 2026
+    },
+    {
+      "id": "return-to-silent-hill",
+      "answer": "Return to Silent Hill",
+      "tier": 3,
+      "wiki": "Return to Silent Hill",
+      "views": 84727,
+      "year": 2026
+    },
+    {
+      "id": "animal-farm",
+      "answer": "Animal Farm",
+      "tier": 3,
+      "wiki": "Animal Farm (2025 film)",
+      "views": 80736,
+      "year": 2026
+    },
+    {
+      "id": "passenger",
+      "answer": "Passenger",
+      "tier": 3,
+      "wiki": "Passenger (2026 film)",
+      "views": 74835,
+      "year": 2026
+    },
+    {
+      "id": "jack-ryan-ghost-war",
+      "answer": "Jack Ryan: Ghost War",
+      "tier": 3,
+      "wiki": "Jack Ryan: Ghost War",
+      "views": 71203,
+      "year": 2026
+    },
+    {
+      "id": "the-wrecking-crew",
+      "answer": "The Wrecking Crew",
+      "tier": 4,
+      "wiki": "The Wrecking Crew (2026 film)",
+      "views": 60212,
+      "year": 2026
+    },
+    {
+      "id": "forbidden-fruits",
+      "answer": "Forbidden Fruits",
+      "tier": 4,
+      "wiki": "Forbidden Fruits",
+      "views": 59515,
+      "year": 2026
+    },
+    {
+      "id": "office-romance",
+      "answer": "Office Romance",
+      "tier": 4,
+      "wiki": "Office Romance (2026 film)",
+      "views": 55650,
+      "year": 2026
+    },
+    {
+      "id": "outcome",
+      "answer": "Outcome",
+      "tier": 4,
+      "wiki": "Outcome (film)",
+      "views": 54147,
+      "year": 2026
+    },
+    {
+      "id": "you-me-tuscany",
+      "answer": "You, Me & Tuscany",
+      "tier": 4,
+      "wiki": "You, Me & Tuscany",
+      "views": 53976,
+      "year": 2026
+    },
+    {
+      "id": "balls-up",
+      "answer": "Balls Up",
+      "tier": 4,
+      "wiki": "Balls Up",
+      "views": 50863,
+      "year": 2026
+    },
+    {
+      "id": "the-christophers",
+      "answer": "The Christophers",
+      "tier": 4,
+      "wiki": "The Christophers (film)",
+      "views": 48139,
+      "year": 2026
+    },
+    {
+      "id": "ladies-first",
+      "answer": "Ladies First",
+      "tier": 4,
+      "wiki": "Ladies First (2026 film)",
+      "views": 47457,
+      "year": 2026
+    },
+    {
+      "id": "mike-nick-nick-alice",
+      "answer": "Mike & Nick & Nick & Alice",
+      "tier": 4,
+      "wiki": "Mike & Nick & Nick & Alice",
+      "views": 39538,
+      "year": 2026
+    },
+    {
+      "id": "thrash",
+      "answer": "Thrash",
+      "tier": 4,
+      "wiki": "Thrash (film)",
+      "views": 35307,
+      "year": 2026
+    },
+    {
+      "id": "girls-like-girls",
+      "answer": "Girls Like Girls",
+      "tier": 4,
+      "wiki": "Girls Like Girls (film)",
+      "views": 34995,
+      "year": 2026
+    },
+    {
+      "id": "the-dink",
+      "answer": "The Dink",
+      "tier": 4,
+      "wiki": "The Dink",
+      "views": 34851,
+      "year": 2026
+    },
+    {
+      "id": "the-bluff",
+      "answer": "The Bluff",
+      "tier": 4,
+      "wiki": "The Bluff (film)",
+      "views": 30253,
+      "year": 2026
+    },
+    {
+      "id": "spa-weekend",
+      "answer": "Spa Weekend",
+      "tier": 4,
+      "wiki": "Spa Weekend",
+      "views": 24722,
+      "year": 2026
+    }
+  ]
+}

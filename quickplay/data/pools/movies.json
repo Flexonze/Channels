@@ -1,0 +1,1667 @@
+{
+ "source": "Titles only. Claude writes the emoji puzzle per run from data/fluent-emoji-names.txt.",
+ "items": [
+  {
+   "id": "titanic",
+   "answer": "Titanic",
+   "tier": 1,
+   "year": 1997
+  },
+  {
+   "id": "the-lion-king",
+   "answer": "The Lion King",
+   "tier": 1,
+   "year": 1994
+  },
+  {
+   "id": "finding-nemo",
+   "answer": "Finding Nemo",
+   "tier": 1,
+   "year": 2003
+  },
+  {
+   "id": "toy-story",
+   "answer": "Toy Story",
+   "tier": 1,
+   "year": 1995
+  },
+  {
+   "id": "frozen",
+   "answer": "Frozen",
+   "tier": 1,
+   "year": 2013
+  },
+  {
+   "id": "jurassic-park",
+   "answer": "Jurassic Park",
+   "tier": 1,
+   "year": 1993
+  },
+  {
+   "id": "star-wars",
+   "answer": "Star Wars",
+   "tier": 1,
+   "year": 1977
+  },
+  {
+   "id": "harry-potter-and-the-sorcerer-s-stone",
+   "answer": "Harry Potter and the Sorcerer's Stone",
+   "tier": 1,
+   "year": 2001
+  },
+  {
+   "id": "jaws",
+   "answer": "Jaws",
+   "tier": 1,
+   "year": 1975
+  },
+  {
+   "id": "spider-man",
+   "answer": "Spider-Man",
+   "tier": 1,
+   "year": 2002
+  },
+  {
+   "id": "shrek",
+   "answer": "Shrek",
+   "tier": 1,
+   "year": 2001
+  },
+  {
+   "id": "the-wizard-of-oz",
+   "answer": "The Wizard of Oz",
+   "tier": 1,
+   "year": 1939
+  },
+  {
+   "id": "home-alone",
+   "answer": "Home Alone",
+   "tier": 1,
+   "year": 1990
+  },
+  {
+   "id": "up",
+   "answer": "Up",
+   "tier": 1,
+   "year": 2009
+  },
+  {
+   "id": "cars",
+   "answer": "Cars",
+   "tier": 1,
+   "year": 2006
+  },
+  {
+   "id": "ghostbusters",
+   "answer": "Ghostbusters",
+   "tier": 1,
+   "year": 1984
+  },
+  {
+   "id": "back-to-the-future",
+   "answer": "Back to the Future",
+   "tier": 1,
+   "year": 1985
+  },
+  {
+   "id": "e-t-the-extra-terrestrial",
+   "answer": "E.T. the Extra-Terrestrial",
+   "tier": 1,
+   "year": 1982
+  },
+  {
+   "id": "the-little-mermaid",
+   "answer": "The Little Mermaid",
+   "tier": 1,
+   "year": 1989
+  },
+  {
+   "id": "beauty-and-the-beast",
+   "answer": "Beauty and the Beast",
+   "tier": 1,
+   "year": 1991
+  },
+  {
+   "id": "aladdin",
+   "answer": "Aladdin",
+   "tier": 1,
+   "year": 1992
+  },
+  {
+   "id": "snow-white-and-the-seven-dwarfs",
+   "answer": "Snow White and the Seven Dwarfs",
+   "tier": 1,
+   "year": 1937
+  },
+  {
+   "id": "cinderella",
+   "answer": "Cinderella",
+   "tier": 1,
+   "year": 1950
+  },
+  {
+   "id": "the-dark-knight",
+   "answer": "The Dark Knight",
+   "tier": 1,
+   "year": 2008
+  },
+  {
+   "id": "avatar",
+   "answer": "Avatar",
+   "tier": 1,
+   "year": 2009
+  },
+  {
+   "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "answer": "Pirates of the Caribbean: The Curse of the Black Pearl",
+   "tier": 1,
+   "year": 2003
+  },
+  {
+   "id": "ratatouille",
+   "answer": "Ratatouille",
+   "tier": 1,
+   "year": 2007
+  },
+  {
+   "id": "the-matrix",
+   "answer": "The Matrix",
+   "tier": 1,
+   "year": 1999
+  },
+  {
+   "id": "iron-man",
+   "answer": "Iron Man",
+   "tier": 1,
+   "year": 2008
+  },
+  {
+   "id": "monsters-inc",
+   "answer": "Monsters, Inc.",
+   "tier": 1,
+   "year": 2001
+  },
+  {
+   "id": "madagascar",
+   "answer": "Madagascar",
+   "tier": 1,
+   "year": 2005
+  },
+  {
+   "id": "kung-fu-panda",
+   "answer": "Kung Fu Panda",
+   "tier": 1,
+   "year": 2008
+  },
+  {
+   "id": "despicable-me",
+   "answer": "Despicable Me",
+   "tier": 1,
+   "year": 2010
+  },
+  {
+   "id": "ice-age",
+   "answer": "Ice Age",
+   "tier": 1,
+   "year": 2002
+  },
+  {
+   "id": "zootopia",
+   "answer": "Zootopia",
+   "tier": 1,
+   "year": 2016
+  },
+  {
+   "id": "moana",
+   "answer": "Moana",
+   "tier": 1,
+   "year": 2016
+  },
+  {
+   "id": "coco",
+   "answer": "Coco",
+   "tier": 1,
+   "year": 2017
+  },
+  {
+   "id": "inside-out",
+   "answer": "Inside Out",
+   "tier": 1,
+   "year": 2015
+  },
+  {
+   "id": "the-incredibles",
+   "answer": "The Incredibles",
+   "tier": 1,
+   "year": 2004
+  },
+  {
+   "id": "wall-e",
+   "answer": "WALL-E",
+   "tier": 1,
+   "year": 2008
+  },
+  {
+   "id": "barbie",
+   "answer": "Barbie",
+   "tier": 1,
+   "year": 2023
+  },
+  {
+   "id": "top-gun",
+   "answer": "Top Gun",
+   "tier": 1,
+   "year": 1986
+  },
+  {
+   "id": "rocky",
+   "answer": "Rocky",
+   "tier": 1,
+   "year": 1976
+  },
+  {
+   "id": "the-hunger-games",
+   "answer": "The Hunger Games",
+   "tier": 1,
+   "year": 2012
+  },
+  {
+   "id": "black-panther",
+   "answer": "Black Panther",
+   "tier": 1,
+   "year": 2018
+  },
+  {
+   "id": "avengers-endgame",
+   "answer": "Avengers: Endgame",
+   "tier": 1,
+   "year": 2019
+  },
+  {
+   "id": "jumanji",
+   "answer": "Jumanji",
+   "tier": 1,
+   "year": 1995
+  },
+  {
+   "id": "men-in-black",
+   "answer": "Men in Black",
+   "tier": 1,
+   "year": 1997
+  },
+  {
+   "id": "the-godfather",
+   "answer": "The Godfather",
+   "tier": 1,
+   "year": 1972
+  },
+  {
+   "id": "forrest-gump",
+   "answer": "Forrest Gump",
+   "tier": 1,
+   "year": 1994
+  },
+  {
+   "id": "dumbo",
+   "answer": "Dumbo",
+   "tier": 1,
+   "year": 1941
+  },
+  {
+   "id": "bambi",
+   "answer": "Bambi",
+   "tier": 1,
+   "year": 1942
+  },
+  {
+   "id": "pinocchio",
+   "answer": "Pinocchio",
+   "tier": 1,
+   "year": 1940
+  },
+  {
+   "id": "101-dalmatians",
+   "answer": "101 Dalmatians",
+   "tier": 1,
+   "year": 1961
+  },
+  {
+   "id": "the-jungle-book",
+   "answer": "The Jungle Book",
+   "tier": 1,
+   "year": 1967
+  },
+  {
+   "id": "peter-pan",
+   "answer": "Peter Pan",
+   "tier": 1,
+   "year": 1953
+  },
+  {
+   "id": "tangled",
+   "answer": "Tangled",
+   "tier": 1,
+   "year": 2010
+  },
+  {
+   "id": "encanto",
+   "answer": "Encanto",
+   "tier": 1,
+   "year": 2021
+  },
+  {
+   "id": "bee-movie",
+   "answer": "Bee Movie",
+   "tier": 1,
+   "year": 2007
+  },
+  {
+   "id": "king-kong",
+   "answer": "King Kong",
+   "tier": 1,
+   "year": 1933
+  },
+  {
+   "id": "jurassic-world",
+   "answer": "Jurassic World",
+   "tier": 2,
+   "year": 2015
+  },
+  {
+   "id": "interstellar",
+   "answer": "Interstellar",
+   "tier": 2,
+   "year": 2014
+  },
+  {
+   "id": "inception",
+   "answer": "Inception",
+   "tier": 2,
+   "year": 2010
+  },
+  {
+   "id": "gravity",
+   "answer": "Gravity",
+   "tier": 2,
+   "year": 2013
+  },
+  {
+   "id": "the-martian",
+   "answer": "The Martian",
+   "tier": 2,
+   "year": 2015
+  },
+  {
+   "id": "pulp-fiction",
+   "answer": "Pulp Fiction",
+   "tier": 2,
+   "year": 1994
+  },
+  {
+   "id": "joker",
+   "answer": "Joker",
+   "tier": 2,
+   "year": 2019
+  },
+  {
+   "id": "gladiator",
+   "answer": "Gladiator",
+   "tier": 2,
+   "year": 2000
+  },
+  {
+   "id": "braveheart",
+   "answer": "Braveheart",
+   "tier": 2,
+   "year": 1995
+  },
+  {
+   "id": "dirty-dancing",
+   "answer": "Dirty Dancing",
+   "tier": 2,
+   "year": 1987
+  },
+  {
+   "id": "the-shining",
+   "answer": "The Shining",
+   "tier": 2,
+   "year": 1980
+  },
+  {
+   "id": "psycho",
+   "answer": "Psycho",
+   "tier": 2,
+   "year": 1960
+  },
+  {
+   "id": "the-silence-of-the-lambs",
+   "answer": "The Silence of the Lambs",
+   "tier": 2,
+   "year": 1991
+  },
+  {
+   "id": "alien",
+   "answer": "Alien",
+   "tier": 2,
+   "year": 1979
+  },
+  {
+   "id": "terminator-2-judgment-day",
+   "answer": "Terminator 2: Judgment Day",
+   "tier": 2,
+   "year": 1991
+  },
+  {
+   "id": "die-hard",
+   "answer": "Die Hard",
+   "tier": 2,
+   "year": 1988
+  },
+  {
+   "id": "mission-impossible",
+   "answer": "Mission: Impossible",
+   "tier": 2,
+   "year": 1996
+  },
+  {
+   "id": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+   "answer": "The Lord of the Rings: The Fellowship of the Ring",
+   "tier": 2,
+   "year": 2001
+  },
+  {
+   "id": "night-at-the-museum",
+   "answer": "Night at the Museum",
+   "tier": 2,
+   "year": 2006
+  },
+  {
+   "id": "charlie-and-the-chocolate-factory",
+   "answer": "Charlie and the Chocolate Factory",
+   "tier": 2,
+   "year": 2005
+  },
+  {
+   "id": "mary-poppins",
+   "answer": "Mary Poppins",
+   "tier": 2,
+   "year": 1964
+  },
+  {
+   "id": "the-sound-of-music",
+   "answer": "The Sound of Music",
+   "tier": 2,
+   "year": 1965
+  },
+  {
+   "id": "la-la-land",
+   "answer": "La La Land",
+   "tier": 2,
+   "year": 2016
+  },
+  {
+   "id": "the-greatest-showman",
+   "answer": "The Greatest Showman",
+   "tier": 2,
+   "year": 2017
+  },
+  {
+   "id": "bohemian-rhapsody",
+   "answer": "Bohemian Rhapsody",
+   "tier": 2,
+   "year": 2018
+  },
+  {
+   "id": "oppenheimer",
+   "answer": "Oppenheimer",
+   "tier": 2,
+   "year": 2023
+  },
+  {
+   "id": "dune",
+   "answer": "Dune",
+   "tier": 2,
+   "year": 2021
+  },
+  {
+   "id": "cast-away",
+   "answer": "Cast Away",
+   "tier": 2,
+   "year": 2000
+  },
+  {
+   "id": "groundhog-day",
+   "answer": "Groundhog Day",
+   "tier": 2,
+   "year": 1993
+  },
+  {
+   "id": "the-truman-show",
+   "answer": "The Truman Show",
+   "tier": 2,
+   "year": 1998
+  },
+  {
+   "id": "ghost",
+   "answer": "Ghost",
+   "tier": 2,
+   "year": 1990
+  },
+  {
+   "id": "the-sixth-sense",
+   "answer": "The Sixth Sense",
+   "tier": 2,
+   "year": 1999
+  },
+  {
+   "id": "edward-scissorhands",
+   "answer": "Edward Scissorhands",
+   "tier": 2,
+   "year": 1990
+  },
+  {
+   "id": "beetlejuice",
+   "answer": "Beetlejuice",
+   "tier": 2,
+   "year": 1988
+  },
+  {
+   "id": "the-nightmare-before-christmas",
+   "answer": "The Nightmare Before Christmas",
+   "tier": 2,
+   "year": 1993
+  },
+  {
+   "id": "hotel-transylvania",
+   "answer": "Hotel Transylvania",
+   "tier": 2,
+   "year": 2012
+  },
+  {
+   "id": "how-to-train-your-dragon",
+   "answer": "How to Train Your Dragon",
+   "tier": 2,
+   "year": 2010
+  },
+  {
+   "id": "the-polar-express",
+   "answer": "The Polar Express",
+   "tier": 2,
+   "year": 2004
+  },
+  {
+   "id": "elf",
+   "answer": "Elf",
+   "tier": 2,
+   "year": 2003
+  },
+  {
+   "id": "how-the-grinch-stole-christmas",
+   "answer": "How the Grinch Stole Christmas",
+   "tier": 2,
+   "year": 2000
+  },
+  {
+   "id": "paddington",
+   "answer": "Paddington",
+   "tier": 2,
+   "year": 2014
+  },
+  {
+   "id": "matilda",
+   "answer": "Matilda",
+   "tier": 2,
+   "year": 1996
+  },
+  {
+   "id": "mrs-doubtfire",
+   "answer": "Mrs. Doubtfire",
+   "tier": 2,
+   "year": 1993
+  },
+  {
+   "id": "the-mask",
+   "answer": "The Mask",
+   "tier": 2,
+   "year": 1994
+  },
+  {
+   "id": "the-notebook",
+   "answer": "The Notebook",
+   "tier": 2,
+   "year": 2004
+  },
+  {
+   "id": "mean-girls",
+   "answer": "Mean Girls",
+   "tier": 2,
+   "year": 2004
+  },
+  {
+   "id": "legally-blonde",
+   "answer": "Legally Blonde",
+   "tier": 2,
+   "year": 2001
+  },
+  {
+   "id": "the-devil-wears-prada",
+   "answer": "The Devil Wears Prada",
+   "tier": 2,
+   "year": 2006
+  },
+  {
+   "id": "mamma-mia",
+   "answer": "Mamma Mia!",
+   "tier": 2,
+   "year": 2008
+  },
+  {
+   "id": "grease",
+   "answer": "Grease",
+   "tier": 2,
+   "year": 1978
+  },
+  {
+   "id": "pitch-perfect",
+   "answer": "Pitch Perfect",
+   "tier": 2,
+   "year": 2012
+  },
+  {
+   "id": "sing",
+   "answer": "Sing",
+   "tier": 2,
+   "year": 2016
+  },
+  {
+   "id": "trolls",
+   "answer": "Trolls",
+   "tier": 2,
+   "year": 2016
+  },
+  {
+   "id": "the-lego-movie",
+   "answer": "The Lego Movie",
+   "tier": 2,
+   "year": 2014
+  },
+  {
+   "id": "rio",
+   "answer": "Rio",
+   "tier": 2,
+   "year": 2011
+  },
+  {
+   "id": "happy-feet",
+   "answer": "Happy Feet",
+   "tier": 2,
+   "year": 2006
+  },
+  {
+   "id": "chicken-run",
+   "answer": "Chicken Run",
+   "tier": 2,
+   "year": 2000
+  },
+  {
+   "id": "coraline",
+   "answer": "Coraline",
+   "tier": 2,
+   "year": 2009
+  },
+  {
+   "id": "spirited-away",
+   "answer": "Spirited Away",
+   "tier": 2,
+   "year": 2001
+  },
+  {
+   "id": "my-neighbor-totoro",
+   "answer": "My Neighbor Totoro",
+   "tier": 2,
+   "year": 1988
+  },
+  {
+   "id": "lilo--stitch",
+   "answer": "Lilo & Stitch",
+   "tier": 2,
+   "year": 2002
+  },
+  {
+   "id": "mulan",
+   "answer": "Mulan",
+   "tier": 2,
+   "year": 1998
+  },
+  {
+   "id": "hercules",
+   "answer": "Hercules",
+   "tier": 2,
+   "year": 1997
+  },
+  {
+   "id": "tarzan",
+   "answer": "Tarzan",
+   "tier": 2,
+   "year": 1999
+  },
+  {
+   "id": "big-hero-6",
+   "answer": "Big Hero 6",
+   "tier": 2,
+   "year": 2014
+  },
+  {
+   "id": "wreck-it-ralph",
+   "answer": "Wreck-It Ralph",
+   "tier": 2,
+   "year": 2012
+  },
+  {
+   "id": "spider-man-into-the-spider-verse",
+   "answer": "Spider-Man: Into the Spider-Verse",
+   "tier": 2,
+   "year": 2018
+  },
+  {
+   "id": "guardians-of-the-galaxy",
+   "answer": "Guardians of the Galaxy",
+   "tier": 2,
+   "year": 2014
+  },
+  {
+   "id": "deadpool",
+   "answer": "Deadpool",
+   "tier": 2,
+   "year": 2016
+  },
+  {
+   "id": "wonder-woman",
+   "answer": "Wonder Woman",
+   "tier": 2,
+   "year": 2017
+  },
+  {
+   "id": "the-fast-and-the-furious",
+   "answer": "The Fast and the Furious",
+   "tier": 2,
+   "year": 2001
+  },
+  {
+   "id": "transformers",
+   "answer": "Transformers",
+   "tier": 2,
+   "year": 2007
+  },
+  {
+   "id": "independence-day",
+   "answer": "Independence Day",
+   "tier": 2,
+   "year": 1996
+  },
+  {
+   "id": "twilight",
+   "answer": "Twilight",
+   "tier": 2,
+   "year": 2008
+  },
+  {
+   "id": "star-wars-the-force-awakens",
+   "answer": "Star Wars: The Force Awakens",
+   "tier": 2,
+   "year": 2015
+  },
+  {
+   "id": "raiders-of-the-lost-ark",
+   "answer": "Raiders of the Lost Ark",
+   "tier": 2,
+   "year": 1981
+  },
+  {
+   "id": "the-karate-kid",
+   "answer": "The Karate Kid",
+   "tier": 2,
+   "year": 1984
+  },
+  {
+   "id": "free-willy",
+   "answer": "Free Willy",
+   "tier": 2,
+   "year": 1993
+  },
+  {
+   "id": "space-jam",
+   "answer": "Space Jam",
+   "tier": 2,
+   "year": 1996
+  },
+  {
+   "id": "cloudy-with-a-chance-of-meatballs",
+   "answer": "Cloudy with a Chance of Meatballs",
+   "tier": 2,
+   "year": 2009
+  },
+  {
+   "id": "puss-in-boots",
+   "answer": "Puss in Boots",
+   "tier": 2,
+   "year": 2011
+  },
+  {
+   "id": "finding-dory",
+   "answer": "Finding Dory",
+   "tier": 2,
+   "year": 2016
+  },
+  {
+   "id": "toy-story-3",
+   "answer": "Toy Story 3",
+   "tier": 2,
+   "year": 2010
+  },
+  {
+   "id": "minions",
+   "answer": "Minions",
+   "tier": 2,
+   "year": 2015
+  },
+  {
+   "id": "the-shawshank-redemption",
+   "answer": "The Shawshank Redemption",
+   "tier": 3,
+   "year": 1994
+  },
+  {
+   "id": "schindler-s-list",
+   "answer": "Schindler's List",
+   "tier": 3,
+   "year": 1993
+  },
+  {
+   "id": "saving-private-ryan",
+   "answer": "Saving Private Ryan",
+   "tier": 3,
+   "year": 1998
+  },
+  {
+   "id": "goodfellas",
+   "answer": "Goodfellas",
+   "tier": 3,
+   "year": 1990
+  },
+  {
+   "id": "scarface",
+   "answer": "Scarface",
+   "tier": 3,
+   "year": 1983
+  },
+  {
+   "id": "kill-bill-volume-1",
+   "answer": "Kill Bill: Volume 1",
+   "tier": 3,
+   "year": 2003
+  },
+  {
+   "id": "inglourious-basterds",
+   "answer": "Inglourious Basterds",
+   "tier": 3,
+   "year": 2009
+  },
+  {
+   "id": "django-unchained",
+   "answer": "Django Unchained",
+   "tier": 3,
+   "year": 2012
+  },
+  {
+   "id": "the-wolf-of-wall-street",
+   "answer": "The Wolf of Wall Street",
+   "tier": 3,
+   "year": 2013
+  },
+  {
+   "id": "catch-me-if-you-can",
+   "answer": "Catch Me If You Can",
+   "tier": 3,
+   "year": 2002
+  },
+  {
+   "id": "the-social-network",
+   "answer": "The Social Network",
+   "tier": 3,
+   "year": 2010
+  },
+  {
+   "id": "black-swan",
+   "answer": "Black Swan",
+   "tier": 3,
+   "year": 2010
+  },
+  {
+   "id": "whiplash",
+   "answer": "Whiplash",
+   "tier": 3,
+   "year": 2014
+  },
+  {
+   "id": "the-revenant",
+   "answer": "The Revenant",
+   "tier": 3,
+   "year": 2015
+  },
+  {
+   "id": "mad-max-fury-road",
+   "answer": "Mad Max: Fury Road",
+   "tier": 3,
+   "year": 2015
+  },
+  {
+   "id": "blade-runner",
+   "answer": "Blade Runner",
+   "tier": 3,
+   "year": 1982
+  },
+  {
+   "id": "2001-a-space-odyssey",
+   "answer": "2001: A Space Odyssey",
+   "tier": 3,
+   "year": 1968
+  },
+  {
+   "id": "the-exorcist",
+   "answer": "The Exorcist",
+   "tier": 3,
+   "year": 1973
+  },
+  {
+   "id": "halloween",
+   "answer": "Halloween",
+   "tier": 3,
+   "year": 1978
+  },
+  {
+   "id": "a-nightmare-on-elm-street",
+   "answer": "A Nightmare on Elm Street",
+   "tier": 3,
+   "year": 1984
+  },
+  {
+   "id": "scream",
+   "answer": "Scream",
+   "tier": 3,
+   "year": 1996
+  },
+  {
+   "id": "it",
+   "answer": "It",
+   "tier": 3,
+   "year": 2017
+  },
+  {
+   "id": "get-out",
+   "answer": "Get Out",
+   "tier": 3,
+   "year": 2017
+  },
+  {
+   "id": "a-quiet-place",
+   "answer": "A Quiet Place",
+   "tier": 3,
+   "year": 2018
+  },
+  {
+   "id": "bird-box",
+   "answer": "Bird Box",
+   "tier": 3,
+   "year": 2018
+  },
+  {
+   "id": "the-ring",
+   "answer": "The Ring",
+   "tier": 3,
+   "year": 2002
+  },
+  {
+   "id": "saw",
+   "answer": "Saw",
+   "tier": 3,
+   "year": 2004
+  },
+  {
+   "id": "cocaine-bear",
+   "answer": "Cocaine Bear",
+   "tier": 3,
+   "year": 2023
+  },
+  {
+   "id": "snakes-on-a-plane",
+   "answer": "Snakes on a Plane",
+   "tier": 3,
+   "year": 2006
+  },
+  {
+   "id": "the-breakfast-club",
+   "answer": "The Breakfast Club",
+   "tier": 3,
+   "year": 1985
+  },
+  {
+   "id": "ferris-bueller-s-day-off",
+   "answer": "Ferris Bueller's Day Off",
+   "tier": 3,
+   "year": 1986
+  },
+  {
+   "id": "stand-by-me",
+   "answer": "Stand by Me",
+   "tier": 3,
+   "year": 1986
+  },
+  {
+   "id": "the-goonies",
+   "answer": "The Goonies",
+   "tier": 3,
+   "year": 1985
+  },
+  {
+   "id": "gremlins",
+   "answer": "Gremlins",
+   "tier": 3,
+   "year": 1984
+  },
+  {
+   "id": "big",
+   "answer": "Big",
+   "tier": 3,
+   "year": 1988
+  },
+  {
+   "id": "honey-i-shrunk-the-kids",
+   "answer": "Honey, I Shrunk the Kids",
+   "tier": 3,
+   "year": 1989
+  },
+  {
+   "id": "hook",
+   "answer": "Hook",
+   "tier": 3,
+   "year": 1991
+  },
+  {
+   "id": "babe",
+   "answer": "Babe",
+   "tier": 3,
+   "year": 1995
+  },
+  {
+   "id": "armageddon",
+   "answer": "Armageddon",
+   "tier": 3,
+   "year": 1998
+  },
+  {
+   "id": "the-day-after-tomorrow",
+   "answer": "The Day After Tomorrow",
+   "tier": 3,
+   "year": 2004
+  },
+  {
+   "id": "twister",
+   "answer": "Twister",
+   "tier": 3,
+   "year": 1996
+  },
+  {
+   "id": "speed",
+   "answer": "Speed",
+   "tier": 3,
+   "year": 1994
+  },
+  {
+   "id": "pacific-rim",
+   "answer": "Pacific Rim",
+   "tier": 3,
+   "year": 2013
+  },
+  {
+   "id": "megamind",
+   "answer": "Megamind",
+   "tier": 3,
+   "year": 2010
+  },
+  {
+   "id": "bolt",
+   "answer": "Bolt",
+   "tier": 3,
+   "year": 2008
+  },
+  {
+   "id": "chicken-little",
+   "answer": "Chicken Little",
+   "tier": 3,
+   "year": 2005
+  },
+  {
+   "id": "pocahontas",
+   "answer": "Pocahontas",
+   "tier": 3,
+   "year": 1995
+  },
+  {
+   "id": "the-hunchback-of-notre-dame",
+   "answer": "The Hunchback of Notre Dame",
+   "tier": 3,
+   "year": 1996
+  },
+  {
+   "id": "atlantis-the-lost-empire",
+   "answer": "Atlantis: The Lost Empire",
+   "tier": 3,
+   "year": 2001
+  },
+  {
+   "id": "treasure-planet",
+   "answer": "Treasure Planet",
+   "tier": 3,
+   "year": 2002
+  },
+  {
+   "id": "brother-bear",
+   "answer": "Brother Bear",
+   "tier": 3,
+   "year": 2003
+  },
+  {
+   "id": "the-emperor-s-new-groove",
+   "answer": "The Emperor's New Groove",
+   "tier": 3,
+   "year": 2000
+  },
+  {
+   "id": "luca",
+   "answer": "Luca",
+   "tier": 3,
+   "year": 2021
+  },
+  {
+   "id": "turning-red",
+   "answer": "Turning Red",
+   "tier": 3,
+   "year": 2022
+  },
+  {
+   "id": "soul",
+   "answer": "Soul",
+   "tier": 3,
+   "year": 2020
+  },
+  {
+   "id": "onward",
+   "answer": "Onward",
+   "tier": 3,
+   "year": 2020
+  },
+  {
+   "id": "elemental",
+   "answer": "Elemental",
+   "tier": 3,
+   "year": 2023
+  },
+  {
+   "id": "raya-and-the-last-dragon",
+   "answer": "Raya and the Last Dragon",
+   "tier": 3,
+   "year": 2021
+  },
+  {
+   "id": "the-bad-guys",
+   "answer": "The Bad Guys",
+   "tier": 3,
+   "year": 2022
+  },
+  {
+   "id": "thor",
+   "answer": "Thor",
+   "tier": 3,
+   "year": 2011
+  },
+  {
+   "id": "ant-man",
+   "answer": "Ant-Man",
+   "tier": 3,
+   "year": 2015
+  },
+  {
+   "id": "doctor-strange",
+   "answer": "Doctor Strange",
+   "tier": 3,
+   "year": 2016
+  },
+  {
+   "id": "captain-america-the-first-avenger",
+   "answer": "Captain America: The First Avenger",
+   "tier": 3,
+   "year": 2011
+  },
+  {
+   "id": "venom",
+   "answer": "Venom",
+   "tier": 3,
+   "year": 2018
+  },
+  {
+   "id": "aquaman",
+   "answer": "Aquaman",
+   "tier": 3,
+   "year": 2018
+  },
+  {
+   "id": "howl-s-moving-castle",
+   "answer": "Howl's Moving Castle",
+   "tier": 3,
+   "year": 2004
+  },
+  {
+   "id": "ponyo",
+   "answer": "Ponyo",
+   "tier": 3,
+   "year": 2008
+  },
+  {
+   "id": "fantastic-mr-fox",
+   "answer": "Fantastic Mr. Fox",
+   "tier": 3,
+   "year": 2009
+  },
+  {
+   "id": "the-grand-budapest-hotel",
+   "answer": "The Grand Budapest Hotel",
+   "tier": 3,
+   "year": 2014
+  },
+  {
+   "id": "slumdog-millionaire",
+   "answer": "Slumdog Millionaire",
+   "tier": 3,
+   "year": 2008
+  },
+  {
+   "id": "life-of-pi",
+   "answer": "Life of Pi",
+   "tier": 3,
+   "year": 2012
+  },
+  {
+   "id": "parasite",
+   "answer": "Parasite",
+   "tier": 3,
+   "year": 2019
+  },
+  {
+   "id": "everything-everywhere-all-at-once",
+   "answer": "Everything Everywhere All at Once",
+   "tier": 3,
+   "year": 2022
+  },
+  {
+   "id": "willy-wonka--the-chocolate-factory",
+   "answer": "Willy Wonka & the Chocolate Factory",
+   "tier": 3,
+   "year": 1971
+  },
+  {
+   "id": "singin-in-the-rain",
+   "answer": "Singin' in the Rain",
+   "tier": 3,
+   "year": 1952
+  },
+  {
+   "id": "rocketman",
+   "answer": "Rocketman",
+   "tier": 3,
+   "year": 2019
+  },
+  {
+   "id": "wonka",
+   "answer": "Wonka",
+   "tier": 3,
+   "year": 2023
+  },
+  {
+   "id": "love-actually",
+   "answer": "Love Actually",
+   "tier": 3,
+   "year": 2003
+  },
+  {
+   "id": "notting-hill",
+   "answer": "Notting Hill",
+   "tier": 3,
+   "year": 1999
+  },
+  {
+   "id": "clueless",
+   "answer": "Clueless",
+   "tier": 3,
+   "year": 1995
+  },
+  {
+   "id": "the-princess-diaries",
+   "answer": "The Princess Diaries",
+   "tier": 3,
+   "year": 2001
+  },
+  {
+   "id": "freaky-friday",
+   "answer": "Freaky Friday",
+   "tier": 3,
+   "year": 2003
+  },
+  {
+   "id": "hairspray",
+   "answer": "Hairspray",
+   "tier": 3,
+   "year": 2007
+  },
+  {
+   "id": "moonlight",
+   "answer": "Moonlight",
+   "tier": 4,
+   "year": 2016
+  },
+  {
+   "id": "amélie",
+   "answer": "Amélie",
+   "tier": 4,
+   "year": 2001
+  },
+  {
+   "id": "pan-s-labyrinth",
+   "answer": "Pan's Labyrinth",
+   "tier": 4,
+   "year": 2006
+  },
+  {
+   "id": "city-of-god",
+   "answer": "City of God",
+   "tier": 4,
+   "year": 2002
+  },
+  {
+   "id": "oldboy",
+   "answer": "Oldboy",
+   "tier": 4,
+   "year": 2003
+  },
+  {
+   "id": "lost-in-translation",
+   "answer": "Lost in Translation",
+   "tier": 4,
+   "year": 2003
+  },
+  {
+   "id": "eternal-sunshine-of-the-spotless-mind",
+   "answer": "Eternal Sunshine of the Spotless Mind",
+   "tier": 4,
+   "year": 2004
+  },
+  {
+   "id": "the-big-lebowski",
+   "answer": "The Big Lebowski",
+   "tier": 4,
+   "year": 1998
+  },
+  {
+   "id": "fargo",
+   "answer": "Fargo",
+   "tier": 4,
+   "year": 1996
+  },
+  {
+   "id": "no-country-for-old-men",
+   "answer": "No Country for Old Men",
+   "tier": 4,
+   "year": 2007
+  },
+  {
+   "id": "there-will-be-blood",
+   "answer": "There Will Be Blood",
+   "tier": 4,
+   "year": 2007
+  },
+  {
+   "id": "memento",
+   "answer": "Memento",
+   "tier": 4,
+   "year": 2000
+  },
+  {
+   "id": "the-prestige",
+   "answer": "The Prestige",
+   "tier": 4,
+   "year": 2006
+  },
+  {
+   "id": "tenet",
+   "answer": "Tenet",
+   "tier": 4,
+   "year": 2020
+  },
+  {
+   "id": "arrival",
+   "answer": "Arrival",
+   "tier": 4,
+   "year": 2016
+  },
+  {
+   "id": "her",
+   "answer": "Her",
+   "tier": 4,
+   "year": 2013
+  },
+  {
+   "id": "ex-machina",
+   "answer": "Ex Machina",
+   "tier": 4,
+   "year": 2014
+  },
+  {
+   "id": "drive",
+   "answer": "Drive",
+   "tier": 4,
+   "year": 2011
+  },
+  {
+   "id": "gone-girl",
+   "answer": "Gone Girl",
+   "tier": 4,
+   "year": 2014
+  },
+  {
+   "id": "se7en",
+   "answer": "Se7en",
+   "tier": 4,
+   "year": 1995
+  },
+  {
+   "id": "the-usual-suspects",
+   "answer": "The Usual Suspects",
+   "tier": 4,
+   "year": 1995
+  },
+  {
+   "id": "heat",
+   "answer": "Heat",
+   "tier": 4,
+   "year": 1995
+  },
+  {
+   "id": "casablanca",
+   "answer": "Casablanca",
+   "tier": 4,
+   "year": 1942
+  },
+  {
+   "id": "citizen-kane",
+   "answer": "Citizen Kane",
+   "tier": 4,
+   "year": 1941
+  },
+  {
+   "id": "vertigo",
+   "answer": "Vertigo",
+   "tier": 4,
+   "year": 1958
+  },
+  {
+   "id": "rear-window",
+   "answer": "Rear Window",
+   "tier": 4,
+   "year": 1954
+  },
+  {
+   "id": "the-birds",
+   "answer": "The Birds",
+   "tier": 4,
+   "year": 1963
+  },
+  {
+   "id": "north-by-northwest",
+   "answer": "North by Northwest",
+   "tier": 4,
+   "year": 1959
+  },
+  {
+   "id": "some-like-it-hot",
+   "answer": "Some Like It Hot",
+   "tier": 4,
+   "year": 1959
+  },
+  {
+   "id": "breakfast-at-tiffany-s",
+   "answer": "Breakfast at Tiffany's",
+   "tier": 4,
+   "year": 1961
+  },
+  {
+   "id": "roman-holiday",
+   "answer": "Roman Holiday",
+   "tier": 4,
+   "year": 1953
+  },
+  {
+   "id": "ben-hur",
+   "answer": "Ben-Hur",
+   "tier": 4,
+   "year": 1959
+  },
+  {
+   "id": "lawrence-of-arabia",
+   "answer": "Lawrence of Arabia",
+   "tier": 4,
+   "year": 1962
+  },
+  {
+   "id": "the-graduate",
+   "answer": "The Graduate",
+   "tier": 4,
+   "year": 1967
+  },
+  {
+   "id": "planet-of-the-apes",
+   "answer": "Planet of the Apes",
+   "tier": 4,
+   "year": 1968
+  },
+  {
+   "id": "close-encounters-of-the-third-kind",
+   "answer": "Close Encounters of the Third Kind",
+   "tier": 4,
+   "year": 1977
+  },
+  {
+   "id": "tron",
+   "answer": "Tron",
+   "tier": 4,
+   "year": 1982
+  },
+  {
+   "id": "dead-poets-society",
+   "answer": "Dead Poets Society",
+   "tier": 4,
+   "year": 1989
+  },
+  {
+   "id": "field-of-dreams",
+   "answer": "Field of Dreams",
+   "tier": 4,
+   "year": 1989
+  },
+  {
+   "id": "apocalypse-now",
+   "answer": "Apocalypse Now",
+   "tier": 4,
+   "year": 1979
+  },
+  {
+   "id": "taxi-driver",
+   "answer": "Taxi Driver",
+   "tier": 4,
+   "year": 1976
+  },
+  {
+   "id": "a-clockwork-orange",
+   "answer": "A Clockwork Orange",
+   "tier": 4,
+   "year": 1971
+  },
+  {
+   "id": "reservoir-dogs",
+   "answer": "Reservoir Dogs",
+   "tier": 4,
+   "year": 1992
+  },
+  {
+   "id": "the-departed",
+   "answer": "The Departed",
+   "tier": 4,
+   "year": 2006
+  },
+  {
+   "id": "birdman",
+   "answer": "Birdman",
+   "tier": 4,
+   "year": 2014
+  },
+  {
+   "id": "kiki-s-delivery-service",
+   "answer": "Kiki's Delivery Service",
+   "tier": 4,
+   "year": 1989
+  },
+  {
+   "id": "isle-of-dogs",
+   "answer": "Isle of Dogs",
+   "tier": 4,
+   "year": 2018
+  },
+  {
+   "id": "the-iron-giant",
+   "answer": "The Iron Giant",
+   "tier": 4,
+   "year": 1999
+  },
+  {
+   "id": "who-framed-roger-rabbit",
+   "answer": "Who Framed Roger Rabbit",
+   "tier": 4,
+   "year": 1988
+  },
+  {
+   "id": "jumanji-welcome-to-the-jungle",
+   "answer": "Jumanji: Welcome to the Jungle",
+   "tier": 4,
+   "year": 2017
+  }
+ ]
+}

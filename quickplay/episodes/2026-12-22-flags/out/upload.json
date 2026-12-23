@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-22-flags",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:00",
+    "title": "Guess the Flag in 3 Seconds | 85 Flags",
+    "titleOptions": [
+      "Guess the Flag in 3 Seconds | 85 Flags",
+      "Flag Speed Round: Name 85 Countries, 3 Seconds Each",
+      "How Many Flags Can You Name in 3 Seconds? | 85 Countries"
+    ],
+    "description": "85 country flags, and three seconds to name each one. It starts with the flags everybody knows and ends with ones even geography fans mix up. Easy flags are worth one point and the hardest ones five, so keep score as you go.\n\nA new quiz every day on @quickplay-daily\n\nChapters\n0:00 Level 1: Easy\n3:10 Level 2: Medium\n6:18 Level 3: Hard\n7:53 Level 4: Impossible\n8:40 How did you do?\n\nCredits\nMusic: made with Eleven Music (AI generated)\nFlag artwork: flag-icons (MIT).",
+    "tags": [
+      "flag quiz",
+      "guess the flag",
+      "flags of the world",
+      "country flags",
+      "geography quiz",
+      "speed quiz",
+      "world flags quiz",
+      "flag trivia",
+      "guess the country",
+      "quiz",
+      "trivia",
+      "vexillology"
+    ],
+    "thumbnail": "out/thumb.png",
+    "ai": true,
+    "comment": "What did you score out of 175? And which flag got you?"
+  },
+  "shorts": [
+    {
+      "kind": "mini",
+      "file": "out/short-mini.mp4",
+      "duration": "0:48",
+      "title": "Guess the flag in 3 seconds #shorts",
+      "description": "Eight flags, three seconds each. How many did you get? #flags #geography #quiz\n\nFull quiz: \"Guess the Flag in 3 Seconds | 85 Flags\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nFlag artwork: flag-icons (MIT).",
+      "tags": [
+        "flag quiz",
+        "guess the flag",
+        "flags of the world",
+        "country flags",
+        "geography quiz",
+        "speed quiz",
+        "world flags quiz",
+        "flag trivia",
+        "guess the country",
+        "quiz",
+        "trivia",
+        "vexillology"
+      ],
+      "thumbnail": "out/thumb-mini.png",
+      "ai": true
+    },
+    {
+      "kind": "missing-letters",
+      "file": "out/short-missing-letters.mp4",
+      "duration": "0:48",
+      "title": "Guess the country with most letters missing #shorts",
+      "description": "Six countries with most of their letters gone. Can you fill them in? #geography #quiz #flags\n\nFull quiz: \"Guess the Flag in 3 Seconds | 85 Flags\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nFlag artwork: flag-icons (MIT).",
+      "tags": [
+        "flag quiz",
+        "guess the flag",
+        "flags of the world",
+        "country flags",
+        "geography quiz",
+        "speed quiz",
+        "world flags quiz",
+        "flag trivia",
+        "guess the country",
+        "quiz",
+        "trivia",
+        "vexillology"
+      ],
+      "thumbnail": "out/thumb-missing-letters.png",
+      "ai": true
+    },
+    {
+      "kind": "real-or-fake",
+      "file": "out/short-real-or-fake.mp4",
+      "duration": "0:40",
+      "title": "Real or fake? 5 flags, 5 country names #shorts",
+      "description": "I name the flag, you tell me if I'm lying. #flags #geography #quiz\n\nFull quiz: \"Guess the Flag in 3 Seconds | 85 Flags\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nFlag artwork: flag-icons (MIT).",
+      "tags": [
+        "flag quiz",
+        "guess the flag",
+        "flags of the world",
+        "country flags",
+        "geography quiz",
+        "speed quiz",
+        "world flags quiz",
+        "flag trivia",
+        "guess the country",
+        "quiz",
+        "trivia",
+        "vexillology"
+      ],
+      "thumbnail": "out/thumb-real-or-fake.png",
+      "ai": true
+    }
+  ]
+}

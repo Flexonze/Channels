@@ -1,0 +1,8 @@
+{
+  "note": "The channel, for subscribe cards and descriptions. goal: what the Partner Program asks of new applicants from 2027-02-01 (support.google.com/youtube/answer/12843009): 1,000 subscribers and 8,000 public watch hours on long videos in 365 days. Until then it's 4,000 hours.",
+  "handle": "@quickplay-daily",
+  "goal": {
+    "subscribers": 1000,
+    "hours": 8000
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "queue": [
+    "movie-frames-80s",
+    "currencies",
+    "hits-1990s",
+    "tennis-players"
+  ],
+  "topics": {
+    "movie-frames-80s": {
+      "kind": "screens",
+      "source": "filmgrab",
+      "title": {
+        "lead": "guess the 80s",
+        "highlight": "movie"
+      },
+      "noun": "movies",
+      "prompt": [
+        "what",
+        "movie*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of American films of 1984",
+        "List of American films of 1985",
+        "List of American films of 1988"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} ({year} film)",
+          "{answer} (film)",
+          "{answer}"
+        ],
+        "accept": "\\bfilm\\b|\\bmovie\\b",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|media) (series|franchise)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|animation) studio\\b"
+      },
+      "notes": "Films released 1980 to 1989 only."
+    },
+    "currencies": {
+      "kind": "text",
+      "source": "list",
+      "title": {
+        "lead": "guess the",
+        "highlight": "currency"
+      },
+      "noun": "currencies",
+      "prompt": [
+        "what's",
+        "the",
+        "|",
+        "currency?*"
+      ],
+      "from": [
+        "List of circulating currencies"
+      ],
+      "notes": "The clue is the country's name; the answer is its currency. Each currency appears once."
+    },
+    "hits-1990s": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the 90s",
+        "highlight": "song"
+      },
+      "noun": "songs",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of Billboard Hot 100 number-one singles of the 1990s"
+      ]
+    },
+    "tennis-players": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "tennis player"
+      },
+      "noun": "players",
+      "prompt": [
+        "which",
+        "player*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of Grand Slam men's singles champions",
+        "List of Grand Slam women's singles champions"
+      ]
+    }
+  }
+}

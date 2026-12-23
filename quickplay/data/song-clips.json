@@ -1,0 +1,145 @@
+{
+  "note": "Uploads that play song clips. Make them private before applying for the Partner Program: npx tsx scripts/qp.ts song-clips --make-private. Rewritten after every upload.",
+  "videos": [
+    {
+      "id": "Fch1UJ-Ouw4",
+      "url": "https://youtu.be/Fch1UJ-Ouw4",
+      "episode": "2026-12-03-hits-2010s",
+      "kind": "long",
+      "live": "2026-12-03T16:00:00.000Z"
+    },
+    {
+      "id": "K-Gw92sGOwI",
+      "url": "https://youtube.com/shorts/K-Gw92sGOwI",
+      "episode": "2026-12-03-hits-2010s",
+      "kind": "short",
+      "live": "2026-12-03T16:00:00.000Z"
+    },
+    {
+      "id": "5nPAShFotkY",
+      "url": "https://youtu.be/5nPAShFotkY",
+      "episode": "2026-12-11-hits-2000s",
+      "kind": "long",
+      "live": "2026-12-11T16:00:00.000Z"
+    },
+    {
+      "id": "0btb6fMFIr0",
+      "url": "https://youtube.com/shorts/0btb6fMFIr0",
+      "episode": "2026-12-11-hits-2000s",
+      "kind": "short",
+      "live": "2026-12-11T16:00:00.000Z"
+    },
+    {
+      "id": "c57nqxba60s",
+      "url": "https://youtu.be/c57nqxba60s",
+      "episode": "2026-12-18-rap-songs-2",
+      "kind": "long",
+      "live": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "id": "JUIeB_W_21I",
+      "url": "https://youtube.com/shorts/JUIeB_W_21I",
+      "episode": "2026-12-18-rap-songs-2",
+      "kind": "mini",
+      "live": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "id": "mvN4oEL3D8s",
+      "url": "https://youtu.be/mvN4oEL3D8s",
+      "episode": "2026-12-21-christmas-songs",
+      "kind": "long",
+      "live": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "id": "yCrctib5uPQ",
+      "url": "https://youtube.com/shorts/yCrctib5uPQ",
+      "episode": "2026-12-21-christmas-songs",
+      "kind": "mini",
+      "live": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "id": "PtL4zAlzDsE",
+      "url": "https://youtube.com/shorts/PtL4zAlzDsE",
+      "episode": "2026-12-21-christmas-songs",
+      "kind": "choices",
+      "live": "2026-12-21T20:00:00.000Z"
+    },
+    {
+      "id": "En0njIaEWfw",
+      "url": "https://youtu.be/En0njIaEWfw",
+      "episode": "2026-12-25-songs-2026",
+      "kind": "long",
+      "live": "2026-12-25T16:00:00.000Z"
+    },
+    {
+      "id": "xiiA7jXKGz0",
+      "url": "https://youtube.com/shorts/xiiA7jXKGz0",
+      "episode": "2026-12-25-songs-2026",
+      "kind": "mini",
+      "live": "2026-12-25T16:00:00.000Z"
+    },
+    {
+      "id": "llhEhozQ3Dg",
+      "url": "https://youtu.be/llhEhozQ3Dg",
+      "episode": "2026-12-29-hits-2010s",
+      "kind": "long",
+      "live": "2026-12-29T16:00:00.000Z"
+    },
+    {
+      "id": "mH9dh7aiRLE",
+      "url": "https://youtube.com/shorts/mH9dh7aiRLE",
+      "episode": "2026-12-29-hits-2010s",
+      "kind": "mini",
+      "live": "2026-12-29T16:00:00.000Z"
+    },
+    {
+      "id": "vHbTg1qV6A0",
+      "url": "https://youtube.com/shorts/vHbTg1qV6A0",
+      "episode": "2026-12-29-hits-2010s",
+      "kind": "choices",
+      "live": "2026-12-29T20:00:00.000Z"
+    },
+    {
+      "id": "7vQ3RghUxcQ",
+      "url": "https://youtu.be/7vQ3RghUxcQ",
+      "episode": "2027-01-01-hits-2000s",
+      "kind": "long",
+      "live": "2027-01-01T16:00:00.000Z"
+    },
+    {
+      "id": "RxCdk7Mwhck",
+      "url": "https://youtube.com/shorts/RxCdk7Mwhck",
+      "episode": "2027-01-01-hits-2000s",
+      "kind": "mini",
+      "live": "2027-01-01T16:00:00.000Z"
+    },
+    {
+      "id": "96oKD9Gb4xU",
+      "url": "https://youtube.com/shorts/96oKD9Gb4xU",
+      "episode": "2027-01-01-hits-2000s",
+      "kind": "choices",
+      "live": "2027-01-01T20:00:00.000Z"
+    },
+    {
+      "id": "-v4RcweDJrI",
+      "url": "https://youtu.be/-v4RcweDJrI",
+      "episode": "2027-01-03-hits-90s",
+      "kind": "long",
+      "live": "2027-01-03T16:00:00.000Z"
+    },
+    {
+      "id": "YwyluqI9TjE",
+      "url": "https://youtube.com/shorts/YwyluqI9TjE",
+      "episode": "2027-01-03-hits-90s",
+      "kind": "mini",
+      "live": "2027-01-03T16:00:00.000Z"
+    },
+    {
+      "id": "NkDr5qi0jnc",
+      "url": "https://youtube.com/shorts/NkDr5qi0jnc",
+      "episode": "2027-01-03-hits-90s",
+      "kind": "choices",
+      "live": "2027-01-03T20:00:00.000Z"
+    }
+  ]
+}

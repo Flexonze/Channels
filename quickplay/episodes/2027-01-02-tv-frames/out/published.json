@@ -1,0 +1,53 @@
+{
+  "long": {
+    "id": "PE-EuQdlkk8",
+    "url": "https://youtu.be/PE-EuQdlkk8",
+    "uploadedAt": "2026-12-23T00:40:37.130Z",
+    "privacy": "private",
+    "publishAt": "2027-01-02T16:00:00.000Z",
+    "processed": true,
+    "thumbnail": "out/thumb.png",
+    "playlists": [
+      "Zoomed In Quizzes",
+      "Movie and TV Quizzes"
+    ]
+  },
+  "shorts": {
+    "mini": {
+      "id": "Kh1sGic7yds",
+      "url": "https://youtube.com/shorts/Kh1sGic7yds",
+      "uploadedAt": "2026-12-23T00:40:43.439Z",
+      "privacy": "private",
+      "publishAt": "2027-01-02T16:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-mini.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "real-or-fake": {
+      "id": "7vvNW1o0ZS0",
+      "url": "https://youtube.com/shorts/7vvNW1o0ZS0",
+      "uploadedAt": "2026-12-23T00:40:49.246Z",
+      "privacy": "private",
+      "publishAt": "2027-01-02T20:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-real-or-fake.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "choices": {
+      "id": "6KE5tREMwZA",
+      "url": "https://youtube.com/shorts/6KE5tREMwZA",
+      "uploadedAt": "2026-12-23T00:40:55.311Z",
+      "privacy": "private",
+      "publishAt": "2027-01-03T00:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-choices.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    }
+  }
+}

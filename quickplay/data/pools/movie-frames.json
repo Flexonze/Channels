@@ -1,0 +1,1163 @@
+{
+  "source": "filmgrab",
+  "from": [
+    "List of highest-grossing films",
+    "AFI's 100 Years...100 Movies"
+  ],
+  "built": "2026-11-30",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "avengers-endgame",
+      "answer": "Avengers: Endgame",
+      "tier": 1,
+      "wiki": "Avengers: Endgame",
+      "views": 844533,
+      "year": 2019
+    },
+    {
+      "id": "the-hunger-games",
+      "answer": "The Hunger Games",
+      "tier": 1,
+      "wiki": "The Hunger Games (film)",
+      "views": 567548,
+      "year": 2012
+    },
+    {
+      "id": "sinners",
+      "answer": "Sinners",
+      "tier": 1,
+      "wiki": "Sinners (2025 film)",
+      "views": 502169,
+      "year": 2025
+    },
+    {
+      "id": "rocky",
+      "answer": "Rocky",
+      "tier": 1,
+      "wiki": "Rocky",
+      "views": 495052,
+      "year": 1976
+    },
+    {
+      "id": "dune",
+      "answer": "Dune",
+      "tier": 1,
+      "wiki": "Dune (2021 film)",
+      "views": 466200,
+      "year": 2021
+    },
+    {
+      "id": "the-batman",
+      "answer": "The Batman",
+      "tier": 1,
+      "wiki": "The Batman (film)",
+      "views": 438739,
+      "year": 2022
+    },
+    {
+      "id": "casino-royale",
+      "answer": "Casino Royale",
+      "tier": 1,
+      "wiki": "Casino Royale (2006 film)",
+      "views": 394684,
+      "year": 2006
+    },
+    {
+      "id": "blade-runner",
+      "answer": "Blade Runner",
+      "tier": 1,
+      "wiki": "Blade Runner",
+      "views": 371790,
+      "year": 1982
+    },
+    {
+      "id": "oppenheimer",
+      "answer": "Oppenheimer",
+      "tier": 1,
+      "wiki": "Oppenheimer (film)",
+      "views": 370782,
+      "year": 2023
+    },
+    {
+      "id": "one-battle-after-another",
+      "answer": "One Battle After Another",
+      "tier": 1,
+      "wiki": "One Battle After Another",
+      "views": 366801,
+      "year": 2025
+    },
+    {
+      "id": "the-sixth-sense",
+      "answer": "The Sixth Sense",
+      "tier": 1,
+      "wiki": "The Sixth Sense",
+      "views": 363562,
+      "year": 1999
+    },
+    {
+      "id": "the-silence-of-the-lambs",
+      "answer": "The Silence of the Lambs",
+      "tier": 1,
+      "wiki": "The Silence of the Lambs (film)",
+      "views": 354306,
+      "year": 1991
+    },
+    {
+      "id": "the-godfather",
+      "answer": "The Godfather",
+      "tier": 1,
+      "wiki": "The Godfather",
+      "views": 336590,
+      "year": 1972
+    },
+    {
+      "id": "the-substance",
+      "answer": "The Substance",
+      "tier": 1,
+      "wiki": "The Substance",
+      "views": 324136,
+      "year": 2024
+    },
+    {
+      "id": "the-shawshank-redemption",
+      "answer": "The Shawshank Redemption",
+      "tier": 1,
+      "wiki": "The Shawshank Redemption",
+      "views": 322130,
+      "year": 1994
+    },
+    {
+      "id": "the-exorcist",
+      "answer": "The Exorcist",
+      "tier": 1,
+      "wiki": "The Exorcist",
+      "views": 319569,
+      "year": 1973
+    },
+    {
+      "id": "skyfall",
+      "answer": "Skyfall",
+      "tier": 1,
+      "wiki": "Skyfall",
+      "views": 313015,
+      "year": 2012
+    },
+    {
+      "id": "the-social-network",
+      "answer": "The Social Network",
+      "tier": 1,
+      "wiki": "The Social Network",
+      "views": 297344,
+      "year": 2010
+    },
+    {
+      "id": "no-country-for-old-men",
+      "answer": "No Country for Old Men",
+      "tier": 1,
+      "wiki": "No Country for Old Men",
+      "views": 288660,
+      "year": 2007
+    },
+    {
+      "id": "spider-man-no-way-home",
+      "answer": "Spider-Man: No Way Home",
+      "tier": 1,
+      "wiki": "Spider-Man: No Way Home",
+      "views": 282910,
+      "year": 2021
+    },
+    {
+      "id": "the-departed",
+      "answer": "The Departed",
+      "tier": 1,
+      "wiki": "The Departed",
+      "views": 277457,
+      "year": 2006
+    },
+    {
+      "id": "inglourious-basterds",
+      "answer": "Inglourious Basterds",
+      "tier": 1,
+      "wiki": "Inglourious Basterds",
+      "views": 272093,
+      "year": 2009
+    },
+    {
+      "id": "the-irishman",
+      "answer": "The Irishman",
+      "tier": 1,
+      "wiki": "The Irishman",
+      "views": 262679,
+      "year": 2019
+    },
+    {
+      "id": "anora",
+      "answer": "Anora",
+      "tier": 1,
+      "wiki": "Anora",
+      "views": 256122,
+      "year": 2024
+    },
+    {
+      "id": "the-revenant",
+      "answer": "The Revenant",
+      "tier": 1,
+      "wiki": "The Revenant (2015 film)",
+      "views": 252984,
+      "year": 2015
+    },
+    {
+      "id": "the-wizard-of-oz",
+      "answer": "The Wizard of Oz",
+      "tier": 1,
+      "wiki": "The Wizard of Oz",
+      "views": 252616,
+      "year": 1939
+    },
+    {
+      "id": "titanic",
+      "answer": "Titanic",
+      "tier": 1,
+      "wiki": "Titanic (1997 film)",
+      "views": 249821,
+      "year": 1997
+    },
+    {
+      "id": "good-will-hunting",
+      "answer": "Good Will Hunting",
+      "tier": 1,
+      "wiki": "Good Will Hunting",
+      "views": 238199,
+      "year": 1997
+    },
+    {
+      "id": "a-few-good-men",
+      "answer": "A Few Good Men",
+      "tier": 1,
+      "wiki": "A Few Good Men",
+      "views": 237979,
+      "year": 1992
+    },
+    {
+      "id": "pulp-fiction",
+      "answer": "Pulp Fiction",
+      "tier": 1,
+      "wiki": "Pulp Fiction",
+      "views": 237275,
+      "year": 1994
+    },
+    {
+      "id": "the-dark-knight",
+      "answer": "The Dark Knight",
+      "tier": 1,
+      "wiki": "The Dark Knight",
+      "views": 236805,
+      "year": 2008
+    },
+    {
+      "id": "get-out",
+      "answer": "Get Out",
+      "tier": 1,
+      "wiki": "Get Out",
+      "views": 234127,
+      "year": 2017
+    },
+    {
+      "id": "avatar",
+      "answer": "Avatar",
+      "tier": 1,
+      "wiki": "Avatar (2009 film)",
+      "views": 228515,
+      "year": 2009
+    },
+    {
+      "id": "2001-a-space-odyssey",
+      "answer": "2001: A Space Odyssey",
+      "tier": 1,
+      "wiki": "2001: A Space Odyssey",
+      "views": 226022,
+      "year": 1968
+    },
+    {
+      "id": "a-clockwork-orange",
+      "answer": "A Clockwork Orange",
+      "tier": 1,
+      "wiki": "A Clockwork Orange (film)",
+      "views": 225975,
+      "year": 1971
+    },
+    {
+      "id": "arrival",
+      "answer": "Arrival",
+      "tier": 1,
+      "wiki": "Arrival (film)",
+      "views": 222936,
+      "year": 2016
+    },
+    {
+      "id": "inception",
+      "answer": "Inception",
+      "tier": 1,
+      "wiki": "Inception",
+      "views": 222755,
+      "year": 2010
+    },
+    {
+      "id": "gladiator",
+      "answer": "Gladiator",
+      "tier": 1,
+      "wiki": "Gladiator (2000 film)",
+      "views": 221703,
+      "year": 2000
+    },
+    {
+      "id": "ghostbusters",
+      "answer": "Ghostbusters",
+      "tier": 1,
+      "wiki": "Ghostbusters",
+      "views": 221641,
+      "year": 1984
+    },
+    {
+      "id": "the-green-mile",
+      "answer": "The Green Mile",
+      "tier": 1,
+      "wiki": "The Green Mile (film)",
+      "views": 220398,
+      "year": 1999
+    },
+    {
+      "id": "everything-everywhere-all-at-once",
+      "answer": "Everything Everywhere All at Once",
+      "tier": 2,
+      "wiki": "Everything Everywhere All at Once",
+      "views": 217577,
+      "year": 2022
+    },
+    {
+      "id": "top-gun-maverick",
+      "answer": "Top Gun: Maverick",
+      "tier": 2,
+      "wiki": "Top Gun: Maverick",
+      "views": 216126,
+      "year": 2022
+    },
+    {
+      "id": "apocalypse-now",
+      "answer": "Apocalypse Now",
+      "tier": 2,
+      "wiki": "Apocalypse Now",
+      "views": 210540,
+      "year": 1979
+    },
+    {
+      "id": "the-graduate",
+      "answer": "The Graduate",
+      "tier": 2,
+      "wiki": "The Graduate",
+      "views": 208763,
+      "year": 1967
+    },
+    {
+      "id": "forrest-gump",
+      "answer": "Forrest Gump",
+      "tier": 2,
+      "wiki": "Forrest Gump",
+      "views": 206721,
+      "year": 1994
+    },
+    {
+      "id": "the-avengers",
+      "answer": "The Avengers",
+      "tier": 2,
+      "wiki": "The Avengers (2012 film)",
+      "views": 204804,
+      "year": 2012
+    },
+    {
+      "id": "gone-with-the-wind",
+      "answer": "Gone with the Wind",
+      "tier": 2,
+      "wiki": "Gone with the Wind (film)",
+      "views": 203730,
+      "year": 1939
+    },
+    {
+      "id": "one-flew-over-the-cuckoo-s-nest",
+      "answer": "One Flew Over the Cuckoo's Nest",
+      "tier": 2,
+      "wiki": "One Flew Over the Cuckoo's Nest (film)",
+      "views": 200760,
+      "year": 1975
+    },
+    {
+      "id": "there-will-be-blood",
+      "answer": "There Will Be Blood",
+      "tier": 2,
+      "wiki": "There Will Be Blood",
+      "views": 199588,
+      "year": 2007
+    },
+    {
+      "id": "harry-potter-and-the-philosopher-s-stone",
+      "answer": "Harry Potter and the Philosopher's Stone",
+      "tier": 2,
+      "wiki": "Harry Potter and the Philosopher's Stone (film)",
+      "views": 199356,
+      "year": 2001
+    },
+    {
+      "id": "psycho",
+      "answer": "Psycho",
+      "tier": 2,
+      "wiki": "Psycho (1960 film)",
+      "views": 198048,
+      "year": 1960
+    },
+    {
+      "id": "back-to-the-future",
+      "answer": "Back to the Future",
+      "tier": 2,
+      "wiki": "Back to the Future",
+      "views": 194849,
+      "year": 1985
+    },
+    {
+      "id": "goodfellas",
+      "answer": "Goodfellas",
+      "tier": 2,
+      "wiki": "Goodfellas",
+      "views": 192901,
+      "year": 1990
+    },
+    {
+      "id": "the-banshees-of-inisherin",
+      "answer": "The Banshees of Inisherin",
+      "tier": 2,
+      "wiki": "The Banshees of Inisherin",
+      "views": 191044,
+      "year": 2022
+    },
+    {
+      "id": "a-beautiful-mind",
+      "answer": "A Beautiful Mind",
+      "tier": 2,
+      "wiki": "A Beautiful Mind",
+      "views": 186656,
+      "year": 2001
+    },
+    {
+      "id": "killers-of-the-flower-moon",
+      "answer": "Killers of the Flower Moon",
+      "tier": 2,
+      "wiki": "Killers of the Flower Moon",
+      "views": 186456,
+      "year": 2023
+    },
+    {
+      "id": "f1",
+      "answer": "F1",
+      "tier": 2,
+      "wiki": "F1 (film)",
+      "views": 186185,
+      "year": 2025
+    },
+    {
+      "id": "wicked",
+      "answer": "Wicked",
+      "tier": 2,
+      "wiki": "Wicked (2024 film)",
+      "views": 184600,
+      "year": 2024
+    },
+    {
+      "id": "top-gun",
+      "answer": "Top Gun",
+      "tier": 2,
+      "wiki": "Top Gun",
+      "views": 183172,
+      "year": 1986
+    },
+    {
+      "id": "parasite",
+      "answer": "Parasite",
+      "tier": 2,
+      "wiki": "Parasite (2019 film)",
+      "views": 182293,
+      "year": 2019
+    },
+    {
+      "id": "whiplash",
+      "answer": "Whiplash",
+      "tier": 2,
+      "wiki": "Whiplash (2014 film)",
+      "views": 181662,
+      "year": 2014
+    },
+    {
+      "id": "iron-man",
+      "answer": "Iron Man",
+      "tier": 2,
+      "wiki": "Iron Man (2008 film)",
+      "views": 178978,
+      "year": 2008
+    },
+    {
+      "id": "barry-lyndon",
+      "answer": "Barry Lyndon",
+      "tier": 2,
+      "wiki": "Barry Lyndon",
+      "views": 175022,
+      "year": 1975
+    },
+    {
+      "id": "the-sound-of-music",
+      "answer": "The Sound of Music",
+      "tier": 2,
+      "wiki": "The Sound of Music (film)",
+      "views": 174332,
+      "year": 1965
+    },
+    {
+      "id": "poor-things",
+      "answer": "Poor Things",
+      "tier": 2,
+      "wiki": "Poor Things (film)",
+      "views": 173957,
+      "year": 2023
+    },
+    {
+      "id": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "answer": "The Lord of the Rings: The Fellowship of the Ring",
+      "tier": 2,
+      "wiki": "The Lord of the Rings: The Fellowship of the Ring",
+      "views": 172423,
+      "year": 2001
+    },
+    {
+      "id": "schindler-s-list",
+      "answer": "Schindler's List",
+      "tier": 2,
+      "wiki": "Schindler's List",
+      "views": 171440,
+      "year": 1993
+    },
+    {
+      "id": "hacksaw-ridge",
+      "answer": "Hacksaw Ridge",
+      "tier": 2,
+      "wiki": "Hacksaw Ridge",
+      "views": 169715,
+      "year": 2016
+    },
+    {
+      "id": "the-wolf-of-wall-street",
+      "answer": "The Wolf of Wall Street",
+      "tier": 2,
+      "wiki": "The Wolf of Wall Street (2013 film)",
+      "views": 168854,
+      "year": 2013
+    },
+    {
+      "id": "terminator-2-judgment-day",
+      "answer": "Terminator 2: Judgment Day",
+      "tier": 2,
+      "wiki": "Terminator 2: Judgment Day",
+      "views": 168781,
+      "year": 1991
+    },
+    {
+      "id": "taxi-driver",
+      "answer": "Taxi Driver",
+      "tier": 2,
+      "wiki": "Taxi Driver",
+      "views": 168487,
+      "year": 1976
+    },
+    {
+      "id": "zootopia-2",
+      "answer": "Zootopia 2",
+      "tier": 2,
+      "wiki": "Zootopia 2",
+      "views": 168122,
+      "year": 2025
+    },
+    {
+      "id": "saving-private-ryan",
+      "answer": "Saving Private Ryan",
+      "tier": 2,
+      "wiki": "Saving Private Ryan",
+      "views": 166593,
+      "year": 1998
+    },
+    {
+      "id": "dunkirk",
+      "answer": "Dunkirk",
+      "tier": 2,
+      "wiki": "Dunkirk (2017 film)",
+      "views": 166168,
+      "year": 2017
+    },
+    {
+      "id": "jurassic-park",
+      "answer": "Jurassic Park",
+      "tier": 2,
+      "wiki": "Jurassic Park",
+      "views": 165353,
+      "year": 1993
+    },
+    {
+      "id": "brokeback-mountain",
+      "answer": "Brokeback Mountain",
+      "tier": 2,
+      "wiki": "Brokeback Mountain",
+      "views": 165180,
+      "year": 2005
+    },
+    {
+      "id": "moonlight",
+      "answer": "Moonlight",
+      "tier": 2,
+      "wiki": "Moonlight (2016 film)",
+      "views": 164680,
+      "year": 2016
+    },
+    {
+      "id": "the-lion-king",
+      "answer": "The Lion King",
+      "tier": 2,
+      "wiki": "The Lion King",
+      "views": 162684,
+      "year": 1994
+    },
+    {
+      "id": "grease",
+      "answer": "Grease",
+      "tier": 2,
+      "wiki": "Grease (film)",
+      "views": 160935,
+      "year": 1978
+    },
+    {
+      "id": "lawrence-of-arabia",
+      "answer": "Lawrence of Arabia",
+      "tier": 2,
+      "wiki": "Lawrence of Arabia (film)",
+      "views": 159819,
+      "year": 1962
+    },
+    {
+      "id": "casablanca",
+      "answer": "Casablanca",
+      "tier": 3,
+      "wiki": "Casablanca (film)",
+      "views": 159696,
+      "year": 1942
+    },
+    {
+      "id": "birdman",
+      "answer": "Birdman",
+      "tier": 3,
+      "wiki": "Birdman (film)",
+      "views": 159334,
+      "year": 2014
+    },
+    {
+      "id": "it-s-a-wonderful-life",
+      "answer": "It's a Wonderful Life",
+      "tier": 3,
+      "wiki": "It's a Wonderful Life",
+      "views": 156929,
+      "year": 1946
+    },
+    {
+      "id": "django-unchained",
+      "answer": "Django Unchained",
+      "tier": 3,
+      "wiki": "Django Unchained",
+      "views": 156180,
+      "year": 2012
+    },
+    {
+      "id": "barbie",
+      "answer": "Barbie",
+      "tier": 3,
+      "wiki": "Barbie (film)",
+      "views": 154532,
+      "year": 2023
+    },
+    {
+      "id": "american-beauty",
+      "answer": "American Beauty",
+      "tier": 3,
+      "wiki": "American Beauty (1999 film)",
+      "views": 152015,
+      "year": 1999
+    },
+    {
+      "id": "fargo",
+      "answer": "Fargo",
+      "tier": 3,
+      "wiki": "Fargo (1996 film)",
+      "views": 151912,
+      "year": 1996
+    },
+    {
+      "id": "citizen-kane",
+      "answer": "Citizen Kane",
+      "tier": 3,
+      "wiki": "Citizen Kane",
+      "views": 151594,
+      "year": 1941
+    },
+    {
+      "id": "shrek",
+      "answer": "Shrek",
+      "tier": 3,
+      "wiki": "Shrek",
+      "views": 151025,
+      "year": 2001
+    },
+    {
+      "id": "joker",
+      "answer": "Joker",
+      "tier": 3,
+      "wiki": "Joker (2019 film)",
+      "views": 150302,
+      "year": 2019
+    },
+    {
+      "id": "jaws",
+      "answer": "Jaws",
+      "tier": 3,
+      "wiki": "Jaws (film)",
+      "views": 149780,
+      "year": 1975
+    },
+    {
+      "id": "silver-linings-playbook",
+      "answer": "Silver Linings Playbook",
+      "tier": 3,
+      "wiki": "Silver Linings Playbook",
+      "views": 149167,
+      "year": 2012
+    },
+    {
+      "id": "the-deer-hunter",
+      "answer": "The Deer Hunter",
+      "tier": 3,
+      "wiki": "The Deer Hunter",
+      "views": 145297,
+      "year": 1978
+    },
+    {
+      "id": "life-of-pi",
+      "answer": "Life of Pi",
+      "tier": 3,
+      "wiki": "Life of Pi (film)",
+      "views": 145236,
+      "year": 2012
+    },
+    {
+      "id": "jojo-rabbit",
+      "answer": "Jojo Rabbit",
+      "tier": 3,
+      "wiki": "Jojo Rabbit",
+      "views": 144780,
+      "year": 2019
+    },
+    {
+      "id": "guardians-of-the-galaxy",
+      "answer": "Guardians of the Galaxy",
+      "tier": 3,
+      "wiki": "Guardians of the Galaxy (film)",
+      "views": 143405,
+      "year": 2014
+    },
+    {
+      "id": "black-panther",
+      "answer": "Black Panther",
+      "tier": 3,
+      "wiki": "Black Panther (film)",
+      "views": 142141,
+      "year": 2018
+    },
+    {
+      "id": "toy-story-3",
+      "answer": "Toy Story 3",
+      "tier": 3,
+      "wiki": "Toy Story 3",
+      "views": 141520,
+      "year": 2010
+    },
+    {
+      "id": "argo",
+      "answer": "Argo",
+      "tier": 3,
+      "wiki": "Argo (2012 film)",
+      "views": 141375,
+      "year": 2012
+    },
+    {
+      "id": "captain-america-civil-war",
+      "answer": "Captain America: Civil War",
+      "tier": 3,
+      "wiki": "Captain America: Civil War",
+      "views": 139856,
+      "year": 2016
+    },
+    {
+      "id": "e-t-the-extra-terrestrial",
+      "answer": "E.T. the Extra-Terrestrial",
+      "tier": 3,
+      "wiki": "E.T. the Extra-Terrestrial",
+      "views": 138945,
+      "year": 1982
+    },
+    {
+      "id": "the-martian",
+      "answer": "The Martian",
+      "tier": 3,
+      "wiki": "The Martian (film)",
+      "views": 137998,
+      "year": 2015
+    },
+    {
+      "id": "north-by-northwest",
+      "answer": "North by Northwest",
+      "tier": 3,
+      "wiki": "North by Northwest",
+      "views": 137240,
+      "year": 1959
+    },
+    {
+      "id": "raiders-of-the-lost-ark",
+      "answer": "Raiders of the Lost Ark",
+      "tier": 3,
+      "wiki": "Raiders of the Lost Ark",
+      "views": 134719,
+      "year": 1981
+    },
+    {
+      "id": "fatal-attraction",
+      "answer": "Fatal Attraction",
+      "tier": 3,
+      "wiki": "Fatal Attraction",
+      "views": 134519,
+      "year": 1987
+    },
+    {
+      "id": "batman",
+      "answer": "Batman",
+      "tier": 3,
+      "wiki": "Batman (1989 film)",
+      "views": 134514,
+      "year": 1989
+    },
+    {
+      "id": "logan",
+      "answer": "Logan",
+      "tier": 3,
+      "wiki": "Logan (film)",
+      "views": 134391,
+      "year": 2017
+    },
+    {
+      "id": "spider-man",
+      "answer": "Spider-Man",
+      "tier": 3,
+      "wiki": "Spider-Man (2002 film)",
+      "views": 134257,
+      "year": 2002
+    },
+    {
+      "id": "black-swan",
+      "answer": "Black Swan",
+      "tier": 3,
+      "wiki": "Black Swan (film)",
+      "views": 132585,
+      "year": 2010
+    },
+    {
+      "id": "the-grand-budapest-hotel",
+      "answer": "The Grand Budapest Hotel",
+      "tier": 3,
+      "wiki": "The Grand Budapest Hotel",
+      "views": 130519,
+      "year": 2014
+    },
+    {
+      "id": "frozen",
+      "answer": "Frozen",
+      "tier": 3,
+      "wiki": "Frozen (2013 film)",
+      "views": 130281,
+      "year": 2013
+    },
+    {
+      "id": "star-wars-the-force-awakens",
+      "answer": "Star Wars: The Force Awakens",
+      "tier": 3,
+      "wiki": "Star Wars: The Force Awakens",
+      "views": 128920,
+      "year": 2015
+    },
+    {
+      "id": "12-years-a-slave",
+      "answer": "12 Years a Slave",
+      "tier": 3,
+      "wiki": "12 Years a Slave (film)",
+      "views": 126873,
+      "year": 2013
+    },
+    {
+      "id": "gangs-of-new-york",
+      "answer": "Gangs of New York",
+      "tier": 3,
+      "wiki": "Gangs of New York",
+      "views": 126154,
+      "year": 2002
+    },
+    {
+      "id": "12-angry-men",
+      "answer": "12 Angry Men",
+      "tier": 3,
+      "wiki": "12 Angry Men",
+      "views": 125897,
+      "year": 1957
+    },
+    {
+      "id": "mary-poppins",
+      "answer": "Mary Poppins",
+      "tier": 3,
+      "wiki": "Mary Poppins (film)",
+      "views": 121173,
+      "year": 1964
+    },
+    {
+      "id": "the-imitation-game",
+      "answer": "The Imitation Game",
+      "tier": 3,
+      "wiki": "The Imitation Game",
+      "views": 120642,
+      "year": 2014
+    },
+    {
+      "id": "man-of-steel",
+      "answer": "Man of Steel",
+      "tier": 3,
+      "wiki": "Man of Steel (film)",
+      "views": 120581,
+      "year": 2013
+    },
+    {
+      "id": "call-me-by-your-name",
+      "answer": "Call Me by Your Name",
+      "tier": 3,
+      "wiki": "Call Me by Your Name (film)",
+      "views": 118147,
+      "year": 2017
+    },
+    {
+      "id": "little-women",
+      "answer": "Little Women",
+      "tier": 3,
+      "wiki": "Little Women (2019 film)",
+      "views": 117533,
+      "year": 2019
+    },
+    {
+      "id": "goldfinger",
+      "answer": "Goldfinger",
+      "tier": 4,
+      "wiki": "Goldfinger (film)",
+      "views": 117423,
+      "year": 1964
+    },
+    {
+      "id": "les-miserables",
+      "answer": "Les Misérables",
+      "tier": 4,
+      "wiki": "Les Misérables (2012 film)",
+      "views": 117343,
+      "year": 2012
+    },
+    {
+      "id": "the-curious-case-of-benjamin-button",
+      "answer": "The Curious Case of Benjamin Button",
+      "tier": 4,
+      "wiki": "The Curious Case of Benjamin Button (film)",
+      "views": 115682,
+      "year": 2008
+    },
+    {
+      "id": "captain-marvel",
+      "answer": "Captain Marvel",
+      "tier": 4,
+      "wiki": "Captain Marvel (film)",
+      "views": 115515,
+      "year": 2019
+    },
+    {
+      "id": "braveheart",
+      "answer": "Braveheart",
+      "tier": 4,
+      "wiki": "Braveheart",
+      "views": 115362,
+      "year": 1995
+    },
+    {
+      "id": "zero-dark-thirty",
+      "answer": "Zero Dark Thirty",
+      "tier": 4,
+      "wiki": "Zero Dark Thirty",
+      "views": 114128,
+      "year": 2012
+    },
+    {
+      "id": "beauty-and-the-beast",
+      "answer": "Beauty and the Beast",
+      "tier": 4,
+      "wiki": "Beauty and the Beast (1991 film)",
+      "views": 112398,
+      "year": 1991
+    },
+    {
+      "id": "1917",
+      "answer": "1917",
+      "tier": 4,
+      "wiki": "1917 (2019 film)",
+      "views": 112222,
+      "year": 2019
+    },
+    {
+      "id": "rain-man",
+      "answer": "Rain Man",
+      "tier": 4,
+      "wiki": "Rain Man",
+      "views": 112007,
+      "year": 1988
+    },
+    {
+      "id": "the-blind-side",
+      "answer": "The Blind Side",
+      "tier": 4,
+      "wiki": "The Blind Side (film)",
+      "views": 111776,
+      "year": 2009
+    },
+    {
+      "id": "harry-potter-and-the-deathly-hallows-part-2",
+      "answer": "Harry Potter and the Deathly Hallows – Part 2",
+      "tier": 4,
+      "wiki": "Harry Potter and the Deathly Hallows – Part 2",
+      "views": 111765,
+      "year": 2011
+    },
+    {
+      "id": "suicide-squad",
+      "answer": "Suicide Squad",
+      "tier": 4,
+      "wiki": "Suicide Squad (2016 film)",
+      "views": 111220,
+      "year": 2016
+    },
+    {
+      "id": "moulin-rouge",
+      "answer": "Moulin Rouge!",
+      "tier": 4,
+      "wiki": "Moulin Rouge!",
+      "views": 111077,
+      "year": 2001
+    },
+    {
+      "id": "transformers",
+      "answer": "Transformers",
+      "tier": 4,
+      "wiki": "Transformers (film)",
+      "views": 110255,
+      "year": 2007
+    },
+    {
+      "id": "jurassic-world",
+      "answer": "Jurassic World",
+      "tier": 4,
+      "wiki": "Jurassic World",
+      "views": 108629,
+      "year": 2015
+    },
+    {
+      "id": "her",
+      "answer": "Her",
+      "tier": 4,
+      "wiki": "Her (2013 film)",
+      "views": 108427,
+      "year": 2013
+    },
+    {
+      "id": "l-a-confidential",
+      "answer": "L.A. Confidential",
+      "tier": 4,
+      "wiki": "L.A. Confidential (film)",
+      "views": 106722,
+      "year": 1997
+    },
+    {
+      "id": "thor",
+      "answer": "Thor",
+      "tier": 4,
+      "wiki": "Thor (film)",
+      "views": 105731,
+      "year": 2011
+    },
+    {
+      "id": "the-fugitive",
+      "answer": "The Fugitive",
+      "tier": 4,
+      "wiki": "The Fugitive (1993 film)",
+      "views": 105628,
+      "year": 1993
+    },
+    {
+      "id": "jerry-maguire",
+      "answer": "Jerry Maguire",
+      "tier": 4,
+      "wiki": "Jerry Maguire",
+      "views": 103497,
+      "year": 1996
+    },
+    {
+      "id": "slumdog-millionaire",
+      "answer": "Slumdog Millionaire",
+      "tier": 4,
+      "wiki": "Slumdog Millionaire",
+      "views": 102926,
+      "year": 2008
+    },
+    {
+      "id": "aladdin",
+      "answer": "Aladdin",
+      "tier": 4,
+      "wiki": "Aladdin (1992 Disney film)",
+      "views": 102435,
+      "year": 1992
+    },
+    {
+      "id": "a-star-is-born",
+      "answer": "A Star Is Born",
+      "tier": 4,
+      "wiki": "A Star Is Born (2018 film)",
+      "views": 102042,
+      "year": 2018
+    },
+    {
+      "id": "moneyball",
+      "answer": "Moneyball",
+      "tier": 4,
+      "wiki": "Moneyball (film)",
+      "views": 101973,
+      "year": 2011
+    }
+  ]
+}

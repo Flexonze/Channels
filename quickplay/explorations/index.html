@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quickplay design directions</title>
+<style>
+  :root { --bg: #17161a; --ink: #ece8e1; --mute: #9a948a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width: 1680px; margin: 0 auto; padding: 32px 28px 80px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 48px 0 12px; }
+  p { color: var(--mute); margin: 0 0 16px; max-width: 900px; }
+  .grid { display: grid; gap: 12px; }
+  .g4 { grid-template-columns: repeat(4, 1fr); }
+  .row-label { font-weight: 600; margin: 24px 0 8px; color: var(--ink); }
+  figure { margin: 0; }
+  figcaption { color: var(--mute); font-size: 13px; margin-top: 4px; }
+  img, video { width: 100%; display: block; border-radius: 6px; background: #000; }
+  .shorts img { aspect-ratio: 9 / 16; object-fit: cover; }
+  .dir { display: grid; grid-template-columns: 3fr 1fr; gap: 16px; align-items: start; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Quickplay, four directions</h1>
+  <p>Same content in every direction so only the design changes. Click any image to open it full size. Each direction also has an 8 second clip of one logo question: enter, timer, reveal, exit.</p>
+
+  <h2>Motion</h2>
+  <div class="grid g4">
+    <figure><video src="renders/A/logo-sequence.mp4" autoplay muted loop playsinline></video><figcaption>A · Lobby</figcaption></figure>
+    <figure><video src="renders/B/logo-sequence.mp4" autoplay muted loop playsinline></video><figcaption>B · Sticker</figcaption></figure>
+    <figure><video src="renders/C/logo-sequence.mp4" autoplay muted loop playsinline></video><figcaption>C · Broadsheet</figcaption></figure>
+    <figure><video src="renders/D/logo-sequence.mp4" autoplay muted loop playsinline></video><figcaption>D · Gummy</figcaption></figure>
+  </div>
+
+  <h2>Side by side</h2>
+  <div id="compare"></div>
+
+  <h2>Full boards</h2>
+  <div id="boards"></div>
+</main>
+<script>
+  const dirs = [['A', 'Lobby'], ['B', 'Sticker'], ['C', 'Broadsheet'], ['D', 'Gummy']];
+  const rows = [
+    ['intro', 'Intro'],
+    ['logo-question', 'Logo quiz, question'],
+    ['logo-answer', 'Logo quiz, answer'],
+    ['game', 'Game from screenshots'],
+    ['emoji', 'Movie from emoji, timer almost out'],
+    ['thumb', 'Thumbnail'],
+    ['short', 'Short, question'],
+    ['short-end', 'Short, end card'],
+  ];
+  const fig = (src, cap) => `<figure><a href="${src}" target="_blank"><img src="${src}" loading="lazy"></a><figcaption>${cap}</figcaption></figure>`;
+  document.getElementById('compare').innerHTML = rows.map(([file, label]) =>
+    `<div class="row-label">${label}</div><div class="grid g4 ${file.startsWith('short') ? 'shorts' : ''}">` +
+    dirs.map(([id, name]) => fig(`renders/${id}/${file}.png`, `${id} · ${name}`)).join('') + '</div>'
+  ).join('');
+  document.getElementById('boards').innerHTML = dirs.map(([id, name]) =>
+    `<div class="row-label">${id} · ${name}</div>` + fig(`renders/${id}/board.png`, '')
+  ).join('');
+</script>
+</body>
+</html>

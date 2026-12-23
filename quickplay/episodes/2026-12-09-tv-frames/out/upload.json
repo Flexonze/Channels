@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-09-tv-frames",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "8:55",
+    "title": "Guess the TV Show from a Scene | 36 Shows from Easy to Impossible",
+    "titleOptions": [
+      "Guess the TV Show from a Scene | 36 Shows from Easy to Impossible",
+      "TV Show Quiz: Name 36 Series from a Single Screenshot",
+      "Can You Name the TV Show from One Scene? 36 Shows, Easy to Impossible"
+    ],
+    "description": "Thirty-six TV shows, each shown in three scenes, hardest first. It starts with sitcoms and streaming hits most people have watched and ends with classics from decades ago. Keep score and try to name each one from the first scene.\n\nChapters\n0:00 Level 1: Easy\n2:08 Level 2: Medium\n4:15 Level 3: Hard\n6:53 Level 4: Impossible\n8:27 How did you do?\n\nCredits\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Funkorama\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nEpisode stills via TVmaze. Shows and stills belong to their networks and studios and are shown for quiz purposes.",
+    "tags": [
+      "guess the tv show",
+      "tv show quiz",
+      "tv quiz",
+      "guess the show",
+      "tv trivia",
+      "sitcom quiz",
+      "netflix quiz",
+      "hbo quiz",
+      "tv series quiz",
+      "screenshot quiz",
+      "picture quiz",
+      "easy to impossible quiz",
+      "quiz game"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 36 shows did you name? Drop your score, and the one you got from the very first scene."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:57",
+    "title": "5 TV shows, 3 scenes each. How many can you name? #shorts",
+    "description": "Five TV shows, the hardest scene first. How many did you get? #tvshows #quiz #trivia\n\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nEpisode stills via TVmaze. Shows and stills belong to their networks and studios and are shown for quiz purposes.",
+    "tags": [
+      "guess the tv show",
+      "tv show quiz",
+      "tv quiz",
+      "guess the show",
+      "tv trivia",
+      "sitcom quiz",
+      "netflix quiz",
+      "hbo quiz",
+      "tv series quiz",
+      "screenshot quiz",
+      "picture quiz",
+      "easy to impossible quiz",
+      "quiz game"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

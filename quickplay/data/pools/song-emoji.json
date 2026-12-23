@@ -1,0 +1,1282 @@
+{
+  "source": "fluent",
+  "from": [
+    "List of best-selling singles",
+    "List of Spotify streaming records"
+  ],
+  "built": "2026-12-11",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "flower-in-a-hurricane",
+      "answer": "Flower in a Hurricane",
+      "tier": 1,
+      "wiki": "Flower in a Hurricane",
+      "views": 160222
+    },
+    {
+      "id": "all-i-want-for-christmas-is-you",
+      "answer": "All I Want for Christmas Is You",
+      "tier": 1,
+      "wiki": "All I Want for Christmas Is You",
+      "views": 109973,
+      "year": 1994
+    },
+    {
+      "id": "last-christmas",
+      "answer": "Last Christmas",
+      "tier": 1,
+      "wiki": "Last Christmas",
+      "views": 95356,
+      "year": 1984
+    },
+    {
+      "id": "we-are-the-world",
+      "answer": "We Are the World",
+      "tier": 1,
+      "wiki": "We Are the World",
+      "views": 93189,
+      "year": 1985
+    },
+    {
+      "id": "bohemian-rhapsody",
+      "answer": "Bohemian Rhapsody",
+      "tier": 1,
+      "wiki": "Bohemian Rhapsody",
+      "views": 79872,
+      "year": 1975
+    },
+    {
+      "id": "mr-brightside",
+      "answer": "Mr. Brightside",
+      "tier": 1,
+      "wiki": "Mr. Brightside",
+      "views": 61350,
+      "year": 2003
+    },
+    {
+      "id": "iris",
+      "answer": "Iris",
+      "tier": 1,
+      "wiki": "Iris (song)",
+      "views": 56453,
+      "year": 1998
+    },
+    {
+      "id": "billie-jean",
+      "answer": "Billie Jean",
+      "tier": 1,
+      "wiki": "Billie Jean",
+      "views": 54985,
+      "year": 1982
+    },
+    {
+      "id": "rockin-around-the-christmas-tree",
+      "answer": "Rockin' Around the Christmas Tree",
+      "tier": 1,
+      "wiki": "Rockin' Around the Christmas Tree",
+      "views": 49541,
+      "year": 1958
+    },
+    {
+      "id": "white-christmas",
+      "answer": "White Christmas",
+      "tier": 1,
+      "wiki": "White Christmas (song)",
+      "views": 47602,
+      "year": 1942
+    },
+    {
+      "id": "smells-like-teen-spirit",
+      "answer": "Smells Like Teen Spirit",
+      "tier": 1,
+      "wiki": "Smells Like Teen Spirit",
+      "views": 44746,
+      "year": 1991
+    },
+    {
+      "id": "creep",
+      "answer": "Creep",
+      "tier": 1,
+      "wiki": "Creep (Radiohead song)",
+      "views": 42739,
+      "year": 1992
+    },
+    {
+      "id": "golden",
+      "answer": "Golden",
+      "tier": 1,
+      "wiki": "Golden (Huntrix song)",
+      "views": 42414,
+      "year": 2025
+    },
+    {
+      "id": "don-t-stop-believin",
+      "answer": "Don't Stop Believin'",
+      "tier": 1,
+      "wiki": "Don't Stop Believin'",
+      "views": 40742,
+      "year": 1981
+    },
+    {
+      "id": "take-on-me",
+      "answer": "Take On Me",
+      "tier": 1,
+      "wiki": "Take On Me",
+      "views": 37928,
+      "year": 1984
+    },
+    {
+      "id": "easy-on-me",
+      "answer": "Easy on Me",
+      "tier": 1,
+      "wiki": "Easy on Me",
+      "views": 36812,
+      "year": 2021
+    },
+    {
+      "id": "the-fate-of-ophelia",
+      "answer": "The Fate of Ophelia",
+      "tier": 1,
+      "wiki": "The Fate of Ophelia",
+      "views": 34788,
+      "year": 2025
+    },
+    {
+      "id": "call-me-maybe",
+      "answer": "Call Me Maybe",
+      "tier": 1,
+      "wiki": "Call Me Maybe",
+      "views": 32990,
+      "year": 2011
+    },
+    {
+      "id": "viva-la-vida",
+      "answer": "Viva la Vida",
+      "tier": 1,
+      "wiki": "Viva la Vida",
+      "views": 32543,
+      "year": 2008
+    },
+    {
+      "id": "apt",
+      "answer": "APT.",
+      "tier": 1,
+      "wiki": "APT. (song)",
+      "views": 32123,
+      "year": 2024
+    },
+    {
+      "id": "africa",
+      "answer": "Africa",
+      "tier": 1,
+      "wiki": "Africa (song)",
+      "views": 31963,
+      "year": 1982
+    },
+    {
+      "id": "die-with-a-smile",
+      "answer": "Die with a Smile",
+      "tier": 1,
+      "wiki": "Die with a Smile",
+      "views": 31894,
+      "year": 2024
+    },
+    {
+      "id": "blinding-lights",
+      "answer": "Blinding Lights",
+      "tier": 1,
+      "wiki": "Blinding Lights",
+      "views": 31029,
+      "year": 2019
+    },
+    {
+      "id": "sweet-child-o-mine",
+      "answer": "Sweet Child O' Mine",
+      "tier": 1,
+      "wiki": "Sweet Child o' Mine",
+      "views": 31007,
+      "year": 1987
+    },
+    {
+      "id": "lose-yourself",
+      "answer": "Lose Yourself",
+      "tier": 1,
+      "wiki": "Lose Yourself",
+      "views": 28465,
+      "year": 2002
+    },
+    {
+      "id": "every-breath-you-take",
+      "answer": "Every Breath You Take",
+      "tier": 1,
+      "wiki": "Every Breath You Take",
+      "views": 28217,
+      "year": 1983
+    },
+    {
+      "id": "my-heart-will-go-on",
+      "answer": "My Heart Will Go On",
+      "tier": 1,
+      "wiki": "My Heart Will Go On",
+      "views": 27961,
+      "year": 1997
+    },
+    {
+      "id": "blurred-lines",
+      "answer": "Blurred Lines",
+      "tier": 1,
+      "wiki": "Blurred Lines",
+      "views": 27856,
+      "year": 2013
+    },
+    {
+      "id": "wonderwall",
+      "answer": "Wonderwall",
+      "tier": 1,
+      "wiki": "Wonderwall",
+      "views": 26877,
+      "year": 1995
+    },
+    {
+      "id": "despacito",
+      "answer": "Despacito",
+      "tier": 1,
+      "wiki": "Despacito",
+      "views": 26067,
+      "year": 2017
+    },
+    {
+      "id": "uptown-funk",
+      "answer": "Uptown Funk",
+      "tier": 1,
+      "wiki": "Uptown Funk",
+      "views": 25666,
+      "year": 2014
+    },
+    {
+      "id": "ordinary",
+      "answer": "Ordinary",
+      "tier": 1,
+      "wiki": "Ordinary (Alex Warren song)",
+      "views": 25249,
+      "year": 2025
+    },
+    {
+      "id": "end-of-beginning",
+      "answer": "End of Beginning",
+      "tier": 1,
+      "wiki": "End of Beginning",
+      "views": 23702,
+      "year": 2022
+    },
+    {
+      "id": "see-you-again",
+      "answer": "See You Again",
+      "tier": 1,
+      "wiki": "See You Again",
+      "views": 23290,
+      "year": 2015
+    },
+    {
+      "id": "it-s-beginning-to-look-a-lot-like-christmas",
+      "answer": "It's Beginning to Look a Lot Like Christmas",
+      "tier": 1,
+      "wiki": "It's Beginning to Look a Lot Like Christmas",
+      "views": 23205,
+      "year": 1951
+    },
+    {
+      "id": "dreams",
+      "answer": "Dreams",
+      "tier": 1,
+      "wiki": "Dreams (Fleetwood Mac song)",
+      "views": 23022,
+      "year": 1977
+    },
+    {
+      "id": "jingle-bell-rock",
+      "answer": "Jingle Bell Rock",
+      "tier": 1,
+      "wiki": "Jingle Bell Rock",
+      "views": 23002,
+      "year": 1957
+    },
+    {
+      "id": "sugar-sugar",
+      "answer": "Sugar, Sugar",
+      "tier": 1,
+      "wiki": "Sugar, Sugar",
+      "views": 22535,
+      "year": 1969
+    },
+    {
+      "id": "i-will-always-love-you",
+      "answer": "I Will Always Love You",
+      "tier": 1,
+      "wiki": "I Will Always Love You (Whitney Houston recording)",
+      "views": 22254,
+      "year": 1992
+    },
+    {
+      "id": "happy",
+      "answer": "Happy",
+      "tier": 1,
+      "wiki": "Happy (Pharrell Williams song)",
+      "views": 21311,
+      "year": 2013
+    },
+    {
+      "id": "take-me-to-church",
+      "answer": "Take Me to Church",
+      "tier": 1,
+      "wiki": "Take Me to Church",
+      "views": 19913,
+      "year": 2013
+    },
+    {
+      "id": "in-the-end",
+      "answer": "In the End",
+      "tier": 1,
+      "wiki": "In the End",
+      "views": 19886,
+      "year": 2000
+    },
+    {
+      "id": "let-it-snow",
+      "answer": "Let It Snow",
+      "tier": 1,
+      "wiki": "Let It Snow! Let It Snow! Let It Snow!",
+      "views": 19825,
+      "year": 1945
+    },
+    {
+      "id": "this-is-america",
+      "answer": "This Is America",
+      "tier": 1,
+      "wiki": "This Is America",
+      "views": 19589,
+      "year": 2018
+    },
+    {
+      "id": "yellow",
+      "answer": "Yellow",
+      "tier": 1,
+      "wiki": "Yellow (Coldplay song)",
+      "views": 18685,
+      "year": 2000
+    },
+    {
+      "id": "tik-tok",
+      "answer": "Tik Tok",
+      "tier": 1,
+      "wiki": "Tik Tok (song)",
+      "views": 18667,
+      "year": 2009
+    },
+    {
+      "id": "wake-me-up",
+      "answer": "Wake Me Up",
+      "tier": 1,
+      "wiki": "Wake Me Up (Avicii song)",
+      "views": 18224,
+      "year": 2013
+    },
+    {
+      "id": "underneath-the-tree",
+      "answer": "Underneath the Tree",
+      "tier": 1,
+      "wiki": "Underneath the Tree",
+      "views": 18085,
+      "year": 2013
+    },
+    {
+      "id": "flowers",
+      "answer": "Flowers",
+      "tier": 2,
+      "wiki": "Flowers (Miley Cyrus song)",
+      "views": 17977,
+      "year": 2023
+    },
+    {
+      "id": "espresso",
+      "answer": "Espresso",
+      "tier": 2,
+      "wiki": "Espresso (song)",
+      "views": 17721,
+      "year": 2024
+    },
+    {
+      "id": "rolling-in-the-deep",
+      "answer": "Rolling in the Deep",
+      "tier": 2,
+      "wiki": "Rolling in the Deep",
+      "views": 17695,
+      "year": 2010
+    },
+    {
+      "id": "drivers-license",
+      "answer": "Drivers License",
+      "tier": 2,
+      "wiki": "Drivers License (song)",
+      "views": 17667,
+      "year": 2021
+    },
+    {
+      "id": "poker-face",
+      "answer": "Poker Face",
+      "tier": 2,
+      "wiki": "Poker Face (song)",
+      "views": 16936,
+      "year": 2008
+    },
+    {
+      "id": "shallow",
+      "answer": "Shallow",
+      "tier": 2,
+      "wiki": "Shallow (Lady Gaga and Bradley Cooper song)",
+      "views": 16760,
+      "year": 2018
+    },
+    {
+      "id": "sweater-weather",
+      "answer": "Sweater Weather",
+      "tier": 2,
+      "wiki": "Sweater Weather",
+      "views": 16439,
+      "year": 2012
+    },
+    {
+      "id": "it-s-the-most-wonderful-time-of-the-year",
+      "answer": "It's the Most Wonderful Time of the Year",
+      "tier": 2,
+      "wiki": "It's the Most Wonderful Time of the Year",
+      "views": 15936,
+      "year": 1963
+    },
+    {
+      "id": "shape-of-you",
+      "answer": "Shape of You",
+      "tier": 2,
+      "wiki": "Shape of You",
+      "views": 15882,
+      "year": 2017
+    },
+    {
+      "id": "good-4-u",
+      "answer": "Good 4 U",
+      "tier": 2,
+      "wiki": "Good 4 U",
+      "views": 15621,
+      "year": 2021
+    },
+    {
+      "id": "numb",
+      "answer": "Numb",
+      "tier": 2,
+      "wiki": "Numb (Linkin Park song)",
+      "views": 15286,
+      "year": 2003
+    },
+    {
+      "id": "birds-of-a-feather",
+      "answer": "Birds of a Feather",
+      "tier": 2,
+      "wiki": "Birds of a Feather (Billie Eilish song)",
+      "views": 15094,
+      "year": 2024
+    },
+    {
+      "id": "rock-around-the-clock",
+      "answer": "Rock Around the Clock",
+      "tier": 2,
+      "wiki": "Rock Around the Clock",
+      "views": 15085,
+      "year": 1954
+    },
+    {
+      "id": "dance-monkey",
+      "answer": "Dance Monkey",
+      "tier": 2,
+      "wiki": "Dance Monkey",
+      "views": 15065,
+      "year": 2019
+    },
+    {
+      "id": "candle-in-the-wind",
+      "answer": "Candle in the Wind",
+      "tier": 2,
+      "wiki": "Candle in the Wind 1997",
+      "views": 14808,
+      "year": 1997
+    },
+    {
+      "id": "back-to-friends",
+      "answer": "Back to Friends",
+      "tier": 2,
+      "wiki": "Back to Friends",
+      "views": 14704,
+      "year": 2024
+    },
+    {
+      "id": "radioactive",
+      "answer": "Radioactive",
+      "tier": 2,
+      "wiki": "Radioactive (Imagine Dragons song)",
+      "views": 14531,
+      "year": 2012
+    },
+    {
+      "id": "don-t-stop-me-now",
+      "answer": "Don't Stop Me Now",
+      "tier": 2,
+      "wiki": "Don't Stop Me Now",
+      "views": 14514,
+      "year": 1979
+    },
+    {
+      "id": "lollipop",
+      "answer": "Lollipop",
+      "tier": 2,
+      "wiki": "Lollipop (Lil Wayne song)",
+      "views": 14272,
+      "year": 2008
+    },
+    {
+      "id": "santa-tell-me",
+      "answer": "Santa Tell Me",
+      "tier": 2,
+      "wiki": "Santa Tell Me",
+      "views": 14269,
+      "year": 2014
+    },
+    {
+      "id": "without-me",
+      "answer": "Without Me",
+      "tier": 2,
+      "wiki": "Without Me (Eminem song)",
+      "views": 13748,
+      "year": 2002
+    },
+    {
+      "id": "girlfriend",
+      "answer": "Girlfriend",
+      "tier": 2,
+      "wiki": "Girlfriend (Avril Lavigne song)",
+      "views": 13418,
+      "year": 2007
+    },
+    {
+      "id": "bad-guy",
+      "answer": "Bad Guy",
+      "tier": 2,
+      "wiki": "Bad Guy (Billie Eilish song)",
+      "views": 13185,
+      "year": 2019
+    },
+    {
+      "id": "someone-you-loved",
+      "answer": "Someone You Loved",
+      "tier": 2,
+      "wiki": "Someone You Loved",
+      "views": 12114,
+      "year": 2018
+    },
+    {
+      "id": "sorry",
+      "answer": "Sorry",
+      "tier": 2,
+      "wiki": "Sorry (Justin Bieber song)",
+      "views": 12099,
+      "year": 2015
+    },
+    {
+      "id": "thank-u-next",
+      "answer": "Thank U, Next",
+      "tier": 2,
+      "wiki": "Thank U, Next (song)",
+      "views": 12075,
+      "year": 2018
+    },
+    {
+      "id": "the-scientist",
+      "answer": "The Scientist",
+      "tier": 2,
+      "wiki": "The Scientist (song)",
+      "views": 12068,
+      "year": 2002
+    },
+    {
+      "id": "just-the-way-you-are",
+      "answer": "Just the Way You Are",
+      "tier": 2,
+      "wiki": "Just the Way You Are (Bruno Mars song)",
+      "views": 12009,
+      "year": 2010
+    },
+    {
+      "id": "starboy",
+      "answer": "Starboy",
+      "tier": 2,
+      "wiki": "Starboy (song)",
+      "views": 11850,
+      "year": 2016
+    },
+    {
+      "id": "cruel-summer",
+      "answer": "Cruel Summer",
+      "tier": 2,
+      "wiki": "Cruel Summer (Taylor Swift song)",
+      "views": 11825,
+      "year": 2019
+    },
+    {
+      "id": "manchild",
+      "answer": "Manchild",
+      "tier": 2,
+      "wiki": "Manchild (Sabrina Carpenter song)",
+      "views": 11763,
+      "year": 2025
+    },
+    {
+      "id": "closer",
+      "answer": "Closer",
+      "tier": 2,
+      "wiki": "Closer (The Chainsmokers song)",
+      "views": 11715,
+      "year": 2016
+    },
+    {
+      "id": "beautiful-things",
+      "answer": "Beautiful Things",
+      "tier": 2,
+      "wiki": "Beautiful Things (Benson Boone song)",
+      "views": 11486,
+      "year": 2024
+    },
+    {
+      "id": "vampire",
+      "answer": "Vampire",
+      "tier": 2,
+      "wiki": "Vampire (Olivia Rodrigo song)",
+      "views": 11365,
+      "year": 2023
+    },
+    {
+      "id": "can-t-hold-us",
+      "answer": "Can't Hold Us",
+      "tier": 2,
+      "wiki": "Can't Hold Us",
+      "views": 11341,
+      "year": 2011
+    },
+    {
+      "id": "perfect",
+      "answer": "Perfect",
+      "tier": 2,
+      "wiki": "Perfect (Ed Sheeran song)",
+      "views": 11092,
+      "year": 2017
+    },
+    {
+      "id": "save-your-tears",
+      "answer": "Save Your Tears",
+      "tier": 2,
+      "wiki": "Save Your Tears",
+      "views": 10994,
+      "year": 2020
+    },
+    {
+      "id": "believer",
+      "answer": "Believer",
+      "tier": 2,
+      "wiki": "Believer (Imagine Dragons song)",
+      "views": 10936,
+      "year": 2017
+    },
+    {
+      "id": "look-what-you-made-me-do",
+      "answer": "Look What You Made Me Do",
+      "tier": 2,
+      "wiki": "Look What You Made Me Do",
+      "views": 10873,
+      "year": 2017
+    },
+    {
+      "id": "sunflower",
+      "answer": "Sunflower",
+      "tier": 2,
+      "wiki": "Sunflower (Post Malone and Swae Lee song)",
+      "views": 10639,
+      "year": 2018
+    },
+    {
+      "id": "snowman",
+      "answer": "Snowman",
+      "tier": 2,
+      "wiki": "Snowman (Sia song)",
+      "views": 10527,
+      "year": 2017
+    },
+    {
+      "id": "all-of-me",
+      "answer": "All of Me",
+      "tier": 2,
+      "wiki": "All of Me (John Legend song)",
+      "views": 10378,
+      "year": 2013
+    },
+    {
+      "id": "havana",
+      "answer": "Havana",
+      "tier": 2,
+      "wiki": "Havana (Camila Cabello song)",
+      "views": 10265,
+      "year": 2017
+    },
+    {
+      "id": "counting-stars",
+      "answer": "Counting Stars",
+      "tier": 2,
+      "wiki": "Counting Stars",
+      "views": 10226,
+      "year": 2013
+    },
+    {
+      "id": "please-please-please",
+      "answer": "Please Please Please",
+      "tier": 2,
+      "wiki": "Please Please Please (Sabrina Carpenter song)",
+      "views": 10224,
+      "year": 2024
+    },
+    {
+      "id": "the-night-we-met",
+      "answer": "The Night We Met",
+      "tier": 2,
+      "wiki": "The Night We Met",
+      "views": 10018,
+      "year": 2015
+    },
+    {
+      "id": "cold-heart",
+      "answer": "Cold Heart",
+      "tier": 2,
+      "wiki": "Cold Heart (Pnau remix)",
+      "views": 9885,
+      "year": 2021
+    },
+    {
+      "id": "senorita",
+      "answer": "Señorita",
+      "tier": 2,
+      "wiki": "Señorita (Shawn Mendes and Camila Cabello song)",
+      "views": 9731,
+      "year": 2019
+    },
+    {
+      "id": "anti-hero",
+      "answer": "Anti-Hero",
+      "tier": 3,
+      "wiki": "Anti-Hero (song)",
+      "views": 9726,
+      "year": 2022
+    },
+    {
+      "id": "7-rings",
+      "answer": "7 Rings",
+      "tier": 3,
+      "wiki": "7 Rings",
+      "views": 9689,
+      "year": 2019
+    },
+    {
+      "id": "unholy",
+      "answer": "Unholy",
+      "tier": 3,
+      "wiki": "Unholy (Sam Smith and Kim Petras song)",
+      "views": 9667,
+      "year": 2022
+    },
+    {
+      "id": "watermelon-sugar",
+      "answer": "Watermelon Sugar",
+      "tier": 3,
+      "wiki": "Watermelon Sugar",
+      "views": 9544,
+      "year": 2019
+    },
+    {
+      "id": "love-yourself",
+      "answer": "Love Yourself",
+      "tier": 3,
+      "wiki": "Love Yourself",
+      "views": 9302,
+      "year": 2015
+    },
+    {
+      "id": "stay",
+      "answer": "Stay",
+      "tier": 3,
+      "wiki": "Stay (The Kid Laroi and Justin Bieber song)",
+      "views": 9082,
+      "year": 2021
+    },
+    {
+      "id": "stressed-out",
+      "answer": "Stressed Out",
+      "tier": 3,
+      "wiki": "Stressed Out",
+      "views": 8808,
+      "year": 2015
+    },
+    {
+      "id": "do-i-wanna-know",
+      "answer": "Do I Wanna Know?",
+      "tier": 3,
+      "wiki": "Do I Wanna Know?",
+      "views": 8779,
+      "year": 2013
+    },
+    {
+      "id": "human",
+      "answer": "Human",
+      "tier": 3,
+      "wiki": "Human (The Killers song)",
+      "views": 8591,
+      "year": 2008
+    },
+    {
+      "id": "one-dance",
+      "answer": "One Dance",
+      "tier": 3,
+      "wiki": "One Dance",
+      "views": 8516,
+      "year": 2016
+    },
+    {
+      "id": "lean-on",
+      "answer": "Lean On",
+      "tier": 3,
+      "wiki": "Lean On",
+      "views": 8365,
+      "year": 2015
+    },
+    {
+      "id": "let-her-go",
+      "answer": "Let Her Go",
+      "tier": 3,
+      "wiki": "Let Her Go",
+      "views": 8316,
+      "year": 2012
+    },
+    {
+      "id": "heat-waves",
+      "answer": "Heat Waves",
+      "tier": 3,
+      "wiki": "Heat Waves",
+      "views": 8101,
+      "year": 2020
+    },
+    {
+      "id": "god-s-plan",
+      "answer": "God's Plan",
+      "tier": 3,
+      "wiki": "God's Plan (song)",
+      "views": 8025,
+      "year": 2018
+    },
+    {
+      "id": "fortnight",
+      "answer": "Fortnight",
+      "tier": 3,
+      "wiki": "Fortnight (song)",
+      "views": 8021,
+      "year": 2024
+    },
+    {
+      "id": "payphone",
+      "answer": "Payphone",
+      "tier": 3,
+      "wiki": "Payphone (song)",
+      "views": 8017,
+      "year": 2012
+    },
+    {
+      "id": "greedy",
+      "answer": "Greedy",
+      "tier": 3,
+      "wiki": "Greedy (Tate McRae song)",
+      "views": 7887,
+      "year": 2023
+    },
+    {
+      "id": "riptide",
+      "answer": "Riptide",
+      "tier": 3,
+      "wiki": "Riptide (Vance Joy song)",
+      "views": 7802,
+      "year": 2013
+    },
+    {
+      "id": "another-love",
+      "answer": "Another Love",
+      "tier": 3,
+      "wiki": "Another Love (Tom Odell song)",
+      "views": 7677,
+      "year": 2012
+    },
+    {
+      "id": "sad",
+      "answer": "Sad!",
+      "tier": 3,
+      "wiki": "Sad!",
+      "views": 7548,
+      "year": 2018
+    },
+    {
+      "id": "locked-out-of-heaven",
+      "answer": "Locked Out of Heaven",
+      "tier": 3,
+      "wiki": "Locked Out of Heaven",
+      "views": 7489,
+      "year": 2012
+    },
+    {
+      "id": "rain-on-me",
+      "answer": "Rain on Me",
+      "tier": 3,
+      "wiki": "Rain on Me (Lady Gaga and Ariana Grande song)",
+      "views": 7306,
+      "year": 2020
+    },
+    {
+      "id": "don-t-start-now",
+      "answer": "Don't Start Now",
+      "tier": 3,
+      "wiki": "Don't Start Now",
+      "views": 6951,
+      "year": 2019
+    },
+    {
+      "id": "something-just-like-this",
+      "answer": "Something Just Like This",
+      "tier": 3,
+      "wiki": "Something Just Like This",
+      "views": 6870,
+      "year": 2017
+    },
+    {
+      "id": "paint-the-town-red",
+      "answer": "Paint the Town Red",
+      "tier": 3,
+      "wiki": "Paint the Town Red (Doja Cat song)",
+      "views": 6868,
+      "year": 2023
+    },
+    {
+      "id": "kill-bill",
+      "answer": "Kill Bill",
+      "tier": 3,
+      "wiki": "Kill Bill (song)",
+      "views": 6851,
+      "year": 2022
+    },
+    {
+      "id": "lucid-dreams",
+      "answer": "Lucid Dreams",
+      "tier": 3,
+      "wiki": "Lucid Dreams (Juice Wrld song)",
+      "views": 6841,
+      "year": 2018
+    },
+    {
+      "id": "the-hills",
+      "answer": "The Hills",
+      "tier": 3,
+      "wiki": "The Hills (song)",
+      "views": 6790,
+      "year": 2015
+    },
+    {
+      "id": "thunder",
+      "answer": "Thunder",
+      "tier": 3,
+      "wiki": "Thunder (Imagine Dragons song)",
+      "views": 6789,
+      "year": 2017
+    },
+    {
+      "id": "thinking-out-loud",
+      "answer": "Thinking Out Loud",
+      "tier": 3,
+      "wiki": "Thinking Out Loud",
+      "views": 6770,
+      "year": 2014
+    },
+    {
+      "id": "all-the-stars",
+      "answer": "All the Stars",
+      "tier": 3,
+      "wiki": "All the Stars",
+      "views": 6733,
+      "year": 2018
+    },
+    {
+      "id": "let-me-love-you",
+      "answer": "Let Me Love You",
+      "tier": 3,
+      "wiki": "Let Me Love You (DJ Snake song)",
+      "views": 6591,
+      "year": 2016
+    },
+    {
+      "id": "demons",
+      "answer": "Demons",
+      "tier": 3,
+      "wiki": "Demons (Imagine Dragons song)",
+      "views": 6449,
+      "year": 2012
+    },
+    {
+      "id": "die-for-you",
+      "answer": "Die for You",
+      "tier": 3,
+      "wiki": "Die for You (The Weeknd song)",
+      "views": 6336,
+      "year": 2016
+    },
+    {
+      "id": "when-i-was-your-man",
+      "answer": "When I Was Your Man",
+      "tier": 3,
+      "wiki": "When I Was Your Man",
+      "views": 5765,
+      "year": 2012
+    },
+    {
+      "id": "lovely",
+      "answer": "Lovely",
+      "tier": 3,
+      "wiki": "Lovely (Billie Eilish and Khalid song)",
+      "views": 5735,
+      "year": 2018
+    },
+    {
+      "id": "yes-and",
+      "answer": "Yes, And?",
+      "tier": 3,
+      "wiki": "Yes, And?",
+      "views": 5591,
+      "year": 2024
+    },
+    {
+      "id": "we-don-t-talk-anymore",
+      "answer": "We Don't Talk Anymore",
+      "tier": 3,
+      "wiki": "We Don't Talk Anymore (Charlie Puth song)",
+      "views": 5497,
+      "year": 2016
+    },
+    {
+      "id": "unforgettable",
+      "answer": "Unforgettable",
+      "tier": 4,
+      "wiki": "Unforgettable (French Montana song)",
+      "views": 5399,
+      "year": 2017
+    },
+    {
+      "id": "million-dollar-baby",
+      "answer": "Million Dollar Baby",
+      "tier": 4,
+      "wiki": "Million Dollar Baby (Tommy Richman song)",
+      "views": 5388,
+      "year": 2024
+    },
+    {
+      "id": "that-s-what-i-like",
+      "answer": "That's What I Like",
+      "tier": 4,
+      "wiki": "That's What I Like (Bruno Mars song)",
+      "views": 5342,
+      "year": 2017
+    },
+    {
+      "id": "in-my-feelings",
+      "answer": "In My Feelings",
+      "tier": 4,
+      "wiki": "In My Feelings",
+      "views": 5334,
+      "year": 2018
+    },
+    {
+      "id": "cardigan",
+      "answer": "Cardigan",
+      "tier": 4,
+      "wiki": "Cardigan (song)",
+      "views": 5332,
+      "year": 2020
+    },
+    {
+      "id": "humble",
+      "answer": "Humble",
+      "tier": 4,
+      "wiki": "Humble (song)",
+      "views": 5295,
+      "year": 2017
+    },
+    {
+      "id": "circles",
+      "answer": "Circles",
+      "tier": 4,
+      "wiki": "Circles (Post Malone song)",
+      "views": 5184,
+      "year": 2019
+    },
+    {
+      "id": "one-kiss",
+      "answer": "One Kiss",
+      "tier": 4,
+      "wiki": "One Kiss",
+      "views": 4846,
+      "year": 2018
+    },
+    {
+      "id": "rockstar",
+      "answer": "Rockstar",
+      "tier": 4,
+      "wiki": "Rockstar (Post Malone song)",
+      "views": 4804,
+      "year": 2017
+    },
+    {
+      "id": "the-box",
+      "answer": "The Box",
+      "tier": 4,
+      "wiki": "The Box (Roddy Ricch song)",
+      "views": 4622,
+      "year": 2019
+    },
+    {
+      "id": "savage-love",
+      "answer": "Savage Love",
+      "tier": 4,
+      "wiki": "Savage Love (Laxed – Siren Beat)",
+      "views": 4357,
+      "year": 2020
+    },
+    {
+      "id": "peaches",
+      "answer": "Peaches",
+      "tier": 4,
+      "wiki": "Peaches (Justin Bieber song)",
+      "views": 4252,
+      "year": 2021
+    },
+    {
+      "id": "positions",
+      "answer": "Positions",
+      "tier": 4,
+      "wiki": "Positions (song)",
+      "views": 4201,
+      "year": 2020
+    },
+    {
+      "id": "lose-you-to-love-me",
+      "answer": "Lose You to Love Me",
+      "tier": 4,
+      "wiki": "Lose You to Love Me",
+      "views": 4191,
+      "year": 2019
+    },
+    {
+      "id": "i-don-t-care",
+      "answer": "I Don't Care",
+      "tier": 4,
+      "wiki": "I Don't Care (Ed Sheeran and Justin Bieber song)",
+      "views": 4098,
+      "year": 2019
+    },
+    {
+      "id": "lunch",
+      "answer": "Lunch",
+      "tier": 4,
+      "wiki": "Lunch (song)",
+      "views": 3996,
+      "year": 2024
+    },
+    {
+      "id": "mood",
+      "answer": "Mood",
+      "tier": 4,
+      "wiki": "Mood (24kGoldn song)",
+      "views": 3945,
+      "year": 2020
+    },
+    {
+      "id": "photograph",
+      "answer": "Photograph",
+      "tier": 4,
+      "wiki": "Photograph (Ed Sheeran song)",
+      "views": 3940,
+      "year": 2014
+    },
+    {
+      "id": "goosebumps",
+      "answer": "Goosebumps",
+      "tier": 4,
+      "wiki": "Goosebumps (Travis Scott song)",
+      "views": 3543,
+      "year": 2016
+    },
+    {
+      "id": "say-you-won-t-let-go",
+      "answer": "Say You Won't Let Go",
+      "tier": 4,
+      "wiki": "Say You Won't Let Go",
+      "views": 3347,
+      "year": 2016
+    },
+    {
+      "id": "treat-you-better",
+      "answer": "Treat You Better",
+      "tier": 4,
+      "wiki": "Treat You Better (Shawn Mendes song)",
+      "views": 3343,
+      "year": 2016
+    },
+    {
+      "id": "standing-next-to-you",
+      "answer": "Standing Next to You",
+      "tier": 4,
+      "wiki": "Standing Next to You",
+      "views": 2197,
+      "year": 2023
+    },
+    {
+      "id": "shut-down",
+      "answer": "Shut Down",
+      "tier": 4,
+      "wiki": "Shut Down (Blackpink song)",
+      "views": 2167,
+      "year": 2022
+    },
+    {
+      "id": "highest-in-the-room",
+      "answer": "Highest in the Room",
+      "tier": 4,
+      "wiki": "Highest in the Room",
+      "views": 2061,
+      "year": 2019
+    },
+    {
+      "id": "too-good-at-goodbyes",
+      "answer": "Too Good at Goodbyes",
+      "tier": 4,
+      "wiki": "Too Good at Goodbyes",
+      "views": 1748,
+      "year": 2017
+    }
+  ]
+}

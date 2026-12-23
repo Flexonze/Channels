@@ -1,0 +1,733 @@
+{
+  "id": "2026-12-13-nba-players",
+  "date": "2026-12-13",
+  "format": "nba-players",
+  "title": {
+    "lead": "guess the",
+    "highlight": "nba player"
+  },
+  "noun": "nba players",
+  "prompt": [
+    "which",
+    "player*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 5
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "anthony-edwards",
+      "answer": "Anthony Edwards",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/anthony-edwards.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "allen-iverson",
+      "answer": "Allen Iverson",
+      "fact": "In high school he was named AP Player of the Year in both football and basketball.",
+      "factSource": "https://en.wikipedia.org/wiki/Allen_Iverson",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/allen-iverson.jpg",
+        "aspect": 0.874
+      },
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "cade-cunningham",
+      "answer": "Cade Cunningham",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cade-cunningham.jpg",
+        "aspect": 0.744
+      },
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "stephen-curry",
+      "answer": "Stephen Curry",
+      "fact": "He was the first player ever voted NBA MVP unanimously.",
+      "factSource": "https://en.wikipedia.org/wiki/Stephen_Curry",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/stephen-curry.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Clément Bardot (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kevin-love",
+      "answer": "Kevin Love",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kevin-love.jpg",
+        "aspect": 0.84
+      },
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "jason-kidd",
+      "answer": "Jason Kidd",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jason-kidd.jpg",
+        "aspect": 0.688
+      },
+      "credit": "File:Jason Kidd Nets coach.jpg: Keith Allison derivative wor (CC BY-SA 3.0)"
+    },
+    {
+      "id": "hakeem-olajuwon",
+      "answer": "Hakeem Olajuwon",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/hakeem-olajuwon.jpg",
+        "aspect": 0.843
+      }
+    },
+    {
+      "id": "devin-booker",
+      "answer": "Devin Booker",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/devin-booker.jpg",
+        "aspect": 0.773
+      },
+      "credit": "Clément Bardot (CC BY-SA 4.0)"
+    },
+    {
+      "id": "dennis-rodman",
+      "answer": "Dennis Rodman",
+      "fact": "He led the NBA in rebounds per game for a record seven years in a row.",
+      "factSource": "https://en.wikipedia.org/wiki/Dennis_Rodman",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dennis-rodman.jpg",
+        "aspect": 0.726
+      },
+      "credit": "GabboT (CC BY-SA 2.0)"
+    },
+    {
+      "id": "kyrie-irving",
+      "answer": "Kyrie Irving",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kyrie-irving.jpg",
+        "aspect": 0.682
+      },
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "russell-westbrook",
+      "answer": "Russell Westbrook",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/russell-westbrook.jpg",
+        "aspect": 0.699
+      },
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "shai-gilgeous-alexander",
+      "answer": "Shai Gilgeous-Alexander",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shai-gilgeous-alexander.jpg",
+        "aspect": 0.858
+      },
+      "credit": "Sandro Halank, Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "id": "larry-bird",
+      "answer": "Larry Bird",
+      "fact": "One of his nicknames is the Hick from French Lick, after his Indiana hometown.",
+      "factSource": "https://en.wikipedia.org/wiki/Larry_Bird",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/larry-bird.jpg",
+        "aspect": 0.836
+      },
+      "credit": "Kurt Shimala (CC BY-SA 2.0)"
+    },
+    {
+      "id": "kevin-durant",
+      "answer": "Kevin Durant",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kevin-durant.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Clément Bardot (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tyrese-maxey",
+      "answer": "Tyrese Maxey",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tyrese-maxey.jpg",
+        "aspect": 0.764
+      },
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "fred-vanvleet",
+      "answer": "Fred VanVleet",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/fred-vanvleet.jpg",
+        "aspect": 0.759
+      },
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "demar-derozan",
+      "answer": "DeMar DeRozan",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/demar-derozan.jpg",
+        "aspect": 0.824
+      },
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "chris-webber",
+      "answer": "Chris Webber",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/chris-webber.jpg",
+        "aspect": 0.74
+      },
+      "credit": "inboundpass (CC BY 2.0)"
+    },
+    {
+      "id": "trae-young",
+      "answer": "Trae Young",
+      "fact": "Dallas drafted him, then traded him the same day for the rights to Luka Dončić.",
+      "factSource": "https://en.wikipedia.org/wiki/Trae_Young",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/trae-young.jpg",
+        "aspect": 0.789
+      },
+      "credit": "All-Pro Reels (CC BY-SA 4.0)"
+    },
+    {
+      "id": "chauncey-billups",
+      "answer": "Chauncey Billups",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/chauncey-billups.jpg",
+        "aspect": 0.78
+      },
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "isiah-thomas",
+      "answer": "Isiah Thomas",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/isiah-thomas.jpg",
+        "aspect": 0.66
+      },
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "tyrese-haliburton",
+      "answer": "Tyrese Haliburton",
+      "fact": "He was born on February 29, 2000, a leap day.",
+      "factSource": "https://en.wikipedia.org/wiki/Tyrese_Haliburton",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tyrese-haliburton.jpg",
+        "aspect": 0.651
+      },
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "paul-pierce",
+      "answer": "Paul Pierce",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/paul-pierce.jpg",
+        "aspect": 0.718
+      },
+      "credit": "Keith Allison from Baltimore, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "paolo-banchero",
+      "answer": "Paolo Banchero",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/paolo-banchero.png",
+        "aspect": 0.75
+      },
+      "credit": "Al Ward (CC BY 3.0)"
+    },
+    {
+      "id": "tracy-mcgrady",
+      "answer": "Tracy McGrady",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tracy-mcgrady.jpg",
+        "aspect": 0.68
+      },
+      "credit": "Keith Allison from Baltimore, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "doc-rivers",
+      "answer": "Doc Rivers",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/doc-rivers.jpg",
+        "aspect": 0.686
+      },
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "domantas-sabonis",
+      "answer": "Domantas Sabonis",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/domantas-sabonis.jpg",
+        "aspect": 0.823
+      },
+      "credit": "Augustas Didžgalvis (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ray-allen",
+      "answer": "Ray Allen",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ray-allen.jpg",
+        "aspect": 0.666
+      },
+      "credit": "7th Army Training Command from Grafenwoehr, Germany (CC BY 2.0)"
+    },
+    {
+      "id": "tony-parker",
+      "answer": "Tony Parker",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tony-parker.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Zafer (CC BY 4.0)"
+    },
+    {
+      "id": "joe-johnson",
+      "answer": "Joe Johnson",
+      "fact": "He retired as the last active NBA player to have shared the court with Michael Jordan.",
+      "factSource": "https://en.wikipedia.org/wiki/Joe_Johnson_(basketball)",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/joe-johnson.jpg",
+        "aspect": 0.667
+      },
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "joakim-noah",
+      "answer": "Joakim Noah",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/joakim-noah.jpg",
+        "aspect": 0.659
+      },
+      "credit": "Keith Allison from Owings Mills, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "mike-conley-jr",
+      "answer": "Mike Conley Jr.",
+      "fact": "He has won more NBA Sportsmanship Awards than anyone, with four.",
+      "factSource": "https://en.wikipedia.org/wiki/Mike_Conley_(basketball)",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mike-conley-jr.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Verse Photography (CC BY-SA 2.0)"
+    },
+    {
+      "id": "shawn-kemp",
+      "answer": "Shawn Kemp",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shawn-kemp.jpg",
+        "aspect": 0.718
+      },
+      "credit": "Bryan Horowitz: Flickr, website (CC BY-SA 2.0)"
+    },
+    {
+      "id": "robert-parish",
+      "answer": "Robert Parish",
+      "fact": "He played 1,611 NBA games, second all-time behind only LeBron James.",
+      "factSource": "https://en.wikipedia.org/wiki/Robert_Parish",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/robert-parish.jpg",
+        "aspect": 0.773
+      }
+    },
+    {
+      "id": "horace-grant",
+      "answer": "Horace Grant",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/horace-grant.jpg",
+        "aspect": 0.869
+      }
+    },
+    {
+      "id": "reggie-lewis",
+      "answer": "Reggie Lewis",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/reggie-lewis.jpg",
+        "aspect": 0.683
+      }
+    },
+    {
+      "id": "victor-oladipo",
+      "answer": "Victor Oladipo",
+      "fact": "He is also a singer and has released an EP called Songs for You.",
+      "factSource": "https://en.wikipedia.org/wiki/Victor_Oladipo",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/victor-oladipo.jpg",
+        "aspect": 0.998
+      },
+      "credit": "Keith Allison from Hanover, MD, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jaren-jackson-jr",
+      "answer": "Jaren Jackson Jr.",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jaren-jackson-jr.jpg",
+        "aspect": 0.759
+      },
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "khris-middleton",
+      "answer": "Khris Middleton",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/khris-middleton.jpg",
+        "aspect": 0.751
+      },
+      "credit": "All-Pro Reels (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jermaine-o-neal",
+      "answer": "Jermaine O'Neal",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jermaine-o-neal.jpg",
+        "aspect": 0.93
+      },
+      "credit": "Noah Salzman (CC BY-SA 3.0)"
+    },
+    {
+      "id": "chris-mullin",
+      "answer": "Chris Mullin",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/chris-mullin.jpg",
+        "aspect": 0.701
+      }
+    },
+    {
+      "id": "evan-mobley",
+      "answer": "Evan Mobley",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/evan-mobley.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "elton-brand",
+      "answer": "Elton Brand",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/elton-brand.jpg",
+        "aspect": 0.765
+      },
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "kevin-johnson",
+      "answer": "Kevin Johnson",
+      "fact": "After his NBA career he served two terms as mayor of Sacramento.",
+      "factSource": "https://en.wikipedia.org/wiki/Kevin_Johnson_(basketball_player)",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kevin-johnson.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Dianna Miller (CC BY 1.0)"
+    },
+    {
+      "id": "bernard-king",
+      "answer": "Bernard King",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bernard-king.jpg",
+        "aspect": 0.672
+      }
+    },
+    {
+      "id": "adrian-dantley",
+      "answer": "Adrian Dantley",
+      "fact": "For over 42 years he shared the NBA record for most free throws made in a game.",
+      "factSource": "https://en.wikipedia.org/wiki/Adrian_Dantley",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/adrian-dantley.jpg",
+        "aspect": 0.759
+      }
+    },
+    {
+      "id": "antawn-jamison",
+      "answer": "Antawn Jamison",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/antawn-jamison.jpg",
+        "aspect": 0.735
+      },
+      "credit": "All-Pro Reels from District of Columbia, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "david-lee",
+      "answer": "David Lee",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/david-lee.jpg",
+        "aspect": 0.934
+      },
+      "credit": "Keith Allison from Owings Mills, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "brandon-roy",
+      "answer": "Brandon Roy",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/brandon-roy.jpg",
+        "aspect": 0.76
+      },
+      "credit": "benefit1970 (CC BY 2.0)"
+    },
+    {
+      "id": "david-thompson",
+      "answer": "David Thompson",
+      "fact": "Michael Jordan said the whole meaning of vertical leap began with him.",
+      "factSource": "https://en.wikipedia.org/wiki/David_Thompson_(basketball)",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/david-thompson.jpg",
+        "aspect": 0.949
+      }
+    }
+  ],
+  "short": {
+    "seconds": 5,
+    "picks": [
+      1,
+      2,
+      17,
+      23,
+      24,
+      36,
+      39,
+      44
+    ],
+    "loop": true
+  },
+  "teaser": [
+    27,
+    30,
+    40
+  ],
+  "status": "uploaded",
+  "copy": {
+    "titles": [
+      "Guess the NBA Player | 50 All-Stars from Easy to Impossible",
+      "NBA Quiz: Name 50 Basketball Players from One Photo",
+      "Can You Name These 50 NBA Stars? Basketball Quiz, Easy to Impossible"
+    ],
+    "title": "Guess the NBA Player | 50 All-Stars from Easy to Impossible",
+    "description": "50 NBA All-Stars, from today's MVPs to the stars of the 1970s and 80s. Each photo stays on screen for a few seconds before the name appears, so keep score as you go.\n\nEasy starts with faces every fan knows. Impossible ends with All-Stars only real hoops fans will remember. Some answers come with a quick fact about the player.",
+    "tags": [
+      "guess the nba player",
+      "nba quiz",
+      "basketball quiz",
+      "guess the basketball player",
+      "nba trivia",
+      "basketball trivia",
+      "nba all stars",
+      "nba legends",
+      "guess the player",
+      "quiz",
+      "trivia",
+      "quiz game",
+      "brain games",
+      "quickplay"
+    ],
+    "short": {
+      "title": "8 NBA All-Stars, a few seconds each. How many can you name? #shorts",
+      "description": "8 NBA players, one photo each. All 50 are in the full quiz.\n#nba #basketball #shorts"
+    },
+    "pinnedComment": "What was your score out of 50? Tell us which player stumped you."
+  },
+  "spares": {
+    "easy": [
+      "klay-thompson",
+      "karl-malone",
+      "yao-ming",
+      "dwyane-wade",
+      "kareem-abdul-jabbar"
+    ],
+    "medium": [
+      "penny-hardaway",
+      "isaiah-thomas",
+      "carlos-boozer",
+      "grant-hill",
+      "rajon-rondo",
+      "andrew-wiggins",
+      "jamal-murray",
+      "demarcus-cousins"
+    ],
+    "hard": [
+      "dominique-wilkins",
+      "bill-laimbeer",
+      "deron-williams",
+      "norman-powell",
+      "kyle-korver"
+    ],
+    "impossible": [
+      "tyson-chandler",
+      "maurice-cheeks",
+      "richard-hamilton"
+    ]
+  },
+  "log": [
+    "2026-12-10T16:06:11.098Z created with 50 questions",
+    "2026-12-10T16:06:44.354Z swap Q2: Gilbert Arenas -> Allen Iverson",
+    "2026-12-10T16:06:45.163Z swap Q4: Andre Drummond -> Stephen Curry",
+    "2026-12-10T16:06:46.051Z swap Q14: Peja Stojaković -> Kevin Durant",
+    "2026-12-10T16:06:46.897Z swap Q39: Danny Ainge -> Khris Middleton",
+    "2026-12-10T16:06:47.739Z swap Q44: Dennis Johnson -> Kevin Johnson",
+    "2026-12-10T16:11:04.607Z rendered",
+    "2026-12-10T16:11:41.725Z packaged",
+    "2026-12-10T16:12:11.729Z uploaded long: https://youtu.be/uXsXLtuyubQ",
+    "2026-12-10T16:12:21.641Z uploaded short: https://youtube.com/shorts/BwiJQLed8U4",
+    "2026-12-10T16:13:09.052Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-30-blockbusters",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:20",
+    "title": "Guess the Movie from 3 Scenes | 31 Blockbusters",
+    "titleOptions": [
+      "Guess the Movie from 3 Scenes | 31 Blockbusters",
+      "Blockbuster Movie Quiz: 31 Films, Easy to Impossible",
+      "Can You Name All 31 Blockbusters from Three Pictures?"
+    ],
+    "description": "31 blockbusters, and three scenes to name each one. The first picture is the hard one, and they get easier while the timer runs.\n\nIt starts with movies like Jaws and Rocky and gets harder through four levels, with films from 1939 to 2023. Later levels are worth more points, and a perfect score is 66.\n\nA new quiz every day on @quickplay-daily\n\nChapters\n0:00 Level 1: Easy\n3:06 Level 2: Medium\n6:04 Level 3: Hard\n7:56 Level 4: Impossible\n8:58 How did you do?\n\nCredits\nMusic: made with Eleven Music (AI generated)\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+    "tags": [
+      "guess the movie",
+      "movie quiz",
+      "blockbuster quiz",
+      "guess the movie by the scene",
+      "film quiz",
+      "movie trivia",
+      "blockbuster movies",
+      "80s movies",
+      "90s movies",
+      "guess the film",
+      "name that movie",
+      "movie scenes quiz",
+      "quiz",
+      "trivia"
+    ],
+    "thumbnail": "out/thumb.png",
+    "ai": true,
+    "comment": "What did you score out of 66? And which movie did you get from the very first picture?"
+  },
+  "shorts": [
+    {
+      "kind": "mini",
+      "file": "out/short-mini.mp4",
+      "duration": "0:48",
+      "title": "Guess the blockbuster from 3 pictures #shorts",
+      "description": "Four huge movies, three pictures each. Can you name them all? #movies #moviequiz #quiz\n\nFull quiz: \"Guess the Movie from 3 Scenes | 31 Blockbusters\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+      "tags": [
+        "guess the movie",
+        "movie quiz",
+        "blockbuster quiz",
+        "guess the movie by the scene",
+        "film quiz",
+        "movie trivia",
+        "blockbuster movies",
+        "80s movies",
+        "90s movies",
+        "guess the film",
+        "name that movie",
+        "movie scenes quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-mini.png",
+      "ai": true
+    },
+    {
+      "kind": "real-or-fake",
+      "file": "out/short-real-or-fake.mp4",
+      "duration": "0:40",
+      "title": "Real or fake? 5 movies, 5 titles #shorts",
+      "description": "Five movie scenes, and some of the titles are wrong. Can you tell which? #movies #moviequiz #quiz\n\nFull quiz: \"Guess the Movie from 3 Scenes | 31 Blockbusters\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+      "tags": [
+        "guess the movie",
+        "movie quiz",
+        "blockbuster quiz",
+        "guess the movie by the scene",
+        "film quiz",
+        "movie trivia",
+        "blockbuster movies",
+        "80s movies",
+        "90s movies",
+        "guess the film",
+        "name that movie",
+        "movie scenes quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-real-or-fake.png",
+      "ai": true
+    },
+    {
+      "kind": "choices",
+      "file": "out/short-choices.mp4",
+      "duration": "0:44",
+      "title": "Which blockbuster is this? A, B, C or D #shorts",
+      "description": "Five movie scenes, four choices each. #movies #moviequiz #film\n\nFull quiz: \"Guess the Movie from 3 Scenes | 31 Blockbusters\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+      "tags": [
+        "guess the movie",
+        "movie quiz",
+        "blockbuster quiz",
+        "guess the movie by the scene",
+        "film quiz",
+        "movie trivia",
+        "blockbuster movies",
+        "80s movies",
+        "90s movies",
+        "guess the film",
+        "name that movie",
+        "movie scenes quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-choices.png",
+      "ai": true
+    }
+  ]
+}

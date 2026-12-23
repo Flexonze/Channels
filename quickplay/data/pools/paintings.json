@@ -1,0 +1,1560 @@
+{
+  "source": "wiki-image",
+  "from": [
+    "List of most expensive paintings"
+  ],
+  "built": "2026-12-14",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "saturn-devouring-his-son",
+      "answer": "Saturn Devouring His Son",
+      "tier": 1,
+      "wiki": "Saturn Devouring His Son",
+      "views": 451607,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg/1280px-Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.544
+    },
+    {
+      "id": "mona-lisa",
+      "answer": "Mona Lisa",
+      "tier": 1,
+      "wiki": "Mona Lisa",
+      "views": 280431,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1280px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.671
+    },
+    {
+      "id": "the-starry-night",
+      "answer": "The Starry Night",
+      "tier": 1,
+      "wiki": "The Starry Night",
+      "views": 148247,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/VanGogh-starry_night_ballance1.jpg/1280px-VanGogh-starry_night_ballance1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.253
+    },
+    {
+      "id": "the-garden-of-earthly-delights",
+      "answer": "The Garden of Earthly Delights",
+      "tier": 1,
+      "wiki": "The Garden of Earthly Delights",
+      "views": 136131,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/The_Garden_of_earthly_delights.jpg/1280px-The_Garden_of_earthly_delights.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.757
+    },
+    {
+      "id": "the-last-supper",
+      "answer": "The Last Supper",
+      "tier": 1,
+      "wiki": "The Last Supper (Leonardo)",
+      "views": 129875,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg/1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2
+    },
+    {
+      "id": "the-scream",
+      "answer": "The Scream",
+      "tier": 1,
+      "wiki": "The Scream",
+      "views": 105004,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg/1280px-Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.806
+    },
+    {
+      "id": "american-gothic",
+      "answer": "American Gothic",
+      "tier": 1,
+      "wiki": "American Gothic",
+      "views": 92651,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Grant_Wood_-_American_Gothic_%281930%29.jpg/1280px-Grant_Wood_-_American_Gothic_%281930%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.827
+    },
+    {
+      "id": "the-kiss",
+      "answer": "The Kiss",
+      "tier": 1,
+      "wiki": "The Kiss (Klimt)",
+      "views": 82529,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg/1280px-The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.997
+    },
+    {
+      "id": "girl-with-a-pearl-earring",
+      "answer": "Girl with a Pearl Earring",
+      "tier": 1,
+      "wiki": "Girl with a Pearl Earring",
+      "views": 71942,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/1280px-1665_Girl_with_a_Pearl_Earring.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.844
+    },
+    {
+      "id": "nighthawks",
+      "answer": "Nighthawks",
+      "tier": 1,
+      "wiki": "Nighthawks (Hopper)",
+      "views": 67625,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nighthawks_by_Edward_Hopper_1942.jpg/1280px-Nighthawks_by_Edward_Hopper_1942.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.832
+    },
+    {
+      "id": "the-school-of-athens",
+      "answer": "The School of Athens",
+      "tier": 1,
+      "wiki": "The School of Athens",
+      "views": 66276,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/1280px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.289
+    },
+    {
+      "id": "the-birth-of-venus",
+      "answer": "The Birth of Venus",
+      "tier": 1,
+      "wiki": "The Birth of Venus",
+      "views": 63813,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/1280px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.592
+    },
+    {
+      "id": "salvator-mundi",
+      "answer": "Salvator Mundi",
+      "tier": 1,
+      "wiki": "Salvator Mundi (painting)",
+      "views": 55689,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_walnut%2C_45.4_%C3%97_65.6_cm.jpg/1280px-Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_walnut%2C_45.4_%C3%97_65.6_cm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.68
+    },
+    {
+      "id": "las-meninas",
+      "answer": "Las Meninas",
+      "tier": 1,
+      "wiki": "Las Meninas",
+      "views": 53404,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/1280px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.869
+    },
+    {
+      "id": "a-sunday-on-la-grande-jatte",
+      "answer": "A Sunday on La Grande Jatte",
+      "tier": 1,
+      "wiki": "A Sunday Afternoon on the Island of La Grande Jatte",
+      "views": 53052,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg/1280px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.502
+    },
+    {
+      "id": "the-last-judgment",
+      "answer": "The Last Judgment",
+      "tier": 1,
+      "wiki": "The Last Judgment (Michelangelo)",
+      "views": 48645,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Last_Judgement_%28Michelangelo%29.jpg/1280px-Last_Judgement_%28Michelangelo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.908
+    },
+    {
+      "id": "liberty-leading-the-people",
+      "answer": "Liberty Leading the People",
+      "tier": 1,
+      "wiki": "Liberty Leading the People",
+      "views": 46458,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg/1280px-La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.25
+    },
+    {
+      "id": "the-arnolfini-portrait",
+      "answer": "The Arnolfini Portrait",
+      "tier": 1,
+      "wiki": "Arnolfini Portrait",
+      "views": 41750,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/The_Arnolfini_portrait_%281434%29.jpg/1280px-The_Arnolfini_portrait_%281434%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.731
+    },
+    {
+      "id": "water-lilies",
+      "answer": "Water Lilies",
+      "tier": 1,
+      "wiki": "Water Lilies (Monet series)",
+      "views": 41285,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg/1280px-Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.752
+    },
+    {
+      "id": "sunflowers",
+      "answer": "Sunflowers",
+      "tier": 1,
+      "wiki": "Sunflowers (Van Gogh series)",
+      "views": 40446,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Vincent_Willem_van_Gogh_127.jpg/1280px-Vincent_Willem_van_Gogh_127.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.793
+    },
+    {
+      "id": "the-night-watch",
+      "answer": "The Night Watch",
+      "tier": 1,
+      "wiki": "The Night Watch",
+      "views": 38878,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/1280px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.23
+    },
+    {
+      "id": "ghent-altarpiece",
+      "answer": "Ghent Altarpiece",
+      "tier": 1,
+      "wiki": "Ghent Altarpiece",
+      "views": 38382,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Ghent_Altarpiece_Google_Art_Project.jpg/1280px-Ghent_Altarpiece_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.356
+    },
+    {
+      "id": "the-raft-of-the-medusa",
+      "answer": "The Raft of the Medusa",
+      "tier": 1,
+      "wiki": "The Raft of the Medusa",
+      "views": 38229,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/1280px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.465
+    },
+    {
+      "id": "ophelia",
+      "answer": "Ophelia",
+      "tier": 1,
+      "wiki": "Ophelia (Millais)",
+      "views": 36039,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg/1280px-John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.471
+    },
+    {
+      "id": "lady-with-an-ermine",
+      "answer": "Lady with an Ermine",
+      "tier": 1,
+      "wiki": "Lady with an Ermine",
+      "views": 33886,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lady_with_an_Ermine_-_Leonardo_da_Vinci_%28adjusted_levels%29.jpg/1280px-Lady_with_an_Ermine_-_Leonardo_da_Vinci_%28adjusted_levels%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.743
+    },
+    {
+      "id": "the-third-of-may-1808",
+      "answer": "The Third of May 1808",
+      "tier": 1,
+      "wiki": "The Third of May 1808",
+      "views": 30406,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg/1280px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.294
+    },
+    {
+      "id": "the-storm-on-the-sea-of-galilee",
+      "answer": "The Storm on the Sea of Galilee",
+      "tier": 1,
+      "wiki": "The Storm on the Sea of Galilee",
+      "views": 27626,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg/1280px-Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.805
+    },
+    {
+      "id": "portrait-of-adele-bloch-bauer-i",
+      "answer": "Portrait of Adele Bloch-Bauer I",
+      "tier": 1,
+      "wiki": "Portrait of Adele Bloch-Bauer I",
+      "views": 27018,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg/1280px-Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.001
+    },
+    {
+      "id": "impression-sunrise",
+      "answer": "Impression, Sunrise",
+      "tier": 1,
+      "wiki": "Impression, Sunrise",
+      "views": 26315,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/1280px-Monet_-_Impression%2C_Sunrise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.289
+    },
+    {
+      "id": "primavera",
+      "answer": "Primavera",
+      "tier": 1,
+      "wiki": "Primavera (Botticelli)",
+      "views": 25495,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Botticelli-primavera.jpg/1280px-Botticelli-primavera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.523
+    },
+    {
+      "id": "the-swing",
+      "answer": "The Swing",
+      "tier": 1,
+      "wiki": "The Swing (Fragonard)",
+      "views": 25305,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Swing_%28P430%29.jpg/1280px-The_Swing_%28P430%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.775
+    },
+    {
+      "id": "virgin-of-the-rocks",
+      "answer": "Virgin of the Rocks",
+      "tier": 1,
+      "wiki": "Virgin of the Rocks",
+      "views": 24929,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg/1280px-Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.631
+    },
+    {
+      "id": "the-death-of-socrates",
+      "answer": "The Death of Socrates",
+      "tier": 1,
+      "wiki": "The Death of Socrates",
+      "views": 23558,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/David_-_The_Death_of_Socrates.jpg/1280px-David_-_The_Death_of_Socrates.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.523
+    },
+    {
+      "id": "whistler-s-mother",
+      "answer": "Whistler's Mother",
+      "tier": 1,
+      "wiki": "Whistler's Mother",
+      "views": 22885,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Whistlers_Mother_high_res.jpg/1280px-Whistlers_Mother_high_res.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.124
+    },
+    {
+      "id": "at-eternity-s-gate",
+      "answer": "At Eternity's Gate",
+      "tier": 1,
+      "wiki": "At Eternity's Gate",
+      "views": 21414,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/At_Eternity%27s_Gate_-_Vincent_Van_Gogh.jpg/1280px-At_Eternity%27s_Gate_-_Vincent_Van_Gogh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.79,
+      "credit": "GoldenArtists (CC BY-SA 4.0)"
+    },
+    {
+      "id": "landscape-with-the-fall-of-icarus",
+      "answer": "Landscape with the Fall of Icarus",
+      "tier": 1,
+      "wiki": "Landscape with the Fall of Icarus",
+      "views": 21110,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels%2C_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg/1280px-Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels%2C_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.533
+    },
+    {
+      "id": "a-bar-at-the-folies-bergere",
+      "answer": "A Bar at the Folies-Bergère",
+      "tier": 1,
+      "wiki": "A Bar at the Folies-Bergère",
+      "views": 20330,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg/1280px-%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.362
+    },
+    {
+      "id": "the-calling-of-saint-matthew",
+      "answer": "The Calling of Saint Matthew",
+      "tier": 1,
+      "wiki": "The Calling of Saint Matthew",
+      "views": 20218,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg/1280px-Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.059
+    },
+    {
+      "id": "washington-crossing-the-delaware",
+      "answer": "Washington Crossing the Delaware",
+      "tier": 1,
+      "wiki": "Washington Crossing the Delaware (1851 paintings)",
+      "views": 20144,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg/1280px-Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.56
+    },
+    {
+      "id": "shot-marilyns",
+      "answer": "Shot Marilyns",
+      "tier": 1,
+      "wiki": "Shot Marilyns",
+      "views": 20001,
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/0c/Andy_Warhol_Shot_Marilyns_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1
+    },
+    {
+      "id": "the-fighting-temeraire",
+      "answer": "The Fighting Temeraire",
+      "tier": 1,
+      "wiki": "The Fighting Temeraire",
+      "views": 19410,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg/1280px-The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.345
+    },
+    {
+      "id": "bedroom-in-arles",
+      "answer": "Bedroom in Arles",
+      "tier": 1,
+      "wiki": "Bedroom in Arles",
+      "views": 18460,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.261
+    },
+    {
+      "id": "the-hunters-in-the-snow",
+      "answer": "The Hunters in the Snow",
+      "tier": 1,
+      "wiki": "The Hunters in the Snow",
+      "views": 18436,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.405
+    },
+    {
+      "id": "cafe-terrace-at-night",
+      "answer": "Café Terrace at Night",
+      "tier": 1,
+      "wiki": "Café Terrace at Night",
+      "views": 18193,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg/1280px-Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.802
+    },
+    {
+      "id": "the-milkmaid",
+      "answer": "The Milkmaid",
+      "tier": 1,
+      "wiki": "The Milkmaid (Vermeer)",
+      "views": 17671,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png/1280px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.89
+    },
+    {
+      "id": "wheatfield-with-crows",
+      "answer": "Wheatfield with Crows",
+      "tier": 1,
+      "wiki": "Wheatfield with Crows",
+      "views": 17607,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg/1280px-Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.087
+    },
+    {
+      "id": "the-triumph-of-death",
+      "answer": "The Triumph of Death",
+      "tier": 1,
+      "wiki": "The Triumph of Death",
+      "views": 17044,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Triumph_of_Death_Brueghel.jpg/1280px-Triumph_of_Death_Brueghel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.303,
+      "credit": "Pieter Bruegel the Elder (CC BY-SA 4.0)"
+    },
+    {
+      "id": "the-return-of-the-prodigal-son",
+      "answer": "The Return of the Prodigal Son",
+      "tier": 1,
+      "wiki": "The Return of the Prodigal Son (Rembrandt)",
+      "views": 15504,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg/1280px-Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.766
+    },
+    {
+      "id": "starry-night-over-the-rhone",
+      "answer": "Starry Night Over the Rhône",
+      "tier": 1,
+      "wiki": "Starry Night Over the Rhône",
+      "views": 15280,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.294
+    },
+    {
+      "id": "woman-with-a-parasol",
+      "answer": "Woman with a Parasol",
+      "tier": 1,
+      "wiki": "Woman with a Parasol – Madame Monet and Her Son",
+      "views": 15268,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.805
+    },
+    {
+      "id": "the-gleaners",
+      "answer": "The Gleaners",
+      "tier": 1,
+      "wiki": "The Gleaners",
+      "views": 14693,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/1280px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.336
+    },
+    {
+      "id": "luncheon-of-the-boating-party",
+      "answer": "Luncheon of the Boating Party",
+      "tier": 1,
+      "wiki": "Luncheon of the Boating Party",
+      "views": 14443,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg/1280px-Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.35
+    },
+    {
+      "id": "isenheim-altarpiece",
+      "answer": "Isenheim Altarpiece",
+      "tier": 2,
+      "wiki": "Isenheim Altarpiece",
+      "views": 14430,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Isenheim_Altarpiece_-_In_situ_%28cropped%29.jpg/1280px-Isenheim_Altarpiece_-_In_situ_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.277
+    },
+    {
+      "id": "the-anatomy-lesson-of-dr-nicolaes-tulp",
+      "answer": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+      "tier": 2,
+      "wiki": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+      "views": 14395,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/1280px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.327
+    },
+    {
+      "id": "the-light-of-the-world",
+      "answer": "The Light of the World",
+      "tier": 2,
+      "wiki": "The Light of the World (Hunt)",
+      "views": 13822,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Hunt-light-of-the-world.jpeg/1280px-Hunt-light-of-the-world.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.504
+    },
+    {
+      "id": "the-goldfinch",
+      "answer": "The Goldfinch",
+      "tier": 2,
+      "wiki": "The Goldfinch (painting)",
+      "views": 13459,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Fabritius-vink.jpg/1280px-Fabritius-vink.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.655
+    },
+    {
+      "id": "the-hay-wain",
+      "answer": "The Hay Wain",
+      "tier": 2,
+      "wiki": "The Hay Wain",
+      "views": 13344,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/John_Constable_-_The_Hay_Wain_%281821%29.jpg/1280px-John_Constable_-_The_Hay_Wain_%281821%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.449
+    },
+    {
+      "id": "the-blue-boy",
+      "answer": "The Blue Boy",
+      "tier": 2,
+      "wiki": "The Blue Boy",
+      "views": 13301,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/The_Blue_Boy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.676
+    },
+    {
+      "id": "sistine-madonna",
+      "answer": "Sistine Madonna",
+      "tier": 2,
+      "wiki": "Sistine Madonna",
+      "views": 13003,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/RAFAEL_-_Madonna_Sixtina_%28Gem%C3%A4ldegalerie_Alter_Meister%2C_Dresden%2C_1513-14._%C3%93leo_sobre_lienzo%2C_265_x_196_cm%29.jpg/1280px-RAFAEL_-_Madonna_Sixtina_%28Gem%C3%A4ldegalerie_Alter_Meister%2C_Dresden%2C_1513-14._%C3%93leo_sobre_lienzo%2C_265_x_196_cm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.729
+    },
+    {
+      "id": "irises",
+      "answer": "Irises",
+      "tier": 2,
+      "wiki": "Irises (painting)",
+      "views": 12690,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Irises-Vincent_van_Gogh.jpg/1280px-Irises-Vincent_van_Gogh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.309
+    },
+    {
+      "id": "skull-of-a-skeleton-with-burning-cigarette",
+      "answer": "Skull of a Skeleton with Burning Cigarette",
+      "tier": 2,
+      "wiki": "Skull of a Skeleton with Burning Cigarette",
+      "views": 12597,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Vincent_van_Gogh_-_Head_of_a_skeleton_with_a_burning_cigarette_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Head_of_a_skeleton_with_a_burning_cigarette_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.754
+    },
+    {
+      "id": "the-dance",
+      "answer": "The Dance",
+      "tier": 2,
+      "wiki": "Dance (Matisse)",
+      "views": 12261,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg/1280px-Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.491
+    },
+    {
+      "id": "almond-blossoms",
+      "answer": "Almond Blossoms",
+      "tier": 2,
+      "wiki": "Almond Blossoms",
+      "views": 12250,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.266
+    },
+    {
+      "id": "the-card-players",
+      "answer": "The Card Players",
+      "tier": 2,
+      "wiki": "The Card Players",
+      "views": 12098,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg/1280px-Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.22
+    },
+    {
+      "id": "haystacks",
+      "answer": "Haystacks",
+      "tier": 2,
+      "wiki": "Haystacks (Monet series)",
+      "views": 12039,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg/1280px-Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.688
+    },
+    {
+      "id": "dance-at-le-moulin-de-la-galette",
+      "answer": "Dance at Le Moulin de la Galette",
+      "tier": 2,
+      "wiki": "Bal du moulin de la Galette",
+      "views": 11865,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg/1280px-Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.345
+    },
+    {
+      "id": "isle-of-the-dead",
+      "answer": "Isle of the Dead",
+      "tier": 2,
+      "wiki": "Island of the Dead (paintings)",
+      "views": 11477,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Arnold_B%C3%B6cklin_-_Die_Toteninsel_I_%28Basel%2C_Kunstmuseum%29.jpg/1280px-Arnold_B%C3%B6cklin_-_Die_Toteninsel_I_%28Basel%2C_Kunstmuseum%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.402
+    },
+    {
+      "id": "the-potato-eaters",
+      "answer": "The Potato Eaters",
+      "tier": 2,
+      "wiki": "The Potato Eaters",
+      "views": 11468,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg/1280px-De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.415
+    },
+    {
+      "id": "the-wedding-at-cana",
+      "answer": "The Wedding at Cana",
+      "tier": 2,
+      "wiki": "The Wedding at Cana (Veronese)",
+      "views": 10964,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Paolo_Veronese_008.jpg/1280px-Paolo_Veronese_008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.472
+    },
+    {
+      "id": "the-execution-of-emperor-maximilian",
+      "answer": "The Execution of Emperor Maximilian",
+      "tier": 2,
+      "wiki": "The Execution of Emperor Maximilian",
+      "views": 10524,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Edouard_Manet_022.jpg/1280px-Edouard_Manet_022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.181
+    },
+    {
+      "id": "nocturne-in-black-and-gold",
+      "answer": "Nocturne in Black and Gold",
+      "tier": 2,
+      "wiki": "Nocturne in Black and Gold – The Falling Rocket",
+      "views": 10293,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Whistler-Nocturne_in_black_and_gold.jpg/1280px-Whistler-Nocturne_in_black_and_gold.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.753
+    },
+    {
+      "id": "where-do-we-come-from",
+      "answer": "Where Do We Come From?",
+      "tier": 2,
+      "wiki": "Where Do We Come From? What Are We? Where Are We Going?",
+      "views": 9987,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg/1280px-Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.715
+    },
+    {
+      "id": "laughing-cavalier",
+      "answer": "Laughing Cavalier",
+      "tier": 2,
+      "wiki": "Laughing Cavalier",
+      "views": 9281,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Cavalier_soldier_Hals-1624x.jpg/1280px-Cavalier_soldier_Hals-1624x.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.821
+    },
+    {
+      "id": "medusa",
+      "answer": "Medusa",
+      "tier": 2,
+      "wiki": "Medusa (Caravaggio)",
+      "views": 9257,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Caravaggio_-_Medusa_-_Google_Art_Project.jpg/1280px-Caravaggio_-_Medusa_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.976
+    },
+    {
+      "id": "portrait-of-pope-innocent-x",
+      "answer": "Portrait of Pope Innocent X",
+      "tier": 2,
+      "wiki": "Portrait of Innocent X",
+      "views": 8728,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Retrato_del_Papa_Inocencio_X._Roma%2C_by_Diego_Vel%C3%A1zquez.jpg/1280px-Retrato_del_Papa_Inocencio_X._Roma%2C_by_Diego_Vel%C3%A1zquez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.784
+    },
+    {
+      "id": "narcissus",
+      "answer": "Narcissus",
+      "tier": 2,
+      "wiki": "Narcissus (Caravaggio)",
+      "views": 8474,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Narcissus-Caravaggio_%281594-96%29_edited.jpg/1280px-Narcissus-Caravaggio_%281594-96%29_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.826
+    },
+    {
+      "id": "ginevra-de-benci",
+      "answer": "Ginevra de' Benci",
+      "tier": 2,
+      "wiki": "Ginevra de' Benci",
+      "views": 8144,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Leonardo_da_Vinci_-_Ginevra_de%27_Benci_-_Google_Art_Project.jpg/1280px-Leonardo_da_Vinci_-_Ginevra_de%27_Benci_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.943
+    },
+    {
+      "id": "annunciation",
+      "answer": "Annunciation",
+      "tier": 2,
+      "wiki": "Annunciation (Leonardo)",
+      "views": 7839,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg/1280px-Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.206
+    },
+    {
+      "id": "the-art-of-painting",
+      "answer": "The Art of Painting",
+      "tier": 2,
+      "wiki": "The Art of Painting",
+      "views": 7652,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg/1280px-Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.842
+    },
+    {
+      "id": "the-death-of-general-wolfe",
+      "answer": "The Death of General Wolfe",
+      "tier": 2,
+      "wiki": "The Death of General Wolfe",
+      "views": 7515,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Benjamin_West_005.jpg/1280px-Benjamin_West_005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5
+    },
+    {
+      "id": "carnation-lily-lily-rose",
+      "answer": "Carnation, Lily, Lily, Rose",
+      "tier": 2,
+      "wiki": "Carnation, Lily, Lily, Rose",
+      "views": 7221,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/John_Singer_Sargent_-_Carnation%2C_Lily%2C_Lily%2C_Rose_-_Google_Art_Project.jpg/1280px-John_Singer_Sargent_-_Carnation%2C_Lily%2C_Lily%2C_Rose_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.885
+    },
+    {
+      "id": "mont-sainte-victoire",
+      "answer": "Mont Sainte-Victoire",
+      "tier": 2,
+      "wiki": "Mont Sainte-Victoire (Cézanne)",
+      "views": 7158,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.513
+    },
+    {
+      "id": "when-will-you-marry",
+      "answer": "When Will You Marry?",
+      "tier": 2,
+      "wiki": "When Will You Marry?",
+      "views": 7037,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Paul_Gauguin%2C_Nafea_Faa_Ipoipo%3F_1892%2C_oil_on_canvas%2C_101_x_77_cm.jpg/1280px-Paul_Gauguin%2C_Nafea_Faa_Ipoipo%3F_1892%2C_oil_on_canvas%2C_101_x_77_cm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.754
+    },
+    {
+      "id": "the-burial-of-the-count-of-orgaz",
+      "answer": "The Burial of the Count of Orgaz",
+      "tier": 2,
+      "wiki": "The Burial of the Count of Orgaz",
+      "views": 6961,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG/1280px-El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.816
+    },
+    {
+      "id": "paris-street-rainy-day",
+      "answer": "Paris Street; Rainy Day",
+      "tier": 2,
+      "wiki": "Paris Street; Rainy Day",
+      "views": 6926,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Gustave_Caillebotte_-_Paris_Street%3B_Rainy_Day_-_Google_Art_Project.jpg/1280px-Gustave_Caillebotte_-_Paris_Street%3B_Rainy_Day_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.32
+    },
+    {
+      "id": "the-ninth-wave",
+      "answer": "The Ninth Wave",
+      "tier": 2,
+      "wiki": "The Ninth Wave",
+      "views": 6862,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg/1280px-Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.489
+    },
+    {
+      "id": "two-men-contemplating-the-moon",
+      "answer": "Two Men Contemplating the Moon",
+      "tier": 2,
+      "wiki": "Two Men Contemplating the Moon",
+      "views": 6806,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Caspar_David_Friedrich_-_Two_Men_Contemplating_the_Moon_-_Google_Art_Project.jpg/1280px-Caspar_David_Friedrich_-_Two_Men_Contemplating_the_Moon_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.249
+    },
+    {
+      "id": "l-absinthe",
+      "answer": "L'Absinthe",
+      "tier": 2,
+      "wiki": "L'Absinthe",
+      "views": 6761,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg/1280px-Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.729
+    },
+    {
+      "id": "portrait-of-dr-gachet",
+      "answer": "Portrait of Dr. Gachet",
+      "tier": 2,
+      "wiki": "Portrait of Dr. Gachet",
+      "views": 6754,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Portrait_of_Dr._Gachet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.813
+    },
+    {
+      "id": "portrait-of-louis-xiv",
+      "answer": "Portrait of Louis XIV",
+      "tier": 2,
+      "wiki": "Portrait of Louis XIV",
+      "views": 6697,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/1280px-Louis_XIV_of_France.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.704
+    },
+    {
+      "id": "view-of-delft",
+      "answer": "View of Delft",
+      "tier": 2,
+      "wiki": "View of Delft",
+      "views": 6462,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vermeer-view-of-delft.jpg/1280px-Vermeer-view-of-delft.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.205
+    },
+    {
+      "id": "bacchus-and-ariadne",
+      "answer": "Bacchus and Ariadne",
+      "tier": 2,
+      "wiki": "Bacchus and Ariadne",
+      "views": 6397,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Titian_Bacchus_and_Ariadne.jpg/1280px-Titian_Bacchus_and_Ariadne.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.105
+    },
+    {
+      "id": "the-battle-of-alexander-at-issus",
+      "answer": "The Battle of Alexander at Issus",
+      "tier": 2,
+      "wiki": "The Battle of Alexander at Issus",
+      "views": 6174,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Albrecht_Altdorfer_-_Schlacht_bei_Issus_%28Alte_Pinakothek%2C_M%C3%BCnchen%29_-_Google_Art_Project.jpg/1280px-Albrecht_Altdorfer_-_Schlacht_bei_Issus_%28Alte_Pinakothek%2C_M%C3%BCnchen%29_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.765
+    },
+    {
+      "id": "chop-suey",
+      "answer": "Chop Suey",
+      "tier": 2,
+      "wiki": "Chop Suey (Hopper)",
+      "views": 6118,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Edward_hopper_chop_suey.jpg/1280px-Edward_hopper_chop_suey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.193
+    },
+    {
+      "id": "view-of-toledo",
+      "answer": "View of Toledo",
+      "tier": 2,
+      "wiki": "View of Toledo",
+      "views": 5945,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/El_Greco_View_of_Toledo.jpg/1280px-El_Greco_View_of_Toledo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.886
+    },
+    {
+      "id": "wheat-field-with-cypresses",
+      "answer": "Wheat Field with Cypresses",
+      "tier": 2,
+      "wiki": "Wheat Field with Cypresses",
+      "views": 5889,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Wheat-Field-with-Cypresses-%281889%29-Vincent-van-Gogh-Met.jpg/1280px-Wheat-Field-with-Cypresses-%281889%29-Vincent-van-Gogh-Met.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.277
+    },
+    {
+      "id": "venus-and-mars",
+      "answer": "Venus and Mars",
+      "tier": 2,
+      "wiki": "Venus and Mars (Botticelli)",
+      "views": 5692,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Venus_and_Mars_National_Gallery.jpg/1280px-Venus_and_Mars_National_Gallery.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.5
+    },
+    {
+      "id": "the-gross-clinic",
+      "answer": "The Gross Clinic",
+      "tier": 2,
+      "wiki": "The Gross Clinic",
+      "views": 5619,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Thomas_Eakins%2C_American_-_Portrait_of_Dr._Samuel_D._Gross_%28The_Gross_Clinic%29_-_Google_Art_Project.jpg/1280px-Thomas_Eakins%2C_American_-_Portrait_of_Dr._Samuel_D._Gross_%28The_Gross_Clinic%29_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.806
+    },
+    {
+      "id": "la-belle-ferronniere",
+      "answer": "La Belle Ferronnière",
+      "tier": 2,
+      "wiki": "La Belle Ferronnière",
+      "views": 5563,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/La_Belle_Ferroni%C3%A8re_-_Google_Arts.jpg/1280px-La_Belle_Ferroni%C3%A8re_-_Google_Arts.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.69
+    },
+    {
+      "id": "a-burial-at-ornans",
+      "answer": "A Burial at Ornans",
+      "tier": 2,
+      "wiki": "A Burial at Ornans",
+      "views": 5547,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg/1280px-Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.174
+    },
+    {
+      "id": "the-night-cafe",
+      "answer": "The Night Café",
+      "tier": 2,
+      "wiki": "The Night Café",
+      "views": 5477,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg/1280px-Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.267
+    },
+    {
+      "id": "the-cardsharps",
+      "answer": "The Cardsharps",
+      "tier": 2,
+      "wiki": "The Cardsharps",
+      "views": 5453,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Caravaggio_-_The_Cardsharps_%281596-97%29_Kimbell_Art_Museum.jpg/1280px-Caravaggio_-_The_Cardsharps_%281596-97%29_Kimbell_Art_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.39
+    },
+    {
+      "id": "the-red-vineyard",
+      "answer": "The Red Vineyard",
+      "tier": 2,
+      "wiki": "The Red Vineyard",
+      "views": 5374,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Vincent_van_Gogh_-_Red_Vineyard_at_Arles_%281888%29.jpg/1280px-Vincent_van_Gogh_-_Red_Vineyard_at_Arles_%281888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.254
+    },
+    {
+      "id": "mr-and-mrs-andrews",
+      "answer": "Mr and Mrs Andrews",
+      "tier": 2,
+      "wiki": "Mr and Mrs Andrews",
+      "views": 5291,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Thomas_Gainsborough_-_Mr_and_Mrs_Andrews.jpg/1280px-Thomas_Gainsborough_-_Mr_and_Mrs_Andrews.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.727
+    },
+    {
+      "id": "supper-at-emmaus",
+      "answer": "Supper at Emmaus",
+      "tier": 3,
+      "wiki": "Supper at Emmaus (Caravaggio, London)",
+      "views": 5234,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/1602-3_Caravaggio%2CSupper_at_Emmaus_National_Gallery%2C_London.jpg/1280px-1602-3_Caravaggio%2CSupper_at_Emmaus_National_Gallery%2C_London.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.407
+    },
+    {
+      "id": "portrait-of-a-man-in-a-red-turban",
+      "answer": "Portrait of a Man in a Red Turban",
+      "tier": 3,
+      "wiki": "Portrait of a Man (Self Portrait?)",
+      "views": 5172,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg/1280px-Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.727
+    },
+    {
+      "id": "durer-s-self-portrait",
+      "answer": "Dürer's Self-Portrait",
+      "tier": 3,
+      "wiki": "Self-Portrait (Dürer, Munich)",
+      "views": 5149,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/D%C3%BCrer_Alte_Pinakothek.jpg/1280px-D%C3%BCrer_Alte_Pinakothek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.709
+    },
+    {
+      "id": "self-portrait-with-bandaged-ear",
+      "answer": "Self-Portrait with Bandaged Ear",
+      "tier": 3,
+      "wiki": "Self-Portrait with Bandaged Ear",
+      "views": 5102,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_%281889%2C_Courtauld_Institute%29.jpg/1280px-Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_%281889%2C_Courtauld_Institute%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.822
+    },
+    {
+      "id": "the-surrender-of-breda",
+      "answer": "The Surrender of Breda",
+      "tier": 3,
+      "wiki": "The Surrender of Breda",
+      "views": 4936,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Velazquez-The_Surrender_of_Breda.jpg/1280px-Velazquez-The_Surrender_of_Breda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.212
+    },
+    {
+      "id": "belshazzar-s-feast",
+      "answer": "Belshazzar's Feast",
+      "tier": 3,
+      "wiki": "Belshazzar's Feast (Rembrandt)",
+      "views": 4913,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Rembrandt-Belsazar.jpg/1280px-Rembrandt-Belsazar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.257
+    },
+    {
+      "id": "watson-and-the-shark",
+      "answer": "Watson and the Shark",
+      "tier": 3,
+      "wiki": "Watson and the Shark",
+      "views": 4893,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Watsonandtheshark-original.jpg/1280px-Watsonandtheshark-original.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.261
+    },
+    {
+      "id": "the-sleeping-gypsy",
+      "answer": "The Sleeping Gypsy",
+      "tier": 3,
+      "wiki": "The Sleeping Gypsy",
+      "views": 4836,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/La_Boh%C3%A9mienne_endormie.jpg/1280px-La_Boh%C3%A9mienne_endormie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.565
+    },
+    {
+      "id": "bacchus",
+      "answer": "Bacchus",
+      "tier": 3,
+      "wiki": "Bacchus (Caravaggio)",
+      "views": 4802,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bacchus_by_Caravaggio_1.jpg/1280px-Bacchus_by_Caravaggio_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.857
+    },
+    {
+      "id": "napoleon-on-his-imperial-throne",
+      "answer": "Napoleon on His Imperial Throne",
+      "tier": 3,
+      "wiki": "Napoleon I on His Imperial Throne",
+      "views": 4760,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Ingres%2C_Napoleon_on_his_Imperial_throne.jpg/1280px-Ingres%2C_Napoleon_on_his_Imperial_throne.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.609
+    },
+    {
+      "id": "the-colossus",
+      "answer": "The Colossus",
+      "tier": 3,
+      "wiki": "The Colossus (painting)",
+      "views": 4708,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/El_coloso.jpg/1280px-El_coloso.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.89
+    },
+    {
+      "id": "doni-tondo",
+      "answer": "Doni Tondo",
+      "tier": 3,
+      "wiki": "Doni Tondo",
+      "views": 4705,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Tondo_Doni_2015.png/1280px-Tondo_Doni_2015.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.971
+    },
+    {
+      "id": "the-sea-of-ice",
+      "answer": "The Sea of Ice",
+      "tier": 3,
+      "wiki": "The Sea of Ice",
+      "views": 4508,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Caspar_David_Friedrich_-_Das_Eismeer_-_Hamburger_Kunsthalle_-_02.jpg/1280px-Caspar_David_Friedrich_-_Das_Eismeer_-_Hamburger_Kunsthalle_-_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.338
+    },
+    {
+      "id": "the-abbey-in-the-oakwood",
+      "answer": "The Abbey in the Oakwood",
+      "tier": 3,
+      "wiki": "The Abbey in the Oakwood",
+      "views": 4485,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Caspar_David_Friedrich_-_Abtei_im_Eichwald_-_Google_Art_Project.jpg/1280px-Caspar_David_Friedrich_-_Abtei_im_Eichwald_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.56
+    },
+    {
+      "id": "the-last-day-of-pompeii",
+      "answer": "The Last Day of Pompeii",
+      "tier": 3,
+      "wiki": "The Last Day of Pompeii",
+      "views": 4477,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg/1280px-Karl_Brullov_-_The_Last_Day_of_Pompeii_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.425
+    },
+    {
+      "id": "syndics-of-the-drapers-guild",
+      "answer": "Syndics of the Drapers' Guild",
+      "tier": 3,
+      "wiki": "Syndics of the Drapers' Guild",
+      "views": 4458,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg/1280px-Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.48
+    },
+    {
+      "id": "the-ballet-class",
+      "answer": "The Ballet Class",
+      "tier": 3,
+      "wiki": "The Ballet Class (Degas, Musée d'Orsay)",
+      "views": 4074,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Edgar_Degas_-_La_Classe_de_danse.jpg/1280px-Edgar_Degas_-_La_Classe_de_danse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.871
+    },
+    {
+      "id": "at-the-moulin-rouge",
+      "answer": "At the Moulin Rouge",
+      "tier": 3,
+      "wiki": "At the Moulin Rouge",
+      "views": 4060,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Henri_de_Toulouse-Lautrec%2C_At_the_Moulin_Rouge.jpg/1280px-Henri_de_Toulouse-Lautrec%2C_At_the_Moulin_Rouge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.143
+    },
+    {
+      "id": "the-tempest",
+      "answer": "The Tempest",
+      "tier": 3,
+      "wiki": "The Tempest (Giorgione)",
+      "views": 3983,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Giorgione_-_Das_Gewitter.jpg/1280px-Giorgione_-_Das_Gewitter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.901
+    },
+    {
+      "id": "the-yellow-house",
+      "answer": "The Yellow House",
+      "tier": 3,
+      "wiki": "The Yellow House",
+      "views": 3891,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Vincent_van_Gogh_-_The_yellow_house_%28%27The_street%27%29.jpg/1280px-Vincent_van_Gogh_-_The_yellow_house_%28%27The_street%27%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.289
+    },
+    {
+      "id": "the-burning-of-the-houses-of-parliament",
+      "answer": "The Burning of the Houses of Parliament",
+      "tier": 3,
+      "wiki": "The Burning of the Houses of Lords and Commons",
+      "views": 3752,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Joseph_Mallord_William_Turner%2C_English_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_October_16%2C_1834_-_Google_Art_Project.jpg/1280px-Joseph_Mallord_William_Turner%2C_English_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_October_16%2C_1834_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.344
+    },
+    {
+      "id": "the-little-street",
+      "answer": "The Little Street",
+      "tier": 3,
+      "wiki": "The Little Street",
+      "views": 3694,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Johannes_Vermeer_-_Gezicht_op_huizen_in_Delft%2C_bekend_als_%27Het_straatje%27_-_Google_Art_Project.jpg/1280px-Johannes_Vermeer_-_Gezicht_op_huizen_in_Delft%2C_bekend_als_%27Het_straatje%27_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.808
+    },
+    {
+      "id": "the-jewish-bride",
+      "answer": "The Jewish Bride",
+      "tier": 3,
+      "wiki": "The Jewish Bride",
+      "views": 3614,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren%2C_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg/1280px-Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren%2C_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.371
+    },
+    {
+      "id": "the-church-at-auvers",
+      "answer": "The Church at Auvers",
+      "tier": 3,
+      "wiki": "The Church at Auvers",
+      "views": 3582,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.775
+    },
+    {
+      "id": "woman-holding-a-balance",
+      "answer": "Woman Holding a Balance",
+      "tier": 3,
+      "wiki": "Woman Holding a Balance",
+      "views": 3541,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg/1280px-Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.884
+    },
+    {
+      "id": "garcon-a-la-pipe",
+      "answer": "Garçon à la pipe",
+      "tier": 3,
+      "wiki": "Garçon à la pipe",
+      "views": 3431,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9c/Gar%C3%A7on_%C3%A0_la_pipe.jpg/1280px-Gar%C3%A7on_%C3%A0_la_pipe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.804
+    },
+    {
+      "id": "the-song-of-love",
+      "answer": "The Song of Love",
+      "tier": 3,
+      "wiki": "The Song of Love",
+      "views": 3409,
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/1b/De_Chirico%27s_Love_Song.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.814
+    },
+    {
+      "id": "the-descent-from-the-cross",
+      "answer": "The Descent from the Cross",
+      "tier": 3,
+      "wiki": "The Descent from the Cross (van der Weyden)",
+      "views": 3362,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg/1280px-El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.289
+    },
+    {
+      "id": "the-lacemaker",
+      "answer": "The Lacemaker",
+      "tier": 3,
+      "wiki": "The Lacemaker (Vermeer)",
+      "views": 3301,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg/1280px-Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.872
+    },
+    {
+      "id": "the-basket-of-apples",
+      "answer": "The Basket of Apples",
+      "tier": 3,
+      "wiki": "The Basket of Apples",
+      "views": 3301,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg/1280px-Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.249
+    },
+    {
+      "id": "the-child-s-bath",
+      "answer": "The Child's Bath",
+      "tier": 3,
+      "wiki": "The Child's Bath",
+      "views": 3051,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mary_Cassatt_-_The_Child%27s_Bath_-_Google_Art_Project.jpg/1280px-Mary_Cassatt_-_The_Child%27s_Bath_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.655
+    },
+    {
+      "id": "the-bride-of-the-wind",
+      "answer": "The Bride of the Wind",
+      "tier": 3,
+      "wiki": "The Bride of the Wind",
+      "views": 3013,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8c/%27Bride_of_the_Wind%27%2C_oil_on_canvas_painting_by_Oskar_Kokoschka%2C_a_self-portrait_expressing_his_unrequited_love_for_Alma_Mahler_%28widow_of_composer_Gustav_Mahler%29%2C_1913.jpg/1280px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.2
+    },
+    {
+      "id": "the-geographer",
+      "answer": "The Geographer",
+      "tier": 3,
+      "wiki": "The Geographer",
+      "views": 2958,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Johannes_Vermeer_-_The_Geographer_-_Google_Art_Project.jpg/1280px-Johannes_Vermeer_-_The_Geographer_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.892
+    },
+    {
+      "id": "basket-of-fruit",
+      "answer": "Basket of Fruit",
+      "tier": 3,
+      "wiki": "Basket of Fruit (Caravaggio)",
+      "views": 2941,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Canestra_di_frutta_%28Caravaggio%29.jpg/1280px-Canestra_di_frutta_%28Caravaggio%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.264
+    },
+    {
+      "id": "the-harvesters",
+      "answer": "The Harvesters",
+      "tier": 3,
+      "wiki": "The Harvesters (painting)",
+      "views": 2865,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.373
+    },
+    {
+      "id": "the-astronomer",
+      "answer": "The Astronomer",
+      "tier": 3,
+      "wiki": "The Astronomer",
+      "views": 2843,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg/1280px-Johannes_Vermeer_-_The_Astronomer_-_1668.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.88
+    },
+    {
+      "id": "i-and-the-village",
+      "answer": "I and the Village",
+      "tier": 3,
+      "wiki": "I and the Village",
+      "views": 2643,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Chagall_IandTheVillage.jpg/1280px-Chagall_IandTheVillage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.785
+    },
+    {
+      "id": "lady-with-a-fan",
+      "answer": "Lady with a Fan",
+      "tier": 3,
+      "wiki": "Lady with a Fan (Klimt)",
+      "views": 2584,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Gustav_Klimt_-_Dame_mit_F%C3%A4cher.jpeg/1280px-Gustav_Klimt_-_Dame_mit_F%C3%A4cher.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.004
+    },
+    {
+      "id": "the-music-lesson",
+      "answer": "The Music Lesson",
+      "tier": 3,
+      "wiki": "The Music Lesson",
+      "views": 2519,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman%2C_%27The_Music_Lesson%27_-_Google_Art_Project.jpg/1280px-Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman%2C_%27The_Music_Lesson%27_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.869
+    },
+    {
+      "id": "officer-and-laughing-girl",
+      "answer": "Officer and Laughing Girl",
+      "tier": 3,
+      "wiki": "Officer and Laughing Girl",
+      "views": 2517,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Johannes_Vermeer_-_De_Soldaat_en_het_Lachende_Meisje_-_Google_Art_Project.jpg/1280px-Johannes_Vermeer_-_De_Soldaat_en_het_Lachende_Meisje_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.918
+    },
+    {
+      "id": "diana-and-actaeon",
+      "answer": "Diana and Actaeon",
+      "tier": 3,
+      "wiki": "Diana and Actaeon (Titian)",
+      "views": 2473,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Titian_-_Diana_and_Actaeon_-_Google_Art_Project.jpg/1280px-Titian_-_Diana_and_Actaeon_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.091
+    },
+    {
+      "id": "boy-with-a-basket-of-fruit",
+      "answer": "Boy with a Basket of Fruit",
+      "tier": 4,
+      "wiki": "Boy with a Basket of Fruit",
+      "views": 2449,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Boy_with_a_Basket_of_Fruit_by_Caravaggio.jpg/1280px-Boy_with_a_Basket_of_Fruit_by_Caravaggio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.91
+    },
+    {
+      "id": "girl-with-a-red-hat",
+      "answer": "Girl with a Red Hat",
+      "tier": 4,
+      "wiki": "Girl with a Red Hat",
+      "views": 2435,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Vermeer_-_Girl_with_a_Red_Hat.JPG/1280px-Vermeer_-_Girl_with_a_Red_Hat.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.791
+    },
+    {
+      "id": "the-fifer",
+      "answer": "The Fifer",
+      "tier": 4,
+      "wiki": "The Fifer",
+      "views": 2416,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Manet%2C_Edouard_-_Young_Flautist%2C_or_The_Fifer%2C_1866_%282%29.jpg/1280px-Manet%2C_Edouard_-_Young_Flautist%2C_or_The_Fifer%2C_1866_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.586
+    },
+    {
+      "id": "the-green-stripe",
+      "answer": "The Green Stripe",
+      "tier": 4,
+      "wiki": "The Green Stripe",
+      "views": 2195,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Matisse_-_Green_Line.jpeg/1280px-Matisse_-_Green_Line.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.801
+    },
+    {
+      "id": "portrait-of-baldassare-castiglione",
+      "answer": "Portrait of Baldassare Castiglione",
+      "tier": 4,
+      "wiki": "Portrait of Baldassare Castiglione",
+      "views": 2081,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg/1280px-Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.804
+    },
+    {
+      "id": "the-four-elements",
+      "answer": "The Four Elements",
+      "tier": 4,
+      "wiki": "The Four Elements (Arcimboldo)",
+      "views": 2043,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Arcimboldo_Air_%28copy%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.742
+    },
+    {
+      "id": "women-in-the-garden",
+      "answer": "Women in the Garden",
+      "tier": 4,
+      "wiki": "Women in the Garden",
+      "views": 1939,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Claude_Monet_024.jpg/1280px-Claude_Monet_024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.813
+    },
+    {
+      "id": "boy-bitten-by-a-lizard",
+      "answer": "Boy Bitten by a Lizard",
+      "tier": 4,
+      "wiki": "Boy Bitten by a Lizard",
+      "views": 1912,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Boy_Bitten_by_a_Lizard_by_Caravaggio_%28Florence%29.jpg/1280px-Boy_Bitten_by_a_Lizard_by_Caravaggio_%28Florence%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.772
+    },
+    {
+      "id": "self-portrait-with-two-circles",
+      "answer": "Self-Portrait with Two Circles",
+      "tier": 4,
+      "wiki": "Self-Portrait with Two Circles",
+      "views": 1810,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Rembrandt_Self-portrait_%28Kenwood%29.jpg/1280px-Rembrandt_Self-portrait_%28Kenwood%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.83
+    },
+    {
+      "id": "aristotle-with-a-bust-of-homer",
+      "answer": "Aristotle with a Bust of Homer",
+      "tier": 4,
+      "wiki": "Aristotle with a Bust of Homer",
+      "views": 1797,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Rembrandt_-_Aristotle_with_a_Bust_of_Homer_-_WGA19232.jpg/1280px-Rembrandt_-_Aristotle_with_a_Bust_of_Homer_-_WGA19232.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.952
+    },
+    {
+      "id": "road-with-cypress-and-star",
+      "answer": "Road with Cypress and Star",
+      "tier": 4,
+      "wiki": "Road with Cypress and Star",
+      "views": 1772,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Vincent_van_Gogh_-_Road_with_Cypress_and_Star_-_c._12-15_May_1890.jpg/1280px-Vincent_van_Gogh_-_Road_with_Cypress_and_Star_-_c._12-15_May_1890.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.794
+    },
+    {
+      "id": "the-boating-party",
+      "answer": "The Boating Party",
+      "tier": 4,
+      "wiki": "The Boating Party",
+      "views": 1679,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mary_Cassatt_-_The_Boating_Party_-_Google_Art_Project.jpg/1280px-Mary_Cassatt_-_The_Boating_Party_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.304
+    },
+    {
+      "id": "chalk-cliffs-on-rugen",
+      "answer": "Chalk Cliffs on Rügen",
+      "tier": 4,
+      "wiki": "Chalk Cliffs on Rügen",
+      "views": 1627,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Caspar_David_Friedrich%27s_Chalk_Cliffs_on_R%C3%BCgen.jpg/1280px-Caspar_David_Friedrich%27s_Chalk_Cliffs_on_R%C3%BCgen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.794
+    },
+    {
+      "id": "salisbury-cathedral-from-the-bishop-s-grounds",
+      "answer": "Salisbury Cathedral from the Bishop's Grounds",
+      "tier": 4,
+      "wiki": "Salisbury Cathedral from the Bishop's Grounds",
+      "views": 1581,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/John_Constable_-_Salisbury_Cathedral_from_the_Bishop%27s_Grounds.jpg/1280px-John_Constable_-_Salisbury_Cathedral_from_the_Bishop%27s_Grounds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.285
+    },
+    {
+      "id": "the-railway",
+      "answer": "The Railway",
+      "tier": 4,
+      "wiki": "The Railway",
+      "views": 1476,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Edouard_Manet_-_Le_Chemin_de_fer_-_Google_Art_Project.jpg/1280px-Edouard_Manet_-_Le_Chemin_de_fer_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.228
+    },
+    {
+      "id": "dempsey-and-firpo",
+      "answer": "Dempsey and Firpo",
+      "tier": 4,
+      "wiki": "Dempsey and Firpo",
+      "views": 1454,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Bellows_George_Dempsey_and_Firpo_1924.jpg/1280px-Bellows_George_Dempsey_and_Firpo_1924.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.232
+    },
+    {
+      "id": "the-hungry-lion",
+      "answer": "The Hungry Lion",
+      "tier": 4,
+      "wiki": "The Hungry Lion Throws Itself on the Antelope",
+      "views": 1426,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Henri_Rousseau_%E2%80%94_The_Hungry_Lion_Throws_Itself_on_the_Antelope.jpg/1280px-Henri_Rousseau_%E2%80%94_The_Hungry_Lion_Throws_Itself_on_the_Antelope.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.502
+    },
+    {
+      "id": "the-balcony",
+      "answer": "The Balcony",
+      "tier": 4,
+      "wiki": "The Balcony (Manet)",
+      "views": 1396,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg/1280px-Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.719
+    },
+    {
+      "id": "portrait-of-a-lady",
+      "answer": "Portrait of a Lady",
+      "tier": 4,
+      "wiki": "Portrait of a Lady (Klimt)",
+      "views": 1294,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Gustav_Klimt_061.jpg/1280px-Gustav_Klimt_061.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.787
+    },
+    {
+      "id": "suprematist-composition",
+      "answer": "Suprematist Composition",
+      "tier": 4,
+      "wiki": "Suprematist Composition",
+      "views": 1292,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Suprematist_Composition_-_Kazimir_Malevich.jpg/1280px-Suprematist_Composition_-_Kazimir_Malevich.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.801
+    },
+    {
+      "id": "girl-with-peaches",
+      "answer": "Girl with Peaches",
+      "tier": 4,
+      "wiki": "Girl with Peaches",
+      "views": 1156,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Walentin_Alexandrowitsch_Serow_Girl_with_Peaches.jpg/1280px-Walentin_Alexandrowitsch_Serow_Girl_with_Peaches.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.882
+    },
+    {
+      "id": "the-parasol",
+      "answer": "The Parasol",
+      "tier": 4,
+      "wiki": "The Parasol",
+      "views": 1031,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/El_Quitasol_%28Goya%29.jpg/1280px-El_Quitasol_%28Goya%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.444
+    },
+    {
+      "id": "the-boy-in-the-red-vest",
+      "answer": "The Boy in the Red Vest",
+      "tier": 4,
+      "wiki": "The Boy in the Red Vest",
+      "views": 1020,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Le_Gar%C3%A7on_au_gilet_rouge%2C_par_Paul_C%C3%A9zanne%2C_FWN_496.jpg/1280px-Le_Gar%C3%A7on_au_gilet_rouge%2C_par_Paul_C%C3%A9zanne%2C_FWN_496.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.807
+    },
+    {
+      "id": "boating",
+      "answer": "Boating",
+      "tier": 4,
+      "wiki": "Boating (Manet)",
+      "views": 637,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Boating_-_%C3%89douard_Manet.jpg/1280px-Boating_-_%C3%89douard_Manet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.325
+    },
+    {
+      "id": "portrait-of-a-halberdier",
+      "answer": "Portrait of a Halberdier",
+      "tier": 4,
+      "wiki": "Portrait of a Halberdier",
+      "views": 598,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Pontormo_%28Jacopo_Carucci%29_%28Italian%2C_Florentine%29_-_Portrait_of_a_Halberdier_%28Francesco_Guardi%3F%29_-_Google_Art_Project.jpg/1280px-Pontormo_%28Jacopo_Carucci%29_%28Italian%2C_Florentine%29_-_Portrait_of_a_Halberdier_%28Francesco_Guardi%3F%29_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.759
+    },
+    {
+      "id": "a-lion-attacking-a-horse",
+      "answer": "A Lion Attacking a Horse",
+      "tier": 4,
+      "wiki": "A Lion Attacking a Horse",
+      "views": 592,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/George_Stubbs_-_A_Lion_Attacking_a_Horse_-_Google_Art_Project.jpg/1280px-George_Stubbs_-_A_Lion_Attacking_a_Horse_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.306
+    },
+    {
+      "id": "the-fortune-teller",
+      "answer": "The Fortune Teller",
+      "tier": 4,
+      "wiki": "The Fortune Teller (La Tour)",
+      "views": 542,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Georges_de_La_Tour_016.jpg/1280px-Georges_de_La_Tour_016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.21
+    }
+  ]
+}

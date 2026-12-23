@@ -1,0 +1,3393 @@
+{
+  "id": "2026-12-28-capitals",
+  "date": "2026-12-28",
+  "format": "capitals",
+  "mode": "classic",
+  "style": "retro",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the",
+    "highlight": "capital"
+  },
+  "noun": "capitals",
+  "prompt": [
+    "what's",
+    "the",
+    "|",
+    "capital?*"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 13,
+      "seconds": 6
+    },
+    {
+      "key": "medium",
+      "count": 13,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 8,
+      "seconds": 8
+    },
+    {
+      "key": "impossible",
+      "count": 3,
+      "seconds": 9
+    }
+  ],
+  "questions": [
+    {
+      "id": "moscow",
+      "answer": "Moscow",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Russia"
+        ]
+      },
+      "line": "Moscow. Nice and easy to start."
+    },
+    {
+      "id": "pyongyang",
+      "answer": "Pyongyang",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "North Korea"
+        ]
+      },
+      "fact": "It was the capital of two ancient Korean kingdoms.",
+      "factSource": "https://en.wikipedia.org/wiki/Pyongyang",
+      "line": "Pyongyang. And long before all this, it was the capital of two ancient kingdoms."
+    },
+    {
+      "id": "lima",
+      "answer": "Lima",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Peru"
+        ]
+      },
+      "fact": "By city population, it's the largest Spanish-speaking city in the world.",
+      "factSource": "https://en.wikipedia.org/wiki/Lima",
+      "line": "Lima. It's the biggest Spanish-speaking city in the world. Ten million people."
+    },
+    {
+      "id": "warsaw",
+      "answer": "Warsaw",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Poland"
+        ]
+      },
+      "fact": "It started out as a small fishing town.",
+      "factSource": "https://en.wikipedia.org/wiki/Warsaw",
+      "line": "Warsaw. It started out as a little fishing town."
+    },
+    {
+      "id": "canberra",
+      "answer": "Canberra",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Australia"
+        ]
+      },
+      "aside": "Careful with this one.",
+      "fact": "It was picked as a compromise between Sydney and Melbourne.",
+      "factSource": "https://en.wikipedia.org/wiki/Canberra",
+      "line": "Canberra! Not Sydney. They couldn't choose between Sydney and Melbourne, so they built a whole new city."
+    },
+    {
+      "id": "prague",
+      "answer": "Prague",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Czech Republic"
+        ]
+      },
+      "line": "Prague."
+    },
+    {
+      "id": "nairobi",
+      "answer": "Nairobi",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Kenya"
+        ]
+      },
+      "fact": "It's the only capital in the world with a national park inside the city.",
+      "factSource": "https://en.wikipedia.org/wiki/Nairobi",
+      "line": "Nairobi. The only capital in the world with a national park inside the city."
+    },
+    {
+      "id": "amsterdam",
+      "answer": "Amsterdam",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Netherlands"
+        ]
+      },
+      "fact": "It's the capital, but the government sits in The Hague.",
+      "factSource": "https://en.wikipedia.org/wiki/Amsterdam",
+      "line": "Amsterdam. The government's actually in The Hague, though. If you said that, I'll let you argue."
+    },
+    {
+      "id": "kyiv",
+      "answer": "Kyiv",
+      "say": "Keev",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Ukraine"
+        ]
+      },
+      "fact": "Its name is said to come from Kyi, one of four legendary founders.",
+      "factSource": "https://en.wikipedia.org/wiki/Kyiv",
+      "line": "{Kyiv|Keev}. Named after one of its four founders, or that's how the legend goes."
+    },
+    {
+      "id": "budapest",
+      "answer": "Budapest",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Hungary"
+        ]
+      },
+      "line": "Budapest. Not Bucharest. We'll never speak of it."
+    },
+    {
+      "id": "bogota",
+      "answer": "Bogotá",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Colombia"
+        ]
+      },
+      "line": "That's Bogotá."
+    },
+    {
+      "id": "stockholm",
+      "answer": "Stockholm",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Sweden"
+        ]
+      },
+      "fact": "The city is spread across fourteen islands.",
+      "factSource": "https://en.wikipedia.org/wiki/Stockholm",
+      "line": "Stockholm. The whole city's spread over fourteen islands."
+    },
+    {
+      "id": "cairo",
+      "answer": "Cairo",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Egypt"
+        ]
+      },
+      "fact": "The Giza pyramids are now within the city.",
+      "factSource": "https://en.wikipedia.org/wiki/Cairo",
+      "line": "Cairo. And it's grown so much, the pyramids are in the city now."
+    },
+    {
+      "id": "sarajevo",
+      "answer": "Sarajevo",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Bosnia and Herzegovina"
+        ]
+      },
+      "fact": "It's sometimes called the Jerusalem of Europe.",
+      "factSource": "https://en.wikipedia.org/wiki/Sarajevo",
+      "line": "{Sarajevo|Sara-yay-vo}. Some people call it the Jerusalem of Europe."
+    },
+    {
+      "id": "port-au-prince",
+      "answer": "Port-au-Prince",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Haiti"
+        ]
+      },
+      "fact": "The city is laid out a bit like an amphitheater, with homes up on the hills.",
+      "factSource": "https://en.wikipedia.org/wiki/Port-au-Prince",
+      "line": "Port-au-Prince. It's shaped a bit like a theater. Shops down by the water, homes up in the hills."
+    },
+    {
+      "id": "san-jose",
+      "answer": "San José",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Costa Rica"
+        ]
+      },
+      "line": "San José. No, not the one in California."
+    },
+    {
+      "id": "phnom-penh",
+      "answer": "Phnom Penh",
+      "say": "Puh-nom Pen",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Cambodia"
+        ]
+      },
+      "fact": "It's named after a temple, Wat Phnom, and the city's founder, Lady Penh.",
+      "factSource": "https://en.wikipedia.org/wiki/Phnom_Penh",
+      "line": "{Phnom Penh|Puh-nom Pen}. It's named after a temple, and the woman who founded the city. Lady Penh."
+    },
+    {
+      "id": "beirut",
+      "answer": "Beirut",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Lebanon"
+        ]
+      },
+      "fact": "People have lived there for more than 5,000 years.",
+      "factSource": "https://en.wikipedia.org/wiki/Beirut",
+      "line": "Beirut. People have been living there for more than 5,000 years."
+    },
+    {
+      "id": "ankara",
+      "answer": "Ankara",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Turkey"
+        ]
+      },
+      "aside": "Here's another trap.",
+      "fact": "It's only Turkey's second-largest city, after Istanbul.",
+      "factSource": "https://en.wikipedia.org/wiki/Ankara",
+      "line": "Ankara. Istanbul's bigger, Istanbul's more famous, and Istanbul is not the capital."
+    },
+    {
+      "id": "doha",
+      "answer": "Doha",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Qatar"
+        ]
+      },
+      "fact": "More than 80 percent of the country lives in or around it.",
+      "factSource": "https://en.wikipedia.org/wiki/Doha",
+      "line": "Doha. More than 80 percent of the country lives in or around it."
+    },
+    {
+      "id": "santo-domingo",
+      "answer": "Santo Domingo",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Dominican Republic"
+        ]
+      },
+      "fact": "It's the oldest continuously inhabited European settlement in the Americas.",
+      "factSource": "https://en.wikipedia.org/wiki/Santo_Domingo",
+      "line": "Santo Domingo. First university in the New World, first cathedral, first castle. They were busy."
+    },
+    {
+      "id": "tehran",
+      "answer": "Tehran",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Iran"
+        ]
+      },
+      "line": "Tehran."
+    },
+    {
+      "id": "caracas",
+      "answer": "Caracas",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Venezuela"
+        ]
+      },
+      "fact": "A mountain range 2,200 meters high stands between the city and the sea.",
+      "factSource": "https://en.wikipedia.org/wiki/Caracas",
+      "line": "Caracas. It's right by the Caribbean, but there's a mountain range in the way."
+    },
+    {
+      "id": "kathmandu",
+      "answer": "Kathmandu",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Nepal"
+        ]
+      },
+      "line": "Kathmandu. That's just fun to say."
+    },
+    {
+      "id": "tallinn",
+      "answer": "Tallinn",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Estonia"
+        ]
+      },
+      "fact": "For centuries, most of the world knew it as Reval.",
+      "factSource": "https://en.wikipedia.org/wiki/Tallinn",
+      "line": "Tallinn. For about 700 years, most of the world called it Reval."
+    },
+    {
+      "id": "riyadh",
+      "answer": "Riyadh",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Saudi Arabia"
+        ]
+      },
+      "fact": "It grew out of a walled town, and only became a metropolis in the 1950s.",
+      "factSource": "https://en.wikipedia.org/wiki/Riyadh",
+      "line": "Riyadh. In the 1950s, they took down the old town walls, and it hasn't stopped growing since."
+    },
+    {
+      "id": "nicosia",
+      "answer": "Nicosia",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Cyprus"
+        ]
+      },
+      "fact": "It's the last divided capital in Europe.",
+      "factSource": "https://en.wikipedia.org/wiki/Nicosia",
+      "line": "{Nicosia|Nicko-see-ah}. It's the last divided capital in Europe."
+    },
+    {
+      "id": "luanda",
+      "answer": "Luanda",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Angola"
+        ]
+      },
+      "fact": "It's the most populous Portuguese-speaking capital in the world.",
+      "factSource": "https://en.wikipedia.org/wiki/Luanda",
+      "line": "Luanda. The biggest Portuguese-speaking capital in the world. Yes, bigger than Lisbon."
+    },
+    {
+      "id": "vilnius",
+      "answer": "Vilnius",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Lithuania"
+        ]
+      },
+      "line": "Vilnius. If you mix up the Baltic ones, you're not alone."
+    },
+    {
+      "id": "kinshasa",
+      "answer": "Kinshasa",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Democratic Republic of the Congo"
+        ]
+      },
+      "fact": "About 18.5 million people live there, making it a fast-growing megacity.",
+      "factSource": "https://en.wikipedia.org/wiki/Kinshasa",
+      "line": "Kinshasa. More than eighteen million people live there. It's enormous."
+    },
+    {
+      "id": "harare",
+      "answer": "Harare",
+      "say": "Huh-rah-ray",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Zimbabwe"
+        ]
+      },
+      "line": "{Harare|Huh-rah-ray}. Three points, if you had that."
+    },
+    {
+      "id": "male",
+      "answer": "Malé",
+      "say": "Mah-lay",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Maldives"
+        ]
+      },
+      "fact": "It's the most densely populated city in the world.",
+      "factSource": "https://en.wikipedia.org/wiki/Mal%C3%A9",
+      "line": "{Malé|Mah-lay}. You picture empty beaches, and it's the most crowded city in the world."
+    },
+    {
+      "id": "muscat",
+      "answer": "Muscat",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Oman"
+        ]
+      },
+      "line": "Muscat. Like the grape."
+    },
+    {
+      "id": "bishkek",
+      "answer": "Bishkek",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Kyrgyzstan"
+        ]
+      },
+      "fact": "It has had three names in the last hundred years or so.",
+      "factSource": "https://en.wikipedia.org/wiki/Bishkek",
+      "line": "Bishkek. It was Pishpek, then it was Frunze, and now it's Bishkek."
+    },
+    {
+      "id": "port-moresby",
+      "answer": "Port Moresby",
+      "level": "impossible",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Papua New Guinea"
+        ]
+      },
+      "fact": "It's also known as Pom City.",
+      "factSource": "https://en.wikipedia.org/wiki/Port_Moresby",
+      "line": "Port Moresby. Or Pom City, for short."
+    },
+    {
+      "id": "tashkent",
+      "answer": "Tashkent",
+      "level": "impossible",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Uzbekistan"
+        ]
+      },
+      "fact": "Genghis Khan destroyed the city in 1219.",
+      "factSource": "https://en.wikipedia.org/wiki/Tashkent",
+      "line": "Tashkent. Genghis Khan flattened it in 1219, and they built it right back up."
+    },
+    {
+      "id": "tbilisi",
+      "answer": "Tbilisi",
+      "say": "Tuh-bih-lee-see",
+      "level": "impossible",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Georgia"
+        ]
+      },
+      "aside": "The country, not the state.",
+      "fact": "Almost a third of the country lives there.",
+      "factSource": "https://en.wikipedia.org/wiki/Tbilisi",
+      "line": "And that's {Tbilisi|Tuh-bih-lee-see}. Almost a third of the whole country lives there. If you said Atlanta, I respect it."
+    }
+  ],
+  "teaser": [
+    4,
+    18,
+    12
+  ],
+  "host": {
+    "intro": "I give you the country, you give me the capital. 37 of them.",
+    "level:2": "Warmed up? Two points each now.",
+    "level:3": "Okay, geography teachers, this is you. Three points each.",
+    "level:4": "Three left, and they're mean. Five points each.",
+    "outro": "And that's the whole trip. A perfect score was 78. So, what'd you get? Tell me in the comments. And tell me which capital you were sure about, and wrong.",
+    "subscribe": "Tomorrow's the speed round. Three seconds each, no mercy. Subscribe, and I'll see you there.",
+    "mini:answer:0": "Cairo.",
+    "mini:answer:1": "That's Amsterdam.",
+    "mini:answer:2": "Budapest.",
+    "mini:answer:3": "Nairobi.",
+    "mini:answer:4": "It's Pyongyang.",
+    "mini:answer:5": "And Prague. How many did you get?",
+    "choices:answer:0": "C. It's Canberra, not Sydney.",
+    "choices:answer:1": "B, Ankara. Not Istanbul.",
+    "choices:answer:2": "That's A. Bogotá.",
+    "choices:answer:3": "D, Doha.",
+    "choices:answer:4": "And Warsaw. Did you get all five?"
+  },
+  "copy": {
+    "titles": [
+      "Guess the Capital City | 37 Countries, Easy to Impossible",
+      "Capital Cities Quiz: Can You Name All 37?",
+      "How Many World Capitals Do You Know? | 37 Questions"
+    ],
+    "title": "Capital Cities Quiz: Can You Name All 37?",
+    "description": "I give you a country, you name its capital before the timer runs out. 37 countries, in four levels.\n\nIt starts with the ones everybody learned in school, sets a trap or two on the way (it's not Sydney), and ends with capitals that most people have never said out loud. Harder levels are worth more points, and a perfect score is 78.",
+    "tags": [
+      "capital cities quiz",
+      "guess the capital",
+      "capitals of the world",
+      "geography quiz",
+      "world capitals",
+      "country capitals",
+      "capital city quiz",
+      "geography trivia",
+      "countries and capitals",
+      "general knowledge quiz",
+      "quiz",
+      "trivia"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Name the capital in 5 seconds #shorts",
+        "description": "Six countries, five seconds each. How many capitals do you know?\n#geography #capitals #quiz"
+      },
+      "choices": {
+        "title": "Guess the capital: A, B, C or D? #shorts",
+        "description": "Five countries, and every wrong answer is a trap.\n#geographyquiz #capitals #quiz"
+      }
+    },
+    "pinnedComment": "What did you score out of 78? And which capital got you?"
+  },
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "dublin",
+      "brasilia",
+      "vienna",
+      "washington-d-c",
+      "beijing",
+      "ottawa",
+      "berlin"
+    ],
+    "medium": [
+      "kabul",
+      "accra",
+      "bratislava",
+      "bern",
+      "wellington",
+      "damascus",
+      "quito"
+    ],
+    "hard": [
+      "skopje",
+      "astana",
+      "ashgabat",
+      "yerevan"
+    ],
+    "impossible": [
+      "tirana",
+      "ljubljana"
+    ]
+  },
+  "log": [
+    "2026-12-22T20:10:26.394Z created with 37 questions",
+    "2026-12-22T20:13:24.387Z voice: long 9:00",
+    "2026-12-22T20:24:40.252Z rendered",
+    "2026-12-22T20:25:03.801Z packaged",
+    "2026-12-22T21:36:48.129Z uploaded short mini: https://youtube.com/shorts/KtgCpqy930s",
+    "2026-12-22T21:36:55.282Z uploaded short choices: https://youtube.com/shorts/d0wz8MTcVHU",
+    "2026-12-22T21:52:11.926Z uploaded",
+    "2026-12-22T21:52:51.732Z old uploads taken off the schedule",
+    "2026-12-22T21:52:54.927Z packaged",
+    "2026-12-22T21:53:54.284Z uploaded long: https://youtu.be/IBMQ-5-7u14",
+    "2026-12-22T21:53:59.976Z uploaded short mini: https://youtube.com/shorts/GrYYA8Mf1DM",
+    "2026-12-22T21:54:05.750Z uploaded short choices: https://youtube.com/shorts/iNAq74_5_BE",
+    "2026-12-22T21:54:57.055Z uploaded",
+    "2026-12-22T22:31:09.976Z rendered",
+    "2026-12-22T22:31:44.014Z rendered",
+    "2026-12-22T22:32:26.690Z new thumbnails on YouTube"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 12
+        },
+        {
+          "q": 7
+        },
+        {
+          "q": 9
+        },
+        {
+          "q": 6
+        },
+        {
+          "q": 1
+        },
+        {
+          "q": 5
+        }
+      ]
+    },
+    {
+      "kind": "choices",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 4,
+          "options": [
+            "Sydney",
+            "Melbourne",
+            "Canberra",
+            "Perth"
+          ]
+        },
+        {
+          "q": 18,
+          "options": [
+            "Istanbul",
+            "Ankara",
+            "Izmir",
+            "Antalya"
+          ]
+        },
+        {
+          "q": 10,
+          "options": [
+            "Bogotá",
+            "Medellín",
+            "Quito",
+            "Lima"
+          ]
+        },
+        {
+          "q": 19,
+          "options": [
+            "Dubai",
+            "Abu Dhabi",
+            "Riyadh",
+            "Doha"
+          ]
+        },
+        {
+          "q": 3,
+          "options": [
+            "Kraków",
+            "Warsaw",
+            "Gdańsk",
+            "Prague"
+          ]
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/000921feaf020ed1.wav",
+        "frames": 129,
+        "text": "I give you the country, you give me the capital. 37 of them.",
+        "turn": 62,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "give",
+            4
+          ],
+          [
+            "you",
+            10
+          ],
+          [
+            "the",
+            13
+          ],
+          [
+            "country,",
+            16
+          ],
+          [
+            "you",
+            45
+          ],
+          [
+            "give",
+            49
+          ],
+          [
+            "me",
+            55
+          ],
+          [
+            "the",
+            59
+          ],
+          [
+            "capital.",
+            62
+          ],
+          [
+            "37",
+            95
+          ],
+          [
+            "of",
+            106
+          ],
+          [
+            "them.",
+            116
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/bb4033090da233a3.wav",
+        "frames": 66,
+        "text": "Warmed up? Two points each now.",
+        "turn": 27,
+        "words": [
+          [
+            "Warmed",
+            0
+          ],
+          [
+            "up?",
+            10
+          ],
+          [
+            "Two",
+            27
+          ],
+          [
+            "points",
+            36
+          ],
+          [
+            "each",
+            44
+          ],
+          [
+            "now.",
+            50
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/e05b3985b220f14f.wav",
+        "frames": 124,
+        "text": "Okay, geography teachers, this is you. Three points each.",
+        "turn": 61,
+        "words": [
+          [
+            "Okay,",
+            0
+          ],
+          [
+            "geography",
+            16
+          ],
+          [
+            "teachers,",
+            27
+          ],
+          [
+            "this",
+            52
+          ],
+          [
+            "is",
+            61
+          ],
+          [
+            "you.",
+            65
+          ],
+          [
+            "Three",
+            88
+          ],
+          [
+            "points",
+            97
+          ],
+          [
+            "each.",
+            106
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/055907228b51fc2b.wav",
+        "frames": 108,
+        "text": "Three left, and they're mean. Five points each.",
+        "turn": 43,
+        "words": [
+          [
+            "Three",
+            0
+          ],
+          [
+            "left,",
+            6
+          ],
+          [
+            "and",
+            29
+          ],
+          [
+            "they're",
+            36
+          ],
+          [
+            "mean.",
+            43
+          ],
+          [
+            "Five",
+            71
+          ],
+          [
+            "points",
+            80
+          ],
+          [
+            "each.",
+            91
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/8cd228c9a4b705f5.wav",
+        "frames": 70,
+        "text": "Moscow. Nice and easy to start.",
+        "turn": 26,
+        "words": [
+          [
+            "Moscow.",
+            0
+          ],
+          [
+            "Nice",
+            26
+          ],
+          [
+            "and",
+            37
+          ],
+          [
+            "easy",
+            44
+          ],
+          [
+            "to",
+            52
+          ],
+          [
+            "start.",
+            57
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/2ca51ab6180df9cd.wav",
+        "frames": 163,
+        "text": "Pyongyang. And long before all this, it was the capital of two ancient kingdoms.",
+        "turn": 29,
+        "words": [
+          [
+            "Pyongyang.",
+            0
+          ],
+          [
+            "And",
+            29
+          ],
+          [
+            "long",
+            39
+          ],
+          [
+            "before",
+            47
+          ],
+          [
+            "all",
+            56
+          ],
+          [
+            "this,",
+            64
+          ],
+          [
+            "it",
+            82
+          ],
+          [
+            "was",
+            87
+          ],
+          [
+            "the",
+            91
+          ],
+          [
+            "capital",
+            95
+          ],
+          [
+            "of",
+            106
+          ],
+          [
+            "two",
+            113
+          ],
+          [
+            "ancient",
+            124
+          ],
+          [
+            "kingdoms.",
+            137
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/723a5a1335483e93.wav",
+        "frames": 158,
+        "text": "Lima. It's the biggest Spanish-speaking city in the world. Ten million people.",
+        "turn": 26,
+        "words": [
+          [
+            "Lima.",
+            0
+          ],
+          [
+            "It's",
+            26
+          ],
+          [
+            "the",
+            32
+          ],
+          [
+            "biggest",
+            35
+          ],
+          [
+            "Spanish-speaking",
+            45
+          ],
+          [
+            "city",
+            68
+          ],
+          [
+            "in",
+            80
+          ],
+          [
+            "the",
+            86
+          ],
+          [
+            "world.",
+            90
+          ],
+          [
+            "Ten",
+            116
+          ],
+          [
+            "million",
+            124
+          ],
+          [
+            "people.",
+            137
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/c9a04845b7700101.wav",
+        "frames": 101,
+        "text": "Warsaw. It started out as a little fishing town.",
+        "turn": 28,
+        "words": [
+          [
+            "Warsaw.",
+            0
+          ],
+          [
+            "It",
+            28
+          ],
+          [
+            "started",
+            38
+          ],
+          [
+            "out",
+            47
+          ],
+          [
+            "as",
+            54
+          ],
+          [
+            "a",
+            61
+          ],
+          [
+            "little",
+            65
+          ],
+          [
+            "fishing",
+            71
+          ],
+          [
+            "town.",
+            82
+          ]
+        ]
+      },
+      "aside:4": {
+        "src": "ep/voice/adbcf4fa7d34688c.wav",
+        "frames": 39,
+        "text": "Careful with this one.",
+        "words": [
+          [
+            "Careful",
+            0
+          ],
+          [
+            "with",
+            10
+          ],
+          [
+            "this",
+            18
+          ],
+          [
+            "one.",
+            24
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/6474f50a7aa20dc0.wav",
+        "frames": 191,
+        "text": "Canberra! Not Sydney. They couldn't choose between Sydney and Melbourne, so they built a whole new city.",
+        "turn": 26,
+        "words": [
+          [
+            "Canberra!",
+            0
+          ],
+          [
+            "Not",
+            26
+          ],
+          [
+            "Sydney.",
+            35
+          ],
+          [
+            "They",
+            66
+          ],
+          [
+            "couldn't",
+            70
+          ],
+          [
+            "choose",
+            80
+          ],
+          [
+            "between",
+            86
+          ],
+          [
+            "Sydney",
+            94
+          ],
+          [
+            "and",
+            107
+          ],
+          [
+            "Melbourne,",
+            115
+          ],
+          [
+            "so",
+            135
+          ],
+          [
+            "they",
+            141
+          ],
+          [
+            "built",
+            147
+          ],
+          [
+            "a",
+            153
+          ],
+          [
+            "whole",
+            158
+          ],
+          [
+            "new",
+            167
+          ],
+          [
+            "city.",
+            173
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/66aa8ed05e7c5aa1.wav",
+        "frames": 22,
+        "text": "Prague.",
+        "words": [
+          [
+            "Prague.",
+            0
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/ade66ecd45e8d941.wav",
+        "frames": 158,
+        "text": "Nairobi. The only capital in the world with a national park inside the city.",
+        "turn": 31,
+        "words": [
+          [
+            "Nairobi.",
+            0
+          ],
+          [
+            "The",
+            31
+          ],
+          [
+            "only",
+            38
+          ],
+          [
+            "capital",
+            47
+          ],
+          [
+            "in",
+            60
+          ],
+          [
+            "the",
+            68
+          ],
+          [
+            "world",
+            71
+          ],
+          [
+            "with",
+            83
+          ],
+          [
+            "a",
+            91
+          ],
+          [
+            "national",
+            94
+          ],
+          [
+            "park",
+            106
+          ],
+          [
+            "inside",
+            118
+          ],
+          [
+            "the",
+            134
+          ],
+          [
+            "city.",
+            144
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/2494ad29227a8875.wav",
+        "frames": 167,
+        "text": "Amsterdam. The government's actually in The Hague, though. If you said that, I'll let you argue.",
+        "turn": 32,
+        "words": [
+          [
+            "Amsterdam.",
+            0
+          ],
+          [
+            "The",
+            32
+          ],
+          [
+            "government's",
+            38
+          ],
+          [
+            "actually",
+            54
+          ],
+          [
+            "in",
+            65
+          ],
+          [
+            "The",
+            70
+          ],
+          [
+            "Hague,",
+            73
+          ],
+          [
+            "though.",
+            85
+          ],
+          [
+            "If",
+            104
+          ],
+          [
+            "you",
+            109
+          ],
+          [
+            "said",
+            113
+          ],
+          [
+            "that,",
+            119
+          ],
+          [
+            "I'll",
+            136
+          ],
+          [
+            "let",
+            142
+          ],
+          [
+            "you",
+            145
+          ],
+          [
+            "argue.",
+            150
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/fa8435706f956018.wav",
+        "frames": 152,
+        "text": "{Kyiv|Keev}. Named after one of its four founders, or that's how the legend goes.",
+        "turn": 29,
+        "words": [
+          [
+            "Kyiv.",
+            0
+          ],
+          [
+            "Named",
+            29
+          ],
+          [
+            "after",
+            35
+          ],
+          [
+            "one",
+            46
+          ],
+          [
+            "of",
+            50
+          ],
+          [
+            "its",
+            53
+          ],
+          [
+            "four",
+            58
+          ],
+          [
+            "founders,",
+            66
+          ],
+          [
+            "or",
+            94
+          ],
+          [
+            "that's",
+            111
+          ],
+          [
+            "how",
+            119
+          ],
+          [
+            "the",
+            122
+          ],
+          [
+            "legend",
+            126
+          ],
+          [
+            "goes.",
+            133
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/a55289ff9bda4c5f.wav",
+        "frames": 119,
+        "text": "Budapest. Not Bucharest. We'll never speak of it.",
+        "turn": 31,
+        "words": [
+          [
+            "Budapest.",
+            0
+          ],
+          [
+            "Not",
+            31
+          ],
+          [
+            "Bucharest.",
+            43
+          ],
+          [
+            "We'll",
+            80
+          ],
+          [
+            "never",
+            86
+          ],
+          [
+            "speak",
+            98
+          ],
+          [
+            "of",
+            107
+          ],
+          [
+            "it.",
+            113
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/f72b65ee7790c443.wav",
+        "frames": 34,
+        "text": "That's Bogotá.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Bogotá.",
+            10
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/6c3be3e0e0b27ddb.wav",
+        "frames": 121,
+        "text": "Stockholm. The whole city's spread over fourteen islands.",
+        "turn": 34,
+        "words": [
+          [
+            "Stockholm.",
+            0
+          ],
+          [
+            "The",
+            34
+          ],
+          [
+            "whole",
+            36
+          ],
+          [
+            "city's",
+            44
+          ],
+          [
+            "spread",
+            61
+          ],
+          [
+            "over",
+            67
+          ],
+          [
+            "fourteen",
+            74
+          ],
+          [
+            "islands.",
+            92
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/22235e26619986bf.wav",
+        "frames": 131,
+        "text": "Cairo. And it's grown so much, the pyramids are in the city now.",
+        "turn": 27,
+        "words": [
+          [
+            "Cairo.",
+            0
+          ],
+          [
+            "And",
+            27
+          ],
+          [
+            "it's",
+            31
+          ],
+          [
+            "grown",
+            36
+          ],
+          [
+            "so",
+            42
+          ],
+          [
+            "much,",
+            54
+          ],
+          [
+            "the",
+            76
+          ],
+          [
+            "pyramids",
+            80
+          ],
+          [
+            "are",
+            98
+          ],
+          [
+            "in",
+            102
+          ],
+          [
+            "the",
+            105
+          ],
+          [
+            "city",
+            108
+          ],
+          [
+            "now.",
+            115
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/214e97cfa8db5d68.wav",
+        "frames": 116,
+        "text": "{Sarajevo|Sara-yay-vo}. Some people call it the Jerusalem of Europe.",
+        "turn": 43,
+        "words": [
+          [
+            "Sarajevo.",
+            0
+          ],
+          [
+            "Some",
+            43
+          ],
+          [
+            "people",
+            51
+          ],
+          [
+            "call",
+            58
+          ],
+          [
+            "it",
+            68
+          ],
+          [
+            "the",
+            72
+          ],
+          [
+            "Jerusalem",
+            77
+          ],
+          [
+            "of",
+            91
+          ],
+          [
+            "Europe.",
+            103
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/960a9162dec81584.wav",
+        "frames": 185,
+        "text": "Port-au-Prince. It's shaped a bit like a theater. Shops down by the water, homes up in the hills.",
+        "turn": 38,
+        "words": [
+          [
+            "Port-au-Prince.",
+            0
+          ],
+          [
+            "It's",
+            38
+          ],
+          [
+            "shaped",
+            46
+          ],
+          [
+            "a",
+            52
+          ],
+          [
+            "bit",
+            58
+          ],
+          [
+            "like",
+            64
+          ],
+          [
+            "a",
+            71
+          ],
+          [
+            "theater.",
+            74
+          ],
+          [
+            "Shops",
+            98
+          ],
+          [
+            "down",
+            108
+          ],
+          [
+            "by",
+            116
+          ],
+          [
+            "the",
+            121
+          ],
+          [
+            "water,",
+            125
+          ],
+          [
+            "homes",
+            145
+          ],
+          [
+            "up",
+            154
+          ],
+          [
+            "in",
+            162
+          ],
+          [
+            "the",
+            165
+          ],
+          [
+            "hills.",
+            169
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/fb18139f78f8a955.wav",
+        "frames": 107,
+        "text": "San José. No, not the one in California.",
+        "turn": 35,
+        "words": [
+          [
+            "San",
+            0
+          ],
+          [
+            "José.",
+            8
+          ],
+          [
+            "No,",
+            35
+          ],
+          [
+            "not",
+            59
+          ],
+          [
+            "the",
+            67
+          ],
+          [
+            "one",
+            73
+          ],
+          [
+            "in",
+            76
+          ],
+          [
+            "California.",
+            79
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/9a9287201961e0a7.wav",
+        "frames": 171,
+        "text": "{Phnom Penh|Puh-nom Pen}. It's named after a temple, and the woman who founded the city. Lady Penh.",
+        "turn": 41,
+        "words": [
+          [
+            "Phnom",
+            0
+          ],
+          [
+            "Penh.",
+            10
+          ],
+          [
+            "It's",
+            41
+          ],
+          [
+            "named",
+            46
+          ],
+          [
+            "after",
+            50
+          ],
+          [
+            "a",
+            60
+          ],
+          [
+            "temple,",
+            65
+          ],
+          [
+            "and",
+            74
+          ],
+          [
+            "the",
+            90
+          ],
+          [
+            "woman",
+            95
+          ],
+          [
+            "who",
+            102
+          ],
+          [
+            "founded",
+            109
+          ],
+          [
+            "the",
+            119
+          ],
+          [
+            "city.",
+            124
+          ],
+          [
+            "Lady",
+            146
+          ],
+          [
+            "Penh.",
+            154
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/a1b5799f2d6bd4f4.wav",
+        "frames": 136,
+        "text": "Beirut. People have been living there for more than 5,000 years.",
+        "turn": 31,
+        "words": [
+          [
+            "Beirut.",
+            0
+          ],
+          [
+            "People",
+            31
+          ],
+          [
+            "have",
+            43
+          ],
+          [
+            "been",
+            49
+          ],
+          [
+            "living",
+            53
+          ],
+          [
+            "there",
+            60
+          ],
+          [
+            "for",
+            68
+          ],
+          [
+            "more",
+            75
+          ],
+          [
+            "than",
+            80
+          ],
+          [
+            "5,000",
+            85
+          ],
+          [
+            "years.",
+            113
+          ]
+        ]
+      },
+      "aside:18": {
+        "src": "ep/voice/b64132f42bf535db.wav",
+        "frames": 32,
+        "text": "Here's another trap.",
+        "words": [
+          [
+            "Here's",
+            0
+          ],
+          [
+            "another",
+            7
+          ],
+          [
+            "trap.",
+            16
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/c576073bac267ea8.wav",
+        "frames": 186,
+        "text": "Ankara. Istanbul's bigger, Istanbul's more famous, and Istanbul is not the capital.",
+        "turn": 31,
+        "words": [
+          [
+            "Ankara.",
+            0
+          ],
+          [
+            "Istanbul's",
+            31
+          ],
+          [
+            "bigger,",
+            49
+          ],
+          [
+            "Istanbul's",
+            72
+          ],
+          [
+            "more",
+            90
+          ],
+          [
+            "famous,",
+            94
+          ],
+          [
+            "and",
+            119
+          ],
+          [
+            "Istanbul",
+            127
+          ],
+          [
+            "is",
+            141
+          ],
+          [
+            "not",
+            151
+          ],
+          [
+            "the",
+            161
+          ],
+          [
+            "capital.",
+            167
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/e6662225c7b4dcdb.wav",
+        "frames": 134,
+        "text": "Doha. More than 80 percent of the country lives in or around it.",
+        "turn": 31,
+        "words": [
+          [
+            "Doha.",
+            0
+          ],
+          [
+            "More",
+            31
+          ],
+          [
+            "than",
+            37
+          ],
+          [
+            "80",
+            43
+          ],
+          [
+            "percent",
+            53
+          ],
+          [
+            "of",
+            64
+          ],
+          [
+            "the",
+            69
+          ],
+          [
+            "country",
+            71
+          ],
+          [
+            "lives",
+            82
+          ],
+          [
+            "in",
+            92
+          ],
+          [
+            "or",
+            104
+          ],
+          [
+            "around",
+            113
+          ],
+          [
+            "it.",
+            125
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/0e356772d6791cc0.wav",
+        "frames": 215,
+        "text": "Santo Domingo. First university in the New World, first cathedral, first castle. They were busy.",
+        "turn": 43,
+        "words": [
+          [
+            "Santo",
+            0
+          ],
+          [
+            "Domingo.",
+            10
+          ],
+          [
+            "First",
+            43
+          ],
+          [
+            "university",
+            52
+          ],
+          [
+            "in",
+            69
+          ],
+          [
+            "the",
+            77
+          ],
+          [
+            "New",
+            80
+          ],
+          [
+            "World,",
+            86
+          ],
+          [
+            "first",
+            109
+          ],
+          [
+            "cathedral,",
+            117
+          ],
+          [
+            "first",
+            145
+          ],
+          [
+            "castle.",
+            154
+          ],
+          [
+            "They",
+            185
+          ],
+          [
+            "were",
+            188
+          ],
+          [
+            "busy.",
+            193
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/b604bc9c46573e8d.wav",
+        "frames": 23,
+        "text": "Tehran.",
+        "words": [
+          [
+            "Tehran.",
+            0
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/4b6be3f1ef002db8.wav",
+        "frames": 134,
+        "text": "Caracas. It's right by the Caribbean, but there's a mountain range in the way.",
+        "turn": 30,
+        "words": [
+          [
+            "Caracas.",
+            0
+          ],
+          [
+            "It's",
+            30
+          ],
+          [
+            "right",
+            37
+          ],
+          [
+            "by",
+            43
+          ],
+          [
+            "the",
+            49
+          ],
+          [
+            "Caribbean,",
+            53
+          ],
+          [
+            "but",
+            77
+          ],
+          [
+            "there's",
+            83
+          ],
+          [
+            "a",
+            92
+          ],
+          [
+            "mountain",
+            94
+          ],
+          [
+            "range",
+            103
+          ],
+          [
+            "in",
+            113
+          ],
+          [
+            "the",
+            118
+          ],
+          [
+            "way.",
+            121
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/921c644136d45746.wav",
+        "frames": 79,
+        "text": "Kathmandu. That's just fun to say.",
+        "turn": 34,
+        "words": [
+          [
+            "Kathmandu.",
+            3
+          ],
+          [
+            "That's",
+            34
+          ],
+          [
+            "just",
+            45
+          ],
+          [
+            "fun",
+            49
+          ],
+          [
+            "to",
+            58
+          ],
+          [
+            "say.",
+            63
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/492b4aad5a2ee546.wav",
+        "frames": 149,
+        "text": "Tallinn. For about 700 years, most of the world called it Reval.",
+        "turn": 29,
+        "words": [
+          [
+            "Tallinn.",
+            0
+          ],
+          [
+            "For",
+            29
+          ],
+          [
+            "about",
+            35
+          ],
+          [
+            "700",
+            41
+          ],
+          [
+            "years,",
+            57
+          ],
+          [
+            "most",
+            91
+          ],
+          [
+            "of",
+            95
+          ],
+          [
+            "the",
+            101
+          ],
+          [
+            "world",
+            104
+          ],
+          [
+            "called",
+            112
+          ],
+          [
+            "it",
+            122
+          ],
+          [
+            "Reval.",
+            127
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/58e291ac381dde30.wav",
+        "frames": 191,
+        "text": "Riyadh. In the 1950s, they took down the old town walls, and it hasn't stopped growing since.",
+        "turn": 30,
+        "words": [
+          [
+            "Riyadh.",
+            0
+          ],
+          [
+            "In",
+            30
+          ],
+          [
+            "the",
+            35
+          ],
+          [
+            "1950s,",
+            37
+          ],
+          [
+            "they",
+            70
+          ],
+          [
+            "took",
+            75
+          ],
+          [
+            "down",
+            81
+          ],
+          [
+            "the",
+            88
+          ],
+          [
+            "old",
+            93
+          ],
+          [
+            "town",
+            100
+          ],
+          [
+            "walls,",
+            107
+          ],
+          [
+            "and",
+            131
+          ],
+          [
+            "it",
+            136
+          ],
+          [
+            "hasn't",
+            139
+          ],
+          [
+            "stopped",
+            152
+          ],
+          [
+            "growing",
+            159
+          ],
+          [
+            "since.",
+            169
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/8764773cf3e18725.wav",
+        "frames": 110,
+        "text": "{Nicosia|Nicko-see-ah}. It's the last divided capital in Europe.",
+        "turn": 51,
+        "words": [
+          [
+            "Nicosia.",
+            0
+          ],
+          [
+            "It's",
+            42
+          ],
+          [
+            "the",
+            51
+          ],
+          [
+            "last",
+            55
+          ],
+          [
+            "divided",
+            64
+          ],
+          [
+            "capital",
+            76
+          ],
+          [
+            "in",
+            88
+          ],
+          [
+            "Europe.",
+            97
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/fd7b854a2fc94468.wav",
+        "frames": 183,
+        "text": "Luanda. The biggest Portuguese-speaking capital in the world. Yes, bigger than Lisbon.",
+        "turn": 28,
+        "words": [
+          [
+            "Luanda.",
+            0
+          ],
+          [
+            "The",
+            28
+          ],
+          [
+            "biggest",
+            34
+          ],
+          [
+            "Portuguese-speaking",
+            45
+          ],
+          [
+            "capital",
+            73
+          ],
+          [
+            "in",
+            89
+          ],
+          [
+            "the",
+            97
+          ],
+          [
+            "world.",
+            101
+          ],
+          [
+            "Yes,",
+            126
+          ],
+          [
+            "bigger",
+            149
+          ],
+          [
+            "than",
+            158
+          ],
+          [
+            "Lisbon.",
+            166
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/e8f3e6b14b1155ee.wav",
+        "frames": 114,
+        "text": "Vilnius. If you mix up the Baltic ones, you're not alone.",
+        "turn": 30,
+        "words": [
+          [
+            "Vilnius.",
+            0
+          ],
+          [
+            "If",
+            30
+          ],
+          [
+            "you",
+            37
+          ],
+          [
+            "mix",
+            40
+          ],
+          [
+            "up",
+            46
+          ],
+          [
+            "the",
+            51
+          ],
+          [
+            "Baltic",
+            55
+          ],
+          [
+            "ones,",
+            68
+          ],
+          [
+            "you're",
+            86
+          ],
+          [
+            "not",
+            90
+          ],
+          [
+            "alone.",
+            94
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/5e6360937fb530a2.wav",
+        "frames": 152,
+        "text": "Kinshasa. More than eighteen million people live there. It's enormous.",
+        "turn": 34,
+        "words": [
+          [
+            "Kinshasa.",
+            0
+          ],
+          [
+            "More",
+            34
+          ],
+          [
+            "than",
+            37
+          ],
+          [
+            "eighteen",
+            43
+          ],
+          [
+            "million",
+            56
+          ],
+          [
+            "people",
+            75
+          ],
+          [
+            "live",
+            88
+          ],
+          [
+            "there.",
+            96
+          ],
+          [
+            "It's",
+            114
+          ],
+          [
+            "enormous.",
+            121
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/95e47cf9497afeb3.wav",
+        "frames": 91,
+        "text": "{Harare|Huh-rah-ray}. Three points, if you had that.",
+        "turn": 38,
+        "words": [
+          [
+            "Harare.",
+            0
+          ],
+          [
+            "Three",
+            38
+          ],
+          [
+            "points,",
+            47
+          ],
+          [
+            "if",
+            57
+          ],
+          [
+            "you",
+            70
+          ],
+          [
+            "had",
+            73
+          ],
+          [
+            "that.",
+            79
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/8613097b5b6ebb98.wav",
+        "frames": 159,
+        "text": "{Malé|Mah-lay}. You picture empty beaches, and it's the most crowded city in the world.",
+        "turn": 36,
+        "words": [
+          [
+            "Malé.",
+            0
+          ],
+          [
+            "You",
+            27
+          ],
+          [
+            "picture",
+            36
+          ],
+          [
+            "empty",
+            44
+          ],
+          [
+            "beaches,",
+            58
+          ],
+          [
+            "and",
+            76
+          ],
+          [
+            "it's",
+            94
+          ],
+          [
+            "the",
+            98
+          ],
+          [
+            "most",
+            101
+          ],
+          [
+            "crowded",
+            105
+          ],
+          [
+            "city",
+            120
+          ],
+          [
+            "in",
+            132
+          ],
+          [
+            "the",
+            137
+          ],
+          [
+            "world.",
+            140
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/10a1cd76f19dd230.wav",
+        "frames": 57,
+        "text": "Muscat. Like the grape.",
+        "turn": 26,
+        "words": [
+          [
+            "Muscat.",
+            0
+          ],
+          [
+            "Like",
+            26
+          ],
+          [
+            "the",
+            40
+          ],
+          [
+            "grape.",
+            44
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/ceade77e21c42f57.wav",
+        "frames": 149,
+        "text": "Bishkek. It was Pishpek, then it was Frunze, and now it's Bishkek.",
+        "turn": 31,
+        "words": [
+          [
+            "Bishkek.",
+            0
+          ],
+          [
+            "It",
+            31
+          ],
+          [
+            "was",
+            35
+          ],
+          [
+            "Pishpek,",
+            40
+          ],
+          [
+            "then",
+            70
+          ],
+          [
+            "it",
+            74
+          ],
+          [
+            "was",
+            77
+          ],
+          [
+            "Frunze,",
+            80
+          ],
+          [
+            "and",
+            107
+          ],
+          [
+            "now",
+            115
+          ],
+          [
+            "it's",
+            123
+          ],
+          [
+            "Bishkek.",
+            128
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/bd5569b7ead11853.wav",
+        "frames": 99,
+        "text": "Port Moresby. Or Pom City, for short.",
+        "turn": 44,
+        "words": [
+          [
+            "Port",
+            0
+          ],
+          [
+            "Moresby.",
+            7
+          ],
+          [
+            "Or",
+            44
+          ],
+          [
+            "Pom",
+            50
+          ],
+          [
+            "City,",
+            66
+          ],
+          [
+            "for",
+            76
+          ],
+          [
+            "short.",
+            86
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/0971bf2fd22dcead.wav",
+        "frames": 161,
+        "text": "Tashkent. Genghis Khan flattened it in 1219, and they built it right back up.",
+        "turn": 30,
+        "words": [
+          [
+            "Tashkent.",
+            0
+          ],
+          [
+            "Genghis",
+            30
+          ],
+          [
+            "Khan",
+            44
+          ],
+          [
+            "flattened",
+            54
+          ],
+          [
+            "it",
+            76
+          ],
+          [
+            "in",
+            77
+          ],
+          [
+            "1219,",
+            80
+          ],
+          [
+            "and",
+            116
+          ],
+          [
+            "they",
+            118
+          ],
+          [
+            "built",
+            124
+          ],
+          [
+            "it",
+            130
+          ],
+          [
+            "right",
+            134
+          ],
+          [
+            "back",
+            142
+          ],
+          [
+            "up.",
+            149
+          ]
+        ]
+      },
+      "aside:36": {
+        "src": "ep/voice/2883b4191c17a4f4.wav",
+        "frames": 56,
+        "text": "The country, not the state.",
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "country,",
+            4
+          ],
+          [
+            "not",
+            29
+          ],
+          [
+            "the",
+            35
+          ],
+          [
+            "state.",
+            41
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/6765175e68804eae.wav",
+        "frames": 206,
+        "text": "And that's {Tbilisi|Tuh-bih-lee-see}. Almost a third of the whole country lives there. If you said Atlanta, I respect it.",
+        "turn": 64,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            5
+          ],
+          [
+            "Tbilisi.",
+            17
+          ],
+          [
+            "Almost",
+            54
+          ],
+          [
+            "a",
+            64
+          ],
+          [
+            "third",
+            72
+          ],
+          [
+            "of",
+            80
+          ],
+          [
+            "the",
+            86
+          ],
+          [
+            "whole",
+            89
+          ],
+          [
+            "country",
+            97
+          ],
+          [
+            "lives",
+            109
+          ],
+          [
+            "there.",
+            117
+          ],
+          [
+            "If",
+            138
+          ],
+          [
+            "you",
+            143
+          ],
+          [
+            "said",
+            147
+          ],
+          [
+            "Atlanta,",
+            153
+          ],
+          [
+            "I",
+            181
+          ],
+          [
+            "respect",
+            185
+          ],
+          [
+            "it.",
+            193
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/06cffbb0240995c8.wav",
+        "frames": 312,
+        "text": "And that's the whole trip. A perfect score was 78. So, what'd you get? Tell me in the comments. And tell me which capital you were sure about, and wrong.",
+        "turn": 29,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            6
+          ],
+          [
+            "the",
+            16
+          ],
+          [
+            "whole",
+            20
+          ],
+          [
+            "trip.",
+            29
+          ],
+          [
+            "A",
+            53
+          ],
+          [
+            "perfect",
+            57
+          ],
+          [
+            "score",
+            67
+          ],
+          [
+            "was",
+            78
+          ],
+          [
+            "78.",
+            87
+          ],
+          [
+            "So,",
+            125
+          ],
+          [
+            "what'd",
+            142
+          ],
+          [
+            "you",
+            148
+          ],
+          [
+            "get?",
+            150
+          ],
+          [
+            "Tell",
+            169
+          ],
+          [
+            "me",
+            175
+          ],
+          [
+            "in",
+            178
+          ],
+          [
+            "the",
+            181
+          ],
+          [
+            "comments.",
+            182
+          ],
+          [
+            "And",
+            207
+          ],
+          [
+            "tell",
+            211
+          ],
+          [
+            "me",
+            216
+          ],
+          [
+            "which",
+            220
+          ],
+          [
+            "capital",
+            227
+          ],
+          [
+            "you",
+            239
+          ],
+          [
+            "were",
+            247
+          ],
+          [
+            "sure",
+            250
+          ],
+          [
+            "about,",
+            261
+          ],
+          [
+            "and",
+            278
+          ],
+          [
+            "wrong.",
+            289
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/324a0df0c30f107b.wav",
+        "frames": 165,
+        "text": "Tomorrow's the speed round. Three seconds each, no mercy. Subscribe, and I'll see you there.",
+        "turn": 45,
+        "words": [
+          [
+            "Tomorrow's",
+            0
+          ],
+          [
+            "the",
+            14
+          ],
+          [
+            "speed",
+            17
+          ],
+          [
+            "round.",
+            24
+          ],
+          [
+            "Three",
+            45
+          ],
+          [
+            "seconds",
+            53
+          ],
+          [
+            "each,",
+            62
+          ],
+          [
+            "no",
+            80
+          ],
+          [
+            "mercy.",
+            87
+          ],
+          [
+            "Subscribe,",
+            110
+          ],
+          [
+            "and",
+            121
+          ],
+          [
+            "I'll",
+            139
+          ],
+          [
+            "see",
+            143
+          ],
+          [
+            "you",
+            148
+          ],
+          [
+            "there.",
+            152
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/e6a58db9eafd253c.wav",
+        "frames": 82,
+        "text": "Guess the capital. You've got five seconds.",
+        "turn": 39,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "capital.",
+            13
+          ],
+          [
+            "You've",
+            39
+          ],
+          [
+            "got",
+            45
+          ],
+          [
+            "five",
+            49
+          ],
+          [
+            "seconds.",
+            59
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/a8835c4e201fd301.wav",
+        "frames": 21,
+        "text": "Cairo.",
+        "words": [
+          [
+            "Cairo.",
+            0
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/f40a31b79b2637fe.wav",
+        "frames": 35,
+        "text": "That's Amsterdam.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Amsterdam.",
+            10
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/6a6c4eb54d78af40.wav",
+        "frames": 27,
+        "text": "Budapest.",
+        "words": [
+          [
+            "Budapest.",
+            0
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/fdb6ef537957e024.wav",
+        "frames": 26,
+        "text": "Nairobi.",
+        "words": [
+          [
+            "Nairobi.",
+            0
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/39ef5273b0dbcb61.wav",
+        "frames": 31,
+        "text": "It's Pyongyang.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "Pyongyang.",
+            7
+          ]
+        ]
+      },
+      "mini:answer:5": {
+        "src": "ep/voice/465262316ed2f2e7.wav",
+        "frames": 72,
+        "text": "And Prague. How many did you get?",
+        "turn": 38,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Prague.",
+            8
+          ],
+          [
+            "How",
+            38
+          ],
+          [
+            "many",
+            47
+          ],
+          [
+            "did",
+            52
+          ],
+          [
+            "you",
+            58
+          ],
+          [
+            "get?",
+            61
+          ]
+        ]
+      },
+      "choices:hook": {
+        "src": "ep/voice/50b30386b89d38d1.wav",
+        "frames": 123,
+        "text": "Guess the capital. A, B, C, or D?",
+        "turn": 23,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            7
+          ],
+          [
+            "capital.",
+            13
+          ],
+          [
+            "A,",
+            23
+          ],
+          [
+            "B,",
+            58
+          ],
+          [
+            "C,",
+            83
+          ],
+          [
+            "or",
+            106
+          ],
+          [
+            "D?",
+            107
+          ]
+        ]
+      },
+      "choices:answer:0": {
+        "src": "ep/voice/5764ddd39ff2ec54.wav",
+        "frames": 89,
+        "text": "C. It's Canberra, not Sydney.",
+        "turn": 23,
+        "words": [
+          [
+            "C.",
+            23
+          ],
+          [
+            "It's",
+            23
+          ],
+          [
+            "Canberra,",
+            33
+          ],
+          [
+            "not",
+            61
+          ],
+          [
+            "Sydney.",
+            65
+          ]
+        ]
+      },
+      "choices:answer:1": {
+        "src": "ep/voice/4cdf7fcd3fb9a071.wav",
+        "frames": 84,
+        "text": "B, Ankara. Not Istanbul.",
+        "turn": 55,
+        "words": [
+          [
+            "B,",
+            0
+          ],
+          [
+            "Ankara.",
+            22
+          ],
+          [
+            "Not",
+            55
+          ],
+          [
+            "Istanbul.",
+            58
+          ]
+        ]
+      },
+      "choices:answer:2": {
+        "src": "ep/voice/5dab0d9ad5702bb4.wav",
+        "frames": 57,
+        "text": "That's A. Bogotá.",
+        "turn": 12,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "A.",
+            12
+          ],
+          [
+            "Bogotá.",
+            38
+          ]
+        ]
+      },
+      "choices:answer:3": {
+        "src": "ep/voice/1df565ff7415ab95.wav",
+        "frames": 44,
+        "text": "D, Doha.",
+        "words": [
+          [
+            "D,",
+            0
+          ],
+          [
+            "Doha.",
+            20
+          ]
+        ]
+      },
+      "choices:answer:4": {
+        "src": "ep/voice/6af263eb523069e5.wav",
+        "frames": 75,
+        "text": "And Warsaw. Did you get all five?",
+        "turn": 38,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Warsaw.",
+            8
+          ],
+          [
+            "Did",
+            38
+          ],
+          [
+            "you",
+            47
+          ],
+          [
+            "get",
+            51
+          ],
+          [
+            "all",
+            56
+          ],
+          [
+            "five?",
+            59
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 10,
+  "score": [
+    "long",
+    "short-mini",
+    "short-choices"
+  ],
+  "scoreBy": "eleven-music"
+}

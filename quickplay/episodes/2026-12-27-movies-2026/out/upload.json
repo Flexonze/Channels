@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-27-movies-2026",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:40",
+    "title": "Higher or Lower: 40 Movie Duels From 2026",
+    "titleOptions": [
+      "Higher or Lower: 40 Movie Duels From 2026",
+      "Which 2026 Movie Got Looked Up More? | Higher or Lower",
+      "2026 Movie Quiz | Two Movies, One Got More Searches"
+    ],
+    "description": "Two movies from 2026, side by side. Which one did more people look up on Wikipedia in the last two months? Pick one before the timer runs out.\n\nThere are 40 duels, from Avengers: Doomsday against Spider-Man to a few that are basically coin flips. The gaps get smaller as you go, and the closer ones are worth more points.\n\nA new quiz every day on @quickplay-daily\n\nChapters\n0:00 Level 1: Easy\n3:12 Level 2: Medium\n6:26 Level 3: Hard\n8:14 Level 4: Impossible\n9:20 How did you do?\n\nCredits\nMusic: made with Eleven Music (AI generated)\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+    "tags": [
+      "higher or lower",
+      "higher or lower movies",
+      "2026 movies",
+      "movies of 2026",
+      "movie quiz",
+      "movie quiz 2026",
+      "this or that movies",
+      "best movies of 2026",
+      "year in review",
+      "movie trivia",
+      "film quiz",
+      "quiz",
+      "trivia"
+    ],
+    "thumbnail": "out/thumb.png",
+    "ai": true,
+    "comment": "What did you score out of 86? And what's the best movie you saw this year?"
+  },
+  "shorts": [
+    {
+      "kind": "real-or-fake",
+      "file": "out/short-real-or-fake.mp4",
+      "duration": "0:40",
+      "title": "Real or fake? 5 movies from 2026, 5 titles #shorts",
+      "description": "I'll show you a scene and name a movie. Am I telling the truth?\n#moviequiz #realorfake #movies2026\n\nFull quiz: \"Higher or Lower: 40 Movie Duels From 2026\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+      "tags": [
+        "higher or lower",
+        "higher or lower movies",
+        "2026 movies",
+        "movies of 2026",
+        "movie quiz",
+        "movie quiz 2026",
+        "this or that movies",
+        "best movies of 2026",
+        "year in review",
+        "movie trivia",
+        "film quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-real-or-fake.png",
+      "ai": true
+    },
+    {
+      "kind": "choices",
+      "file": "out/short-choices.mp4",
+      "duration": "0:44",
+      "title": "Guess the 2026 movie: A, B, C or D? #shorts",
+      "description": "Five movies from this year, four choices each.\n#moviequiz #movies2026 #quiz\n\nFull quiz: \"Higher or Lower: 40 Movie Duels From 2026\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+      "tags": [
+        "higher or lower",
+        "higher or lower movies",
+        "2026 movies",
+        "movies of 2026",
+        "movie quiz",
+        "movie quiz 2026",
+        "this or that movies",
+        "best movies of 2026",
+        "year in review",
+        "movie trivia",
+        "film quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-choices.png",
+      "ai": true
+    },
+    {
+      "kind": "missing-letters",
+      "file": "out/short-missing-letters.mp4",
+      "duration": "0:48",
+      "title": "Guess the 2026 movie with most letters missing #shorts",
+      "description": "Six movies from this year, and most of the letters are gone.\n#moviequiz #movies2026 #quiz\n\nFull quiz: \"Higher or Lower: 40 Movie Duels From 2026\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+      "tags": [
+        "higher or lower",
+        "higher or lower movies",
+        "2026 movies",
+        "movies of 2026",
+        "movie quiz",
+        "movie quiz 2026",
+        "this or that movies",
+        "best movies of 2026",
+        "year in review",
+        "movie trivia",
+        "film quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-missing-letters.png",
+      "ai": true
+    }
+  ]
+}

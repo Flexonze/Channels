@@ -1,0 +1,3962 @@
+{
+  "id": "2026-12-21-christmas-songs",
+  "date": "2026-12-21",
+  "format": "christmas-songs",
+  "mode": "classic",
+  "style": "sticker",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the christmas",
+    "highlight": "song"
+  },
+  "noun": "christmas songs",
+  "prompt": [
+    "what",
+    "christmas",
+    "|",
+    "song*",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 14,
+      "seconds": 8
+    },
+    {
+      "key": "medium",
+      "count": 14,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 8,
+      "seconds": 6
+    },
+    {
+      "key": "impossible",
+      "count": 4,
+      "seconds": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "fairytale-of-new-york",
+      "answer": "Fairytale of New York",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/fairytale-of-new-york.mp3",
+        "start": 20.5,
+        "seconds": 6,
+        "artist": "The Pogues",
+        "art": "ep/audio/fairytale-of-new-york.jpg",
+        "checked": true
+      },
+      "year": 1987,
+      "byline": "The Pogues",
+      "fact": "It has never been the UK's Christmas number one.",
+      "factSource": "https://en.wikipedia.org/wiki/Fairytale_of_New_York",
+      "line": "Fairytale of New York. And it's never been Britain's Christmas number one."
+    },
+    {
+      "id": "silent-night",
+      "answer": "Silent Night",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/silent-night.mp3",
+        "start": 5,
+        "seconds": 6,
+        "artist": "Frank Sinatra",
+        "art": "ep/audio/silent-night.jpg",
+        "checked": true
+      },
+      "byline": "Frank Sinatra",
+      "fact": "There are more than 137,000 known recordings of it.",
+      "factSource": "https://en.wikipedia.org/wiki/Silent_Night",
+      "line": "Silent Night. Over 137,000 recordings. Not that silent."
+    },
+    {
+      "id": "a-holly-jolly-christmas",
+      "answer": "A Holly Jolly Christmas",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/a-holly-jolly-christmas.mp3",
+        "start": 9.5,
+        "seconds": 6,
+        "artist": "Burl Ives",
+        "art": "ep/audio/a-holly-jolly-christmas.jpg",
+        "checked": true
+      },
+      "year": 1964,
+      "byline": "Burl Ives",
+      "line": "A Holly Jolly Christmas. Burl Ives."
+    },
+    {
+      "id": "wonderful-christmastime",
+      "answer": "Wonderful Christmastime",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/wonderful-christmastime.mp3",
+        "start": 12.5,
+        "seconds": 6,
+        "artist": "Paul McCartney",
+        "art": "ep/audio/wonderful-christmastime.jpg",
+        "checked": true
+      },
+      "year": 1979,
+      "byline": "Paul McCartney",
+      "fact": "Paul McCartney recorded it completely alone.",
+      "factSource": "https://en.wikipedia.org/wiki/Wonderful_Christmastime",
+      "line": "Wonderful Christmastime. Paul McCartney recorded that all by himself."
+    },
+    {
+      "id": "mary-did-you-know",
+      "answer": "Mary, Did You Know?",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/mary-did-you-know.mp3",
+        "start": 12.5,
+        "seconds": 6,
+        "artist": "Pentatonix",
+        "art": "ep/audio/mary-did-you-know.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "Pentatonix",
+      "fact": "The lyrics were written in 1984, and the music only in 1991.",
+      "factSource": "https://en.wikipedia.org/wiki/Mary,_Did_You_Know%3F",
+      "line": "Mary, Did You Know? Those words waited seven years for a tune."
+    },
+    {
+      "id": "mele-kalikimaka",
+      "answer": "Mele Kalikimaka",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/mele-kalikimaka.mp3",
+        "start": 20.5,
+        "seconds": 6,
+        "artist": "Bing Crosby",
+        "art": "ep/audio/mele-kalikimaka.jpg",
+        "checked": true
+      },
+      "year": 1950,
+      "byline": "Bing Crosby",
+      "fact": "The title is how you say Merry Christmas in Hawaiian.",
+      "factSource": "https://en.wikipedia.org/wiki/Mele_Kalikimaka",
+      "line": "{Mele Kalikimaka|Melly Kaliki-mahka}. That's Merry Christmas, the way you'd say it in Hawaii."
+    },
+    {
+      "id": "jingle-bell-rock",
+      "answer": "Jingle Bell Rock",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/jingle-bell-rock.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Bobby Helms",
+        "art": "ep/audio/jingle-bell-rock.jpg",
+        "checked": true
+      },
+      "year": 1957,
+      "byline": "Bobby Helms",
+      "fact": "One of its two credited writers worked in advertising.",
+      "factSource": "https://en.wikipedia.org/wiki/Jingle_Bell_Rock",
+      "line": "Jingle Bell Rock. One of the writers worked in advertising. It shows."
+    },
+    {
+      "id": "grandma-got-run-over-by-a-reindeer",
+      "answer": "Grandma Got Run Over by a Reindeer",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/grandma-got-run-over-by-a-reindeer.mp3",
+        "start": 14,
+        "seconds": 6,
+        "artist": "Elmo & Patsy",
+        "art": "ep/audio/grandma-got-run-over-by-a-reindeer.jpg",
+        "checked": true
+      },
+      "year": 1979,
+      "byline": "Elmo & Patsy",
+      "fact": "Elmo and Patsy, the duo behind it, were married at the time.",
+      "factSource": "https://en.wikipedia.org/wiki/Grandma_Got_Run_Over_by_a_Reindeer",
+      "line": "Grandma Got Run Over by a Reindeer. By a married couple. Romantic, right?"
+    },
+    {
+      "id": "santa-claus-is-comin-to-town",
+      "answer": "Santa Claus Is Comin' to Town",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/santa-claus-is-comin-to-town.mp3",
+        "start": 2,
+        "seconds": 6,
+        "artist": "Bruce Springsteen",
+        "art": "ep/audio/santa-claus-is-comin-to-town.jpg",
+        "checked": true
+      },
+      "year": 1985,
+      "byline": "Bruce Springsteen",
+      "fact": "In 1934, it sold 500,000 copies of sheet music within 24 hours.",
+      "factSource": "https://en.wikipedia.org/wiki/Santa_Claus_Is_Comin%27_to_Town",
+      "line": "Santa Claus Is Comin' to Town. That was already a hit in 1934."
+    },
+    {
+      "id": "happy-xmas-war-is-over",
+      "answer": "Happy Xmas (War Is Over)",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/happy-xmas-war-is-over.mp3",
+        "start": 14,
+        "seconds": 6,
+        "artist": "John Lennon",
+        "art": "ep/audio/happy-xmas-war-is-over.jpg",
+        "checked": true
+      },
+      "year": 1971,
+      "byline": "John Lennon",
+      "fact": "It was a protest song against the Vietnam War.",
+      "factSource": "https://en.wikipedia.org/wiki/Happy_Xmas_(War_Is_Over)",
+      "line": "{Happy Xmas|Happy Christmas}, War Is Over. It's a protest song, about Vietnam."
+    },
+    {
+      "id": "blue-christmas",
+      "answer": "Blue Christmas",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/blue-christmas.mp3",
+        "start": 3.5,
+        "seconds": 6,
+        "artist": "Elvis Presley & Kane Brown",
+        "art": "ep/audio/blue-christmas.jpg",
+        "checked": true
+      },
+      "year": 2023,
+      "byline": "Elvis Presley & Kane Brown",
+      "line": "Blue Christmas. Go on, do the voice."
+    },
+    {
+      "id": "joy-to-the-world",
+      "answer": "Joy to the World",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/joy-to-the-world.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Mariah Carey",
+        "art": "ep/audio/joy-to-the-world.jpg",
+        "checked": true
+      },
+      "year": 1994,
+      "byline": "Mariah Carey",
+      "fact": "The words are from 1719, and the arrangement we sing is from 1848.",
+      "factSource": "https://en.wikipedia.org/wiki/Joy_to_the_World",
+      "line": "Joy to the World. Now, those words are from 1719."
+    },
+    {
+      "id": "christmas-baby-please-come-home",
+      "answer": "Christmas (Baby Please Come Home)",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/christmas-baby-please-come-home.mp3",
+        "start": 6.5,
+        "seconds": 6,
+        "artist": "Darlene Love",
+        "art": "ep/audio/christmas-baby-please-come-home.jpg",
+        "checked": true
+      },
+      "year": 1963,
+      "byline": "Darlene Love",
+      "fact": "It came out in 1963 and first made the Hot 100 in 2018.",
+      "factSource": "https://en.wikipedia.org/wiki/Christmas_(Baby_Please_Come_Home)",
+      "line": "Baby Please Come Home. It took fifty-five years to make the Hot 100."
+    },
+    {
+      "id": "i-saw-mommy-kissing-santa-claus",
+      "answer": "I Saw Mommy Kissing Santa Claus",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-saw-mommy-kissing-santa-claus.mp3",
+        "start": 15,
+        "seconds": 6,
+        "artist": "Jackson 5",
+        "art": "ep/audio/i-saw-mommy-kissing-santa-claus.jpg",
+        "checked": true
+      },
+      "year": 1970,
+      "byline": "Jackson 5",
+      "fact": "It was first recorded in 1952, by Jimmy Boyd.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Saw_Mommy_Kissing_Santa_Claus",
+      "line": "I Saw Mommy Kissing Santa Claus. The Jackson 5, but the song's from 1952."
+    },
+    {
+      "id": "driving-home-for-christmas",
+      "answer": "Driving Home for Christmas",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/driving-home-for-christmas.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Chris Rea",
+        "art": "ep/audio/driving-home-for-christmas.jpg",
+        "checked": true
+      },
+      "year": 1986,
+      "byline": "Chris Rea",
+      "fact": "It was first released as a B-side, in 1986.",
+      "factSource": "https://en.wikipedia.org/wiki/Driving_Home_for_Christmas",
+      "line": "Driving Home for Christmas. It started out as a B-side."
+    },
+    {
+      "id": "christmas-time-is-here",
+      "answer": "Christmas Time Is Here",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/christmas-time-is-here.mp3",
+        "start": 17.5,
+        "seconds": 5,
+        "artist": "Vince Guaraldi Trio",
+        "art": "ep/audio/christmas-time-is-here.jpg",
+        "checked": true
+      },
+      "year": 1965,
+      "byline": "Vince Guaraldi Trio",
+      "fact": "It was written for the 1965 TV special A Charlie Brown Christmas.",
+      "factSource": "https://en.wikipedia.org/wiki/Christmas_Time_Is_Here",
+      "line": "Christmas Time Is Here. If you said the Charlie Brown one, I'm giving it to you."
+    },
+    {
+      "id": "god-rest-ye-merry-gentlemen",
+      "answer": "God Rest Ye Merry Gentlemen",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/god-rest-ye-merry-gentlemen.mp3",
+        "start": 2,
+        "seconds": 5,
+        "artist": "Pentatonix",
+        "art": "ep/audio/god-rest-ye-merry-gentlemen.jpg",
+        "checked": true
+      },
+      "byline": "Pentatonix",
+      "fact": "It also goes by the name Tidings of Comfort and Joy.",
+      "factSource": "https://en.wikipedia.org/wiki/God_Rest_Ye_Merry,_Gentlemen",
+      "line": "God Rest Ye Merry Gentlemen. Tidings of Comfort and Joy counts too."
+    },
+    {
+      "id": "christmas-tree-farm",
+      "answer": "Christmas Tree Farm",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/christmas-tree-farm.mp3",
+        "start": 8,
+        "seconds": 5,
+        "artist": "Taylor Swift",
+        "art": "ep/audio/christmas-tree-farm.jpg",
+        "checked": true
+      },
+      "year": 2019,
+      "byline": "Taylor Swift",
+      "fact": "She wrote it on December 1, 2019, and released it five days later.",
+      "factSource": "https://en.wikipedia.org/wiki/Christmas_Tree_Farm",
+      "line": "Christmas Tree Farm. Taylor Swift wrote it on the first of December, and it was out on the sixth."
+    },
+    {
+      "id": "dance-of-the-sugar-plum-fairy",
+      "answer": "Dance of the Sugar Plum Fairy",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/dance-of-the-sugar-plum-fairy.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Pentatonix",
+        "art": "ep/audio/dance-of-the-sugar-plum-fairy.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "Pentatonix",
+      "line": "Dance of the Sugar Plum Fairy. From The Nutcracker."
+    },
+    {
+      "id": "do-you-want-to-build-a-snowman",
+      "answer": "Do You Want to Build a Snowman?",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/do-you-want-to-build-a-snowman.mp3",
+        "start": 15,
+        "seconds": 5,
+        "artist": "Kristen Bell",
+        "art": "ep/audio/do-you-want-to-build-a-snowman.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Kristen Bell",
+      "line": "Do You Want to Build a Snowman? It's got snow in it. It counts."
+    },
+    {
+      "id": "i-wish-it-could-be-christmas-everyday",
+      "answer": "I Wish It Could Be Christmas Everyday",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-wish-it-could-be-christmas-everyday.mp3",
+        "start": 17,
+        "seconds": 5,
+        "artist": "Wizzard",
+        "art": "ep/audio/i-wish-it-could-be-christmas-everyday.jpg",
+        "checked": true
+      },
+      "year": 1973,
+      "byline": "Wizzard",
+      "fact": "It was recorded in August, with the air conditioning on its coldest setting.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Wish_It_Could_Be_Christmas_Everyday",
+      "line": "I Wish It Could Be Christmas Everyday. Recorded in August, with the air conditioning all the way down."
+    },
+    {
+      "id": "do-you-hear-what-i-hear",
+      "answer": "Do You Hear What I Hear?",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/do-you-hear-what-i-hear.mp3",
+        "start": 3.5,
+        "seconds": 5,
+        "artist": "Pentatonix",
+        "art": "ep/audio/do-you-hear-what-i-hear.jpg",
+        "checked": true
+      },
+      "byline": "Pentatonix",
+      "fact": "It was written as a plea for peace during the Cuban Missile Crisis.",
+      "factSource": "https://en.wikipedia.org/wiki/Do_You_Hear_What_I_Hear%3F",
+      "line": "Do You Hear What I Hear? It's a plea for peace, from the Cuban Missile Crisis."
+    },
+    {
+      "id": "step-into-christmas",
+      "answer": "Step into Christmas",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/step-into-christmas.mp3",
+        "start": 6,
+        "seconds": 5,
+        "artist": "Elton John",
+        "art": "ep/audio/step-into-christmas.jpg",
+        "checked": true
+      },
+      "year": 1973,
+      "byline": "Elton John",
+      "fact": "Its B-side was called Ho, Ho, Ho (Who'd Be a Turkey at Christmas).",
+      "factSource": "https://en.wikipedia.org/wiki/Step_into_Christmas",
+      "line": "Step into Christmas. The B-side was called Who'd Be a Turkey at Christmas. Really."
+    },
+    {
+      "id": "angels-we-have-heard-on-high",
+      "answer": "Angels We Have Heard on High",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/angels-we-have-heard-on-high.mp3",
+        "start": 14,
+        "seconds": 5,
+        "artist": "Josh Groban",
+        "art": "ep/audio/angels-we-have-heard-on-high.jpg",
+        "checked": true
+      },
+      "year": 2007,
+      "byline": "Josh Groban",
+      "line": "Angels We Have Heard on High. The one where everybody runs out of breath on Gloria."
+    },
+    {
+      "id": "where-are-you-christmas",
+      "answer": "Where Are You Christmas?",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/where-are-you-christmas.mp3",
+        "start": 2,
+        "seconds": 5,
+        "artist": "Faith Hill",
+        "art": "ep/audio/where-are-you-christmas.jpg",
+        "checked": true
+      },
+      "year": 2000,
+      "byline": "Faith Hill",
+      "fact": "Mariah Carey recorded it first, but a legal case kept it from coming out.",
+      "factSource": "https://en.wikipedia.org/wiki/Where_Are_You_Christmas%3F",
+      "line": "Where Are You Christmas? Mariah Carey recorded it first, but a legal case got in the way."
+    },
+    {
+      "id": "merry-xmas-everybody",
+      "answer": "Merry Xmas Everybody",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/merry-xmas-everybody.mp3",
+        "start": 14.5,
+        "seconds": 5,
+        "artist": "Slade",
+        "art": "ep/audio/merry-xmas-everybody.jpg",
+        "checked": true
+      },
+      "year": 1973,
+      "byline": "Slade",
+      "fact": "It beat Wizzard's Christmas song to the UK number one in 1973.",
+      "factSource": "https://en.wikipedia.org/wiki/Merry_Xmas_Everybody",
+      "line": "{Merry Xmas Everybody|Merry Christmas Everybody}. Remember Wizzard? This one beat them to number one."
+    },
+    {
+      "id": "run-rudolph-run",
+      "answer": "Run Rudolph Run",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/run-rudolph-run.mp3",
+        "start": 13.5,
+        "seconds": 5,
+        "artist": "Chuck Berry",
+        "art": "ep/audio/run-rudolph-run.jpg",
+        "checked": true
+      },
+      "year": 1958,
+      "byline": "Chuck Berry",
+      "fact": "Chuck Berry wrote it, but the owner of the Rudolph trademark got the credit.",
+      "factSource": "https://en.wikipedia.org/wiki/Run_Rudolph_Run",
+      "line": "Run Rudolph Run. Chuck Berry wrote it, but somebody else had the trademark on Rudolph."
+    },
+    {
+      "id": "christmas-wrapping",
+      "answer": "Christmas Wrapping",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/christmas-wrapping.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "The Waitresses",
+        "art": "ep/audio/christmas-wrapping.jpg",
+        "checked": true
+      },
+      "year": 1981,
+      "byline": "The Waitresses",
+      "fact": "More than a dozen acts have covered it, including the Spice Girls.",
+      "factSource": "https://en.wikipedia.org/wiki/Christmas_Wrapping",
+      "line": "Christmas Wrapping. Even the Spice Girls had a go at that one."
+    },
+    {
+      "id": "merry-christmas-darling",
+      "answer": "Merry Christmas Darling",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/merry-christmas-darling.mp3",
+        "start": 19.5,
+        "seconds": 5,
+        "artist": "Carpenters",
+        "art": "ep/audio/merry-christmas-darling.jpg",
+        "checked": true
+      },
+      "year": 1970,
+      "byline": "Carpenters",
+      "line": "Merry Christmas Darling. The Carpenters."
+    },
+    {
+      "id": "christmas-time-don-t-let-the-bells-end",
+      "answer": "Christmas Time (Don't Let the Bells End)",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/christmas-time-don-t-let-the-bells-end.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "The Darkness",
+        "art": "ep/audio/christmas-time-don-t-let-the-bells-end.jpg",
+        "checked": true
+      },
+      "year": 2003,
+      "byline": "The Darkness",
+      "line": "Christmas Time, Don't Let the Bells End. So close to number one. It came second."
+    },
+    {
+      "id": "hard-candy-christmas",
+      "answer": "Hard Candy Christmas",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hard-candy-christmas.mp3",
+        "start": 1.5,
+        "seconds": 5,
+        "artist": "Dolly Parton",
+        "art": "ep/audio/hard-candy-christmas.jpg",
+        "checked": true
+      },
+      "year": 1982,
+      "byline": "Dolly Parton",
+      "line": "Hard Candy Christmas. The one and only Dolly Parton."
+    },
+    {
+      "id": "one-more-sleep",
+      "answer": "One More Sleep",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/one-more-sleep.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Leona Lewis",
+        "art": "ep/audio/one-more-sleep.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Leona Lewis",
+      "fact": "In the lyrics, she's counting down the days to Christmas.",
+      "factSource": "https://en.wikipedia.org/wiki/One_More_Sleep",
+      "line": "One More Sleep. She's counting down the days. How many have you got left?"
+    },
+    {
+      "id": "snoopy-s-christmas",
+      "answer": "Snoopy's Christmas",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/snoopy-s-christmas.mp3",
+        "start": 1.5,
+        "seconds": 5,
+        "artist": "The Royal Guardsmen",
+        "art": "ep/audio/snoopy-s-christmas.jpg",
+        "checked": true
+      },
+      "year": 1967,
+      "byline": "The Royal Guardsmen",
+      "line": "Snoopy's Christmas. It's a dogfight. With a dog."
+    },
+    {
+      "id": "christmas-lights",
+      "answer": "Christmas Lights",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/christmas-lights.mp3",
+        "start": 3.5,
+        "seconds": 5,
+        "artist": "Coldplay",
+        "art": "ep/audio/christmas-lights.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Coldplay",
+      "fact": "Chris Martin played part of it on 60 Minutes before it was finished.",
+      "factSource": "https://en.wikipedia.org/wiki/Christmas_Lights_(song)",
+      "line": "Christmas Lights. Chris Martin played some of it on 60 Minutes before it was finished."
+    },
+    {
+      "id": "merry-christmas",
+      "answer": "Merry Christmas",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/merry-christmas.mp3",
+        "start": 2.5,
+        "seconds": 5,
+        "artist": "Ed Sheeran & Elton John",
+        "art": "ep/audio/merry-christmas.jpg",
+        "checked": true
+      },
+      "year": 2021,
+      "byline": "Ed Sheeran & Elton John",
+      "line": "Merry Christmas. That's it. That's the title."
+    },
+    {
+      "id": "river",
+      "answer": "River",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/river.mp3",
+        "start": 9.5,
+        "seconds": 5,
+        "artist": "Joni Mitchell",
+        "art": "ep/audio/river.jpg",
+        "checked": true
+      },
+      "year": 1971,
+      "byline": "Joni Mitchell",
+      "fact": "It was never a single, but there are over 1,000 cover versions.",
+      "factSource": "https://en.wikipedia.org/wiki/River_(Joni_Mitchell_song)",
+      "line": "River. It was never even a single. And there are more than a thousand covers of it."
+    },
+    {
+      "id": "we-need-a-little-christmas",
+      "answer": "We Need a Little Christmas",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/we-need-a-little-christmas.mp3",
+        "start": 3,
+        "seconds": 4,
+        "artist": "Percy Faith",
+        "art": "ep/audio/we-need-a-little-christmas.jpg",
+        "checked": true
+      },
+      "year": 1966,
+      "byline": "Percy Faith",
+      "fact": "It's from the Broadway musical Mame, first sung by Angela Lansbury.",
+      "factSource": "https://en.wikipedia.org/wiki/We_Need_a_Little_Christmas",
+      "line": "We Need a Little Christmas. That's from Broadway. Angela Lansbury sang it first."
+    },
+    {
+      "id": "the-man-with-the-bag",
+      "answer": "The Man with the Bag",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/the-man-with-the-bag.mp3",
+        "start": 1,
+        "seconds": 4,
+        "artist": "Kay Starr",
+        "art": "ep/audio/the-man-with-the-bag.jpg",
+        "checked": true
+      },
+      "year": 1950,
+      "byline": "Kay Starr",
+      "line": "The Man with the Bag. It's Santa. In case you were worried."
+    },
+    {
+      "id": "someday-at-christmas",
+      "answer": "Someday at Christmas",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/someday-at-christmas.mp3",
+        "start": 24.8,
+        "seconds": 4,
+        "artist": "Stevie Wonder",
+        "art": "ep/audio/someday-at-christmas.jpg",
+        "checked": true
+      },
+      "year": 1967,
+      "byline": "Stevie Wonder",
+      "line": "Someday at Christmas. Stevie Wonder."
+    },
+    {
+      "id": "merry-christmas-baby",
+      "answer": "Merry Christmas Baby",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/merry-christmas-baby.mp3",
+        "start": 25,
+        "seconds": 4,
+        "artist": "Otis Redding",
+        "art": "ep/audio/merry-christmas-baby.jpg",
+        "checked": true
+      },
+      "year": 1968,
+      "byline": "Otis Redding",
+      "line": "And number forty is Merry Christmas Baby. Otis Redding. What a voice to finish on."
+    }
+  ],
+  "teaser": [
+    11,
+    24,
+    3
+  ],
+  "host": {
+    "intro": "Forty Christmas songs. How many can you name?",
+    "level:2": "You're warmed up. These are worth two.",
+    "level:3": "Less time now. But three points each.",
+    "level:4": "Only four left. Five points each.",
+    "outro": "And that's the bottom of the stocking. A perfect score was 86. So, what'd you get? Tell me in the comments. And tell me which one's stuck in your head.",
+    "subscribe": "There's a new quiz every day, right through the holidays. Subscribe, and I'll save you a seat.",
+    "mini:answer:0": "Joy to the World.",
+    "mini:answer:1": "Jingle Bell Rock.",
+    "mini:answer:2": "That's Blue Christmas.",
+    "mini:answer:3": "Do You Want to Build a Snowman?",
+    "mini:answer:4": "And Step into Christmas. How many did you know?",
+    "choices:answer:0": "Where Are You Christmas, from The Grinch.",
+    "choices:answer:1": "I Saw Mommy Kissing Santa Claus.",
+    "choices:answer:2": "That's Mary, Did You Know?",
+    "choices:answer:3": "Christmas Tree Farm. Taylor Swift.",
+    "choices:answer:4": "And {Happy Xmas|Happy Christmas}. Five out of five?"
+  },
+  "copy": {
+    "titles": [
+      "Guess the Christmas Song | 40 Holiday Hits",
+      "Name That Christmas Song: 40 Clips, Easy to Impossible",
+      "Christmas Music Quiz | Can You Name All 40 Songs?"
+    ],
+    "title": "Guess the Christmas Song | 40 Holiday Hits",
+    "description": "40 Christmas songs, and a few seconds of each. Name the song before the timer runs out.\n\nIt starts with the ones you hear in every shop, like Jingle Bell Rock, and works its way up to the ones you only half remember. There are four levels, the clips get shorter as you go, and the later ones are worth more points. After most answers you hear the story behind the song.",
+    "tags": [
+      "guess the christmas song",
+      "christmas quiz",
+      "christmas music quiz",
+      "christmas songs",
+      "name that tune",
+      "guess the song",
+      "music quiz",
+      "holiday songs",
+      "christmas trivia",
+      "christmas game",
+      "song quiz",
+      "quiz",
+      "trivia"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Guess the Christmas song in 6 seconds #shorts",
+        "description": "Five Christmas songs, six seconds each. How many can you name?\n#christmassongs #musicquiz #quiz"
+      },
+      "choices": {
+        "title": "Guess the Christmas song: A, B, C or D? #shorts",
+        "description": "Five Christmas songs, four choices each.\n#christmasquiz #christmassongs #quiz"
+      }
+    },
+    "pinnedComment": "What did you score out of 86? And which one has been stuck in your head all month?"
+  },
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "jingle-bells",
+      "you-re-a-mean-one-mr-grinch",
+      "the-twelve-days-of-christmas",
+      "have-yourself-a-merry-little-christmas",
+      "baby-it-s-cold-outside"
+    ],
+    "medium": [
+      "merry-christmas-everyone",
+      "please-come-home-for-christmas",
+      "my-favorite-things",
+      "silver-bells"
+    ],
+    "hard": [
+      "o-tannenbaum",
+      "cold-december-night",
+      "mistletoe-and-wine"
+    ],
+    "impossible": [
+      "i-believe-in-father-christmas"
+    ]
+  },
+  "log": [
+    "2026-12-18T16:05:44.171Z created with 40 questions",
+    "2026-12-18T16:06:44.041Z swap Q11: Sleigh Ride -> Blue Christmas",
+    "2026-12-18T16:06:54.591Z swap Q20: Christmas Eve / Sarajevo 12/24 -> Do You Want to Build a Snowman?",
+    "2026-12-18T16:07:01.723Z swap Q22: Walking in the Air -> Do You Hear What I Hear?",
+    "2026-12-18T16:07:07.455Z swap Q25: I'll Be Home for Christmas -> Where Are You Christmas?",
+    "2026-12-18T16:07:13.309Z swap Q34: Must Be Santa -> DJ Play a Christmas Song",
+    "2026-12-18T16:07:19.245Z swap Q38: All Alone on Christmas -> The Man with the Bag",
+    "2026-12-18T16:07:27.935Z swap Q34: DJ Play a Christmas Song -> Christmas Lights",
+    "2026-12-18T16:12:19.524Z voice: long 10:34",
+    "2026-12-18T16:15:21.872Z voice: long 9:22",
+    "2026-12-18T16:26:41.954Z rendered",
+    "2026-12-18T16:27:55.574Z swap Q14: Do They Know It's Christmas? -> I Saw Mommy Kissing Santa Claus",
+    "2026-12-18T16:29:07.157Z voice: long 9:24",
+    "2026-12-18T16:40:26.570Z rendered",
+    "2026-12-18T16:40:53.643Z packaged",
+    "2026-12-18T16:42:14.509Z uploaded long: https://youtu.be/mvN4oEL3D8s",
+    "2026-12-18T16:42:25.072Z uploaded short mini: https://youtube.com/shorts/yCrctib5uPQ",
+    "2026-12-18T16:42:33.219Z uploaded short choices: https://youtube.com/shorts/PtL4zAlzDsE",
+    "2026-12-18T16:43:24.840Z uploaded"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 6,
+      "items": [
+        {
+          "q": 11
+        },
+        {
+          "q": 6
+        },
+        {
+          "q": 10
+        },
+        {
+          "q": 19
+        },
+        {
+          "q": 22
+        }
+      ]
+    },
+    {
+      "kind": "choices",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 24,
+          "options": [
+            "Do You Want to Build a Snowman?",
+            "All I Want for Christmas Is You",
+            "A Winter's Tale",
+            "Where Are You Christmas?"
+          ]
+        },
+        {
+          "q": 13,
+          "options": [
+            "It's the Most Wonderful Time of the Year",
+            "Christmas (Baby Please Come Home)",
+            "I Saw Mommy Kissing Santa Claus",
+            "Wonderful Christmastime"
+          ]
+        },
+        {
+          "q": 4,
+          "options": [
+            "Santa Tell Me",
+            "Mary, Did You Know?",
+            "Underneath the Tree",
+            "The First Noel"
+          ]
+        },
+        {
+          "q": 17,
+          "options": [
+            "Christmas Tree Farm",
+            "Do You Want to Build a Snowman?",
+            "Merry Christmas",
+            "Candy Cane Lane"
+          ]
+        },
+        {
+          "q": 9,
+          "options": [
+            "Wonderful Christmastime",
+            "Winter Wonderland",
+            "Happy Xmas (War Is Over)",
+            "Feliz Navidad"
+          ]
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/abef53e73e10fdf1.wav",
+        "frames": 86,
+        "text": "Forty Christmas songs. How many can you name?",
+        "turn": 52,
+        "words": [
+          [
+            "Forty",
+            0
+          ],
+          [
+            "Christmas",
+            7
+          ],
+          [
+            "songs.",
+            19
+          ],
+          [
+            "How",
+            52
+          ],
+          [
+            "many",
+            58
+          ],
+          [
+            "can",
+            62
+          ],
+          [
+            "you",
+            68
+          ],
+          [
+            "name?",
+            71
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/49a93ced604de64c.wav",
+        "frames": 71,
+        "text": "You're warmed up. These are worth two.",
+        "turn": 13,
+        "words": [
+          [
+            "You're",
+            0
+          ],
+          [
+            "warmed",
+            7
+          ],
+          [
+            "up.",
+            13
+          ],
+          [
+            "These",
+            35
+          ],
+          [
+            "are",
+            42
+          ],
+          [
+            "worth",
+            47
+          ],
+          [
+            "two.",
+            53
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/dc8ad5e1bee8eaa1.wav",
+        "frames": 81,
+        "text": "Less time now. But three points each.",
+        "turn": 35,
+        "words": [
+          [
+            "Less",
+            0
+          ],
+          [
+            "time",
+            7
+          ],
+          [
+            "now.",
+            16
+          ],
+          [
+            "But",
+            35
+          ],
+          [
+            "three",
+            44
+          ],
+          [
+            "points",
+            56
+          ],
+          [
+            "each.",
+            66
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/2754581c1267e748.wav",
+        "frames": 79,
+        "text": "Only four left. Five points each.",
+        "turn": 44,
+        "words": [
+          [
+            "Only",
+            0
+          ],
+          [
+            "four",
+            8
+          ],
+          [
+            "left.",
+            19
+          ],
+          [
+            "Five",
+            44
+          ],
+          [
+            "points",
+            53
+          ],
+          [
+            "each.",
+            63
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/e702b7782328be6e.wav",
+        "frames": 140,
+        "text": "Fairytale of New York. And it's never been Britain's Christmas number one.",
+        "turn": 52,
+        "words": [
+          [
+            "Fairytale",
+            0
+          ],
+          [
+            "of",
+            16
+          ],
+          [
+            "New",
+            23
+          ],
+          [
+            "York.",
+            29
+          ],
+          [
+            "And",
+            52
+          ],
+          [
+            "it's",
+            61
+          ],
+          [
+            "never",
+            71
+          ],
+          [
+            "been",
+            82
+          ],
+          [
+            "Britain's",
+            89
+          ],
+          [
+            "Christmas",
+            102
+          ],
+          [
+            "number",
+            112
+          ],
+          [
+            "one.",
+            123
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/1db285e80a7b2976.wav",
+        "frames": 183,
+        "text": "Silent Night. Over 137,000 recordings. Not that silent.",
+        "turn": 42,
+        "words": [
+          [
+            "Silent",
+            0
+          ],
+          [
+            "Night.",
+            13
+          ],
+          [
+            "Over",
+            42
+          ],
+          [
+            "137,000",
+            50
+          ],
+          [
+            "recordings.",
+            112
+          ],
+          [
+            "Not",
+            142
+          ],
+          [
+            "that",
+            155
+          ],
+          [
+            "silent.",
+            163
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/b12a68d8de49c342.wav",
+        "frames": 98,
+        "text": "A Holly Jolly Christmas. Burl Ives.",
+        "turn": 65,
+        "words": [
+          [
+            "A",
+            0
+          ],
+          [
+            "Holly",
+            4
+          ],
+          [
+            "Jolly",
+            17
+          ],
+          [
+            "Christmas.",
+            31
+          ],
+          [
+            "Burl",
+            65
+          ],
+          [
+            "Ives.",
+            77
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/77e3bb879f596365.wav",
+        "frames": 132,
+        "text": "Wonderful Christmastime. Paul McCartney recorded that all by himself.",
+        "turn": 29,
+        "words": [
+          [
+            "Wonderful",
+            0
+          ],
+          [
+            "Christmastime.",
+            15
+          ],
+          [
+            "Paul",
+            58
+          ],
+          [
+            "McCartney",
+            67
+          ],
+          [
+            "recorded",
+            79
+          ],
+          [
+            "that",
+            89
+          ],
+          [
+            "all",
+            98
+          ],
+          [
+            "by",
+            107
+          ],
+          [
+            "himself.",
+            114
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/d8851ee1d4aa75e6.wav",
+        "frames": 145,
+        "text": "Mary, Did You Know? Those words waited seven years for a tune.",
+        "turn": 57,
+        "words": [
+          [
+            "Mary,",
+            0
+          ],
+          [
+            "Did",
+            22
+          ],
+          [
+            "You",
+            28
+          ],
+          [
+            "Know?",
+            32
+          ],
+          [
+            "Those",
+            57
+          ],
+          [
+            "words",
+            64
+          ],
+          [
+            "waited",
+            74
+          ],
+          [
+            "seven",
+            85
+          ],
+          [
+            "years",
+            99
+          ],
+          [
+            "for",
+            115
+          ],
+          [
+            "a",
+            124
+          ],
+          [
+            "tune.",
+            128
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/4761e8c0eeeda907.wav",
+        "frames": 144,
+        "text": "{Mele Kalikimaka|Melly Kaliki-mahka}. That's Merry Christmas, the way you'd say it in Hawaii.",
+        "turn": 46,
+        "words": [
+          [
+            "Mele",
+            0
+          ],
+          [
+            "Kalikimaka.",
+            12
+          ],
+          [
+            "That's",
+            46
+          ],
+          [
+            "Merry",
+            63
+          ],
+          [
+            "Christmas,",
+            73
+          ],
+          [
+            "the",
+            100
+          ],
+          [
+            "way",
+            103
+          ],
+          [
+            "you'd",
+            107
+          ],
+          [
+            "say",
+            113
+          ],
+          [
+            "it",
+            118
+          ],
+          [
+            "in",
+            121
+          ],
+          [
+            "Hawaii.",
+            124
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/051c2028e414c9b5.wav",
+        "frames": 146,
+        "text": "Jingle Bell Rock. One of the writers worked in advertising. It shows.",
+        "turn": 46,
+        "words": [
+          [
+            "Jingle",
+            0
+          ],
+          [
+            "Bell",
+            13
+          ],
+          [
+            "Rock.",
+            18
+          ],
+          [
+            "One",
+            46
+          ],
+          [
+            "of",
+            54
+          ],
+          [
+            "the",
+            57
+          ],
+          [
+            "writers",
+            61
+          ],
+          [
+            "worked",
+            70
+          ],
+          [
+            "in",
+            79
+          ],
+          [
+            "advertising.",
+            84
+          ],
+          [
+            "It",
+            121
+          ],
+          [
+            "shows.",
+            124
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/7b7a1ef6986c9bd0.wav",
+        "frames": 166,
+        "text": "Grandma Got Run Over by a Reindeer. By a married couple. Romantic, right?",
+        "turn": 59,
+        "words": [
+          [
+            "Grandma",
+            0
+          ],
+          [
+            "Got",
+            11
+          ],
+          [
+            "Run",
+            22
+          ],
+          [
+            "Over",
+            31
+          ],
+          [
+            "by",
+            38
+          ],
+          [
+            "a",
+            46
+          ],
+          [
+            "Reindeer.",
+            49
+          ],
+          [
+            "By",
+            59
+          ],
+          [
+            "a",
+            87
+          ],
+          [
+            "married",
+            91
+          ],
+          [
+            "couple.",
+            101
+          ],
+          [
+            "Romantic,",
+            112
+          ],
+          [
+            "right?",
+            150
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/d6db93679f5d9d41.wav",
+        "frames": 144,
+        "text": "Santa Claus Is Comin' to Town. That was already a hit in 1934.",
+        "turn": 42,
+        "words": [
+          [
+            "Santa",
+            0
+          ],
+          [
+            "Claus",
+            8
+          ],
+          [
+            "Is",
+            20
+          ],
+          [
+            "Comin'",
+            27
+          ],
+          [
+            "to",
+            37
+          ],
+          [
+            "Town.",
+            42
+          ],
+          [
+            "That",
+            65
+          ],
+          [
+            "was",
+            73
+          ],
+          [
+            "already",
+            78
+          ],
+          [
+            "a",
+            91
+          ],
+          [
+            "hit",
+            98
+          ],
+          [
+            "in",
+            103
+          ],
+          [
+            "1934.",
+            109
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/bde55aac1cb1ebd6.wav",
+        "frames": 156,
+        "text": "{Happy Xmas|Happy Christmas}, War Is Over. It's a protest song, about Vietnam.",
+        "turn": 55,
+        "words": [
+          [
+            "Happy",
+            0
+          ],
+          [
+            "Xmas,",
+            11
+          ],
+          [
+            "War",
+            38
+          ],
+          [
+            "Is",
+            46
+          ],
+          [
+            "Over.",
+            55
+          ],
+          [
+            "It's",
+            86
+          ],
+          [
+            "a",
+            91
+          ],
+          [
+            "protest",
+            92
+          ],
+          [
+            "song,",
+            101
+          ],
+          [
+            "about",
+            118
+          ],
+          [
+            "Vietnam.",
+            132
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/a545b82dee474f91.wav",
+        "frames": 91,
+        "text": "Blue Christmas. Go on, do the voice.",
+        "turn": 38,
+        "words": [
+          [
+            "Blue",
+            0
+          ],
+          [
+            "Christmas.",
+            8
+          ],
+          [
+            "Go",
+            38
+          ],
+          [
+            "on,",
+            49
+          ],
+          [
+            "do",
+            65
+          ],
+          [
+            "the",
+            70
+          ],
+          [
+            "voice.",
+            73
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/d87c723144f0bf10.wav",
+        "frames": 135,
+        "text": "Joy to the World. Now, those words are from 1719.",
+        "turn": 50,
+        "words": [
+          [
+            "Joy",
+            0
+          ],
+          [
+            "to",
+            10
+          ],
+          [
+            "the",
+            18
+          ],
+          [
+            "World.",
+            22
+          ],
+          [
+            "Now,",
+            50
+          ],
+          [
+            "those",
+            62
+          ],
+          [
+            "words",
+            70
+          ],
+          [
+            "are",
+            80
+          ],
+          [
+            "from",
+            86
+          ],
+          [
+            "1719.",
+            91
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/b40102e84919aa71.wav",
+        "frames": 160,
+        "text": "Baby Please Come Home. It took fifty-five years to make the Hot 100.",
+        "turn": 61,
+        "words": [
+          [
+            "Baby",
+            0
+          ],
+          [
+            "Please",
+            17
+          ],
+          [
+            "Come",
+            25
+          ],
+          [
+            "Home.",
+            35
+          ],
+          [
+            "It",
+            61
+          ],
+          [
+            "took",
+            68
+          ],
+          [
+            "fifty-five",
+            74
+          ],
+          [
+            "years",
+            95
+          ],
+          [
+            "to",
+            112
+          ],
+          [
+            "make",
+            119
+          ],
+          [
+            "the",
+            124
+          ],
+          [
+            "Hot",
+            128
+          ],
+          [
+            "100.",
+            134
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/ab16a34c27136073.wav",
+        "frames": 174,
+        "text": "I Saw Mommy Kissing Santa Claus. The Jackson 5, but the song's from 1952.",
+        "turn": 43,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Saw",
+            4
+          ],
+          [
+            "Mommy",
+            11
+          ],
+          [
+            "Kissing",
+            22
+          ],
+          [
+            "Santa",
+            32
+          ],
+          [
+            "Claus.",
+            43
+          ],
+          [
+            "The",
+            72
+          ],
+          [
+            "Jackson",
+            76
+          ],
+          [
+            "5,",
+            83
+          ],
+          [
+            "but",
+            112
+          ],
+          [
+            "the",
+            115
+          ],
+          [
+            "song's",
+            119
+          ],
+          [
+            "from",
+            128
+          ],
+          [
+            "1952.",
+            134
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/590a408a5a3d555a.wav",
+        "frames": 116,
+        "text": "Driving Home for Christmas. It started out as a B-side.",
+        "turn": 58,
+        "words": [
+          [
+            "Driving",
+            0
+          ],
+          [
+            "Home",
+            11
+          ],
+          [
+            "for",
+            22
+          ],
+          [
+            "Christmas.",
+            28
+          ],
+          [
+            "It",
+            58
+          ],
+          [
+            "started",
+            65
+          ],
+          [
+            "out",
+            75
+          ],
+          [
+            "as",
+            82
+          ],
+          [
+            "a",
+            89
+          ],
+          [
+            "B-side.",
+            92
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/df3f888e4848aca5.wav",
+        "frames": 149,
+        "text": "Christmas Time Is Here. If you said the Charlie Brown one, I'm giving it to you.",
+        "turn": 61,
+        "words": [
+          [
+            "Christmas",
+            0
+          ],
+          [
+            "Time",
+            10
+          ],
+          [
+            "Is",
+            22
+          ],
+          [
+            "Here.",
+            28
+          ],
+          [
+            "If",
+            61
+          ],
+          [
+            "you",
+            65
+          ],
+          [
+            "said",
+            69
+          ],
+          [
+            "the",
+            75
+          ],
+          [
+            "Charlie",
+            79
+          ],
+          [
+            "Brown",
+            86
+          ],
+          [
+            "one,",
+            95
+          ],
+          [
+            "I'm",
+            114
+          ],
+          [
+            "giving",
+            121
+          ],
+          [
+            "it",
+            128
+          ],
+          [
+            "to",
+            133
+          ],
+          [
+            "you.",
+            137
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/c31a791832a746ec.wav",
+        "frames": 140,
+        "text": "God Rest Ye Merry Gentlemen. Tidings of Comfort and Joy counts too.",
+        "turn": 65,
+        "words": [
+          [
+            "God",
+            0
+          ],
+          [
+            "Rest",
+            8
+          ],
+          [
+            "Ye",
+            17
+          ],
+          [
+            "Merry",
+            25
+          ],
+          [
+            "Gentlemen.",
+            34
+          ],
+          [
+            "Tidings",
+            65
+          ],
+          [
+            "of",
+            80
+          ],
+          [
+            "Comfort",
+            85
+          ],
+          [
+            "and",
+            95
+          ],
+          [
+            "Joy",
+            101
+          ],
+          [
+            "counts",
+            110
+          ],
+          [
+            "too.",
+            122
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/9a3f7bbbbe88ccd2.wav",
+        "frames": 170,
+        "text": "Christmas Tree Farm. Taylor Swift wrote it on the first of December, and it was out on the sixth.",
+        "turn": 46,
+        "words": [
+          [
+            "Christmas",
+            0
+          ],
+          [
+            "Tree",
+            9
+          ],
+          [
+            "Farm.",
+            19
+          ],
+          [
+            "Taylor",
+            46
+          ],
+          [
+            "Swift",
+            53
+          ],
+          [
+            "wrote",
+            63
+          ],
+          [
+            "it",
+            74
+          ],
+          [
+            "on",
+            78
+          ],
+          [
+            "the",
+            83
+          ],
+          [
+            "first",
+            86
+          ],
+          [
+            "of",
+            97
+          ],
+          [
+            "December,",
+            99
+          ],
+          [
+            "and",
+            121
+          ],
+          [
+            "it",
+            130
+          ],
+          [
+            "was",
+            135
+          ],
+          [
+            "out",
+            139
+          ],
+          [
+            "on",
+            145
+          ],
+          [
+            "the",
+            149
+          ],
+          [
+            "sixth.",
+            152
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/a65276f58b2d30f5.wav",
+        "frames": 107,
+        "text": "Dance of the Sugar Plum Fairy. From The Nutcracker.",
+        "turn": 52,
+        "words": [
+          [
+            "Dance",
+            0
+          ],
+          [
+            "of",
+            10
+          ],
+          [
+            "the",
+            17
+          ],
+          [
+            "Sugar",
+            20
+          ],
+          [
+            "Plum",
+            29
+          ],
+          [
+            "Fairy.",
+            40
+          ],
+          [
+            "From",
+            52
+          ],
+          [
+            "The",
+            77
+          ],
+          [
+            "Nutcracker.",
+            83
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/5939201ac9c77c1c.wav",
+        "frames": 116,
+        "text": "Do You Want to Build a Snowman? It's got snow in it. It counts.",
+        "turn": 54,
+        "words": [
+          [
+            "Do",
+            0
+          ],
+          [
+            "You",
+            5
+          ],
+          [
+            "Want",
+            9
+          ],
+          [
+            "to",
+            14
+          ],
+          [
+            "Build",
+            18
+          ],
+          [
+            "a",
+            23
+          ],
+          [
+            "Snowman?",
+            26
+          ],
+          [
+            "It's",
+            54
+          ],
+          [
+            "got",
+            61
+          ],
+          [
+            "snow",
+            65
+          ],
+          [
+            "in",
+            74
+          ],
+          [
+            "it.",
+            80
+          ],
+          [
+            "It",
+            92
+          ],
+          [
+            "counts.",
+            97
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/bbe7d9a5c4d84626.wav",
+        "frames": 189,
+        "text": "I Wish It Could Be Christmas Everyday. Recorded in August, with the air conditioning all the way down.",
+        "turn": 53,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Wish",
+            4
+          ],
+          [
+            "It",
+            13
+          ],
+          [
+            "Could",
+            16
+          ],
+          [
+            "Be",
+            21
+          ],
+          [
+            "Christmas",
+            25
+          ],
+          [
+            "Everyday.",
+            37
+          ],
+          [
+            "Recorded",
+            79
+          ],
+          [
+            "in",
+            95
+          ],
+          [
+            "August,",
+            98
+          ],
+          [
+            "with",
+            110
+          ],
+          [
+            "the",
+            125
+          ],
+          [
+            "air",
+            128
+          ],
+          [
+            "conditioning",
+            134
+          ],
+          [
+            "all",
+            145
+          ],
+          [
+            "the",
+            160
+          ],
+          [
+            "way",
+            165
+          ],
+          [
+            "down.",
+            170
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/2336dc106f0becea.wav",
+        "frames": 150,
+        "text": "Do You Hear What I Hear? It's a plea for peace, from the Cuban Missile Crisis.",
+        "turn": 50,
+        "words": [
+          [
+            "Do",
+            0
+          ],
+          [
+            "You",
+            5
+          ],
+          [
+            "Hear",
+            10
+          ],
+          [
+            "What",
+            17
+          ],
+          [
+            "I",
+            22
+          ],
+          [
+            "Hear?",
+            26
+          ],
+          [
+            "It's",
+            50
+          ],
+          [
+            "a",
+            59
+          ],
+          [
+            "plea",
+            59
+          ],
+          [
+            "for",
+            68
+          ],
+          [
+            "peace,",
+            74
+          ],
+          [
+            "from",
+            87
+          ],
+          [
+            "the",
+            104
+          ],
+          [
+            "Cuban",
+            107
+          ],
+          [
+            "Missile",
+            115
+          ],
+          [
+            "Crisis.",
+            127
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/38f410e597518a50.wav",
+        "frames": 180,
+        "text": "Step into Christmas. The B-side was called Who'd Be a Turkey at Christmas. Really.",
+        "turn": 59,
+        "words": [
+          [
+            "Step",
+            0
+          ],
+          [
+            "into",
+            11
+          ],
+          [
+            "Christmas.",
+            22
+          ],
+          [
+            "The",
+            59
+          ],
+          [
+            "B-side",
+            61
+          ],
+          [
+            "was",
+            74
+          ],
+          [
+            "called",
+            80
+          ],
+          [
+            "Who'd",
+            101
+          ],
+          [
+            "Be",
+            109
+          ],
+          [
+            "a",
+            113
+          ],
+          [
+            "Turkey",
+            116
+          ],
+          [
+            "at",
+            125
+          ],
+          [
+            "Christmas.",
+            130
+          ],
+          [
+            "Really.",
+            158
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/ea1a859ebff3bf0b.wav",
+        "frames": 153,
+        "text": "Angels We Have Heard on High. The one where everybody runs out of breath on Gloria.",
+        "turn": 38,
+        "words": [
+          [
+            "Angels",
+            0
+          ],
+          [
+            "We",
+            11
+          ],
+          [
+            "Have",
+            19
+          ],
+          [
+            "Heard",
+            24
+          ],
+          [
+            "on",
+            33
+          ],
+          [
+            "High.",
+            38
+          ],
+          [
+            "The",
+            68
+          ],
+          [
+            "one",
+            71
+          ],
+          [
+            "where",
+            76
+          ],
+          [
+            "everybody",
+            82
+          ],
+          [
+            "runs",
+            95
+          ],
+          [
+            "out",
+            106
+          ],
+          [
+            "of",
+            112
+          ],
+          [
+            "breath",
+            115
+          ],
+          [
+            "on",
+            123
+          ],
+          [
+            "Gloria.",
+            130
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/1a39cbb674b0342c.wav",
+        "frames": 172,
+        "text": "Where Are You Christmas? Mariah Carey recorded it first, but a legal case got in the way.",
+        "turn": 49,
+        "words": [
+          [
+            "Where",
+            0
+          ],
+          [
+            "Are",
+            7
+          ],
+          [
+            "You",
+            14
+          ],
+          [
+            "Christmas?",
+            22
+          ],
+          [
+            "Mariah",
+            49
+          ],
+          [
+            "Carey",
+            61
+          ],
+          [
+            "recorded",
+            73
+          ],
+          [
+            "it",
+            83
+          ],
+          [
+            "first,",
+            89
+          ],
+          [
+            "but",
+            113
+          ],
+          [
+            "a",
+            118
+          ],
+          [
+            "legal",
+            124
+          ],
+          [
+            "case",
+            132
+          ],
+          [
+            "got",
+            142
+          ],
+          [
+            "in",
+            150
+          ],
+          [
+            "the",
+            154
+          ],
+          [
+            "way.",
+            157
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/54075d670f8d2226.wav",
+        "frames": 155,
+        "text": "{Merry Xmas Everybody|Merry Christmas Everybody}. Remember Wizzard? This one beat them to number one.",
+        "turn": 54,
+        "words": [
+          [
+            "Merry",
+            0
+          ],
+          [
+            "Xmas",
+            11
+          ],
+          [
+            "Everybody.",
+            20
+          ],
+          [
+            "Remember",
+            54
+          ],
+          [
+            "Wizzard?",
+            61
+          ],
+          [
+            "This",
+            91
+          ],
+          [
+            "one",
+            99
+          ],
+          [
+            "beat",
+            106
+          ],
+          [
+            "them",
+            115
+          ],
+          [
+            "to",
+            121
+          ],
+          [
+            "number",
+            125
+          ],
+          [
+            "one.",
+            132
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/2ed3edfd61dfb2ee.wav",
+        "frames": 161,
+        "text": "Run Rudolph Run. Chuck Berry wrote it, but somebody else had the trademark on Rudolph.",
+        "turn": 53,
+        "words": [
+          [
+            "Run",
+            0
+          ],
+          [
+            "Rudolph",
+            10
+          ],
+          [
+            "Run.",
+            22
+          ],
+          [
+            "Chuck",
+            53
+          ],
+          [
+            "Berry",
+            61
+          ],
+          [
+            "wrote",
+            71
+          ],
+          [
+            "it,",
+            79
+          ],
+          [
+            "but",
+            89
+          ],
+          [
+            "somebody",
+            94
+          ],
+          [
+            "else",
+            106
+          ],
+          [
+            "had",
+            113
+          ],
+          [
+            "the",
+            120
+          ],
+          [
+            "trademark",
+            123
+          ],
+          [
+            "on",
+            138
+          ],
+          [
+            "Rudolph.",
+            145
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/4326c1a4f1952482.wav",
+        "frames": 109,
+        "text": "Christmas Wrapping. Even the Spice Girls had a go at that one.",
+        "turn": 39,
+        "words": [
+          [
+            "Christmas",
+            0
+          ],
+          [
+            "Wrapping.",
+            10
+          ],
+          [
+            "Even",
+            39
+          ],
+          [
+            "the",
+            47
+          ],
+          [
+            "Spice",
+            52
+          ],
+          [
+            "Girls",
+            66
+          ],
+          [
+            "had",
+            72
+          ],
+          [
+            "a",
+            79
+          ],
+          [
+            "go",
+            82
+          ],
+          [
+            "at",
+            86
+          ],
+          [
+            "that",
+            91
+          ],
+          [
+            "one.",
+            95
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/144543c285fb1c73.wav",
+        "frames": 83,
+        "text": "Merry Christmas Darling. The Carpenters.",
+        "turn": 53,
+        "words": [
+          [
+            "Merry",
+            0
+          ],
+          [
+            "Christmas",
+            8
+          ],
+          [
+            "Darling.",
+            27
+          ],
+          [
+            "The",
+            53
+          ],
+          [
+            "Carpenters.",
+            56
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/bff16034923a50ab.wav",
+        "frames": 189,
+        "text": "Christmas Time, Don't Let the Bells End. So close to number one. It came second.",
+        "turn": 62,
+        "words": [
+          [
+            "Christmas",
+            0
+          ],
+          [
+            "Time,",
+            10
+          ],
+          [
+            "Don't",
+            34
+          ],
+          [
+            "Let",
+            45
+          ],
+          [
+            "the",
+            49
+          ],
+          [
+            "Bells",
+            53
+          ],
+          [
+            "End.",
+            62
+          ],
+          [
+            "So",
+            84
+          ],
+          [
+            "close",
+            98
+          ],
+          [
+            "to",
+            112
+          ],
+          [
+            "number",
+            119
+          ],
+          [
+            "one.",
+            126
+          ],
+          [
+            "It",
+            155
+          ],
+          [
+            "came",
+            159
+          ],
+          [
+            "second.",
+            165
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/1b5d301507ad0a93.wav",
+        "frames": 114,
+        "text": "Hard Candy Christmas. The one and only Dolly Parton.",
+        "turn": 49,
+        "words": [
+          [
+            "Hard",
+            0
+          ],
+          [
+            "Candy",
+            8
+          ],
+          [
+            "Christmas.",
+            19
+          ],
+          [
+            "The",
+            49
+          ],
+          [
+            "one",
+            57
+          ],
+          [
+            "and",
+            65
+          ],
+          [
+            "only",
+            69
+          ],
+          [
+            "Dolly",
+            76
+          ],
+          [
+            "Parton.",
+            94
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/5eaf52c01336d6f7.wav",
+        "frames": 137,
+        "text": "One More Sleep. She's counting down the days. How many have you got left?",
+        "turn": 43,
+        "words": [
+          [
+            "One",
+            0
+          ],
+          [
+            "More",
+            8
+          ],
+          [
+            "Sleep.",
+            15
+          ],
+          [
+            "She's",
+            43
+          ],
+          [
+            "counting",
+            53
+          ],
+          [
+            "down",
+            61
+          ],
+          [
+            "the",
+            68
+          ],
+          [
+            "days.",
+            72
+          ],
+          [
+            "How",
+            99
+          ],
+          [
+            "many",
+            107
+          ],
+          [
+            "have",
+            112
+          ],
+          [
+            "you",
+            118
+          ],
+          [
+            "got",
+            120
+          ],
+          [
+            "left?",
+            125
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/8facc5c98ba659a7.wav",
+        "frames": 119,
+        "text": "Snoopy's Christmas. It's a dogfight. With a dog.",
+        "turn": 46,
+        "words": [
+          [
+            "Snoopy's",
+            0
+          ],
+          [
+            "Christmas.",
+            17
+          ],
+          [
+            "It's",
+            46
+          ],
+          [
+            "a",
+            55
+          ],
+          [
+            "dogfight.",
+            56
+          ],
+          [
+            "With",
+            75
+          ],
+          [
+            "a",
+            94
+          ],
+          [
+            "dog.",
+            98
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/42159dd8fd0067cd.wav",
+        "frames": 145,
+        "text": "Christmas Lights. Chris Martin played some of it on 60 Minutes before it was finished.",
+        "turn": 38,
+        "words": [
+          [
+            "Christmas",
+            0
+          ],
+          [
+            "Lights.",
+            8
+          ],
+          [
+            "Chris",
+            38
+          ],
+          [
+            "Martin",
+            47
+          ],
+          [
+            "played",
+            56
+          ],
+          [
+            "some",
+            64
+          ],
+          [
+            "of",
+            73
+          ],
+          [
+            "it",
+            77
+          ],
+          [
+            "on",
+            80
+          ],
+          [
+            "60",
+            84
+          ],
+          [
+            "Minutes",
+            94
+          ],
+          [
+            "before",
+            110
+          ],
+          [
+            "it",
+            118
+          ],
+          [
+            "was",
+            124
+          ],
+          [
+            "finished.",
+            127
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/457a02c6294e1f30.wav",
+        "frames": 97,
+        "text": "Merry Christmas. That's it. That's the title.",
+        "turn": 44,
+        "words": [
+          [
+            "Merry",
+            0
+          ],
+          [
+            "Christmas.",
+            9
+          ],
+          [
+            "That's",
+            44
+          ],
+          [
+            "it.",
+            54
+          ],
+          [
+            "That's",
+            67
+          ],
+          [
+            "the",
+            77
+          ],
+          [
+            "title.",
+            80
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/e12d7a68888d866c.wav",
+        "frames": 155,
+        "text": "River. It was never even a single. And there are more than a thousand covers of it.",
+        "turn": 28,
+        "words": [
+          [
+            "River.",
+            0
+          ],
+          [
+            "It",
+            28
+          ],
+          [
+            "was",
+            32
+          ],
+          [
+            "never",
+            37
+          ],
+          [
+            "even",
+            44
+          ],
+          [
+            "a",
+            52
+          ],
+          [
+            "single.",
+            57
+          ],
+          [
+            "And",
+            86
+          ],
+          [
+            "there",
+            94
+          ],
+          [
+            "are",
+            98
+          ],
+          [
+            "more",
+            101
+          ],
+          [
+            "than",
+            105
+          ],
+          [
+            "a",
+            110
+          ],
+          [
+            "thousand",
+            115
+          ],
+          [
+            "covers",
+            127
+          ],
+          [
+            "of",
+            139
+          ],
+          [
+            "it.",
+            147
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/79d573b02d6c732f.wav",
+        "frames": 160,
+        "text": "We Need a Little Christmas. That's from Broadway. Angela Lansbury sang it first.",
+        "turn": 59,
+        "words": [
+          [
+            "We",
+            0
+          ],
+          [
+            "Need",
+            6
+          ],
+          [
+            "a",
+            14
+          ],
+          [
+            "Little",
+            21
+          ],
+          [
+            "Christmas.",
+            29
+          ],
+          [
+            "That's",
+            59
+          ],
+          [
+            "from",
+            69
+          ],
+          [
+            "Broadway.",
+            73
+          ],
+          [
+            "Angela",
+            101
+          ],
+          [
+            "Lansbury",
+            111
+          ],
+          [
+            "sang",
+            130
+          ],
+          [
+            "it",
+            138
+          ],
+          [
+            "first.",
+            142
+          ]
+        ]
+      },
+      "answer:37": {
+        "src": "ep/voice/bb7efe65917116aa.wav",
+        "frames": 122,
+        "text": "The Man with the Bag. It's Santa. In case you were worried.",
+        "turn": 22,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Man",
+            5
+          ],
+          [
+            "with",
+            13
+          ],
+          [
+            "the",
+            18
+          ],
+          [
+            "Bag.",
+            22
+          ],
+          [
+            "It's",
+            46
+          ],
+          [
+            "Santa.",
+            57
+          ],
+          [
+            "In",
+            83
+          ],
+          [
+            "case",
+            88
+          ],
+          [
+            "you",
+            94
+          ],
+          [
+            "were",
+            99
+          ],
+          [
+            "worried.",
+            103
+          ]
+        ]
+      },
+      "answer:38": {
+        "src": "ep/voice/59d12507d996bb41.wav",
+        "frames": 85,
+        "text": "Someday at Christmas. Stevie Wonder.",
+        "turn": 53,
+        "words": [
+          [
+            "Someday",
+            0
+          ],
+          [
+            "at",
+            15
+          ],
+          [
+            "Christmas.",
+            26
+          ],
+          [
+            "Stevie",
+            53
+          ],
+          [
+            "Wonder.",
+            65
+          ]
+        ]
+      },
+      "answer:39": {
+        "src": "ep/voice/6e98b5bc35b8eb62.wav",
+        "frames": 188,
+        "text": "And number forty is Merry Christmas Baby. Otis Redding. What a voice to finish on.",
+        "turn": 69,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "number",
+            4
+          ],
+          [
+            "forty",
+            10
+          ],
+          [
+            "is",
+            22
+          ],
+          [
+            "Merry",
+            34
+          ],
+          [
+            "Christmas",
+            51
+          ],
+          [
+            "Baby.",
+            69
+          ],
+          [
+            "Otis",
+            95
+          ],
+          [
+            "Redding.",
+            106
+          ],
+          [
+            "What",
+            131
+          ],
+          [
+            "a",
+            139
+          ],
+          [
+            "voice",
+            143
+          ],
+          [
+            "to",
+            155
+          ],
+          [
+            "finish",
+            161
+          ],
+          [
+            "on.",
+            170
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/3998ae1fa9eef559.wav",
+        "frames": 292,
+        "text": "And that's the bottom of the stocking. A perfect score was 86. So, what'd you get? Tell me in the comments. And tell me which one's stuck in your head.",
+        "turn": 61,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            6
+          ],
+          [
+            "the",
+            17
+          ],
+          [
+            "bottom",
+            20
+          ],
+          [
+            "of",
+            28
+          ],
+          [
+            "the",
+            34
+          ],
+          [
+            "stocking.",
+            37
+          ],
+          [
+            "A",
+            61
+          ],
+          [
+            "perfect",
+            67
+          ],
+          [
+            "score",
+            77
+          ],
+          [
+            "was",
+            89
+          ],
+          [
+            "86.",
+            97
+          ],
+          [
+            "So,",
+            136
+          ],
+          [
+            "what'd",
+            143
+          ],
+          [
+            "you",
+            160
+          ],
+          [
+            "get?",
+            162
+          ],
+          [
+            "Tell",
+            181
+          ],
+          [
+            "me",
+            187
+          ],
+          [
+            "in",
+            190
+          ],
+          [
+            "the",
+            193
+          ],
+          [
+            "comments.",
+            195
+          ],
+          [
+            "And",
+            220
+          ],
+          [
+            "tell",
+            230
+          ],
+          [
+            "me",
+            240
+          ],
+          [
+            "which",
+            244
+          ],
+          [
+            "one's",
+            249
+          ],
+          [
+            "stuck",
+            259
+          ],
+          [
+            "in",
+            265
+          ],
+          [
+            "your",
+            270
+          ],
+          [
+            "head.",
+            277
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/6aee5006e8c854ec.wav",
+        "frames": 159,
+        "text": "There's a new quiz every day, right through the holidays. Subscribe, and I'll save you a seat.",
+        "turn": 74,
+        "words": [
+          [
+            "There's",
+            0
+          ],
+          [
+            "a",
+            7
+          ],
+          [
+            "new",
+            10
+          ],
+          [
+            "quiz",
+            13
+          ],
+          [
+            "every",
+            22
+          ],
+          [
+            "day,",
+            35
+          ],
+          [
+            "right",
+            53
+          ],
+          [
+            "through",
+            64
+          ],
+          [
+            "the",
+            70
+          ],
+          [
+            "holidays.",
+            74
+          ],
+          [
+            "Subscribe,",
+            96
+          ],
+          [
+            "and",
+            124
+          ],
+          [
+            "I'll",
+            128
+          ],
+          [
+            "save",
+            133
+          ],
+          [
+            "you",
+            137
+          ],
+          [
+            "a",
+            143
+          ],
+          [
+            "seat.",
+            145
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/5c10beb1e283f950.wav",
+        "frames": 92,
+        "text": "Guess the christmas song. You've got six seconds.",
+        "turn": 22,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "christmas",
+            14
+          ],
+          [
+            "song.",
+            22
+          ],
+          [
+            "You've",
+            49
+          ],
+          [
+            "got",
+            55
+          ],
+          [
+            "six",
+            59
+          ],
+          [
+            "seconds.",
+            70
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/55b620536aa7d775.wav",
+        "frames": 41,
+        "text": "Joy to the World.",
+        "words": [
+          [
+            "Joy",
+            0
+          ],
+          [
+            "to",
+            11
+          ],
+          [
+            "the",
+            17
+          ],
+          [
+            "World.",
+            22
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/a6ac696548ddd46c.wav",
+        "frames": 35,
+        "text": "Jingle Bell Rock.",
+        "words": [
+          [
+            "Jingle",
+            0
+          ],
+          [
+            "Bell",
+            12
+          ],
+          [
+            "Rock.",
+            17
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/f0cc05c941bdcd9a.wav",
+        "frames": 45,
+        "text": "That's Blue Christmas.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Blue",
+            10
+          ],
+          [
+            "Christmas.",
+            20
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/e2536dcb49029c70.wav",
+        "frames": 45,
+        "text": "Do You Want to Build a Snowman?",
+        "words": [
+          [
+            "Do",
+            0
+          ],
+          [
+            "You",
+            5
+          ],
+          [
+            "Want",
+            8
+          ],
+          [
+            "to",
+            13
+          ],
+          [
+            "Build",
+            17
+          ],
+          [
+            "a",
+            22
+          ],
+          [
+            "Snowman?",
+            25
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/9915e3daef5b5b8e.wav",
+        "frames": 104,
+        "text": "And Step into Christmas. How many did you know?",
+        "turn": 65,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Step",
+            10
+          ],
+          [
+            "into",
+            25
+          ],
+          [
+            "Christmas.",
+            32
+          ],
+          [
+            "How",
+            65
+          ],
+          [
+            "many",
+            74
+          ],
+          [
+            "did",
+            80
+          ],
+          [
+            "you",
+            86
+          ],
+          [
+            "know?",
+            89
+          ]
+        ]
+      },
+      "choices:hook": {
+        "src": "ep/voice/6fceb090cabfc2dd.wav",
+        "frames": 131,
+        "text": "Guess the christmas song. A, B, C, or D?",
+        "turn": 22,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "christmas",
+            14
+          ],
+          [
+            "song.",
+            22
+          ],
+          [
+            "A,",
+            35
+          ],
+          [
+            "B,",
+            68
+          ],
+          [
+            "C,",
+            88
+          ],
+          [
+            "or",
+            112
+          ],
+          [
+            "D?",
+            115
+          ]
+        ]
+      },
+      "choices:answer:0": {
+        "src": "ep/voice/d28692b00f62f523.wav",
+        "frames": 80,
+        "text": "Where Are You Christmas, from The Grinch.",
+        "words": [
+          [
+            "Where",
+            0
+          ],
+          [
+            "Are",
+            7
+          ],
+          [
+            "You",
+            14
+          ],
+          [
+            "Christmas,",
+            18
+          ],
+          [
+            "from",
+            42
+          ],
+          [
+            "The",
+            55
+          ],
+          [
+            "Grinch.",
+            62
+          ]
+        ]
+      },
+      "choices:answer:1": {
+        "src": "ep/voice/844275db8b3221b5.wav",
+        "frames": 65,
+        "text": "I Saw Mommy Kissing Santa Claus.",
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Saw",
+            4
+          ],
+          [
+            "Mommy",
+            10
+          ],
+          [
+            "Kissing",
+            22
+          ],
+          [
+            "Santa",
+            33
+          ],
+          [
+            "Claus.",
+            44
+          ]
+        ]
+      },
+      "choices:answer:2": {
+        "src": "ep/voice/033fa0f4d0a4dd63.wav",
+        "frames": 59,
+        "text": "That's Mary, Did You Know?",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Mary,",
+            10
+          ],
+          [
+            "Did",
+            34
+          ],
+          [
+            "You",
+            40
+          ],
+          [
+            "Know?",
+            44
+          ]
+        ]
+      },
+      "choices:answer:3": {
+        "src": "ep/voice/fcba6a565ec166c6.wav",
+        "frames": 72,
+        "text": "Christmas Tree Farm. Taylor Swift.",
+        "turn": 46,
+        "words": [
+          [
+            "Christmas",
+            0
+          ],
+          [
+            "Tree",
+            10
+          ],
+          [
+            "Farm.",
+            19
+          ],
+          [
+            "Taylor",
+            46
+          ],
+          [
+            "Swift.",
+            55
+          ]
+        ]
+      },
+      "choices:answer:4": {
+        "src": "ep/voice/9b2684ec1b3f9a13.wav",
+        "frames": 84,
+        "text": "And {Happy Xmas|Happy Christmas}. Five out of five?",
+        "turn": 53,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Happy",
+            10
+          ],
+          [
+            "Xmas.",
+            27
+          ],
+          [
+            "Five",
+            53
+          ],
+          [
+            "out",
+            60
+          ],
+          [
+            "of",
+            65
+          ],
+          [
+            "five?",
+            68
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 0,
+  "score": [
+    "long",
+    "short-mini",
+    "short-choices"
+  ],
+  "scoreBy": "eleven-music"
+}

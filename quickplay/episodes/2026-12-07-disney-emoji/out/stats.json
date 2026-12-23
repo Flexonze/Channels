@@ -1,0 +1,251 @@
+{
+  "id": "2026-12-07-disney-emoji",
+  "fetchedAt": "2026-12-23T20:00:35.092Z",
+  "from": "2026-12-07",
+  "to": "2026-12-23",
+  "long": {
+    "kind": "long",
+    "id": "TFjoL7YD0TM",
+    "url": "https://youtu.be/TFjoL7YD0TM",
+    "title": "Guess the Disney Movie from Emoji | 50 Films from Easy to Impossible",
+    "live": {
+      "views": 14,
+      "likes": 0,
+      "comments": 1
+    },
+    "through": "2026-12-21",
+    "daily": [
+      {
+        "day": "2026-12-07",
+        "views": 1,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-08",
+        "views": 1,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-09",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-10",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-11",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-12",
+        "views": 2,
+        "minutes": 18
+      },
+      {
+        "day": "2026-12-13",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-14",
+        "views": 4,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-15",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-16",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-17",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-18",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-19",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-20",
+        "views": 4,
+        "minutes": 18
+      },
+      {
+        "day": "2026-12-21",
+        "views": 2,
+        "minutes": 2
+      }
+    ],
+    "totals": {
+      "views": 14,
+      "engagedViews": 6,
+      "minutes": 40,
+      "avgSeconds": 203,
+      "avgPercent": 35.29,
+      "likes": 0,
+      "shares": 0,
+      "subscribers": 0
+    },
+    "traffic": [
+      {
+        "source": "YT_CHANNEL",
+        "views": 10,
+        "minutes": 21
+      },
+      {
+        "source": "YT_SEARCH",
+        "views": 4,
+        "minutes": 19
+      },
+      {
+        "source": "NO_LINK_OTHER",
+        "views": 0,
+        "minutes": 0
+      }
+    ],
+    "reach": {
+      "impressions": 63,
+      "clicks": 4,
+      "ctr": 0.06349206349206349,
+      "through": "2026-12-21"
+    }
+  },
+  "short": {
+    "kind": "short",
+    "id": "Zad2E-yCAx0",
+    "url": "https://youtube.com/shorts/Zad2E-yCAx0",
+    "title": "Can you name all 7 Disney movies from emoji? #shorts",
+    "live": {
+      "views": 18,
+      "likes": 0,
+      "comments": 0
+    },
+    "through": "2026-12-21",
+    "daily": [
+      {
+        "day": "2026-12-07",
+        "views": 15,
+        "minutes": 1
+      },
+      {
+        "day": "2026-12-08",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-09",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-10",
+        "views": 1,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-11",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-12",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-13",
+        "views": 2,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-14",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-15",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-16",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-17",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-18",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-19",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-20",
+        "views": 0,
+        "minutes": 0
+      },
+      {
+        "day": "2026-12-21",
+        "views": 0,
+        "minutes": 0
+      }
+    ],
+    "totals": {
+      "views": 18,
+      "engagedViews": 4,
+      "minutes": 1,
+      "avgSeconds": 23,
+      "avgPercent": 38.39,
+      "likes": 0,
+      "shares": 0,
+      "subscribers": 0
+    },
+    "traffic": [
+      {
+        "source": "SHORTS",
+        "views": 14,
+        "minutes": 1
+      },
+      {
+        "source": "YT_CHANNEL",
+        "views": 2,
+        "minutes": 0
+      },
+      {
+        "source": "YT_SEARCH",
+        "views": 2,
+        "minutes": 0
+      }
+    ],
+    "reach": {
+      "impressions": 85,
+      "clicks": 0,
+      "ctr": 0,
+      "through": "2026-12-21"
+    }
+  },
+  "shortToLong": 0
+}

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsx scripts/qp.ts:*)",
+      "Bash(npx tsc -p .:*)",
+      "Bash(grep:*)",
+      "Bash(ls:*)",
+      "Bash(date:*)",
+      "Read(./**)",
+      "Edit(./episodes/**)",
+      "Write(./episodes/**)"
+    ]
+  }
+}

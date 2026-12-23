@@ -1,0 +1,89 @@
+{
+  "note": "Every new upload joins these by itself: a long video goes in its game's playlist and its category's, a Short in the Shorts one. A playlist is created on the channel the first time something belongs in it, and its id is kept here. Topics name their category in data/topics.json.",
+  "modes": {
+    "classic": {
+      "title": "Classic Quizzes: Easy to Impossible",
+      "description": "Four levels, from easy to impossible. How far can you get?",
+      "id": "PLR85Wy4qIlhk"
+    },
+    "speed": {
+      "title": "Speed Round Quizzes",
+      "description": "A few seconds per question and no time to think.",
+      "id": "PLHNfKX2XWHVQ"
+    },
+    "blur": {
+      "title": "Blurred Picture Quizzes",
+      "description": "Name it before the picture comes into focus.",
+      "id": "PLMVYusE8HnKA"
+    },
+    "real-or-fake": {
+      "title": "Real or Fake Quizzes",
+      "description": "You get a picture and a name. Is the name real, or a lie?",
+      "id": "PLfZ8MHoW9_o0"
+    },
+    "choices": {
+      "title": "A, B, C or D Quizzes",
+      "description": "Four choices, one right answer.",
+      "id": "PLWpBqiD0pJFA"
+    },
+    "zoom": {
+      "title": "Zoomed In Quizzes",
+      "description": "Name it from way too close up.",
+      "id": "PLZpevoM0bJYc"
+    },
+    "higher-lower": {
+      "title": "Higher or Lower Quizzes",
+      "description": "Two at a time: which one gets looked up more on Wikipedia?",
+      "id": "PLaCnvSTlouCs"
+    }
+  },
+  "categories": {
+    "music": {
+      "title": "Music Quizzes",
+      "description": "Songs, singers and lyrics.",
+      "id": "PLZzdX__FzaN0"
+    },
+    "screen": {
+      "title": "Movie and TV Quizzes",
+      "description": "Movies, shows and the people in them.",
+      "id": "PLN4mDCmPk1q0"
+    },
+    "people": {
+      "title": "Famous People Quizzes",
+      "description": "Celebrities, YouTubers and other faces you know.",
+      "id": "PLWXBKC3TANIc"
+    },
+    "sports": {
+      "title": "Sports Quizzes",
+      "description": "Players, clubs and teams."
+    },
+    "brands": {
+      "title": "Logo and Brand Quizzes",
+      "description": "Logos you see every day, and a few you don't.",
+      "id": "PLVEBwzMgtPZE"
+    },
+    "world": {
+      "title": "Flag and Geography Quizzes",
+      "description": "Flags, countries and capitals.",
+      "id": "PLOPfnIVJoP0Q"
+    },
+    "games": {
+      "title": "Video Game Quizzes",
+      "description": "Guess the game."
+    },
+    "culture": {
+      "title": "Art and Culture Quizzes",
+      "description": "Paintings, books and more.",
+      "id": "PLVPs09hHRm8A"
+    },
+    "trivia": {
+      "title": "Trivia Quizzes",
+      "description": "General knowledge, asked out loud. No pictures to help you."
+    }
+  },
+  "shorts": {
+    "title": "Quiz Shorts",
+    "description": "One-minute quizzes. The full ones are on the channel.",
+    "id": "PLI56jI1xpK6M"
+  }
+}

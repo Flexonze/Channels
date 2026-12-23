@@ -1,0 +1,5421 @@
+{
+  "id": "2026-12-24-rappers",
+  "date": "2026-12-24",
+  "format": "rappers",
+  "mode": "real-or-fake",
+  "style": "photo",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the",
+    "highlight": "rapper"
+  },
+  "noun": "rappers",
+  "prompt": [
+    "which",
+    "rapper*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 17,
+      "seconds": 4
+    },
+    {
+      "key": "medium",
+      "count": 17,
+      "seconds": 4
+    },
+    {
+      "key": "hard",
+      "count": 9,
+      "seconds": 5
+    },
+    {
+      "key": "impossible",
+      "count": 5,
+      "seconds": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "pharrell-williams",
+      "line": "Yep, that's Pharrell. And he's done music for every single Despicable Me movie.",
+      "fact": "He contributed music to all of the Despicable Me films.",
+      "factSource": "https://en.wikipedia.org/wiki/Pharrell_Williams",
+      "answer": "Pharrell Williams",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/pharrell-williams.jpg",
+        "aspect": 0.73
+      },
+      "credit": "Web Summit/Ramsey Cardy/Sportsfile (CC BY 2.0)",
+      "claim": "Pharrell Williams"
+    },
+    {
+      "id": "nicki-minaj",
+      "line": "Nope, I lied. That's Nicki Minaj. She's from Trinidad, and grew up in New York.",
+      "fact": "She's Trinidadian, and was raised in New York City.",
+      "factSource": "https://en.wikipedia.org/wiki/Nicki_Minaj",
+      "answer": "Nicki Minaj",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/nicki-minaj.jpg",
+        "aspect": 0.752
+      },
+      "credit": "Gage Skidmore from Surprise, AZ, United States of America (CC BY-SA 4.0)",
+      "claim": "Megan Thee Stallion"
+    },
+    {
+      "id": "megan-thee-stallion",
+      "line": "Fake. That's Megan Thee Stallion. She first got noticed for freestyle videos that went viral.",
+      "fact": "She first got noticed when her freestyle videos went viral.",
+      "factSource": "https://en.wikipedia.org/wiki/Megan_Thee_Stallion",
+      "answer": "Megan Thee Stallion",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/megan-thee-stallion.jpg",
+        "aspect": 0.8
+      },
+      "credit": "Adweek (CC BY 3.0)",
+      "claim": "Cardi B"
+    },
+    {
+      "id": "queen-latifah",
+      "line": "Real. Queen Latifah. She was the first hip-hop artist ever to get a star on the Hollywood Walk of Fame.",
+      "fact": "In 2006 she became the first hip-hop artist with a Walk of Fame star.",
+      "factSource": "https://en.wikipedia.org/wiki/Queen_Latifah",
+      "answer": "Queen Latifah",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/queen-latifah.jpg",
+        "aspect": 0.759
+      },
+      "credit": "Gage Skidmore (CC BY-SA 3.0)",
+      "claim": "Queen Latifah"
+    },
+    {
+      "id": "pitbull",
+      "line": "That's real. Pitbull.",
+      "answer": "Pitbull",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/pitbull.jpg",
+        "aspect": 0.714
+      },
+      "credit": "Zach Catanzareti Photo (CC BY 2.0)",
+      "claim": "Pitbull"
+    },
+    {
+      "id": "kid-cudi",
+      "line": "Nope. That's {Kid Cudi|Kid Cuddy}. His first hit started out on his MySpace page.",
+      "fact": "His first hit, Day 'n' Nite, started out on his MySpace page.",
+      "factSource": "https://en.wikipedia.org/wiki/Kid_Cudi",
+      "answer": "Kid Cudi",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kid-cudi.jpg",
+        "aspect": 0.635
+      },
+      "credit": "brinsknaps (CC BY-SA 2.0)",
+      "claim": "Lil Wayne"
+    },
+    {
+      "id": "ice-cube",
+      "line": "Yep, Ice Cube. And he wrote most of the lyrics on Straight Outta Compton.",
+      "fact": "He wrote most of the lyrics on N.W.A's Straight Outta Compton.",
+      "factSource": "https://en.wikipedia.org/wiki/Ice_Cube",
+      "answer": "Ice Cube",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ice-cube.png",
+        "aspect": 0.737
+      },
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 3.0)",
+      "claim": "Ice Cube"
+    },
+    {
+      "id": "asap-rocky",
+      "line": "Nope. That's {ASAP Rocky|A-sap Rocky}.",
+      "answer": "ASAP Rocky",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/asap-rocky.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Gabriel Hutchinson (CC BY-SA 4.0)",
+      "claim": "Nas"
+    },
+    {
+      "id": "50-cent",
+      "line": "No, that's 50 Cent. And it was Eminem who found him, through a mixtape.",
+      "fact": "Eminem discovered him through his 2002 mixtape and signed him.",
+      "factSource": "https://en.wikipedia.org/wiki/50_Cent",
+      "answer": "50 Cent",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/50-cent.jpg",
+        "aspect": 0.749
+      },
+      "claim": "Ice Cube"
+    },
+    {
+      "id": "ll-cool-j",
+      "line": "Real. LL Cool J. Which, if you didn't know, is short for Ladies Love Cool James.",
+      "fact": "LL Cool J is short for Ladies Love Cool James.",
+      "factSource": "https://en.wikipedia.org/wiki/LL_Cool_J",
+      "answer": "LL Cool J",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ll-cool-j.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)",
+      "claim": "LL Cool J"
+    },
+    {
+      "id": "doja-cat",
+      "line": "Yep. Doja Cat.",
+      "answer": "Doja Cat",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/doja-cat.jpg",
+        "aspect": 0.753
+      },
+      "credit": "Nate the Director (CC BY-SA 3.0)",
+      "claim": "Doja Cat"
+    },
+    {
+      "id": "daddy-yankee",
+      "line": "Nope, I lied. That's Daddy Yankee. He actually wanted to be a pro baseball player first.",
+      "fact": "He first wanted to be a professional baseball player.",
+      "factSource": "https://en.wikipedia.org/wiki/Daddy_Yankee",
+      "answer": "Daddy Yankee",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/daddy-yankee.jpg",
+        "aspect": 0.664
+      },
+      "credit": "Jorge Jaramillo (CC BY-SA 4.0)",
+      "claim": "Dr. Dre"
+    },
+    {
+      "id": "mac-miller",
+      "line": "Real. Mac Miller. He started out in the Pittsburgh scene when he was 15.",
+      "fact": "He began rapping in Pittsburgh's hip-hop scene at 15.",
+      "factSource": "https://en.wikipedia.org/wiki/Mac_Miller",
+      "answer": "Mac Miller",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mac-miller.jpg",
+        "aspect": 0.709
+      },
+      "credit": "Nicolas Völcker (CC BY-SA 4.0)",
+      "claim": "Mac Miller"
+    },
+    {
+      "id": "kendrick-lamar",
+      "line": "That's Kendrick Lamar. He won a Pulitzer Prize for music. Before him, it only ever went to classical and jazz.",
+      "fact": "The first musician outside classical and jazz to win the Pulitzer for Music.",
+      "factSource": "https://en.wikipedia.org/wiki/Kendrick_Lamar",
+      "answer": "Kendrick Lamar",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kendrick-lamar.jpg",
+        "aspect": 0.716
+      },
+      "credit": "Raph_PH (CC BY 4.0)",
+      "claim": "Kendrick Lamar"
+    },
+    {
+      "id": "juice-wrld",
+      "line": "Nope. That's {Juice WRLD|Juice World}. The name comes from a 1992 movie called Juice.",
+      "fact": "His stage name comes from the 1992 film Juice.",
+      "factSource": "https://en.wikipedia.org/wiki/Juice_Wrld",
+      "answer": "Juice WRLD",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/juice-wrld.jpg",
+        "aspect": 0.719
+      },
+      "credit": "Lexiou WesCudi (CC BY-SA 2.0)",
+      "claim": "Tyler, the Creator"
+    },
+    {
+      "id": "ludacris",
+      "line": "Fake. That's Ludacris.",
+      "answer": "Ludacris",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ludacris.jpg",
+        "aspect": 0.783
+      },
+      "claim": "J. Cole"
+    },
+    {
+      "id": "coolio",
+      "line": "Nope, that's Coolio. And he also wrote a cookbook.",
+      "fact": "He published a cookbook and a web series, Cookin' with Coolio.",
+      "factSource": "https://en.wikipedia.org/wiki/Coolio",
+      "answer": "Coolio",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/coolio.jpg",
+        "aspect": 0.991
+      },
+      "claim": "J. Cole"
+    },
+    {
+      "id": "rza",
+      "line": "Real. That's {RZA|Rizza}. He did the music for Kill Bill, too.",
+      "fact": "He composed the scores for Kill Bill Volumes 1 and 2.",
+      "factSource": "https://en.wikipedia.org/wiki/RZA",
+      "answer": "RZA",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rza.jpg",
+        "aspect": 0.673
+      },
+      "credit": "Gage Skidmore (CC BY-SA 2.0)",
+      "claim": "RZA"
+    },
+    {
+      "id": "lizzo",
+      "line": "That's Lizzo. And Truth Hurts only went to number one two years after it came out.",
+      "fact": "Truth Hurts topped the Hot 100 two years after its release.",
+      "factSource": "https://en.wikipedia.org/wiki/Lizzo",
+      "answer": "Lizzo",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lizzo.png",
+        "aspect": 0.734
+      },
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 3.0)",
+      "claim": "Lizzo"
+    },
+    {
+      "id": "master-p",
+      "line": "Yep, Master P.",
+      "answer": "Master P",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/master-p.jpg",
+        "aspect": 0.998
+      },
+      "credit": "Mikamote (CC BY-SA 3.0)",
+      "claim": "Master P"
+    },
+    {
+      "id": "fetty-wap",
+      "line": "Nope. Fetty Wap.",
+      "answer": "Fetty Wap",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/fetty-wap.png",
+        "aspect": 0.684
+      },
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 4.0)",
+      "claim": "Playboi Carti"
+    },
+    {
+      "id": "busta-rhymes",
+      "line": "Fake. That's Busta Rhymes. Twelve Grammy nominations, and he's never won one.",
+      "fact": "He has 12 Grammy nominations without a single win.",
+      "factSource": "https://en.wikipedia.org/wiki/Busta_Rhymes",
+      "answer": "Busta Rhymes",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/busta-rhymes.jpg",
+        "aspect": 0.735
+      },
+      "credit": "All-Pro Reels (CC BY-SA 2.0)",
+      "claim": "Method Man"
+    },
+    {
+      "id": "the-game",
+      "line": "Real. The Game.",
+      "answer": "The Game",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-game.jpg",
+        "aspect": 0.656
+      },
+      "credit": "Eric Garcetti (CC BY 2.0)",
+      "claim": "The Game"
+    },
+    {
+      "id": "vanilla-ice",
+      "line": "Nope, that's Vanilla Ice. Ice Ice Baby was the first hip-hop single to go to number one on the Hot 100.",
+      "fact": "Ice Ice Baby was the first hip-hop single to top the Billboard Hot 100.",
+      "factSource": "https://en.wikipedia.org/wiki/Vanilla_Ice",
+      "answer": "Vanilla Ice",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/vanilla-ice.jpg",
+        "aspect": 0.71
+      },
+      "credit": "Rick Marshall (CC BY 2.0)",
+      "claim": "Lil Peep"
+    },
+    {
+      "id": "offset",
+      "line": "No, that's Offset.",
+      "answer": "Offset",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/offset.png",
+        "aspect": 0.724
+      },
+      "credit": "HOTSPOTATL (CC BY 3.0)",
+      "claim": "Soulja Boy"
+    },
+    {
+      "id": "jaden-smith",
+      "line": "Nope, I lied again. That's Jaden Smith. His first movie was with his dad, The Pursuit of Happyness.",
+      "fact": "His film debut was The Pursuit of Happyness, with his father Will Smith.",
+      "factSource": "https://en.wikipedia.org/wiki/Jaden_Smith",
+      "answer": "Jaden Smith",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jaden-smith.jpg",
+        "aspect": 0.801
+      },
+      "credit": "Web Summit (CC BY 2.0)",
+      "claim": "Gucci Mane"
+    },
+    {
+      "id": "quavo",
+      "line": "Yep, {Quavo|Kway-voh}.",
+      "answer": "Quavo",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/quavo.jpg",
+        "aspect": 0.809
+      },
+      "credit": "Tripsdubs (CC BY 4.0)",
+      "claim": "Quavo"
+    },
+    {
+      "id": "jack-harlow",
+      "line": "Real. Jack Harlow. Whats Poppin is the one that blew up, on TikTok.",
+      "fact": "His breakthrough single, Whats Poppin, took off on TikTok.",
+      "factSource": "https://en.wikipedia.org/wiki/Jack_Harlow",
+      "answer": "Jack Harlow",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jack-harlow.jpg",
+        "aspect": 0.752
+      },
+      "credit": "Raph_PH (CC BY 2.0)",
+      "claim": "Jack Harlow"
+    },
+    {
+      "id": "wyclef-jean",
+      "line": "Nope. That's Wyclef Jean, from the Fugees.",
+      "fact": "He was a founding member of the Fugees.",
+      "factSource": "https://en.wikipedia.org/wiki/Wyclef_Jean",
+      "answer": "Wyclef Jean",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/wyclef-jean.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Maryland GovPics (CC BY 2.0)",
+      "claim": "André 3000"
+    },
+    {
+      "id": "bow-wow",
+      "line": "Real. Bow Wow. Snoop Dogg discovered him when he was six years old.",
+      "fact": "Snoop Dogg discovered him in 1993, at the age of six.",
+      "factSource": "https://en.wikipedia.org/wiki/Bow_Wow_(rapper)",
+      "answer": "Bow Wow",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bow-wow.jpg",
+        "aspect": 0.861
+      },
+      "credit": "Sidewalks Entertainment (CC BY 3.0)",
+      "claim": "Bow Wow"
+    },
+    {
+      "id": "soulja-boy",
+      "line": "Fake. That's Soulja Boy. Crank That was number one for seven weeks.",
+      "fact": "Crank That topped the Billboard Hot 100 for seven weeks.",
+      "factSource": "https://en.wikipedia.org/wiki/Soulja_Boy",
+      "answer": "Soulja Boy",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/soulja-boy.jpg",
+        "aspect": 0.656
+      },
+      "credit": "Bandai Namco Entertainment America (CC BY 3.0)",
+      "claim": "Lil Pump"
+    },
+    {
+      "id": "method-man",
+      "line": "Real. Method Man. He named himself after a kung fu movie from 1979.",
+      "fact": "His stage name comes from the 1979 martial arts film Method Man.",
+      "factSource": "https://en.wikipedia.org/wiki/Method_Man",
+      "answer": "Method Man",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/method-man.jpg",
+        "aspect": 0.757
+      },
+      "credit": "Danielle G. Campbell (CC BY-SA 4.0)",
+      "claim": "Method Man"
+    },
+    {
+      "id": "mc-hammer",
+      "line": "Nope. That's MC Hammer. He spent three years in the Navy before any of this.",
+      "fact": "He served three years in the US Navy before his first album.",
+      "factSource": "https://en.wikipedia.org/wiki/MC_Hammer",
+      "answer": "MC Hammer",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mc-hammer.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Philip Nelson from San Antonio, TX, USA (CC BY-SA 2.0)",
+      "claim": "Gucci Mane"
+    },
+    {
+      "id": "lil-baby",
+      "line": "Yep, Lil Baby.",
+      "answer": "Lil Baby",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lil-baby.png",
+        "aspect": 0.682
+      },
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 3.0)",
+      "claim": "Lil Baby"
+    },
+    {
+      "id": "ol-dirty-bastard",
+      "line": "Nope, that's Ol' Dirty Bastard, from the Wu-Tang Clan.",
+      "answer": "Ol' Dirty Bastard",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ol-dirty-bastard.png",
+        "aspect": 0.776
+      },
+      "credit": "MTV UK (CC BY 3.0)",
+      "claim": "Earl Sweatshirt"
+    },
+    {
+      "id": "skepta",
+      "line": "Fake. That's Skepta. His album Konnichiwa won the Mercury Prize.",
+      "fact": "His album Konnichiwa won the Mercury Prize.",
+      "factSource": "https://en.wikipedia.org/wiki/Skepta",
+      "answer": "Skepta",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/skepta.jpg",
+        "aspect": 0.711
+      },
+      "credit": "Raph_PH (CC BY 4.0)",
+      "claim": "Mase"
+    },
+    {
+      "id": "eve",
+      "line": "Nope. That's Eve.",
+      "answer": "Eve",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/eve.jpg",
+        "aspect": 0.667
+      },
+      "claim": "Doechii"
+    },
+    {
+      "id": "dababy",
+      "line": "Real. {DaBaby|Da Baby}.",
+      "answer": "DaBaby",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dababy.jpg",
+        "aspect": 0.66
+      },
+      "credit": "MILLION DOLLAZ WORTH OF GAME (CC BY 4.0)",
+      "claim": "DaBaby"
+    },
+    {
+      "id": "lupe-fiasco",
+      "line": "Yep, {Lupe Fiasco|Loo-pay Fiasco}. Funny thing, he didn't even like hip-hop at first.",
+      "fact": "As a teenager he first disliked hip-hop for its vulgarity.",
+      "factSource": "https://en.wikipedia.org/wiki/Lupe_Fiasco",
+      "answer": "Lupe Fiasco",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lupe-fiasco.jpg",
+        "aspect": 0.688
+      },
+      "credit": "MIT Comparative Media Studies/Writing (CC BY 3.0)",
+      "claim": "Lupe Fiasco"
+    },
+    {
+      "id": "chance-the-rapper",
+      "line": "Real. Chance the Rapper. Coloring Book was the first streaming-only album to win a Grammy for Best Rap Album.",
+      "fact": "Coloring Book was the first streaming-only album to win Best Rap Album.",
+      "factSource": "https://en.wikipedia.org/wiki/Chance_the_Rapper",
+      "answer": "Chance the Rapper",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/chance-the-rapper.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Hurstbergn (CC BY 4.0)",
+      "claim": "Chance the Rapper"
+    },
+    {
+      "id": "logic",
+      "line": "Nope, that's Logic.",
+      "answer": "Logic",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/logic.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Tim Blackmon for Galaxy Con (CC BY 2.0)",
+      "claim": "Gunna"
+    },
+    {
+      "id": "dave",
+      "line": "Real. That's Dave.",
+      "answer": "Dave",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dave.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Jasonhm121 (CC BY-SA 4.0)",
+      "claim": "Dave"
+    },
+    {
+      "id": "meek-mill",
+      "line": "Nope. Meek Mill. He started out as a battle rapper, in Philly.",
+      "fact": "He started out as a battle rapper in Philadelphia.",
+      "factSource": "https://en.wikipedia.org/wiki/Meek_Mill",
+      "answer": "Meek Mill",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/meek-mill.jpg",
+        "aspect": 0.877
+      },
+      "credit": "AlfredGoodach (CC BY-SA 4.0)",
+      "claim": "Skepta"
+    },
+    {
+      "id": "lil-yachty",
+      "line": "Real. Lil Yachty. And he's signed to the WWE now, as a wrestling manager.",
+      "fact": "He's signed to WWE as an on-screen wrestling manager.",
+      "factSource": "https://en.wikipedia.org/wiki/Lil_Yachty",
+      "answer": "Lil Yachty",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lil-yachty.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Lygonstreet (CC BY-SA 4.0)",
+      "claim": "Lil Yachty"
+    },
+    {
+      "id": "trippie-redd",
+      "line": "Fake. Trippie Redd.",
+      "answer": "Trippie Redd",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/trippie-redd.jpg",
+        "aspect": 0.852
+      },
+      "credit": "Frank Schwichtenberg (CC BY-SA 4.0)",
+      "claim": "Dave"
+    },
+    {
+      "id": "jeezy",
+      "line": "Yep, that's {Jeezy|Jee-zee}.",
+      "answer": "Jeezy",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jeezy.png",
+        "aspect": 0.706
+      },
+      "credit": "Sister Circle TV (CC BY 3.0)",
+      "claim": "Jeezy"
+    },
+    {
+      "id": "ghostface-killah",
+      "line": "Real. Ghostface Killah.",
+      "answer": "Ghostface Killah",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ghostface-killah.jpg",
+        "aspect": 0.727
+      },
+      "credit": "Niklas Hellerstedt, Göteborg & Co (CC BY 2.0)",
+      "claim": "Ghostface Killah"
+    },
+    {
+      "id": "lil-dicky",
+      "line": "Nope, I lied. That's Lil Dicky. And his TV show, Dave, is based on his own life.",
+      "fact": "He co-created the FXX comedy Dave, based on his own life.",
+      "factSource": "https://en.wikipedia.org/wiki/Lil_Dicky",
+      "answer": "Lil Dicky",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lil-dicky.jpg",
+        "aspect": 0.777
+      },
+      "credit": "Adweek (CC BY 3.0)",
+      "claim": "Anuel AA"
+    }
+  ],
+  "teaser": [
+    10,
+    1,
+    30
+  ],
+  "host": {
+    "intro": "48 rappers. I'll name every one, and some of the time, I'm lying.",
+    "claim:47": "Is this {Anuel AA|Anuel Double A}?",
+    "level:2": "Okay, that was the easy stuff. Two points each now.",
+    "level:3": "Level three. Three points each, and I'm getting sneakier.",
+    "level:4": "Last five. Five points each. Don't trust me.",
+    "outro": "And that's all 48. A perfect score was 103. So, how many times did I fool you? Tell me your score in the comments.",
+    "subscribe": "Tomorrow's Christmas, and there's a brand new quiz waiting under the tree. Subscribe, and I'll see you then.",
+    "mini:answer:0": "Yep, that's Doja Cat.",
+    "mini:answer:1": "Nope. That's 50 Cent.",
+    "mini:answer:2": "Fake. It's {Juice WRLD|Juice World}.",
+    "mini:answer:3": "Real. Mac Miller.",
+    "mini:answer:4": "Nope, I lied. Fetty Wap.",
+    "mini:answer:5": "And that one's real. Lil Baby. How many times did I fool you?",
+    "choices:answer:0": "A. Pharrell Williams.",
+    "choices:answer:1": "It's A again. Kendrick Lamar.",
+    "choices:answer:2": "And A, one more time. Coolio.",
+    "choices:answer:3": "D. Busta Rhymes.",
+    "choices:answer:4": "And D, Soulja Boy. How many out of five?",
+    "missing-letters:answer:0": "Pitbull.",
+    "missing-letters:answer:1": "{ASAP Rocky|A-sap Rocky}.",
+    "missing-letters:answer:2": "Queen Latifah.",
+    "missing-letters:answer:3": "Daddy Yankee.",
+    "missing-letters:answer:4": "That's Method Man.",
+    "missing-letters:answer:5": "And Wyclef Jean. Did you get all six?"
+  },
+  "copy": {
+    "titles": [
+      "Real or Fake: 48 Rappers | Can You Tell When I'm Lying?",
+      "Guess the Rapper: Real Name or Fake? | 48 Rappers",
+      "Rapper Quiz: Real or Fake? 48 Faces, Easy to Impossible"
+    ],
+    "title": "Real or Fake: 48 Rappers | Can You Tell When I'm Lying?",
+    "description": "48 rappers, one name each, and some of those names are lies. Say real or fake before the timer runs out. It goes from household names to faces only true hip-hop heads will know.",
+    "tags": [
+      "rapper quiz",
+      "guess the rapper",
+      "real or fake",
+      "hip hop quiz",
+      "rap quiz",
+      "guess the celebrity",
+      "music quiz",
+      "hip hop trivia",
+      "rappers",
+      "famous rappers",
+      "quiz",
+      "trivia"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Real or fake? 6 rappers, 6 names #shorts",
+        "description": "I name the rapper, you say if I'm lying. #rap #hiphop #quiz"
+      },
+      "choices": {
+        "title": "Guess the rapper: A, B, C or D? #shorts",
+        "description": "Five rappers, four names each. #rap #hiphop #musicquiz"
+      },
+      "missing-letters": {
+        "title": "Guess the rapper with most letters missing #shorts",
+        "description": "Six rappers with most of their names gone. #rap #hiphop #quiz"
+      }
+    },
+    "pinnedComment": "What did you score out of 103? And which fake name almost got you?"
+  },
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "dr-dre",
+      "tupac-shakur",
+      "travis-scott",
+      "nas",
+      "jay-z",
+      "bad-bunny",
+      "machine-gun-kelly",
+      "tyler-the-creator"
+    ],
+    "medium": [
+      "gucci-mane",
+      "macklemore",
+      "lil-nas-x",
+      "nipsey-hussle",
+      "lil-pump"
+    ],
+    "hard": [
+      "swae-lee",
+      "sexyy-red",
+      "denzel-curry",
+      "kevin-gates",
+      "anuel-aa"
+    ],
+    "impossible": []
+  },
+  "log": [
+    "2026-12-21T17:07:52.712Z created with 48 questions",
+    "2026-12-21T17:08:25.837Z swap Q8: Future -> ASAP Rocky",
+    "2026-12-21T17:08:26.871Z swap Q33: GloRilla -> Latto",
+    "2026-12-21T17:08:27.749Z swap Q34: Wiz Khalifa -> Playboi Carti",
+    "2026-12-21T17:08:28.752Z swap Q44: Don Toliver -> Lil Yachty",
+    "2026-12-21T17:08:29.628Z swap Q45: Takeoff -> Trippie Redd",
+    "2026-12-21T17:08:30.554Z swap Q47: Yeat -> Ghostface Killah",
+    "2026-12-21T17:08:31.154Z flip Q15",
+    "2026-12-21T17:08:32.115Z flip Q16",
+    "2026-12-21T17:08:32.990Z flip Q17",
+    "2026-12-21T17:08:33.945Z flip Q21",
+    "2026-12-21T17:08:34.890Z flip Q22",
+    "2026-12-21T17:08:35.854Z flip Q24",
+    "2026-12-21T17:08:36.801Z flip Q29",
+    "2026-12-21T17:08:37.765Z flip Q48",
+    "2026-12-21T17:08:48.683Z flip Q17",
+    "2026-12-21T17:08:49.682Z flip Q22",
+    "2026-12-21T17:08:50.624Z flip Q24",
+    "2026-12-21T17:08:51.579Z flip Q48",
+    "2026-12-21T17:08:52.434Z flip Q15",
+    "2026-12-21T17:08:56.271Z flip Q17",
+    "2026-12-21T17:09:11.951Z swap Q33: Latto -> MC Hammer",
+    "2026-12-21T17:09:12.923Z swap Q34: Playboi Carti -> Lil Baby",
+    "2026-12-21T17:14:36.466Z voice: long 9:00",
+    "2026-12-21T17:15:58.003Z voice: long 9:00",
+    "2026-12-21T17:16:25.244Z voice: long 9:00",
+    "2026-12-21T17:28:16.225Z rendered",
+    "2026-12-21T17:28:41.360Z packaged",
+    "2026-12-21T17:29:30.164Z uploaded long: https://youtu.be/adruY7TmEQM",
+    "2026-12-21T17:29:35.275Z uploaded short mini: https://youtube.com/shorts/Cbgyj5YBlW0",
+    "2026-12-21T17:29:40.941Z uploaded short choices: https://youtube.com/shorts/i_D7JZ2nkkA",
+    "2026-12-21T17:29:45.754Z uploaded short missing-letters: https://youtube.com/shorts/S2X5RRISSfI",
+    "2026-12-21T17:30:43.529Z uploaded"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 4,
+      "items": [
+        {
+          "q": 10
+        },
+        {
+          "q": 8
+        },
+        {
+          "q": 14
+        },
+        {
+          "q": 12
+        },
+        {
+          "q": 20
+        },
+        {
+          "q": 33
+        }
+      ]
+    },
+    {
+      "kind": "choices",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 0,
+          "options": [
+            "Pharrell Williams",
+            "Ice Cube",
+            "Dr. Dre",
+            "Ice-T"
+          ]
+        },
+        {
+          "q": 13,
+          "options": [
+            "Kendrick Lamar",
+            "DMX",
+            "Eminem",
+            "Ludacris"
+          ]
+        },
+        {
+          "q": 16,
+          "options": [
+            "Coolio",
+            "Daddy Yankee",
+            "Snoop Dogg",
+            "Will Smith"
+          ]
+        },
+        {
+          "q": 21,
+          "options": [
+            "Quavo",
+            "Method Man",
+            "Offset",
+            "Busta Rhymes"
+          ]
+        },
+        {
+          "q": 30,
+          "options": [
+            "Central Cee",
+            "Gucci Mane",
+            "André 3000",
+            "Soulja Boy"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "missing-letters",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 4
+        },
+        {
+          "q": 7
+        },
+        {
+          "q": 3
+        },
+        {
+          "q": 11
+        },
+        {
+          "q": 31
+        },
+        {
+          "q": 28
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/dfbfa9f677e94eb3.wav",
+        "frames": 153,
+        "text": "48 rappers. I'll name every one, and some of the time, I'm lying.",
+        "turn": 49,
+        "words": [
+          [
+            "48",
+            0
+          ],
+          [
+            "rappers.",
+            14
+          ],
+          [
+            "I'll",
+            49
+          ],
+          [
+            "name",
+            57
+          ],
+          [
+            "every",
+            61
+          ],
+          [
+            "one,",
+            72
+          ],
+          [
+            "and",
+            91
+          ],
+          [
+            "some",
+            100
+          ],
+          [
+            "of",
+            108
+          ],
+          [
+            "the",
+            111
+          ],
+          [
+            "time,",
+            113
+          ],
+          [
+            "I'm",
+            129
+          ],
+          [
+            "lying.",
+            134
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/58fd4c19f7250348.wav",
+        "frames": 101,
+        "text": "Okay, that was the easy stuff. Two points each now.",
+        "turn": 66,
+        "words": [
+          [
+            "Okay,",
+            0
+          ],
+          [
+            "that",
+            22
+          ],
+          [
+            "was",
+            27
+          ],
+          [
+            "the",
+            31
+          ],
+          [
+            "easy",
+            35
+          ],
+          [
+            "stuff.",
+            41
+          ],
+          [
+            "Two",
+            66
+          ],
+          [
+            "points",
+            70
+          ],
+          [
+            "each",
+            79
+          ],
+          [
+            "now.",
+            86
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/f101d3de883affcf.wav",
+        "frames": 128,
+        "text": "Level three. Three points each, and I'm getting sneakier.",
+        "turn": 35,
+        "words": [
+          [
+            "Level",
+            0
+          ],
+          [
+            "three.",
+            8
+          ],
+          [
+            "Three",
+            35
+          ],
+          [
+            "points",
+            44
+          ],
+          [
+            "each,",
+            52
+          ],
+          [
+            "and",
+            73
+          ],
+          [
+            "I'm",
+            82
+          ],
+          [
+            "getting",
+            92
+          ],
+          [
+            "sneakier.",
+            97
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/7edd22060ed2a824.wav",
+        "frames": 107,
+        "text": "Last five. Five points each. Don't trust me.",
+        "turn": 31,
+        "words": [
+          [
+            "Last",
+            0
+          ],
+          [
+            "five.",
+            8
+          ],
+          [
+            "Five",
+            31
+          ],
+          [
+            "points",
+            41
+          ],
+          [
+            "each.",
+            49
+          ],
+          [
+            "Don't",
+            74
+          ],
+          [
+            "trust",
+            86
+          ],
+          [
+            "me.",
+            92
+          ]
+        ]
+      },
+      "claim:0": {
+        "src": "ep/voice/5576f5ac1591b84f.wav",
+        "frames": 45,
+        "text": "Is this Pharrell Williams?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Pharrell",
+            10
+          ],
+          [
+            "Williams?",
+            25
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/149cabb29ea45ce8.wav",
+        "frames": 150,
+        "text": "Yep, that's Pharrell. And he's done music for every single Despicable Me movie.",
+        "turn": 47,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "that's",
+            18
+          ],
+          [
+            "Pharrell.",
+            26
+          ],
+          [
+            "And",
+            47
+          ],
+          [
+            "he's",
+            53
+          ],
+          [
+            "done",
+            60
+          ],
+          [
+            "music",
+            64
+          ],
+          [
+            "for",
+            72
+          ],
+          [
+            "every",
+            79
+          ],
+          [
+            "single",
+            94
+          ],
+          [
+            "Despicable",
+            108
+          ],
+          [
+            "Me",
+            125
+          ],
+          [
+            "movie.",
+            133
+          ]
+        ]
+      },
+      "claim:1": {
+        "src": "ep/voice/3661a5c25e895777.wav",
+        "frames": 52,
+        "text": "Is this Megan Thee Stallion?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Megan",
+            11
+          ],
+          [
+            "Thee",
+            25
+          ],
+          [
+            "Stallion?",
+            30
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/c3c40ff01662f335.wav",
+        "frames": 166,
+        "text": "Nope, I lied. That's Nicki Minaj. She's from Trinidad, and grew up in New York.",
+        "turn": 46,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "I",
+            20
+          ],
+          [
+            "lied.",
+            22
+          ],
+          [
+            "That's",
+            46
+          ],
+          [
+            "Nicki",
+            53
+          ],
+          [
+            "Minaj.",
+            59
+          ],
+          [
+            "She's",
+            88
+          ],
+          [
+            "from",
+            100
+          ],
+          [
+            "Trinidad,",
+            104
+          ],
+          [
+            "and",
+            118
+          ],
+          [
+            "grew",
+            133
+          ],
+          [
+            "up",
+            140
+          ],
+          [
+            "in",
+            145
+          ],
+          [
+            "New",
+            148
+          ],
+          [
+            "York.",
+            152
+          ]
+        ]
+      },
+      "claim:2": {
+        "src": "ep/voice/441ac75ab4d783ba.wav",
+        "frames": 36,
+        "text": "Is this Cardi B?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Cardi",
+            10
+          ],
+          [
+            "B?",
+            22
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/7efb34b29e264dd3.wav",
+        "frames": 170,
+        "text": "Fake. That's Megan Thee Stallion. She first got noticed for freestyle videos that went viral.",
+        "turn": 20,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            20
+          ],
+          [
+            "Megan",
+            31
+          ],
+          [
+            "Thee",
+            39
+          ],
+          [
+            "Stallion.",
+            46
+          ],
+          [
+            "She",
+            73
+          ],
+          [
+            "first",
+            82
+          ],
+          [
+            "got",
+            88
+          ],
+          [
+            "noticed",
+            95
+          ],
+          [
+            "for",
+            105
+          ],
+          [
+            "freestyle",
+            112
+          ],
+          [
+            "videos",
+            122
+          ],
+          [
+            "that",
+            139
+          ],
+          [
+            "went",
+            145
+          ],
+          [
+            "viral.",
+            150
+          ]
+        ]
+      },
+      "claim:3": {
+        "src": "ep/voice/289e57dad8deaa30.wav",
+        "frames": 44,
+        "text": "Is this Queen Latifah?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Queen",
+            10
+          ],
+          [
+            "Latifah?",
+            20
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/b0902d1440e724bf.wav",
+        "frames": 198,
+        "text": "Real. Queen Latifah. She was the first hip-hop artist ever to get a star on the Hollywood Walk of Fame.",
+        "turn": 24,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Queen",
+            24
+          ],
+          [
+            "Latifah.",
+            33
+          ],
+          [
+            "She",
+            62
+          ],
+          [
+            "was",
+            68
+          ],
+          [
+            "the",
+            73
+          ],
+          [
+            "first",
+            77
+          ],
+          [
+            "hip-hop",
+            86
+          ],
+          [
+            "artist",
+            100
+          ],
+          [
+            "ever",
+            112
+          ],
+          [
+            "to",
+            124
+          ],
+          [
+            "get",
+            131
+          ],
+          [
+            "a",
+            134
+          ],
+          [
+            "star",
+            137
+          ],
+          [
+            "on",
+            146
+          ],
+          [
+            "the",
+            152
+          ],
+          [
+            "Hollywood",
+            156
+          ],
+          [
+            "Walk",
+            168
+          ],
+          [
+            "of",
+            178
+          ],
+          [
+            "Fame.",
+            182
+          ]
+        ]
+      },
+      "claim:4": {
+        "src": "ep/voice/440ef2896de3600e.wav",
+        "frames": 35,
+        "text": "Is this Pitbull?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Pitbull?",
+            11
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/5506084473083f5b.wav",
+        "frames": 57,
+        "text": "That's real. Pitbull.",
+        "turn": 35,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "real.",
+            10
+          ],
+          [
+            "Pitbull.",
+            35
+          ]
+        ]
+      },
+      "claim:5": {
+        "src": "ep/voice/fddc62235de81138.wav",
+        "frames": 39,
+        "text": "Is this Lil Wayne?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Lil",
+            11
+          ],
+          [
+            "Wayne?",
+            20
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/8743c60ed46cb180.wav",
+        "frames": 143,
+        "text": "Nope. That's {Kid Cudi|Kid Cuddy}. His first hit started out on his MySpace page.",
+        "turn": 23,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            23
+          ],
+          [
+            "Kid",
+            31
+          ],
+          [
+            "Cudi.",
+            37
+          ],
+          [
+            "His",
+            65
+          ],
+          [
+            "first",
+            70
+          ],
+          [
+            "hit",
+            77
+          ],
+          [
+            "started",
+            85
+          ],
+          [
+            "out",
+            94
+          ],
+          [
+            "on",
+            100
+          ],
+          [
+            "his",
+            104
+          ],
+          [
+            "MySpace",
+            109
+          ],
+          [
+            "page.",
+            122
+          ]
+        ]
+      },
+      "claim:6": {
+        "src": "ep/voice/f16e0c24860c30c3.wav",
+        "frames": 37,
+        "text": "Is this Ice Cube?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Ice",
+            12
+          ],
+          [
+            "Cube?",
+            21
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/69c67acd222db83e.wav",
+        "frames": 131,
+        "text": "Yep, Ice Cube. And he wrote most of the lyrics on Straight Outta Compton.",
+        "turn": 46,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "Ice",
+            19
+          ],
+          [
+            "Cube.",
+            24
+          ],
+          [
+            "And",
+            46
+          ],
+          [
+            "he",
+            53
+          ],
+          [
+            "wrote",
+            57
+          ],
+          [
+            "most",
+            62
+          ],
+          [
+            "of",
+            73
+          ],
+          [
+            "the",
+            77
+          ],
+          [
+            "lyrics",
+            80
+          ],
+          [
+            "on",
+            89
+          ],
+          [
+            "Straight",
+            96
+          ],
+          [
+            "Outta",
+            103
+          ],
+          [
+            "Compton.",
+            111
+          ]
+        ]
+      },
+      "claim:7": {
+        "src": "ep/voice/934093fc68ee4ac8.wav",
+        "frames": 37,
+        "text": "Is this Nas?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Nas?",
+            12
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/af64739abe47048b.wav",
+        "frames": 71,
+        "text": "Nope. That's {ASAP Rocky|A-sap Rocky}.",
+        "turn": 23,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            23
+          ],
+          [
+            "ASAP",
+            31
+          ],
+          [
+            "Rocky.",
+            49
+          ]
+        ]
+      },
+      "claim:8": {
+        "src": "ep/voice/f16e0c24860c30c3.wav",
+        "frames": 37,
+        "text": "Is this Ice Cube?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Ice",
+            12
+          ],
+          [
+            "Cube?",
+            21
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/746a3e1238840fe1.wav",
+        "frames": 145,
+        "text": "No, that's 50 Cent. And it was Eminem who found him, through a mixtape.",
+        "turn": 64,
+        "words": [
+          [
+            "No,",
+            0
+          ],
+          [
+            "that's",
+            18
+          ],
+          [
+            "50",
+            28
+          ],
+          [
+            "Cent.",
+            35
+          ],
+          [
+            "And",
+            64
+          ],
+          [
+            "it",
+            68
+          ],
+          [
+            "was",
+            70
+          ],
+          [
+            "Eminem",
+            74
+          ],
+          [
+            "who",
+            90
+          ],
+          [
+            "found",
+            95
+          ],
+          [
+            "him,",
+            104
+          ],
+          [
+            "through",
+            113
+          ],
+          [
+            "a",
+            125
+          ],
+          [
+            "mixtape.",
+            128
+          ]
+        ]
+      },
+      "claim:9": {
+        "src": "ep/voice/fdd1f0cc59d2862d.wav",
+        "frames": 48,
+        "text": "Is this LL Cool J?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "LL",
+            11
+          ],
+          [
+            "Cool",
+            25
+          ],
+          [
+            "J?",
+            32
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/af18c87ddabb09e0.wav",
+        "frames": 193,
+        "text": "Real. LL Cool J. Which, if you didn't know, is short for Ladies Love Cool James.",
+        "turn": 25,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "LL",
+            25
+          ],
+          [
+            "Cool",
+            38
+          ],
+          [
+            "J.",
+            47
+          ],
+          [
+            "Which,",
+            68
+          ],
+          [
+            "if",
+            83
+          ],
+          [
+            "you",
+            88
+          ],
+          [
+            "didn't",
+            91
+          ],
+          [
+            "know,",
+            98
+          ],
+          [
+            "is",
+            112
+          ],
+          [
+            "short",
+            115
+          ],
+          [
+            "for",
+            122
+          ],
+          [
+            "Ladies",
+            131
+          ],
+          [
+            "Love",
+            145
+          ],
+          [
+            "Cool",
+            157
+          ],
+          [
+            "James.",
+            169
+          ]
+        ]
+      },
+      "claim:10": {
+        "src": "ep/voice/8e2faf854c947cab.wav",
+        "frames": 36,
+        "text": "Is this Doja Cat?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Doja",
+            10
+          ],
+          [
+            "Cat?",
+            22
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/51953c389d2db5a1.wav",
+        "frames": 42,
+        "text": "Yep. Doja Cat.",
+        "turn": 22,
+        "words": [
+          [
+            "Yep.",
+            0
+          ],
+          [
+            "Doja",
+            22
+          ],
+          [
+            "Cat.",
+            31
+          ]
+        ]
+      },
+      "claim:11": {
+        "src": "ep/voice/4e55b03238144d2e.wav",
+        "frames": 39,
+        "text": "Is this Dr. Dre?",
+        "turn": 24,
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Dr.",
+            10
+          ],
+          [
+            "Dre?",
+            24
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/8fe471128ed95b27.wav",
+        "frames": 172,
+        "text": "Nope, I lied. That's Daddy Yankee. He actually wanted to be a pro baseball player first.",
+        "turn": 43,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "I",
+            18
+          ],
+          [
+            "lied.",
+            20
+          ],
+          [
+            "That's",
+            43
+          ],
+          [
+            "Daddy",
+            52
+          ],
+          [
+            "Yankee.",
+            59
+          ],
+          [
+            "He",
+            90
+          ],
+          [
+            "actually",
+            95
+          ],
+          [
+            "wanted",
+            103
+          ],
+          [
+            "to",
+            110
+          ],
+          [
+            "be",
+            115
+          ],
+          [
+            "a",
+            119
+          ],
+          [
+            "pro",
+            122
+          ],
+          [
+            "baseball",
+            130
+          ],
+          [
+            "player",
+            143
+          ],
+          [
+            "first.",
+            155
+          ]
+        ]
+      },
+      "claim:12": {
+        "src": "ep/voice/b7a07586a4de47a3.wav",
+        "frames": 36,
+        "text": "Is this Mac Miller?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Mac",
+            11
+          ],
+          [
+            "Miller?",
+            19
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/2df1728c5f49f13e.wav",
+        "frames": 144,
+        "text": "Real. Mac Miller. He started out in the Pittsburgh scene when he was 15.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Mac",
+            23
+          ],
+          [
+            "Miller.",
+            32
+          ],
+          [
+            "He",
+            58
+          ],
+          [
+            "started",
+            62
+          ],
+          [
+            "out",
+            70
+          ],
+          [
+            "in",
+            77
+          ],
+          [
+            "the",
+            81
+          ],
+          [
+            "Pittsburgh",
+            83
+          ],
+          [
+            "scene",
+            95
+          ],
+          [
+            "when",
+            107
+          ],
+          [
+            "he",
+            113
+          ],
+          [
+            "was",
+            116
+          ],
+          [
+            "15.",
+            120
+          ]
+        ]
+      },
+      "claim:13": {
+        "src": "ep/voice/ece9930a255a487c.wav",
+        "frames": 43,
+        "text": "Is this Kendrick Lamar?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Kendrick",
+            10
+          ],
+          [
+            "Lamar?",
+            25
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/5be87fa9dd0cc567.wav",
+        "frames": 221,
+        "text": "That's Kendrick Lamar. He won a Pulitzer Prize for music. Before him, it only ever went to classical and jazz.",
+        "turn": 44,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Kendrick",
+            10
+          ],
+          [
+            "Lamar.",
+            19
+          ],
+          [
+            "He",
+            44
+          ],
+          [
+            "won",
+            51
+          ],
+          [
+            "a",
+            56
+          ],
+          [
+            "Pulitzer",
+            59
+          ],
+          [
+            "Prize",
+            70
+          ],
+          [
+            "for",
+            82
+          ],
+          [
+            "music.",
+            89
+          ],
+          [
+            "Before",
+            115
+          ],
+          [
+            "him,",
+            124
+          ],
+          [
+            "it",
+            143
+          ],
+          [
+            "only",
+            146
+          ],
+          [
+            "ever",
+            155
+          ],
+          [
+            "went",
+            162
+          ],
+          [
+            "to",
+            168
+          ],
+          [
+            "classical",
+            173
+          ],
+          [
+            "and",
+            189
+          ],
+          [
+            "jazz.",
+            199
+          ]
+        ]
+      },
+      "claim:14": {
+        "src": "ep/voice/4c96823a620d90b8.wav",
+        "frames": 47,
+        "text": "Is this Tyler, the Creator?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Tyler,",
+            10
+          ],
+          [
+            "the",
+            22
+          ],
+          [
+            "Creator?",
+            28
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/32db65e07729b0cb.wav",
+        "frames": 162,
+        "text": "Nope. That's {Juice WRLD|Juice World}. The name comes from a 1992 movie called Juice.",
+        "turn": 22,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            22
+          ],
+          [
+            "Juice",
+            29
+          ],
+          [
+            "WRLD.",
+            38
+          ],
+          [
+            "The",
+            64
+          ],
+          [
+            "name",
+            68
+          ],
+          [
+            "comes",
+            74
+          ],
+          [
+            "from",
+            80
+          ],
+          [
+            "a",
+            88
+          ],
+          [
+            "1992",
+            92
+          ],
+          [
+            "movie",
+            109
+          ],
+          [
+            "called",
+            128
+          ],
+          [
+            "Juice.",
+            137
+          ]
+        ]
+      },
+      "claim:15": {
+        "src": "ep/voice/14622fe192b7aaae.wav",
+        "frames": 36,
+        "text": "Is this J. Cole?",
+        "turn": 10,
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "J.",
+            10
+          ],
+          [
+            "Cole?",
+            19
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/ea3852decc67113a.wav",
+        "frames": 58,
+        "text": "Fake. That's Ludacris.",
+        "turn": 19,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            19
+          ],
+          [
+            "Ludacris.",
+            30
+          ]
+        ]
+      },
+      "claim:16": {
+        "src": "ep/voice/14622fe192b7aaae.wav",
+        "frames": 36,
+        "text": "Is this J. Cole?",
+        "turn": 10,
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "J.",
+            10
+          ],
+          [
+            "Cole?",
+            19
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/928485cecc5fae0d.wav",
+        "frames": 104,
+        "text": "Nope, that's Coolio. And he also wrote a cookbook.",
+        "turn": 53,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "that's",
+            22
+          ],
+          [
+            "Coolio.",
+            26
+          ],
+          [
+            "And",
+            53
+          ],
+          [
+            "he",
+            61
+          ],
+          [
+            "also",
+            65
+          ],
+          [
+            "wrote",
+            76
+          ],
+          [
+            "a",
+            83
+          ],
+          [
+            "cookbook.",
+            86
+          ]
+        ]
+      },
+      "claim:17": {
+        "src": "ep/voice/47a397d14e178a05.wav",
+        "frames": 34,
+        "text": "Is this RZA?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "RZA?",
+            12
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/aa958978d1ae793d.wav",
+        "frames": 114,
+        "text": "Real. That's {RZA|Rizza}. He did the music for Kill Bill, too.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "That's",
+            23
+          ],
+          [
+            "RZA.",
+            32
+          ],
+          [
+            "He",
+            54
+          ],
+          [
+            "did",
+            61
+          ],
+          [
+            "the",
+            65
+          ],
+          [
+            "music",
+            68
+          ],
+          [
+            "for",
+            75
+          ],
+          [
+            "Kill",
+            81
+          ],
+          [
+            "Bill,",
+            88
+          ],
+          [
+            "too.",
+            100
+          ]
+        ]
+      },
+      "claim:18": {
+        "src": "ep/voice/57da64d64bcbfbca.wav",
+        "frames": 35,
+        "text": "Is this Lizzo?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Lizzo?",
+            12
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/ee3e32a435440f22.wav",
+        "frames": 159,
+        "text": "That's Lizzo. And Truth Hurts only went to number one two years after it came out.",
+        "turn": 41,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Lizzo.",
+            11
+          ],
+          [
+            "And",
+            41
+          ],
+          [
+            "Truth",
+            45
+          ],
+          [
+            "Hurts",
+            52
+          ],
+          [
+            "only",
+            64
+          ],
+          [
+            "went",
+            73
+          ],
+          [
+            "to",
+            79
+          ],
+          [
+            "number",
+            83
+          ],
+          [
+            "one",
+            89
+          ],
+          [
+            "two",
+            98
+          ],
+          [
+            "years",
+            111
+          ],
+          [
+            "after",
+            124
+          ],
+          [
+            "it",
+            135
+          ],
+          [
+            "came",
+            139
+          ],
+          [
+            "out.",
+            145
+          ]
+        ]
+      },
+      "claim:19": {
+        "src": "ep/voice/a92604c5322e3632.wav",
+        "frames": 42,
+        "text": "Is this Master P?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Master",
+            13
+          ],
+          [
+            "P?",
+            25
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/69f1e70e04b10b1f.wav",
+        "frames": 45,
+        "text": "Yep, Master P.",
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "Master",
+            20
+          ],
+          [
+            "P.",
+            27
+          ]
+        ]
+      },
+      "claim:20": {
+        "src": "ep/voice/6a2857f9597678a1.wav",
+        "frames": 44,
+        "text": "Is this Playboi Carti?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Playboi",
+            10
+          ],
+          [
+            "Carti?",
+            25
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/3ac1f6a6b216dbee.wav",
+        "frames": 42,
+        "text": "Nope. Fetty Wap.",
+        "turn": 22,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "Fetty",
+            22
+          ],
+          [
+            "Wap.",
+            31
+          ]
+        ]
+      },
+      "claim:21": {
+        "src": "ep/voice/15bc3d0ea3661b2b.wav",
+        "frames": 38,
+        "text": "Is this Method Man?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Method",
+            11
+          ],
+          [
+            "Man?",
+            22
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/50c6fac72240a462.wav",
+        "frames": 165,
+        "text": "Fake. That's Busta Rhymes. Twelve Grammy nominations, and he's never won one.",
+        "turn": 20,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            20
+          ],
+          [
+            "Busta",
+            29
+          ],
+          [
+            "Rhymes.",
+            39
+          ],
+          [
+            "Twelve",
+            72
+          ],
+          [
+            "Grammy",
+            82
+          ],
+          [
+            "nominations,",
+            92
+          ],
+          [
+            "and",
+            122
+          ],
+          [
+            "he's",
+            125
+          ],
+          [
+            "never",
+            130
+          ],
+          [
+            "won",
+            141
+          ],
+          [
+            "one.",
+            151
+          ]
+        ]
+      },
+      "claim:22": {
+        "src": "ep/voice/1a2de21bdddc3980.wav",
+        "frames": 36,
+        "text": "Is this The Game?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            12
+          ],
+          [
+            "Game?",
+            19
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/0c97bf065f0af8d7.wav",
+        "frames": 51,
+        "text": "Real. The Game.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "The",
+            23
+          ],
+          [
+            "Game.",
+            32
+          ]
+        ]
+      },
+      "claim:23": {
+        "src": "ep/voice/5d0206c11e21ea4e.wav",
+        "frames": 36,
+        "text": "Is this Lil Peep?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Lil",
+            11
+          ],
+          [
+            "Peep?",
+            22
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/1aa519773da9c190.wav",
+        "frames": 209,
+        "text": "Nope, that's Vanilla Ice. Ice Ice Baby was the first hip-hop single to go to number one on the Hot 100.",
+        "turn": 34,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "that's",
+            22
+          ],
+          [
+            "Vanilla",
+            28
+          ],
+          [
+            "Ice.",
+            34
+          ],
+          [
+            "Ice",
+            64
+          ],
+          [
+            "Ice",
+            72
+          ],
+          [
+            "Baby",
+            79
+          ],
+          [
+            "was",
+            89
+          ],
+          [
+            "the",
+            99
+          ],
+          [
+            "first",
+            103
+          ],
+          [
+            "hip-hop",
+            113
+          ],
+          [
+            "single",
+            127
+          ],
+          [
+            "to",
+            136
+          ],
+          [
+            "go",
+            142
+          ],
+          [
+            "to",
+            146
+          ],
+          [
+            "number",
+            148
+          ],
+          [
+            "one",
+            158
+          ],
+          [
+            "on",
+            172
+          ],
+          [
+            "the",
+            178
+          ],
+          [
+            "Hot",
+            182
+          ],
+          [
+            "100.",
+            188
+          ]
+        ]
+      },
+      "claim:24": {
+        "src": "ep/voice/26aafa76cf29e7dd.wav",
+        "frames": 39,
+        "text": "Is this Soulja Boy?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Soulja",
+            11
+          ],
+          [
+            "Boy?",
+            22
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/af80292ad4d90226.wav",
+        "frames": 54,
+        "text": "No, that's Offset.",
+        "words": [
+          [
+            "No,",
+            0
+          ],
+          [
+            "that's",
+            22
+          ],
+          [
+            "Offset.",
+            29
+          ]
+        ]
+      },
+      "claim:25": {
+        "src": "ep/voice/4e0bb4399d21797d.wav",
+        "frames": 41,
+        "text": "Is this Gucci Mane?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Gucci",
+            10
+          ],
+          [
+            "Mane?",
+            21
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/e8fab1d09b3eafd5.wav",
+        "frames": 204,
+        "text": "Nope, I lied again. That's Jaden Smith. His first movie was with his dad, The Pursuit of Happyness.",
+        "turn": 58,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "I",
+            23
+          ],
+          [
+            "lied",
+            24
+          ],
+          [
+            "again.",
+            30
+          ],
+          [
+            "That's",
+            58
+          ],
+          [
+            "Jaden",
+            65
+          ],
+          [
+            "Smith.",
+            78
+          ],
+          [
+            "His",
+            107
+          ],
+          [
+            "first",
+            113
+          ],
+          [
+            "movie",
+            119
+          ],
+          [
+            "was",
+            131
+          ],
+          [
+            "with",
+            136
+          ],
+          [
+            "his",
+            142
+          ],
+          [
+            "dad,",
+            146
+          ],
+          [
+            "The",
+            166
+          ],
+          [
+            "Pursuit",
+            167
+          ],
+          [
+            "of",
+            178
+          ],
+          [
+            "Happyness.",
+            181
+          ]
+        ]
+      },
+      "claim:26": {
+        "src": "ep/voice/bc2f10639b10f991.wav",
+        "frames": 32,
+        "text": "Is this Quavo?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Quavo?",
+            10
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/905ec5352460b7a1.wav",
+        "frames": 38,
+        "text": "Yep, {Quavo|Kway-voh}.",
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "Quavo.",
+            17
+          ]
+        ]
+      },
+      "claim:27": {
+        "src": "ep/voice/bfa78eab56ff1ab7.wav",
+        "frames": 42,
+        "text": "Is this Jack Harlow?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Jack",
+            10
+          ],
+          [
+            "Harlow?",
+            21
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/19c061acf2f5bc5e.wav",
+        "frames": 146,
+        "text": "Real. Jack Harlow. Whats Poppin is the one that blew up, on TikTok.",
+        "turn": 24,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Jack",
+            24
+          ],
+          [
+            "Harlow.",
+            32
+          ],
+          [
+            "Whats",
+            61
+          ],
+          [
+            "Poppin",
+            70
+          ],
+          [
+            "is",
+            87
+          ],
+          [
+            "the",
+            89
+          ],
+          [
+            "one",
+            93
+          ],
+          [
+            "that",
+            98
+          ],
+          [
+            "blew",
+            102
+          ],
+          [
+            "up,",
+            109
+          ],
+          [
+            "on",
+            118
+          ],
+          [
+            "TikTok.",
+            130
+          ]
+        ]
+      },
+      "claim:28": {
+        "src": "ep/voice/51c6c32030321cfd.wav",
+        "frames": 54,
+        "text": "Is this André 3000?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "André",
+            11
+          ],
+          [
+            "3000?",
+            25
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/cc5cf5b113612ad2.wav",
+        "frames": 98,
+        "text": "Nope. That's Wyclef Jean, from the Fugees.",
+        "turn": 24,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            24
+          ],
+          [
+            "Wyclef",
+            31
+          ],
+          [
+            "Jean,",
+            48
+          ],
+          [
+            "from",
+            57
+          ],
+          [
+            "the",
+            72
+          ],
+          [
+            "Fugees.",
+            76
+          ]
+        ]
+      },
+      "claim:29": {
+        "src": "ep/voice/867def9a64efeba9.wav",
+        "frames": 36,
+        "text": "Is this Bow Wow?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Bow",
+            11
+          ],
+          [
+            "Wow?",
+            22
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/673714817784eab6.wav",
+        "frames": 142,
+        "text": "Real. Bow Wow. Snoop Dogg discovered him when he was six years old.",
+        "turn": 26,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Bow",
+            26
+          ],
+          [
+            "Wow.",
+            38
+          ],
+          [
+            "Snoop",
+            61
+          ],
+          [
+            "Dogg",
+            74
+          ],
+          [
+            "discovered",
+            92
+          ],
+          [
+            "him",
+            92
+          ],
+          [
+            "when",
+            100
+          ],
+          [
+            "he",
+            105
+          ],
+          [
+            "was",
+            108
+          ],
+          [
+            "six",
+            113
+          ],
+          [
+            "years",
+            121
+          ],
+          [
+            "old.",
+            128
+          ]
+        ]
+      },
+      "claim:30": {
+        "src": "ep/voice/b1176eabf8185d9b.wav",
+        "frames": 37,
+        "text": "Is this Lil Pump?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Lil",
+            11
+          ],
+          [
+            "Pump?",
+            22
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/fcf0eec2622b4808.wav",
+        "frames": 150,
+        "text": "Fake. That's Soulja Boy. Crank That was number one for seven weeks.",
+        "turn": 19,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            19
+          ],
+          [
+            "Soulja",
+            31
+          ],
+          [
+            "Boy.",
+            39
+          ],
+          [
+            "Crank",
+            64
+          ],
+          [
+            "That",
+            75
+          ],
+          [
+            "was",
+            80
+          ],
+          [
+            "number",
+            86
+          ],
+          [
+            "one",
+            95
+          ],
+          [
+            "for",
+            105
+          ],
+          [
+            "seven",
+            112
+          ],
+          [
+            "weeks.",
+            127
+          ]
+        ]
+      },
+      "claim:31": {
+        "src": "ep/voice/15bc3d0ea3661b2b.wav",
+        "frames": 38,
+        "text": "Is this Method Man?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Method",
+            11
+          ],
+          [
+            "Man?",
+            22
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/fd51314c394a4530.wav",
+        "frames": 170,
+        "text": "Real. Method Man. He named himself after a kung fu movie from 1979.",
+        "turn": 27,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Method",
+            27
+          ],
+          [
+            "Man.",
+            36
+          ],
+          [
+            "He",
+            62
+          ],
+          [
+            "named",
+            67
+          ],
+          [
+            "himself",
+            73
+          ],
+          [
+            "after",
+            83
+          ],
+          [
+            "a",
+            93
+          ],
+          [
+            "kung",
+            98
+          ],
+          [
+            "fu",
+            105
+          ],
+          [
+            "movie",
+            115
+          ],
+          [
+            "from",
+            125
+          ],
+          [
+            "1979.",
+            130
+          ]
+        ]
+      },
+      "claim:32": {
+        "src": "ep/voice/4e0bb4399d21797d.wav",
+        "frames": 41,
+        "text": "Is this Gucci Mane?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Gucci",
+            10
+          ],
+          [
+            "Mane?",
+            21
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/bb685d9b1bf3c5eb.wav",
+        "frames": 168,
+        "text": "Nope. That's MC Hammer. He spent three years in the Navy before any of this.",
+        "turn": 22,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            22
+          ],
+          [
+            "MC",
+            32
+          ],
+          [
+            "Hammer.",
+            43
+          ],
+          [
+            "He",
+            73
+          ],
+          [
+            "spent",
+            78
+          ],
+          [
+            "three",
+            84
+          ],
+          [
+            "years",
+            97
+          ],
+          [
+            "in",
+            109
+          ],
+          [
+            "the",
+            114
+          ],
+          [
+            "Navy",
+            116
+          ],
+          [
+            "before",
+            125
+          ],
+          [
+            "any",
+            135
+          ],
+          [
+            "of",
+            148
+          ],
+          [
+            "this.",
+            153
+          ]
+        ]
+      },
+      "claim:33": {
+        "src": "ep/voice/3d0ac1edd30b978c.wav",
+        "frames": 41,
+        "text": "Is this Lil Baby?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Lil",
+            11
+          ],
+          [
+            "Baby?",
+            22
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/78a93508d8a7964d.wav",
+        "frames": 44,
+        "text": "Yep, Lil Baby.",
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "Lil",
+            19
+          ],
+          [
+            "Baby.",
+            25
+          ]
+        ]
+      },
+      "claim:34": {
+        "src": "ep/voice/028fb721b8660e75.wav",
+        "frames": 44,
+        "text": "Is this Earl Sweatshirt?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Earl",
+            12
+          ],
+          [
+            "Sweatshirt?",
+            20
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/f6265c7d6a8a0d3f.wav",
+        "frames": 105,
+        "text": "Nope, that's Ol' Dirty Bastard, from the Wu-Tang Clan.",
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "that's",
+            19
+          ],
+          [
+            "Ol'",
+            29
+          ],
+          [
+            "Dirty",
+            37
+          ],
+          [
+            "Bastard,",
+            46
+          ],
+          [
+            "from",
+            63
+          ],
+          [
+            "the",
+            72
+          ],
+          [
+            "Wu-Tang",
+            76
+          ],
+          [
+            "Clan.",
+            89
+          ]
+        ]
+      },
+      "claim:35": {
+        "src": "ep/voice/13c08bb49e2728e8.wav",
+        "frames": 36,
+        "text": "Is this Mase?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Mase?",
+            13
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/010452f7d1af86ce.wav",
+        "frames": 145,
+        "text": "Fake. That's Skepta. His album Konnichiwa won the Mercury Prize.",
+        "turn": 22,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            22
+          ],
+          [
+            "Skepta.",
+            34
+          ],
+          [
+            "His",
+            63
+          ],
+          [
+            "album",
+            67
+          ],
+          [
+            "Konnichiwa",
+            76
+          ],
+          [
+            "won",
+            100
+          ],
+          [
+            "the",
+            109
+          ],
+          [
+            "Mercury",
+            113
+          ],
+          [
+            "Prize.",
+            122
+          ]
+        ]
+      },
+      "claim:36": {
+        "src": "ep/voice/d2de6228ef309f23.wav",
+        "frames": 34,
+        "text": "Is this Doechii?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Doechii?",
+            10
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/fc8946cda4090755.wav",
+        "frames": 48,
+        "text": "Nope. That's Eve.",
+        "turn": 25,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            25
+          ],
+          [
+            "Eve.",
+            34
+          ]
+        ]
+      },
+      "claim:37": {
+        "src": "ep/voice/a39bec840b28622f.wav",
+        "frames": 39,
+        "text": "Is this DaBaby?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "DaBaby?",
+            14
+          ]
+        ]
+      },
+      "answer:37": {
+        "src": "ep/voice/8525be3cac40366a.wav",
+        "frames": 51,
+        "text": "Real. {DaBaby|Da Baby}.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "DaBaby.",
+            17
+          ]
+        ]
+      },
+      "claim:38": {
+        "src": "ep/voice/957e50e38b56343f.wav",
+        "frames": 48,
+        "text": "Is this Lupe Fiasco?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Lupe",
+            10
+          ],
+          [
+            "Fiasco?",
+            23
+          ]
+        ]
+      },
+      "answer:38": {
+        "src": "ep/voice/6a607943cff16b48.wav",
+        "frames": 159,
+        "text": "Yep, {Lupe Fiasco|Loo-pay Fiasco}. Funny thing, he didn't even like hip-hop at first.",
+        "turn": 68,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "Lupe",
+            23
+          ],
+          [
+            "Fiasco.",
+            33
+          ],
+          [
+            "Funny",
+            68
+          ],
+          [
+            "thing,",
+            78
+          ],
+          [
+            "he",
+            103
+          ],
+          [
+            "didn't",
+            106
+          ],
+          [
+            "even",
+            113
+          ],
+          [
+            "like",
+            116
+          ],
+          [
+            "hip-hop",
+            126
+          ],
+          [
+            "at",
+            139
+          ],
+          [
+            "first.",
+            143
+          ]
+        ]
+      },
+      "claim:39": {
+        "src": "ep/voice/110448145b48d252.wav",
+        "frames": 47,
+        "text": "Is this Chance the Rapper?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Chance",
+            11
+          ],
+          [
+            "the",
+            22
+          ],
+          [
+            "Rapper?",
+            29
+          ]
+        ]
+      },
+      "answer:39": {
+        "src": "ep/voice/9978a6b055737355.wav",
+        "frames": 219,
+        "text": "Real. Chance the Rapper. Coloring Book was the first streaming-only album to win a Grammy for Best Rap Album.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Chance",
+            23
+          ],
+          [
+            "the",
+            32
+          ],
+          [
+            "Rapper.",
+            39
+          ],
+          [
+            "Coloring",
+            65
+          ],
+          [
+            "Book",
+            80
+          ],
+          [
+            "was",
+            86
+          ],
+          [
+            "the",
+            93
+          ],
+          [
+            "first",
+            97
+          ],
+          [
+            "streaming-only",
+            109
+          ],
+          [
+            "album",
+            137
+          ],
+          [
+            "to",
+            148
+          ],
+          [
+            "win",
+            157
+          ],
+          [
+            "a",
+            161
+          ],
+          [
+            "Grammy",
+            164
+          ],
+          [
+            "for",
+            174
+          ],
+          [
+            "Best",
+            182
+          ],
+          [
+            "Rap",
+            193
+          ],
+          [
+            "Album.",
+            203
+          ]
+        ]
+      },
+      "claim:40": {
+        "src": "ep/voice/0e74ab4899a07192.wav",
+        "frames": 36,
+        "text": "Is this Gunna?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Gunna?",
+            13
+          ]
+        ]
+      },
+      "answer:40": {
+        "src": "ep/voice/26bcf401519f6c03.wav",
+        "frames": 47,
+        "text": "Nope, that's Logic.",
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "that's",
+            19
+          ],
+          [
+            "Logic.",
+            28
+          ]
+        ]
+      },
+      "claim:41": {
+        "src": "ep/voice/043e2f4f164dc954.wav",
+        "frames": 29,
+        "text": "Is this Dave?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Dave?",
+            11
+          ]
+        ]
+      },
+      "answer:41": {
+        "src": "ep/voice/0146e34462a3ff71.wav",
+        "frames": 48,
+        "text": "Real. That's Dave.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "That's",
+            23
+          ],
+          [
+            "Dave.",
+            35
+          ]
+        ]
+      },
+      "claim:42": {
+        "src": "ep/voice/e2ab500e5ee821fd.wav",
+        "frames": 35,
+        "text": "Is this Skepta?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Skepta?",
+            12
+          ]
+        ]
+      },
+      "answer:42": {
+        "src": "ep/voice/055ffebcf8914c10.wav",
+        "frames": 134,
+        "text": "Nope. Meek Mill. He started out as a battle rapper, in Philly.",
+        "turn": 26,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "Meek",
+            26
+          ],
+          [
+            "Mill.",
+            32
+          ],
+          [
+            "He",
+            57
+          ],
+          [
+            "started",
+            61
+          ],
+          [
+            "out",
+            69
+          ],
+          [
+            "as",
+            75
+          ],
+          [
+            "a",
+            80
+          ],
+          [
+            "battle",
+            83
+          ],
+          [
+            "rapper,",
+            95
+          ],
+          [
+            "in",
+            104
+          ],
+          [
+            "Philly.",
+            116
+          ]
+        ]
+      },
+      "claim:43": {
+        "src": "ep/voice/885b6b868eccb791.wav",
+        "frames": 41,
+        "text": "Is this Lil Yachty?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Lil",
+            11
+          ],
+          [
+            "Yachty?",
+            23
+          ]
+        ]
+      },
+      "answer:43": {
+        "src": "ep/voice/7e2d59cf4c047108.wav",
+        "frames": 165,
+        "text": "Real. Lil Yachty. And he's signed to the WWE now, as a wrestling manager.",
+        "turn": 29,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Lil",
+            29
+          ],
+          [
+            "Yachty.",
+            32
+          ],
+          [
+            "And",
+            62
+          ],
+          [
+            "he's",
+            67
+          ],
+          [
+            "signed",
+            74
+          ],
+          [
+            "to",
+            79
+          ],
+          [
+            "the",
+            83
+          ],
+          [
+            "WWE",
+            86
+          ],
+          [
+            "now,",
+            100
+          ],
+          [
+            "as",
+            115
+          ],
+          [
+            "a",
+            128
+          ],
+          [
+            "wrestling",
+            132
+          ],
+          [
+            "manager.",
+            140
+          ]
+        ]
+      },
+      "claim:44": {
+        "src": "ep/voice/043e2f4f164dc954.wav",
+        "frames": 29,
+        "text": "Is this Dave?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Dave?",
+            11
+          ]
+        ]
+      },
+      "answer:44": {
+        "src": "ep/voice/db42ebdad7879765.wav",
+        "frames": 51,
+        "text": "Fake. Trippie Redd.",
+        "turn": 19,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "Trippie",
+            19
+          ],
+          [
+            "Redd.",
+            34
+          ]
+        ]
+      },
+      "claim:45": {
+        "src": "ep/voice/bad48d11dcad13d2.wav",
+        "frames": 35,
+        "text": "Is this Jeezy?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Jeezy?",
+            13
+          ]
+        ]
+      },
+      "answer:45": {
+        "src": "ep/voice/0847fd4e48da9719.wav",
+        "frames": 47,
+        "text": "Yep, that's {Jeezy|Jee-zee}.",
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "that's",
+            19
+          ],
+          [
+            "Jeezy.",
+            27
+          ]
+        ]
+      },
+      "claim:46": {
+        "src": "ep/voice/8cd8def38141c261.wav",
+        "frames": 49,
+        "text": "Is this Ghostface Killah?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Ghostface",
+            11
+          ],
+          [
+            "Killah?",
+            29
+          ]
+        ]
+      },
+      "answer:46": {
+        "src": "ep/voice/07a8089deb8db57c.wav",
+        "frames": 66,
+        "text": "Real. Ghostface Killah.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Ghostface",
+            23
+          ],
+          [
+            "Killah.",
+            46
+          ]
+        ]
+      },
+      "claim:47": {
+        "src": "ep/voice/fdc6c72ee22cba59.wav",
+        "frames": 51,
+        "text": "Is this {Anuel AA|Anuel Double A}?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Anuel",
+            13
+          ],
+          [
+            "AA?",
+            28
+          ]
+        ]
+      },
+      "answer:47": {
+        "src": "ep/voice/4958207e970d3320.wav",
+        "frames": 174,
+        "text": "Nope, I lied. That's Lil Dicky. And his TV show, Dave, is based on his own life.",
+        "turn": 44,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "I",
+            20
+          ],
+          [
+            "lied.",
+            23
+          ],
+          [
+            "That's",
+            44
+          ],
+          [
+            "Lil",
+            52
+          ],
+          [
+            "Dicky.",
+            58
+          ],
+          [
+            "And",
+            86
+          ],
+          [
+            "his",
+            91
+          ],
+          [
+            "TV",
+            94
+          ],
+          [
+            "show,",
+            101
+          ],
+          [
+            "Dave,",
+            110
+          ],
+          [
+            "is",
+            122
+          ],
+          [
+            "based",
+            134
+          ],
+          [
+            "on",
+            140
+          ],
+          [
+            "his",
+            146
+          ],
+          [
+            "own",
+            151
+          ],
+          [
+            "life.",
+            159
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/accdbb63f54c9ce8.wav",
+        "frames": 272,
+        "text": "And that's all 48. A perfect score was 103. So, how many times did I fool you? Tell me your score in the comments.",
+        "turn": 58,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            7
+          ],
+          [
+            "all",
+            19
+          ],
+          [
+            "48.",
+            26
+          ],
+          [
+            "A",
+            58
+          ],
+          [
+            "perfect",
+            62
+          ],
+          [
+            "score",
+            74
+          ],
+          [
+            "was",
+            86
+          ],
+          [
+            "103.",
+            97
+          ],
+          [
+            "So,",
+            145
+          ],
+          [
+            "how",
+            166
+          ],
+          [
+            "many",
+            172
+          ],
+          [
+            "times",
+            176
+          ],
+          [
+            "did",
+            185
+          ],
+          [
+            "I",
+            191
+          ],
+          [
+            "fool",
+            194
+          ],
+          [
+            "you?",
+            201
+          ],
+          [
+            "Tell",
+            223
+          ],
+          [
+            "me",
+            228
+          ],
+          [
+            "your",
+            232
+          ],
+          [
+            "score",
+            237
+          ],
+          [
+            "in",
+            245
+          ],
+          [
+            "the",
+            250
+          ],
+          [
+            "comments.",
+            252
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/6bfad1c9de90e5f9.wav",
+        "frames": 185,
+        "text": "Tomorrow's Christmas, and there's a brand new quiz waiting under the tree. Subscribe, and I'll see you then.",
+        "turn": 100,
+        "words": [
+          [
+            "Tomorrow's",
+            0
+          ],
+          [
+            "Christmas,",
+            15
+          ],
+          [
+            "and",
+            26
+          ],
+          [
+            "there's",
+            44
+          ],
+          [
+            "a",
+            50
+          ],
+          [
+            "brand",
+            53
+          ],
+          [
+            "new",
+            62
+          ],
+          [
+            "quiz",
+            70
+          ],
+          [
+            "waiting",
+            81
+          ],
+          [
+            "under",
+            92
+          ],
+          [
+            "the",
+            100
+          ],
+          [
+            "tree.",
+            104
+          ],
+          [
+            "Subscribe,",
+            128
+          ],
+          [
+            "and",
+            138
+          ],
+          [
+            "I'll",
+            157
+          ],
+          [
+            "see",
+            162
+          ],
+          [
+            "you",
+            167
+          ],
+          [
+            "then.",
+            172
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/1ccbe5e98939d5bd.wav",
+        "frames": 42,
+        "text": "Real, or fake?",
+        "words": [
+          [
+            "Real,",
+            0
+          ],
+          [
+            "or",
+            11
+          ],
+          [
+            "fake?",
+            25
+          ]
+        ]
+      },
+      "mini:claim:0": {
+        "src": "ep/voice/8e2faf854c947cab.wav",
+        "frames": 36,
+        "text": "Is this Doja Cat?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Doja",
+            10
+          ],
+          [
+            "Cat?",
+            22
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/8c57f45c2e85d8d5.wav",
+        "frames": 48,
+        "text": "Yep, that's Doja Cat.",
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "that's",
+            20
+          ],
+          [
+            "Doja",
+            28
+          ],
+          [
+            "Cat.",
+            35
+          ]
+        ]
+      },
+      "mini:claim:1": {
+        "src": "ep/voice/f16e0c24860c30c3.wav",
+        "frames": 37,
+        "text": "Is this Ice Cube?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Ice",
+            12
+          ],
+          [
+            "Cube?",
+            21
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/90adc334e108befe.wav",
+        "frames": 59,
+        "text": "Nope. That's 50 Cent.",
+        "turn": 20,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            20
+          ],
+          [
+            "50",
+            30
+          ],
+          [
+            "Cent.",
+            38
+          ]
+        ]
+      },
+      "mini:claim:2": {
+        "src": "ep/voice/4c96823a620d90b8.wav",
+        "frames": 47,
+        "text": "Is this Tyler, the Creator?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Tyler,",
+            10
+          ],
+          [
+            "the",
+            22
+          ],
+          [
+            "Creator?",
+            28
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/ea2f5b476d910109.wav",
+        "frames": 53,
+        "text": "Fake. It's {Juice WRLD|Juice World}.",
+        "turn": 21,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "It's",
+            21
+          ],
+          [
+            "Juice",
+            28
+          ],
+          [
+            "WRLD.",
+            35
+          ]
+        ]
+      },
+      "mini:claim:3": {
+        "src": "ep/voice/b7a07586a4de47a3.wav",
+        "frames": 36,
+        "text": "Is this Mac Miller?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Mac",
+            11
+          ],
+          [
+            "Miller?",
+            19
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/e2b4ae7c35755574.wav",
+        "frames": 54,
+        "text": "Real. Mac Miller.",
+        "turn": 28,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Mac",
+            20
+          ],
+          [
+            "Miller.",
+            37
+          ]
+        ]
+      },
+      "mini:claim:4": {
+        "src": "ep/voice/6a2857f9597678a1.wav",
+        "frames": 44,
+        "text": "Is this Playboi Carti?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Playboi",
+            10
+          ],
+          [
+            "Carti?",
+            25
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/b1de8f4f3138d88d.wav",
+        "frames": 64,
+        "text": "Nope, I lied. Fetty Wap.",
+        "turn": 47,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "I",
+            20
+          ],
+          [
+            "lied.",
+            22
+          ],
+          [
+            "Fetty",
+            47
+          ],
+          [
+            "Wap.",
+            53
+          ]
+        ]
+      },
+      "mini:claim:5": {
+        "src": "ep/voice/3d0ac1edd30b978c.wav",
+        "frames": 41,
+        "text": "Is this Lil Baby?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Lil",
+            11
+          ],
+          [
+            "Baby?",
+            22
+          ]
+        ]
+      },
+      "mini:answer:5": {
+        "src": "ep/voice/9b0378c95fd34a4e.wav",
+        "frames": 131,
+        "text": "And that one's real. Lil Baby. How many times did I fool you?",
+        "turn": 46,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that",
+            5
+          ],
+          [
+            "one's",
+            13
+          ],
+          [
+            "real.",
+            22
+          ],
+          [
+            "Lil",
+            46
+          ],
+          [
+            "Baby.",
+            53
+          ],
+          [
+            "How",
+            79
+          ],
+          [
+            "many",
+            84
+          ],
+          [
+            "times",
+            89
+          ],
+          [
+            "did",
+            99
+          ],
+          [
+            "I",
+            104
+          ],
+          [
+            "fool",
+            108
+          ],
+          [
+            "you?",
+            116
+          ]
+        ]
+      },
+      "choices:hook": {
+        "src": "ep/voice/4f36973489865bc1.wav",
+        "frames": 119,
+        "text": "Guess the rapper. A, B, C, or D?",
+        "turn": 23,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "rapper.",
+            15
+          ],
+          [
+            "A,",
+            23
+          ],
+          [
+            "B,",
+            58
+          ],
+          [
+            "C,",
+            78
+          ],
+          [
+            "or",
+            102
+          ],
+          [
+            "D?",
+            103
+          ]
+        ]
+      },
+      "choices:answer:0": {
+        "src": "ep/voice/94b3b8dc8e3b5983.wav",
+        "frames": 56,
+        "text": "A. Pharrell Williams.",
+        "turn": 18,
+        "words": [
+          [
+            "A.",
+            0
+          ],
+          [
+            "Pharrell",
+            18
+          ],
+          [
+            "Williams.",
+            34
+          ]
+        ]
+      },
+      "choices:answer:1": {
+        "src": "ep/voice/b1e223f1c7e7f2c7.wav",
+        "frames": 69,
+        "text": "It's A again. Kendrick Lamar.",
+        "turn": 41,
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "A",
+            8
+          ],
+          [
+            "again.",
+            14
+          ],
+          [
+            "Kendrick",
+            41
+          ],
+          [
+            "Lamar.",
+            50
+          ]
+        ]
+      },
+      "choices:answer:2": {
+        "src": "ep/voice/ac3cc2049ce5a112.wav",
+        "frames": 84,
+        "text": "And A, one more time. Coolio.",
+        "turn": 61,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "A,",
+            7
+          ],
+          [
+            "one",
+            29
+          ],
+          [
+            "more",
+            34
+          ],
+          [
+            "time.",
+            38
+          ],
+          [
+            "Coolio.",
+            61
+          ]
+        ]
+      },
+      "choices:answer:3": {
+        "src": "ep/voice/bfc53cbdcc9732fb.wav",
+        "frames": 51,
+        "text": "D. Busta Rhymes.",
+        "turn": 7,
+        "words": [
+          [
+            "D.",
+            0
+          ],
+          [
+            "Busta",
+            7
+          ],
+          [
+            "Rhymes.",
+            27
+          ]
+        ]
+      },
+      "choices:answer:4": {
+        "src": "ep/voice/fa44168c86c0577f.wav",
+        "frames": 107,
+        "text": "And D, Soulja Boy. How many out of five?",
+        "turn": 41,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "D,",
+            7
+          ],
+          [
+            "Soulja",
+            30
+          ],
+          [
+            "Boy.",
+            41
+          ],
+          [
+            "How",
+            71
+          ],
+          [
+            "many",
+            77
+          ],
+          [
+            "out",
+            83
+          ],
+          [
+            "of",
+            88
+          ],
+          [
+            "five?",
+            91
+          ]
+        ]
+      },
+      "missing-letters:hook": {
+        "src": "ep/voice/0df51c5c9b6b71e9.wav",
+        "frames": 92,
+        "text": "Guess the rapper. Most of the letters are missing.",
+        "turn": 42,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "rapper.",
+            15
+          ],
+          [
+            "Most",
+            42
+          ],
+          [
+            "of",
+            50
+          ],
+          [
+            "the",
+            55
+          ],
+          [
+            "letters",
+            58
+          ],
+          [
+            "are",
+            65
+          ],
+          [
+            "missing.",
+            73
+          ]
+        ]
+      },
+      "missing-letters:answer:0": {
+        "src": "ep/voice/f6c7b6297a685b00.wav",
+        "frames": 20,
+        "text": "Pitbull.",
+        "words": [
+          [
+            "Pitbull.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:1": {
+        "src": "ep/voice/2c7e7a3895b76e33.wav",
+        "frames": 38,
+        "text": "{ASAP Rocky|A-sap Rocky}.",
+        "words": [
+          [
+            "ASAP",
+            0
+          ],
+          [
+            "Rocky.",
+            15
+          ]
+        ]
+      },
+      "missing-letters:answer:2": {
+        "src": "ep/voice/203cc8aeb4e5f6cd.wav",
+        "frames": 30,
+        "text": "Queen Latifah.",
+        "words": [
+          [
+            "Queen",
+            0
+          ],
+          [
+            "Latifah.",
+            6
+          ]
+        ]
+      },
+      "missing-letters:answer:3": {
+        "src": "ep/voice/c79fd9012e2b0fdf.wav",
+        "frames": 32,
+        "text": "Daddy Yankee.",
+        "words": [
+          [
+            "Daddy",
+            0
+          ],
+          [
+            "Yankee.",
+            10
+          ]
+        ]
+      },
+      "missing-letters:answer:4": {
+        "src": "ep/voice/6b4b8939de715d88.wav",
+        "frames": 38,
+        "text": "That's Method Man.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Method",
+            10
+          ],
+          [
+            "Man.",
+            22
+          ]
+        ]
+      },
+      "missing-letters:answer:5": {
+        "src": "ep/voice/68b0ceb7f6b46f11.wav",
+        "frames": 84,
+        "text": "And Wyclef Jean. Did you get all six?",
+        "turn": 46,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Wyclef",
+            8
+          ],
+          [
+            "Jean.",
+            24
+          ],
+          [
+            "Did",
+            46
+          ],
+          [
+            "you",
+            53
+          ],
+          [
+            "get",
+            56
+          ],
+          [
+            "all",
+            61
+          ],
+          [
+            "six?",
+            65
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 10,
+  "score": [
+    "long",
+    "short-mini",
+    "short-choices",
+    "short-missing-letters"
+  ],
+  "scoreBy": "eleven-music"
+}

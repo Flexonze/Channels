@@ -1,0 +1,1271 @@
+{
+  "source": "wiki-image",
+  "from": [
+    "List of football clubs by competitive honours won"
+  ],
+  "built": "2026-12-14",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "real-madrid",
+      "answer": "Real Madrid",
+      "tier": 1,
+      "wiki": "Real Madrid CF",
+      "views": 466131,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/56/Real_Madrid_CF.svg/1280px-Real_Madrid_CF.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.744
+    },
+    {
+      "id": "barcelona",
+      "answer": "Barcelona",
+      "tier": 1,
+      "wiki": "FC Barcelona",
+      "views": 403356,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/1280px-FC_Barcelona_%28crest%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.986
+    },
+    {
+      "id": "tottenham-hotspur",
+      "answer": "Tottenham Hotspur",
+      "tier": 1,
+      "wiki": "Tottenham Hotspur F.C.",
+      "views": 273194,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b4/Tottenham_Hotspur.svg/1280px-Tottenham_Hotspur.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.487
+    },
+    {
+      "id": "ac-milan",
+      "answer": "AC Milan",
+      "tier": 1,
+      "wiki": "AC Milan",
+      "views": 232460,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Logo_of_AC_Milan.svg/1280px-Logo_of_AC_Milan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.638
+    },
+    {
+      "id": "juventus",
+      "answer": "Juventus",
+      "tier": 1,
+      "wiki": "Juventus FC",
+      "views": 181319,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg/1280px-Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.633
+    },
+    {
+      "id": "inter-milan",
+      "answer": "Inter Milan",
+      "tier": 1,
+      "wiki": "Inter Milan",
+      "views": 177076,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/FC_Internazionale_Milano_2021.svg/1280px-FC_Internazionale_Milano_2021.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "borussia-dortmund",
+      "answer": "Borussia Dortmund",
+      "tier": 1,
+      "wiki": "Borussia Dortmund",
+      "views": 165147,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/1280px-Borussia_Dortmund_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "leeds-united",
+      "answer": "Leeds United",
+      "tier": 1,
+      "wiki": "Leeds United F.C.",
+      "views": 152645,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/54/Leeds_United_F.C._logo.svg/1280px-Leeds_United_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.804
+    },
+    {
+      "id": "atletico-madrid",
+      "answer": "Atlético Madrid",
+      "tier": 1,
+      "wiki": "Atlético Madrid",
+      "views": 143177,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f9/Atletico_Madrid_Logo_2024.svg/1280px-Atletico_Madrid_Logo_2024.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.779
+    },
+    {
+      "id": "roma",
+      "answer": "Roma",
+      "tier": 1,
+      "wiki": "AS Roma",
+      "views": 139053,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f7/AS_Roma_logo_%282017%29.svg/1280px-AS_Roma_logo_%282017%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.772
+    },
+    {
+      "id": "real-betis",
+      "answer": "Real Betis",
+      "tier": 1,
+      "wiki": "Real Betis",
+      "views": 123116,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2f/Real_Betis_2022_logo.svg/1280px-Real_Betis_2022_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.174
+    },
+    {
+      "id": "sporting-cp",
+      "answer": "Sporting CP",
+      "tier": 1,
+      "wiki": "Sporting CP",
+      "views": 121649,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/97/Sporting_Clube_de_Portugal_logo_%282026%29.svg/1280px-Sporting_Clube_de_Portugal_logo_%282026%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.719
+    },
+    {
+      "id": "trabzonspor",
+      "answer": "Trabzonspor",
+      "tier": 1,
+      "wiki": "Trabzonspor",
+      "views": 120116,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/de/Trabzonspor_Amblem.svg/1280px-Trabzonspor_Amblem.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.595
+    },
+    {
+      "id": "hull-city",
+      "answer": "Hull City",
+      "tier": 1,
+      "wiki": "Hull City A.F.C.",
+      "views": 114654,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/54/Hull_City_A.F.C._logo.svg/1280px-Hull_City_A.F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.79
+    },
+    {
+      "id": "napoli",
+      "answer": "Napoli",
+      "tier": 1,
+      "wiki": "SSC Napoli",
+      "views": 113295,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/SSC_Napoli_2025_%28white_and_azure%29.svg/1280px-SSC_Napoli_2025_%28white_and_azure%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "galatasaray",
+      "answer": "Galatasaray",
+      "tier": 1,
+      "wiki": "Galatasaray S.K. (football)",
+      "views": 112852,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Galatasaray_S.K._Logo_2026_5-stars.svg/1280px-Galatasaray_S.K._Logo_2026_5-stars.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.805
+    },
+    {
+      "id": "fulham",
+      "answer": "Fulham",
+      "tier": 1,
+      "wiki": "Fulham F.C.",
+      "views": 107270,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/eb/Fulham_FC_%28shield%29.svg/1280px-Fulham_FC_%28shield%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75
+    },
+    {
+      "id": "wolves",
+      "answer": "Wolves",
+      "tier": 1,
+      "wiki": "Wolverhampton Wanderers F.C.",
+      "views": 100285,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c9/Wolverhampton_Wanderers_FC_crest.svg/1280px-Wolverhampton_Wanderers_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.156
+    },
+    {
+      "id": "villarreal",
+      "answer": "Villarreal",
+      "tier": 1,
+      "wiki": "Villarreal CF",
+      "views": 94917,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b9/Villarreal_CF_logo-en.svg/1280px-Villarreal_CF_logo-en.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.802
+    },
+    {
+      "id": "boca-juniors",
+      "answer": "Boca Juniors",
+      "tier": 1,
+      "wiki": "Boca Juniors",
+      "views": 94575,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Boca_Juniors_logo18.svg/1280px-Boca_Juniors_logo18.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.844
+    },
+    {
+      "id": "benfica",
+      "answer": "Benfica",
+      "tier": 1,
+      "wiki": "S.L. Benfica",
+      "views": 90065,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a2/SL_Benfica_logo.svg/1280px-SL_Benfica_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.049
+    },
+    {
+      "id": "porto",
+      "answer": "Porto",
+      "tier": 1,
+      "wiki": "FC Porto",
+      "views": 89520,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f1/FC_Porto.svg/1280px-FC_Porto.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75
+    },
+    {
+      "id": "al-hilal",
+      "answer": "Al Hilal",
+      "tier": 1,
+      "wiki": "Al Hilal SFC",
+      "views": 88807,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Al_Hilal_SFC_Logo.svg/1280px-Al_Hilal_SFC_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.773
+    },
+    {
+      "id": "monaco",
+      "answer": "Monaco",
+      "tier": 1,
+      "wiki": "AS Monaco FC",
+      "views": 87613,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cf/LogoASMonacoFC2021.svg/1280px-LogoASMonacoFC2021.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.577
+    },
+    {
+      "id": "besiktas",
+      "answer": "Beşiktaş",
+      "tier": 1,
+      "wiki": "Beşiktaş J.K.",
+      "views": 83993,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/BesiktasJK-Logo.svg/1280px-BesiktasJK-Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.605
+    },
+    {
+      "id": "sheffield-wednesday",
+      "answer": "Sheffield Wednesday",
+      "tier": 1,
+      "wiki": "Sheffield Wednesday F.C.",
+      "views": 82359,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b8/Sheffield_Wednesday_FC_2026_crest.svg/1280px-Sheffield_Wednesday_FC_2026_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.857
+    },
+    {
+      "id": "celta-vigo",
+      "answer": "Celta Vigo",
+      "tier": 1,
+      "wiki": "RC Celta de Vigo",
+      "views": 79310,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/RC_Celta_de_Vigo_logo.svg/1280px-RC_Celta_de_Vigo_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.564
+    },
+    {
+      "id": "real-sociedad",
+      "answer": "Real Sociedad",
+      "tier": 1,
+      "wiki": "Real Sociedad",
+      "views": 77819,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f1/Real_Sociedad_logo.svg/1280px-Real_Sociedad_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.887
+    },
+    {
+      "id": "marseille",
+      "answer": "Marseille",
+      "tier": 1,
+      "wiki": "Olympique de Marseille",
+      "views": 74515,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Olympique_de_Marseille_2026_logo.svg/1280px-Olympique_de_Marseille_2026_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "lyon",
+      "answer": "Lyon",
+      "tier": 1,
+      "wiki": "Olympique Lyonnais",
+      "views": 73667,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1c/Olympique_Lyonnais_logo.svg/1280px-Olympique_Lyonnais_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.859
+    },
+    {
+      "id": "santos",
+      "answer": "Santos",
+      "tier": 1,
+      "wiki": "Santos FC",
+      "views": 71254,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Santos_Futebol_Clube_logo_%28with_stars_and_crown%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.804
+    },
+    {
+      "id": "lille",
+      "answer": "Lille",
+      "tier": 1,
+      "wiki": "Lille OSC",
+      "views": 70372,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3f/Lille_OSC_2018_logo.svg/1280px-Lille_OSC_2018_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.052
+    },
+    {
+      "id": "bolton-wanderers",
+      "answer": "Bolton Wanderers",
+      "tier": 1,
+      "wiki": "Bolton Wanderers F.C.",
+      "views": 68056,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/82/Bolton_Wanderers_FC_logo.svg/1280px-Bolton_Wanderers_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.927
+    },
+    {
+      "id": "derby-county",
+      "answer": "Derby County",
+      "tier": 1,
+      "wiki": "Derby County F.C.",
+      "views": 65527,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/Derby_County_crest.svg/1280px-Derby_County_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.491
+    },
+    {
+      "id": "fiorentina",
+      "answer": "Fiorentina",
+      "tier": 1,
+      "wiki": "ACF Fiorentina",
+      "views": 65161,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg/1280px-ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "sevilla",
+      "answer": "Sevilla",
+      "tier": 1,
+      "wiki": "Sevilla FC",
+      "views": 64028,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/Sevilla_FC_logo.svg/1280px-Sevilla_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.82
+    },
+    {
+      "id": "preston-north-end",
+      "answer": "Preston North End",
+      "tier": 1,
+      "wiki": "Preston North End F.C.",
+      "views": 62938,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/82/Preston_North_End_FC.svg/1280px-Preston_North_End_FC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.087
+    },
+    {
+      "id": "flamengo",
+      "answer": "Flamengo",
+      "tier": 1,
+      "wiki": "CR Flamengo",
+      "views": 62177,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Clube_de_Regatas_do_Flamengo_logo.svg/1280px-Clube_de_Regatas_do_Flamengo_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.81
+    },
+    {
+      "id": "norwich-city",
+      "answer": "Norwich City",
+      "tier": 1,
+      "wiki": "Norwich City F.C.",
+      "views": 61382,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/17/Norwich_City_FC_logo.svg/1280px-Norwich_City_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.884
+    },
+    {
+      "id": "panathinaikos",
+      "answer": "Panathinaikos",
+      "tier": 1,
+      "wiki": "Panathinaikos F.C.",
+      "views": 58804,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/84/Panathinaikos_F.C._logo.svg/1280px-Panathinaikos_F.C._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "river-plate",
+      "answer": "River Plate",
+      "tier": 1,
+      "wiki": "Club Atlético River Plate",
+      "views": 55892,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Club_Atl%C3%A9tico_River_Plate_logo.svg/1280px-Club_Atl%C3%A9tico_River_Plate_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.807
+    },
+    {
+      "id": "borussia-monchengladbach",
+      "answer": "Borussia Mönchengladbach",
+      "tier": 1,
+      "wiki": "Borussia Mönchengladbach",
+      "views": 55456,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Borussia_M%C3%B6nchengladbach_logo.svg/1280px-Borussia_M%C3%B6nchengladbach_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.627
+    },
+    {
+      "id": "estudiantes",
+      "answer": "Estudiantes",
+      "tier": 2,
+      "wiki": "Estudiantes de La Plata",
+      "views": 55158,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Estudiantes_de_la_Plata_crest_%282025%29_cropped.svg/1280px-Estudiantes_de_la_Plata_crest_%282025%29_cropped.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.617
+    },
+    {
+      "id": "club-america",
+      "answer": "Club América",
+      "tier": 2,
+      "wiki": "Club América",
+      "views": 54280,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c1/Club_Am%C3%A9rica_crest.svg/1280px-Club_Am%C3%A9rica_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "strasbourg",
+      "answer": "Strasbourg",
+      "tier": 2,
+      "wiki": "RC Strasbourg Alsace",
+      "views": 54146,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/Racing_Club_de_Strasbourg_logo.svg/1280px-Racing_Club_de_Strasbourg_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "red-star-belgrade",
+      "answer": "Red Star Belgrade",
+      "tier": 2,
+      "wiki": "Red Star Belgrade",
+      "views": 53051,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c2/Red_Star_Belgrade_crest.svg/1280px-Red_Star_Belgrade_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.64
+    },
+    {
+      "id": "hamburger-sv",
+      "answer": "Hamburger SV",
+      "tier": 2,
+      "wiki": "Hamburger SV",
+      "views": 51158,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hamburger_SV_logo.svg/1280px-Hamburger_SV_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.351
+    },
+    {
+      "id": "lafc",
+      "answer": "LAFC",
+      "tier": 2,
+      "wiki": "Los Angeles FC",
+      "views": 49206,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Los_Angeles_Football_Club.svg/1280px-Los_Angeles_Football_Club.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.734
+    },
+    {
+      "id": "monterrey",
+      "answer": "Monterrey",
+      "tier": 2,
+      "wiki": "C.F. Monterrey",
+      "views": 46746,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Club_de_F%C3%BAtbol_Monterrey_logo.svg/1280px-Club_de_F%C3%BAtbol_Monterrey_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.854
+    },
+    {
+      "id": "aberdeen",
+      "answer": "Aberdeen",
+      "tier": 2,
+      "wiki": "Aberdeen F.C.",
+      "views": 45115,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fb/Aberdeen_FC_stars_crest.svg/1280px-Aberdeen_FC_stars_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.768
+    },
+    {
+      "id": "bristol-city",
+      "answer": "Bristol City",
+      "tier": 2,
+      "wiki": "Bristol City F.C.",
+      "views": 44949,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f5/Bristol_City_crest.svg/1280px-Bristol_City_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "eintracht-frankfurt",
+      "answer": "Eintracht Frankfurt",
+      "tier": 2,
+      "wiki": "Eintracht Frankfurt",
+      "views": 44792,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7e/Eintracht_Frankfurt_crest.svg/1280px-Eintracht_Frankfurt_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "newell-s-old-boys",
+      "answer": "Newell's Old Boys",
+      "tier": 2,
+      "wiki": "Newell's Old Boys",
+      "views": 44589,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Escudo_del_Club_Atl%C3%A9tico_Newell%27s_Old_Boys_de_Rosario.svg/1280px-Escudo_del_Club_Atl%C3%A9tico_Newell%27s_Old_Boys_de_Rosario.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.813
+    },
+    {
+      "id": "atletico-mineiro",
+      "answer": "Atlético Mineiro",
+      "tier": 2,
+      "wiki": "Clube Atlético Mineiro",
+      "views": 42983,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Clube_Atl%C3%A9tico_Mineiro_logo.svg/1280px-Clube_Atl%C3%A9tico_Mineiro_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.672
+    },
+    {
+      "id": "cruz-azul",
+      "answer": "Cruz Azul",
+      "tier": 2,
+      "wiki": "Cruz Azul",
+      "views": 41019,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Club_de_F%C3%BAtbol_Cruz_Azul_logo.svg/1280px-Club_de_F%C3%BAtbol_Cruz_Azul_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "new-england-revolution",
+      "answer": "New England Revolution",
+      "tier": 2,
+      "wiki": "New England Revolution",
+      "views": 40472,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Logo_of_New_England_Revolution_%282021%29.svg/1280px-Logo_of_New_England_Revolution_%282021%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "fluminense",
+      "answer": "Fluminense",
+      "tier": 2,
+      "wiki": "Fluminense FC",
+      "views": 40132,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Fluminense_Football_Club.svg/1280px-Fluminense_Football_Club.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.865
+    },
+    {
+      "id": "werder-bremen",
+      "answer": "Werder Bremen",
+      "tier": 2,
+      "wiki": "SV Werder Bremen",
+      "views": 39551,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/SV-Werder-Bremen-Logo.svg/1280px-SV-Werder-Bremen-Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667
+    },
+    {
+      "id": "rayo-vallecano",
+      "answer": "Rayo Vallecano",
+      "tier": 2,
+      "wiki": "Rayo Vallecano",
+      "views": 39457,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d8/Rayo_Vallecano_logo.svg/1280px-Rayo_Vallecano_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.125
+    },
+    {
+      "id": "vasco-da-gama",
+      "answer": "Vasco da Gama",
+      "tier": 2,
+      "wiki": "CR Vasco da Gama",
+      "views": 39356,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a5/Club_de_Regatas_Vasco_da_Gama_logo_%282021%29.svg/1280px-Club_de_Regatas_Vasco_da_Gama_logo_%282021%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.789
+    },
+    {
+      "id": "la-galaxy",
+      "answer": "LA Galaxy",
+      "tier": 2,
+      "wiki": "LA Galaxy",
+      "views": 38895,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/LA_Galaxy_logo_%282026%29.svg/1280px-LA_Galaxy_logo_%282026%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.791
+    },
+    {
+      "id": "nashville-sc",
+      "answer": "Nashville SC",
+      "tier": 2,
+      "wiki": "Nashville SC",
+      "views": 38719,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Nashville_SC_logo%2C_2020.svg/1280px-Nashville_SC_logo%2C_2020.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.698
+    },
+    {
+      "id": "bologna",
+      "answer": "Bologna",
+      "tier": 2,
+      "wiki": "Bologna FC 1909",
+      "views": 36653,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Bologna_F.C._1909_logo.svg/1280px-Bologna_F.C._1909_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.652
+    },
+    {
+      "id": "wolfsburg",
+      "answer": "Wolfsburg",
+      "tier": 2,
+      "wiki": "VfL Wolfsburg",
+      "views": 36171,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/1280px-VfL_Wolfsburg_logo_2026.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "botafogo",
+      "answer": "Botafogo",
+      "tier": 2,
+      "wiki": "Botafogo FR",
+      "views": 35954,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Botafogo_de_Futebol_e_Regatas_logo.svg/1280px-Botafogo_de_Futebol_e_Regatas_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.887
+    },
+    {
+      "id": "anderlecht",
+      "answer": "Anderlecht",
+      "tier": 2,
+      "wiki": "RSC Anderlecht",
+      "views": 35656,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/77/R.S.C._Anderlecht.svg/1280px-R.S.C._Anderlecht.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.807
+    },
+    {
+      "id": "chapecoense",
+      "answer": "Chapecoense",
+      "tier": 2,
+      "wiki": "Associação Chapecoense de Futebol",
+      "views": 34796,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Logo_Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol.svg/1280px-Logo_Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.833
+    },
+    {
+      "id": "st-louis-city",
+      "answer": "St. Louis City",
+      "tier": 2,
+      "wiki": "St. Louis City SC",
+      "views": 33665,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Logo_of_St._Louis_City_SC.svg/1280px-Logo_of_St._Louis_City_SC.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.768
+    },
+    {
+      "id": "atletico-nacional",
+      "answer": "Atlético Nacional",
+      "tier": 2,
+      "wiki": "Atlético Nacional",
+      "views": 32753,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Atletico_Nacional_Logo.svg/1280px-Atletico_Nacional_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.691
+    },
+    {
+      "id": "levski-sofia",
+      "answer": "Levski Sofia",
+      "tier": 2,
+      "wiki": "PFC Levski Sofia",
+      "views": 31583,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e6/Levski_Sofia_crest_%282026%29.svg/1280px-Levski_Sofia_crest_%282026%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "independiente",
+      "answer": "Independiente",
+      "tier": 2,
+      "wiki": "Club Atlético Independiente",
+      "views": 31393,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Escudo_del_Club_Atl%C3%A9tico_Independiente.svg/1280px-Escudo_del_Club_Atl%C3%A9tico_Independiente.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.95
+    },
+    {
+      "id": "sao-paulo",
+      "answer": "São Paulo",
+      "tier": 2,
+      "wiki": "São Paulo FC",
+      "views": 31286,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/S%C3%A3o_Paulo_Futebol_Clube_logo_%282022%29.svg/1280px-S%C3%A3o_Paulo_Futebol_Clube_logo_%282022%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "levante",
+      "answer": "Levante",
+      "tier": 2,
+      "wiki": "Levante UD",
+      "views": 30293,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/Levante_Uni%C3%B3n_Deportiva%2C_S.A.D._logo.svg/1280px-Levante_Uni%C3%B3n_Deportiva%2C_S.A.D._logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.822
+    },
+    {
+      "id": "al-ahly",
+      "answer": "Al Ahly",
+      "tier": 2,
+      "wiki": "Al Ahly SC",
+      "views": 29550,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/70/Al_Ahly_SC_logo.svg/1280px-Al_Ahly_SC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.751
+    },
+    {
+      "id": "real-oviedo",
+      "answer": "Real Oviedo",
+      "tier": 2,
+      "wiki": "Real Oviedo",
+      "views": 28817,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6e/Real_Oviedo_logo.svg/1280px-Real_Oviedo_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.441
+    },
+    {
+      "id": "auxerre",
+      "answer": "Auxerre",
+      "tier": 2,
+      "wiki": "AJ Auxerre",
+      "views": 27918,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/51/AJAuxerreLogo.svg/1280px-AJAuxerreLogo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.792
+    },
+    {
+      "id": "melbourne-victory",
+      "answer": "Melbourne Victory",
+      "tier": 2,
+      "wiki": "Melbourne Victory FC",
+      "views": 27512,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/95/Melbourne_Victory.svg/1280px-Melbourne_Victory.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.835
+    },
+    {
+      "id": "seattle-sounders",
+      "answer": "Seattle Sounders",
+      "tier": 2,
+      "wiki": "Seattle Sounders FC",
+      "views": 27313,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/84/Seattle_Sounders_logo.svg/1280px-Seattle_Sounders_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.83
+    },
+    {
+      "id": "pumas-unam",
+      "answer": "Pumas UNAM",
+      "tier": 2,
+      "wiki": "Pumas UNAM",
+      "views": 26894,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b7/Club_Universidad_Nacional_logo.svg/1280px-Club_Universidad_Nacional_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.064
+    },
+    {
+      "id": "toulouse",
+      "answer": "Toulouse",
+      "tier": 2,
+      "wiki": "Toulouse FC",
+      "views": 26183,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/63/Toulouse_FC_2018_logo.svg/1280px-Toulouse_FC_2018_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "kaiserslautern",
+      "answer": "Kaiserslautern",
+      "tier": 2,
+      "wiki": "1. FC Kaiserslautern",
+      "views": 26025,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Logo_1_FC_Kaiserslautern.svg/1280px-Logo_1_FC_Kaiserslautern.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "hammarby",
+      "answer": "Hammarby",
+      "tier": 2,
+      "wiki": "Hammarby Fotboll",
+      "views": 25491,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0a/Hammarby_IF_logo.svg/1280px-Hammarby_IF_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.977
+    },
+    {
+      "id": "dynamo-kyiv",
+      "answer": "Dynamo Kyiv",
+      "tier": 2,
+      "wiki": "FC Dynamo Kyiv",
+      "views": 24876,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Futbolny_Klub_Dynamo_Kyiv_logo.svg/1280px-Futbolny_Klub_Dynamo_Kyiv_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.536
+    },
+    {
+      "id": "orlando-pirates",
+      "answer": "Orlando Pirates",
+      "tier": 2,
+      "wiki": "Orlando Pirates F.C.",
+      "views": 24802,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/95/Orlando_Pirates_FC_logo.svg/1280px-Orlando_Pirates_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "mallorca",
+      "answer": "Mallorca",
+      "tier": 3,
+      "wiki": "RCD Mallorca",
+      "views": 24402,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e0/Rcd_mallorca.svg/1280px-Rcd_mallorca.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.755
+    },
+    {
+      "id": "internacional",
+      "answer": "Internacional",
+      "tier": 3,
+      "wiki": "SC Internacional",
+      "views": 24152,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sport_Club_Internacional_logo.svg/1280px-Sport_Club_Internacional_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "le-havre",
+      "answer": "Le Havre",
+      "tier": 3,
+      "wiki": "Le Havre AC",
+      "views": 23954,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fc/Le_Havre_AC_logo.svg/1280px-Le_Havre_AC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.822
+    },
+    {
+      "id": "basel",
+      "answer": "Basel",
+      "tier": 3,
+      "wiki": "FC Basel",
+      "views": 23759,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/FC_Basel_crest.svg/1280px-FC_Basel_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.924
+    },
+    {
+      "id": "nurnberg",
+      "answer": "Nürnberg",
+      "tier": 3,
+      "wiki": "1. FC Nürnberg",
+      "views": 23487,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1._FC_N%C3%BCrnberg_logo.svg/1280px-1._FC_N%C3%BCrnberg_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "dynamo-moscow",
+      "answer": "Dynamo Moscow",
+      "tier": 3,
+      "wiki": "FC Dynamo Moscow",
+      "views": 23460,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Dynamo_Moscow_logo.svg/1280px-Dynamo_Moscow_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.655
+    },
+    {
+      "id": "mainz-05",
+      "answer": "Mainz 05",
+      "tier": 3,
+      "wiki": "1. FSV Mainz 05",
+      "views": 23377,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/1._FSV_Mainz_05_logo.svg/1280px-1._FSV_Mainz_05_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.075
+    },
+    {
+      "id": "rosenborg",
+      "answer": "Rosenborg",
+      "tier": 3,
+      "wiki": "Rosenborg BK",
+      "views": 23180,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Rosenborg_logo_RGB.svg/1280px-Rosenborg_logo_RGB.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.878
+    },
+    {
+      "id": "rosario-central",
+      "answer": "Rosario Central",
+      "tier": 3,
+      "wiki": "Rosario Central",
+      "views": 22553,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/ce/Rosario_Central_logo.svg/1280px-Rosario_Central_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.87
+    },
+    {
+      "id": "portland-timbers",
+      "answer": "Portland Timbers",
+      "tier": 3,
+      "wiki": "Portland Timbers",
+      "views": 22151,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Portland_Timbers_logo.svg/1280px-Portland_Timbers_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.96
+    },
+    {
+      "id": "hellas-verona",
+      "answer": "Hellas Verona",
+      "tier": 3,
+      "wiki": "Hellas Verona FC",
+      "views": 20793,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/92/Hellas_Verona_FC_logo_%282020%29.svg/1280px-Hellas_Verona_FC_logo_%282020%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.98
+    },
+    {
+      "id": "nacional",
+      "answer": "Nacional",
+      "tier": 3,
+      "wiki": "Club Nacional de Football",
+      "views": 20727,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Club_Nacional_de_Football_logo.svg/1280px-Club_Nacional_de_Football_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "standard-liege",
+      "answer": "Standard Liège",
+      "tier": 3,
+      "wiki": "Standard Liège",
+      "views": 20369,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7e/Standard_Li%C3%A8ge_logo.svg/1280px-Standard_Li%C3%A8ge_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.597
+    },
+    {
+      "id": "hannover-96",
+      "answer": "Hannover 96",
+      "tier": 3,
+      "wiki": "Hannover 96",
+      "views": 20233,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Hannover_96_Logo.svg/1280px-Hannover_96_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.134
+    },
+    {
+      "id": "sporting-kansas-city",
+      "answer": "Sporting Kansas City",
+      "tier": 3,
+      "wiki": "Sporting Kansas City",
+      "views": 19912,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sporting_Kansas_City_logo.svg/1280px-Sporting_Kansas_City_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.89
+    },
+    {
+      "id": "djurgarden",
+      "answer": "Djurgården",
+      "tier": 3,
+      "wiki": "Djurgårdens IF Fotboll",
+      "views": 19740,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Djurgardens_IF_logo.svg/1280px-Djurgardens_IF_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.821
+    },
+    {
+      "id": "penarol",
+      "answer": "Peñarol",
+      "tier": 3,
+      "wiki": "Peñarol",
+      "views": 19364,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Escudo_del_Club_Atl%C3%A9tico_Pe%C3%B1arol.svg/1280px-Escudo_del_Club_Atl%C3%A9tico_Pe%C3%B1arol.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.745
+    },
+    {
+      "id": "augsburg",
+      "answer": "Augsburg",
+      "tier": 3,
+      "wiki": "FC Augsburg",
+      "views": 19356,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c5/FC_Augsburg_logo.svg/1280px-FC_Augsburg_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.767
+    },
+    {
+      "id": "real-salt-lake",
+      "answer": "Real Salt Lake",
+      "tier": 3,
+      "wiki": "Real Salt Lake",
+      "views": 19157,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/54/Real_Salt_Lake_2010.svg/1280px-Real_Salt_Lake_2010.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.741
+    },
+    {
+      "id": "dynamo-dresden",
+      "answer": "Dynamo Dresden",
+      "tier": 3,
+      "wiki": "Dynamo Dresden",
+      "views": 19117,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Dynamo_Dresden_crest.svg/1280px-Dynamo_Dresden_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.182
+    },
+    {
+      "id": "young-boys",
+      "answer": "Young Boys",
+      "tier": 3,
+      "wiki": "BSC Young Boys",
+      "views": 18907,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/BSC_Young_Boys.svg/1280px-BSC_Young_Boys.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "athletico-paranaense",
+      "answer": "Athletico Paranaense",
+      "tier": 3,
+      "wiki": "Club Athletico Paranaense",
+      "views": 17841,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Club_Athletico_Paranaense_logo.svg/1280px-Club_Athletico_Paranaense_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75
+    },
+    {
+      "id": "legia-warsaw",
+      "answer": "Legia Warsaw",
+      "tier": 3,
+      "wiki": "Legia Warsaw",
+      "views": 17624,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6d/Legia_Warsaw_logo.svg/1280px-Legia_Warsaw_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.793
+    },
+    {
+      "id": "san-lorenzo",
+      "answer": "San Lorenzo",
+      "tier": 3,
+      "wiki": "San Lorenzo de Almagro",
+      "views": 17585,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Escudo_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro.svg/1280px-Escudo_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.881
+    },
+    {
+      "id": "malmo-ff",
+      "answer": "Malmö FF",
+      "tier": 3,
+      "wiki": "Malmö FF",
+      "views": 17509,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Malmo_FF_logo.svg/1280px-Malmo_FF_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.66
+    },
+    {
+      "id": "nantes",
+      "answer": "Nantes",
+      "tier": 3,
+      "wiki": "FC Nantes",
+      "views": 17443,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Logo_FC_Nantes_%28avec_fond%29_-_2019.svg/1280px-Logo_FC_Nantes_%28avec_fond%29_-_2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.776
+    },
+    {
+      "id": "minnesota-united",
+      "answer": "Minnesota United",
+      "tier": 3,
+      "wiki": "Minnesota United FC",
+      "views": 17428,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e8/Minnesota_United_FC_%28MLS%29_Primary_logo.svg/1280px-Minnesota_United_FC_%28MLS%29_Primary_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.639
+    },
+    {
+      "id": "atlas",
+      "answer": "Atlas",
+      "tier": 3,
+      "wiki": "Atlas F.C.",
+      "views": 16925,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/F%C3%BAtbol_Club_Atlas.svg/1280px-F%C3%BAtbol_Club_Atlas.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.892
+    },
+    {
+      "id": "houston-dynamo",
+      "answer": "Houston Dynamo",
+      "tier": 3,
+      "wiki": "Houston Dynamo FC",
+      "views": 16294,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Houston_Dynamo_FC_logo.svg/1280px-Houston_Dynamo_FC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.815
+    },
+    {
+      "id": "velez-sarsfield",
+      "answer": "Vélez Sarsfield",
+      "tier": 3,
+      "wiki": "Club Atlético Vélez Sarsfield",
+      "views": 16150,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Escudo_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield.svg/1280px-Escudo_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.875
+    },
+    {
+      "id": "wydad-casablanca",
+      "answer": "Wydad Casablanca",
+      "tier": 3,
+      "wiki": "Wydad AC",
+      "views": 16045,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/18/Wydad_AC_crest_%282022%29.svg/1280px-Wydad_AC_crest_%282022%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.776
+    },
+    {
+      "id": "cruzeiro",
+      "answer": "Cruzeiro",
+      "tier": 3,
+      "wiki": "Cruzeiro EC",
+      "views": 15949,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Cruzeiro_Esporte_Clube_%28logo%29.svg/1280px-Cruzeiro_Esporte_Clube_%28logo%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "zamalek",
+      "answer": "Zamalek",
+      "tier": 3,
+      "wiki": "Zamalek SC",
+      "views": 15115,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ef/Zamalek_SC_logo.svg/1280px-Zamalek_SC_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.719
+    },
+    {
+      "id": "persepolis",
+      "answer": "Persepolis",
+      "tier": 3,
+      "wiki": "Persepolis F.C.",
+      "views": 14912,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/05/FC_Persepolis_Official_Logo.svg/1280px-FC_Persepolis_Official_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.83
+    },
+    {
+      "id": "ifk-goteborg",
+      "answer": "IFK Göteborg",
+      "tier": 4,
+      "wiki": "IFK Göteborg",
+      "views": 14773,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a6/IFK_Goteborg_logo.svg/1280px-IFK_Goteborg_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.652
+    },
+    {
+      "id": "argentinos-juniors",
+      "answer": "Argentinos Juniors",
+      "tier": 4,
+      "wiki": "Argentinos Juniors",
+      "views": 14311,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Asociaci%C3%B3n_Atl%C3%A9tica_Argentinos_Juniors_logo.svg/1280px-Asociaci%C3%B3n_Atl%C3%A9tica_Argentinos_Juniors_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "zurich",
+      "answer": "Zürich",
+      "tier": 4,
+      "wiki": "FC Zürich",
+      "views": 13667,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/FC_Zurich_Logo_2022.svg/1280px-FC_Zurich_Logo_2022.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "karlsruher-sc",
+      "answer": "Karlsruher SC",
+      "tier": 4,
+      "wiki": "Karlsruher SC",
+      "views": 13192,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Karlsruher_SC_Logo_2.svg/1280px-Karlsruher_SC_Logo_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "talleres",
+      "answer": "Talleres",
+      "tier": 4,
+      "wiki": "Talleres de Córdoba",
+      "views": 12807,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Escudo_Talleres_2015.svg/1280px-Escudo_Talleres_2015.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "raja-casablanca",
+      "answer": "Raja Casablanca",
+      "tier": 4,
+      "wiki": "Raja CA",
+      "views": 12570,
+      "image": "https://upload.wikimedia.org/wikipedia/en/b/bd/Raja_CA_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1
+    },
+    {
+      "id": "arminia-bielefeld",
+      "answer": "Arminia Bielefeld",
+      "tier": 4,
+      "wiki": "Arminia Bielefeld",
+      "views": 12318,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1b/Arminia_Bielefeld_crest.svg/1280px-Arminia_Bielefeld_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "royal-antwerp",
+      "answer": "Royal Antwerp",
+      "tier": 4,
+      "wiki": "Royal Antwerp FC",
+      "views": 12313,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0b/Royal_Antwerp_Football_Club_logo.svg/1280px-Royal_Antwerp_Football_Club_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.646
+    },
+    {
+      "id": "vitoria",
+      "answer": "Vitória",
+      "tier": 4,
+      "wiki": "Esporte Clube Vitória",
+      "views": 10922,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Esporte_Clube_Vit%C3%B3ria_%282024%29.svg/1280px-Esporte_Clube_Vit%C3%B3ria_%282024%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.706
+    },
+    {
+      "id": "belgrano",
+      "answer": "Belgrano",
+      "tier": 4,
+      "wiki": "Club Atlético Belgrano",
+      "views": 10849,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Club_Atl%C3%A9tico_Belgrano_2026.svg/1280px-Club_Atl%C3%A9tico_Belgrano_2026.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.835
+    },
+    {
+      "id": "banfield",
+      "answer": "Banfield",
+      "tier": 4,
+      "wiki": "Club Atlético Banfield",
+      "views": 9472,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/CA_Banfield_%282014%29.svg/1280px-CA_Banfield_%282014%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.611
+    },
+    {
+      "id": "grasshopper-zurich",
+      "answer": "Grasshopper Zurich",
+      "tier": 4,
+      "wiki": "Grasshopper Club Zurich",
+      "views": 9463,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/GC_Z%C3%BCrich_Logo.svg/1280px-GC_Z%C3%BCrich_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.725
+    },
+    {
+      "id": "universidad-de-chile",
+      "answer": "Universidad de Chile",
+      "tier": 4,
+      "wiki": "Club Universidad de Chile",
+      "views": 9317,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Emblema_del_Club_Universidad_de_Chile.png/1280px-Emblema_del_Club_Universidad_de_Chile.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.756
+    },
+    {
+      "id": "huracan",
+      "answer": "Huracán",
+      "tier": 4,
+      "wiki": "Club Atlético Huracán",
+      "views": 9084,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Emblema_oficial_del_Club_Atl%C3%A9tico_Hurac%C3%A1n.svg/1280px-Emblema_oficial_del_Club_Atl%C3%A9tico_Hurac%C3%A1n.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.616,
+      "credit": "Club Atlético Huracán (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lanus",
+      "answer": "Lanús",
+      "tier": 4,
+      "wiki": "Club Atlético Lanús",
+      "views": 8657,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Escudo_de_Lan%C3%BAs_%28sin_estrellas%29.svg/1280px-Escudo_de_Lan%C3%BAs_%28sin_estrellas%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "america-de-cali",
+      "answer": "América de Cali",
+      "tier": 4,
+      "wiki": "América de Cali",
+      "views": 8300,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/77/Am%C3%A9rica_de_Cali_logo.svg/1280px-Am%C3%A9rica_de_Cali_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.843
+    },
+    {
+      "id": "universidad-catolica",
+      "answer": "Universidad Católica",
+      "tier": 4,
+      "wiki": "Club Deportivo Universidad Católica",
+      "views": 7847,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Escudo_Club_Deportivo_Universidad_Cat%C3%B3lica.svg/1280px-Escudo_Club_Deportivo_Universidad_Cat%C3%B3lica.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "universitario",
+      "answer": "Universitario",
+      "tier": 4,
+      "wiki": "Club Universitario de Deportes",
+      "views": 7163,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Logo_oficial_de_Universitario.svg/1280px-Logo_oficial_de_Universitario.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1
+    },
+    {
+      "id": "gimnasia-la-plata",
+      "answer": "Gimnasia La Plata",
+      "tier": 4,
+      "wiki": "Club de Gimnasia y Esgrima La Plata",
+      "views": 7112,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6d/Gimnasia_Esgrima_LP_logo.svg/1280px-Gimnasia_Esgrima_LP_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.65
+    },
+    {
+      "id": "cerro-porteno",
+      "answer": "Cerro Porteño",
+      "tier": 4,
+      "wiki": "Cerro Porteño",
+      "views": 6513,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Escudo_Club_Cerro_Porte%C3%B1o_2023-Actual.svg/1280px-Escudo_Club_Cerro_Porte%C3%B1o_2023-Actual.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.927
+    },
+    {
+      "id": "ldu-quito",
+      "answer": "LDU Quito",
+      "tier": 4,
+      "wiki": "LDU Quito",
+      "views": 5419,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Liga_Deportiva_Universitaria_%28Ecuador%29_logo_%285_stars%29.svg/1280px-Liga_Deportiva_Universitaria_%28Ecuador%29_logo_%285_stars%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.921
+    },
+    {
+      "id": "alianza-lima",
+      "answer": "Alianza Lima",
+      "tier": 4,
+      "wiki": "Alianza Lima",
+      "views": 5369,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Escudo_Alianza_Lima.svg/1280px-Escudo_Alianza_Lima.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.786
+    }
+  ]
+}

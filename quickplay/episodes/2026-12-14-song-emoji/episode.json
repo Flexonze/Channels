@@ -1,0 +1,1100 @@
+{
+  "id": "2026-12-14-song-emoji",
+  "date": "2026-12-14",
+  "format": "song-emoji",
+  "title": {
+    "lead": "guess the",
+    "highlight": "song"
+  },
+  "noun": "songs",
+  "prompt": [
+    "what",
+    "song*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 8
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 9
+    }
+  ],
+  "questions": [
+    {
+      "id": "rockin-around-the-christmas-tree",
+      "answer": "Rockin' Around the Christmas Tree",
+      "level": "easy",
+      "fact": "Brenda Lee recorded it at 13 and finally hit number one with it 65 years later, at 78.",
+      "factSource": "https://en.wikipedia.org/wiki/Rockin%27_Around_the_Christmas_Tree",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Guitar",
+          "Counterclockwise arrows button",
+          "Christmas tree"
+        ],
+        "srcs": [
+          "ep/emoji/guitar.svg",
+          "ep/emoji/counterclockwise-arrows-button.svg",
+          "ep/emoji/christmas-tree.svg"
+        ]
+      },
+      "year": 1958
+    },
+    {
+      "id": "dreams",
+      "answer": "Dreams",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Sleeping face",
+          "Thought balloon"
+        ],
+        "srcs": [
+          "ep/emoji/sleeping-face.svg",
+          "ep/emoji/thought-balloon.svg"
+        ]
+      },
+      "year": 1977
+    },
+    {
+      "id": "africa",
+      "answer": "Africa",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Cloud with rain",
+          "Globe showing europe-africa"
+        ],
+        "srcs": [
+          "ep/emoji/cloud-with-rain.svg",
+          "ep/emoji/globe-showing-europe-africa.svg"
+        ]
+      },
+      "year": 1982
+    },
+    {
+      "id": "die-with-a-smile",
+      "answer": "Die with a Smile",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Skull",
+          "Smiling face with smiling eyes"
+        ],
+        "srcs": [
+          "ep/emoji/skull.svg",
+          "ep/emoji/smiling-face-with-smiling-eyes.svg"
+        ]
+      },
+      "year": 2024
+    },
+    {
+      "id": "billie-jean",
+      "answer": "Billie Jean",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Girl",
+          "Jeans",
+          "Gloves"
+        ],
+        "srcs": [
+          "ep/emoji/girl.svg",
+          "ep/emoji/jeans.svg",
+          "ep/emoji/gloves.svg"
+        ]
+      },
+      "year": 1982
+    },
+    {
+      "id": "in-the-end",
+      "answer": "In the End",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Chequered flag",
+          "Person shrugging"
+        ],
+        "srcs": [
+          "ep/emoji/chequered-flag.svg",
+          "ep/emoji/person-shrugging.svg"
+        ]
+      },
+      "year": 2000
+    },
+    {
+      "id": "let-it-snow",
+      "answer": "Let It Snow",
+      "level": "easy",
+      "fact": "It was written during a Hollywood heatwave, and the lyrics never mention Christmas.",
+      "factSource": "https://en.wikipedia.org/wiki/Let_It_Snow!_Let_It_Snow!_Let_It_Snow!",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Snowflake",
+          "Snowflake",
+          "Snowflake"
+        ],
+        "srcs": [
+          "ep/emoji/snowflake.svg",
+          "ep/emoji/snowflake.svg",
+          "ep/emoji/snowflake.svg"
+        ]
+      },
+      "year": 1945
+    },
+    {
+      "id": "uptown-funk",
+      "answer": "Uptown Funk",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Up arrow",
+          "Cityscape",
+          "Man dancing"
+        ],
+        "srcs": [
+          "ep/emoji/up-arrow.svg",
+          "ep/emoji/cityscape.svg",
+          "ep/emoji/man-dancing.svg"
+        ]
+      },
+      "year": 2014
+    },
+    {
+      "id": "take-me-to-church",
+      "answer": "Take Me to Church",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Folded hands",
+          "Right arrow",
+          "Church"
+        ],
+        "srcs": [
+          "ep/emoji/folded-hands.svg",
+          "ep/emoji/right-arrow.svg",
+          "ep/emoji/church.svg"
+        ]
+      },
+      "year": 2013
+    },
+    {
+      "id": "every-breath-you-take",
+      "answer": "Every Breath You Take",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Wind face",
+          "Eyes"
+        ],
+        "srcs": [
+          "ep/emoji/wind-face.svg",
+          "ep/emoji/eyes.svg"
+        ]
+      },
+      "year": 1983
+    },
+    {
+      "id": "white-christmas",
+      "answer": "White Christmas",
+      "level": "easy",
+      "fact": "Bing Crosby's version is the best-selling physical single ever, with over 50 million copies.",
+      "factSource": "https://en.wikipedia.org/wiki/White_Christmas_(song)",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "White heart",
+          "Christmas tree",
+          "Cloud with snow"
+        ],
+        "srcs": [
+          "ep/emoji/white-heart.svg",
+          "ep/emoji/christmas-tree.svg",
+          "ep/emoji/cloud-with-snow.svg"
+        ]
+      },
+      "year": 1942
+    },
+    {
+      "id": "it-s-beginning-to-look-a-lot-like-christmas",
+      "answer": "It's Beginning to Look a Lot Like Christmas",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Eyes",
+          "Christmas tree",
+          "Christmas tree",
+          "Christmas tree"
+        ],
+        "srcs": [
+          "ep/emoji/eyes.svg",
+          "ep/emoji/christmas-tree.svg",
+          "ep/emoji/christmas-tree.svg",
+          "ep/emoji/christmas-tree.svg"
+        ]
+      },
+      "year": 1951
+    },
+    {
+      "id": "despacito",
+      "answer": "Despacito",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Turtle",
+          "Maracas"
+        ],
+        "srcs": [
+          "ep/emoji/turtle.svg",
+          "ep/emoji/maracas.svg"
+        ]
+      },
+      "year": 2017
+    },
+    {
+      "id": "wonderwall",
+      "answer": "Wonderwall",
+      "level": "easy",
+      "fact": "Its title comes from George Harrison's solo album Wonderwall Music.",
+      "factSource": "https://en.wikipedia.org/wiki/Wonderwall",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Thinking face",
+          "Brick"
+        ],
+        "srcs": [
+          "ep/emoji/thinking-face.svg",
+          "ep/emoji/brick.svg"
+        ]
+      },
+      "year": 1995
+    },
+    {
+      "id": "bohemian-rhapsody",
+      "answer": "Bohemian Rhapsody",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Crown",
+          "Cloud with lightning",
+          "Fearful face"
+        ],
+        "srcs": [
+          "ep/emoji/crown.svg",
+          "ep/emoji/cloud-with-lightning.svg",
+          "ep/emoji/fearful-face.svg"
+        ]
+      },
+      "year": 1975
+    },
+    {
+      "id": "closer",
+      "answer": "Closer",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Magnet",
+          "Automobile"
+        ],
+        "srcs": [
+          "ep/emoji/magnet.svg",
+          "ep/emoji/automobile.svg"
+        ]
+      },
+      "year": 2016
+    },
+    {
+      "id": "rolling-in-the-deep",
+      "answer": "Rolling in the Deep",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Rolling on the floor laughing",
+          "Water wave",
+          "Down arrow"
+        ],
+        "srcs": [
+          "ep/emoji/rolling-on-the-floor-laughing.svg",
+          "ep/emoji/water-wave.svg",
+          "ep/emoji/down-arrow.svg"
+        ]
+      },
+      "year": 2010
+    },
+    {
+      "id": "flowers",
+      "answer": "Flowers",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Woman",
+          "Credit card",
+          "Bouquet"
+        ],
+        "srcs": [
+          "ep/emoji/woman.svg",
+          "ep/emoji/credit-card.svg",
+          "ep/emoji/bouquet.svg"
+        ]
+      },
+      "year": 2023
+    },
+    {
+      "id": "candle-in-the-wind",
+      "answer": "Candle in the Wind",
+      "level": "medium",
+      "fact": "The original 1973 version was a tribute to Marilyn Monroe, not Princess Diana.",
+      "factSource": "https://en.wikipedia.org/wiki/Candle_in_the_Wind_1997",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Candle",
+          "Wind face"
+        ],
+        "srcs": [
+          "ep/emoji/candle.svg",
+          "ep/emoji/wind-face.svg"
+        ]
+      },
+      "year": 1997
+    },
+    {
+      "id": "rock-around-the-clock",
+      "answer": "Rock Around the Clock",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Rock",
+          "Clockwise vertical arrows",
+          "Mantelpiece clock"
+        ],
+        "srcs": [
+          "ep/emoji/rock.svg",
+          "ep/emoji/clockwise-vertical-arrows.svg",
+          "ep/emoji/mantelpiece-clock.svg"
+        ]
+      },
+      "year": 1954
+    },
+    {
+      "id": "look-what-you-made-me-do",
+      "answer": "Look What You Made Me Do",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Eyes",
+          "Snake",
+          "Index pointing at the viewer"
+        ],
+        "srcs": [
+          "ep/emoji/eyes.svg",
+          "ep/emoji/snake.svg",
+          "ep/emoji/index-pointing-at-the-viewer.svg"
+        ]
+      },
+      "year": 2017
+    },
+    {
+      "id": "starboy",
+      "answer": "Starboy",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Star",
+          "Boy"
+        ],
+        "srcs": [
+          "ep/emoji/star.svg",
+          "ep/emoji/boy.svg"
+        ]
+      },
+      "year": 2016
+    },
+    {
+      "id": "don-t-stop-me-now",
+      "answer": "Don't Stop Me Now",
+      "level": "medium",
+      "fact": "Its comeback is credited to the 2004 zombie film Shaun of the Dead.",
+      "factSource": "https://en.wikipedia.org/wiki/Don%27t_Stop_Me_Now",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Prohibited",
+          "Stop sign",
+          "Rocket"
+        ],
+        "srcs": [
+          "ep/emoji/prohibited.svg",
+          "ep/emoji/stop-sign.svg",
+          "ep/emoji/rocket.svg"
+        ]
+      },
+      "year": 1979
+    },
+    {
+      "id": "lollipop",
+      "answer": "Lollipop",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Lollipop",
+          "Microphone"
+        ],
+        "srcs": [
+          "ep/emoji/lollipop.svg",
+          "ep/emoji/microphone.svg"
+        ]
+      },
+      "year": 2008
+    },
+    {
+      "id": "manchild",
+      "answer": "Manchild",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man",
+          "Baby bottle"
+        ],
+        "srcs": [
+          "ep/emoji/man.svg",
+          "ep/emoji/baby-bottle.svg"
+        ]
+      },
+      "year": 2025
+    },
+    {
+      "id": "it-s-the-most-wonderful-time-of-the-year",
+      "answer": "It's the Most Wonderful Time of the Year",
+      "level": "medium",
+      "fact": "Andy Williams' label promoted his cover of White Christmas instead of this song.",
+      "factSource": "https://en.wikipedia.org/wiki/It%27s_the_Most_Wonderful_Time_of_the_Year",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Star-struck",
+          "Watch",
+          "Calendar",
+          "Christmas tree"
+        ],
+        "srcs": [
+          "ep/emoji/star-struck.svg",
+          "ep/emoji/watch.svg",
+          "ep/emoji/calendar.svg",
+          "ep/emoji/christmas-tree.svg"
+        ]
+      },
+      "year": 1963
+    },
+    {
+      "id": "thank-u-next",
+      "answer": "Thank U, Next",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Folded hands",
+          "Next track button"
+        ],
+        "srcs": [
+          "ep/emoji/folded-hands.svg",
+          "ep/emoji/next-track-button.svg"
+        ]
+      },
+      "year": 2018
+    },
+    {
+      "id": "cold-heart",
+      "answer": "Cold Heart",
+      "level": "medium",
+      "fact": "It's a medley of four Elton John songs, including Rocket Man and Sacrifice.",
+      "factSource": "https://en.wikipedia.org/wiki/Cold_Heart_(Pnau_remix)",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Ice",
+          "Red heart"
+        ],
+        "srcs": [
+          "ep/emoji/ice.svg",
+          "ep/emoji/red-heart.svg"
+        ]
+      },
+      "year": 2021
+    },
+    {
+      "id": "birds-of-a-feather",
+      "answer": "Birds of a Feather",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Bird",
+          "Bird",
+          "Feather"
+        ],
+        "srcs": [
+          "ep/emoji/bird.svg",
+          "ep/emoji/bird.svg",
+          "ep/emoji/feather.svg"
+        ]
+      },
+      "year": 2024
+    },
+    {
+      "id": "someone-you-loved",
+      "answer": "Someone You Loved",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Bust in silhouette",
+          "Index pointing at the viewer",
+          "Red heart"
+        ],
+        "srcs": [
+          "ep/emoji/bust-in-silhouette.svg",
+          "ep/emoji/index-pointing-at-the-viewer.svg",
+          "ep/emoji/red-heart.svg"
+        ]
+      },
+      "year": 2018
+    },
+    {
+      "id": "human",
+      "answer": "Human",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Person standing",
+          "Red question mark",
+          "Man dancing"
+        ],
+        "srcs": [
+          "ep/emoji/person-standing.svg",
+          "ep/emoji/red-question-mark.svg",
+          "ep/emoji/man-dancing.svg"
+        ]
+      },
+      "year": 2008
+    },
+    {
+      "id": "riptide",
+      "answer": "Riptide",
+      "level": "hard",
+      "fact": "It became the longest-charting song in Australian chart history.",
+      "factSource": "https://en.wikipedia.org/wiki/Riptide_(Vance_Joy_song)",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Headstone",
+          "Water wave"
+        ],
+        "srcs": [
+          "ep/emoji/headstone.svg",
+          "ep/emoji/water-wave.svg"
+        ]
+      },
+      "year": 2013
+    },
+    {
+      "id": "yes-and",
+      "answer": "Yes, And?",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Check mark button",
+          "Plus",
+          "Red question mark"
+        ],
+        "srcs": [
+          "ep/emoji/check-mark-button.svg",
+          "ep/emoji/plus.svg",
+          "ep/emoji/red-question-mark.svg"
+        ]
+      },
+      "year": 2024
+    },
+    {
+      "id": "demons",
+      "answer": "Demons",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Angry face with horns",
+          "Ogre",
+          "Dragon"
+        ],
+        "srcs": [
+          "ep/emoji/angry-face-with-horns.svg",
+          "ep/emoji/ogre.svg",
+          "ep/emoji/dragon.svg"
+        ]
+      },
+      "year": 2012
+    },
+    {
+      "id": "we-don-t-talk-anymore",
+      "answer": "We Don't Talk Anymore",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Speaking head",
+          "Prohibited",
+          "Broken heart"
+        ],
+        "srcs": [
+          "ep/emoji/speaking-head.svg",
+          "ep/emoji/prohibited.svg",
+          "ep/emoji/broken-heart.svg"
+        ]
+      },
+      "year": 2016
+    },
+    {
+      "id": "anti-hero",
+      "answer": "Anti-Hero",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Prohibited",
+          "Person superhero"
+        ],
+        "srcs": [
+          "ep/emoji/prohibited.svg",
+          "ep/emoji/person-superhero.svg"
+        ]
+      },
+      "year": 2022
+    },
+    {
+      "id": "payphone",
+      "answer": "Payphone",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Coin",
+          "Telephone"
+        ],
+        "srcs": [
+          "ep/emoji/coin.svg",
+          "ep/emoji/telephone.svg"
+        ]
+      },
+      "year": 2012
+    },
+    {
+      "id": "do-i-wanna-know",
+      "answer": "Do I Wanna Know?",
+      "level": "hard",
+      "fact": "It was the first Arctic Monkeys song ever to enter the US Billboard Hot 100.",
+      "factSource": "https://en.wikipedia.org/wiki/Do_I_Wanna_Know%3F",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Polar bear",
+          "Monkey",
+          "Red question mark"
+        ],
+        "srcs": [
+          "ep/emoji/polar-bear.svg",
+          "ep/emoji/monkey.svg",
+          "ep/emoji/red-question-mark.svg"
+        ]
+      },
+      "year": 2013
+    },
+    {
+      "id": "one-dance",
+      "answer": "One Dance",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Index pointing up",
+          "Woman dancing"
+        ],
+        "srcs": [
+          "ep/emoji/index-pointing-up.svg",
+          "ep/emoji/woman-dancing.svg"
+        ]
+      },
+      "year": 2016
+    },
+    {
+      "id": "something-just-like-this",
+      "answer": "Something Just Like This",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Spider",
+          "Bat",
+          "Flexed biceps"
+        ],
+        "srcs": [
+          "ep/emoji/spider.svg",
+          "ep/emoji/bat.svg",
+          "ep/emoji/flexed-biceps.svg"
+        ]
+      },
+      "year": 2017
+    },
+    {
+      "id": "thinking-out-loud",
+      "answer": "Thinking Out Loud",
+      "level": "hard",
+      "fact": "In 2015 it became the first song streamed over 500 million times on Spotify.",
+      "factSource": "https://en.wikipedia.org/wiki/Thinking_Out_Loud",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Thinking face",
+          "Loudspeaker"
+        ],
+        "srcs": [
+          "ep/emoji/thinking-face.svg",
+          "ep/emoji/loudspeaker.svg"
+        ]
+      },
+      "year": 2014
+    },
+    {
+      "id": "stressed-out",
+      "answer": "Stressed Out",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Anxious face with sweat",
+          "Fast reverse button",
+          "Baby"
+        ],
+        "srcs": [
+          "ep/emoji/anxious-face-with-sweat.svg",
+          "ep/emoji/fast-reverse-button.svg",
+          "ep/emoji/baby.svg"
+        ]
+      },
+      "year": 2015
+    },
+    {
+      "id": "peaches",
+      "answer": "Peaches",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Peach",
+          "Peach",
+          "Peach"
+        ],
+        "srcs": [
+          "ep/emoji/peach.svg",
+          "ep/emoji/peach.svg",
+          "ep/emoji/peach.svg"
+        ]
+      },
+      "year": 2021
+    },
+    {
+      "id": "lunch",
+      "answer": "Lunch",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Fork and knife",
+          "Twelve oclock"
+        ],
+        "srcs": [
+          "ep/emoji/fork-and-knife.svg",
+          "ep/emoji/twelve-oclock.svg"
+        ]
+      },
+      "year": 2024
+    },
+    {
+      "id": "mood",
+      "answer": "Mood",
+      "level": "impossible",
+      "fact": "Its hook came about while the artists were playing Call of Duty together.",
+      "factSource": "https://en.wikipedia.org/wiki/Mood_(24kGoldn_song)",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Grinning face",
+          "Pouting face",
+          "Crying face"
+        ],
+        "srcs": [
+          "ep/emoji/grinning-face.svg",
+          "ep/emoji/pouting-face.svg",
+          "ep/emoji/crying-face.svg"
+        ]
+      },
+      "year": 2020
+    },
+    {
+      "id": "the-box",
+      "answer": "The Box",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Backhand index pointing right",
+          "Package"
+        ],
+        "srcs": [
+          "ep/emoji/backhand-index-pointing-right.svg",
+          "ep/emoji/package.svg"
+        ]
+      },
+      "year": 2019
+    },
+    {
+      "id": "lose-you-to-love-me",
+      "answer": "Lose You to Love Me",
+      "level": "impossible",
+      "fact": "The black-and-white music video was filmed entirely on an iPhone 11 Pro.",
+      "factSource": "https://en.wikipedia.org/wiki/Lose_You_to_Love_Me",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Broken heart",
+          "Mirror",
+          "Red heart"
+        ],
+        "srcs": [
+          "ep/emoji/broken-heart.svg",
+          "ep/emoji/mirror.svg",
+          "ep/emoji/red-heart.svg"
+        ]
+      },
+      "year": 2019
+    },
+    {
+      "id": "shut-down",
+      "answer": "Shut Down",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Locked",
+          "Down arrow",
+          "Black heart",
+          "Pink heart"
+        ],
+        "srcs": [
+          "ep/emoji/locked.svg",
+          "ep/emoji/down-arrow.svg",
+          "ep/emoji/black-heart.svg",
+          "ep/emoji/pink-heart.svg"
+        ]
+      },
+      "year": 2022
+    },
+    {
+      "id": "million-dollar-baby",
+      "answer": "Million Dollar Baby",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Money bag",
+          "Baby"
+        ],
+        "srcs": [
+          "ep/emoji/money-bag.svg",
+          "ep/emoji/baby.svg"
+        ]
+      },
+      "year": 2024
+    },
+    {
+      "id": "goosebumps",
+      "answer": "Goosebumps",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Goose",
+          "Collision"
+        ],
+        "srcs": [
+          "ep/emoji/goose.svg",
+          "ep/emoji/collision.svg"
+        ]
+      },
+      "year": 2016
+    }
+  ],
+  "copy": {
+    "titles": [
+      "Emoji Song Quiz: Guess 50 Songs from Easy to Impossible",
+      "Guess the Song from Emoji | 50 Hits from Easy to Impossible",
+      "Can You Name the Song from Emoji? 50 Hits, Easy to Impossible"
+    ],
+    "title": "Emoji Song Quiz: Guess 50 Songs from Easy to Impossible",
+    "description": "Fifty songs told in emoji, from Christmas classics and rock anthems to recent pop hits. Each puzzle gets a few seconds before the answer shows, and the levels run from easy to impossible. Keep score and see how far you get.",
+    "tags": [
+      "guess the song",
+      "emoji quiz",
+      "guess the song by emoji",
+      "emoji song quiz",
+      "music quiz",
+      "song quiz",
+      "emoji challenge",
+      "guess the emoji",
+      "pop music quiz",
+      "christmas song quiz",
+      "music trivia",
+      "trivia quiz",
+      "quiz"
+    ],
+    "short": {
+      "title": "7 songs in emoji. How many can you name? #shorts",
+      "description": "Seven songs told in emoji. The full 50-song quiz is on the channel. #emojiquiz #guessthesong #musicquiz"
+    },
+    "pinnedComment": "How many of the 50 songs did you get? Post your score, and tell us which emoji puzzle stumped you."
+  },
+  "short": {
+    "seconds": 6,
+    "picks": [
+      2,
+      9,
+      23,
+      24,
+      33,
+      34,
+      46
+    ],
+    "loop": true
+  },
+  "teaser": [
+    15,
+    18,
+    35
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "sugar-sugar",
+      "sweet-child-o-mine",
+      "flower-in-a-hurricane",
+      "this-is-america",
+      "all-i-want-for-christmas-is-you",
+      "smells-like-teen-spirit",
+      "mr-brightside",
+      "jingle-bell-rock"
+    ],
+    "medium": [
+      "the-night-we-met",
+      "the-scientist",
+      "drivers-license",
+      "sweater-weather",
+      "espresso",
+      "numb",
+      "good-4-u",
+      "bad-guy"
+    ],
+    "hard": [
+      "stay",
+      "die-for-you",
+      "sad",
+      "don-t-start-now",
+      "the-hills"
+    ],
+    "impossible": [
+      "standing-next-to-you",
+      "highest-in-the-room",
+      "unforgettable"
+    ]
+  },
+  "log": [
+    "2026-12-11T16:04:11.231Z created with 50 questions",
+    "2026-12-11T16:05:42.848Z swap Q32: Let Me Love You -> Riptide",
+    "2026-12-11T16:05:45.361Z swap Q50: One Kiss -> Goosebumps",
+    "2026-12-11T16:07:08.170Z fetch: 50 questions updated",
+    "2026-12-11T16:11:56.119Z rendered",
+    "2026-12-11T16:12:17.110Z packaged",
+    "2026-12-11T20:14:05.958Z uploaded long: https://youtu.be/JgPVUouSTgo",
+    "2026-12-11T20:14:12.368Z uploaded short: https://youtube.com/shorts/5PlQq2tT-20",
+    "2026-12-11T20:14:55.758Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    }
+  ]
+}

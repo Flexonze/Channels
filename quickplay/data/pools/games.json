@@ -1,0 +1,872 @@
+{
+ "source": "Steam store. `answer` is what appears on screen; `steam` (when set) is the store name used to find the app.",
+ "items": [
+  {
+   "id": "among-us",
+   "answer": "Among Us",
+   "tier": 1
+  },
+  {
+   "id": "grand-theft-auto-v",
+   "answer": "Grand Theft Auto V",
+   "tier": 1
+  },
+  {
+   "id": "counter-strike-2",
+   "answer": "Counter-Strike 2",
+   "tier": 1
+  },
+  {
+   "id": "stardew-valley",
+   "answer": "Stardew Valley",
+   "tier": 1
+  },
+  {
+   "id": "terraria",
+   "answer": "Terraria",
+   "tier": 1
+  },
+  {
+   "id": "the-sims-4",
+   "answer": "The Sims 4",
+   "tier": 1
+  },
+  {
+   "id": "red-dead-redemption-2",
+   "answer": "Red Dead Redemption 2",
+   "tier": 1
+  },
+  {
+   "id": "the-witcher-3-wild-hunt",
+   "answer": "The Witcher 3: Wild Hunt",
+   "tier": 1
+  },
+  {
+   "id": "cyberpunk-2077",
+   "answer": "Cyberpunk 2077",
+   "tier": 1
+  },
+  {
+   "id": "elden-ring",
+   "answer": "Elden Ring",
+   "tier": 1
+  },
+  {
+   "id": "portal-2",
+   "answer": "Portal 2",
+   "tier": 1
+  },
+  {
+   "id": "half-life-2",
+   "answer": "Half-Life 2",
+   "tier": 1
+  },
+  {
+   "id": "team-fortress-2",
+   "answer": "Team Fortress 2",
+   "tier": 1
+  },
+  {
+   "id": "apex-legends",
+   "answer": "Apex Legends",
+   "tier": 1
+  },
+  {
+   "id": "pubg-battlegrounds",
+   "answer": "PUBG",
+   "tier": 1,
+   "steam": "PUBG: BATTLEGROUNDS"
+  },
+  {
+   "id": "dead-by-daylight",
+   "answer": "Dead by Daylight",
+   "tier": 1
+  },
+  {
+   "id": "hollow-knight",
+   "answer": "Hollow Knight",
+   "tier": 1
+  },
+  {
+   "id": "cuphead",
+   "answer": "Cuphead",
+   "tier": 1
+  },
+  {
+   "id": "undertale",
+   "answer": "Undertale",
+   "tier": 1
+  },
+  {
+   "id": "hades",
+   "answer": "Hades",
+   "tier": 1
+  },
+  {
+   "id": "baldur-s-gate-3",
+   "answer": "Baldur's Gate 3",
+   "tier": 1
+  },
+  {
+   "id": "the-elder-scrolls-v-skyrim-special-edition",
+   "answer": "Skyrim",
+   "tier": 1,
+   "steam": "The Elder Scrolls V: Skyrim Special Edition"
+  },
+  {
+   "id": "fallout-4",
+   "answer": "Fallout 4",
+   "tier": 1
+  },
+  {
+   "id": "hogwarts-legacy",
+   "answer": "Hogwarts Legacy",
+   "tier": 1
+  },
+  {
+   "id": "palworld",
+   "answer": "Palworld",
+   "tier": 1
+  },
+  {
+   "id": "lethal-company",
+   "answer": "Lethal Company",
+   "tier": 1
+  },
+  {
+   "id": "phasmophobia",
+   "answer": "Phasmophobia",
+   "tier": 1
+  },
+  {
+   "id": "goat-simulator",
+   "answer": "Goat Simulator",
+   "tier": 1
+  },
+  {
+   "id": "five-nights-at-freddy-s",
+   "answer": "Five Nights at Freddy's",
+   "tier": 1
+  },
+  {
+   "id": "geometry-dash",
+   "answer": "Geometry Dash",
+   "tier": 1
+  },
+  {
+   "id": "plants-vs-zombies-goty-edition",
+   "answer": "Plants vs. Zombies",
+   "tier": 1,
+   "steam": "Plants vs. Zombies GOTY Edition"
+  },
+  {
+   "id": "marvel-s-spider-man-remastered",
+   "answer": "Marvel's Spider-Man",
+   "tier": 1,
+   "steam": "Marvel's Spider-Man Remastered"
+  },
+  {
+   "id": "god-of-war",
+   "answer": "God of War",
+   "tier": 1
+  },
+  {
+   "id": "sea-of-thieves",
+   "answer": "Sea of Thieves",
+   "tier": 1
+  },
+  {
+   "id": "rust",
+   "answer": "Rust",
+   "tier": 1
+  },
+  {
+   "id": "garry-s-mod",
+   "answer": "Garry's Mod",
+   "tier": 1
+  },
+  {
+   "id": "dota-2",
+   "answer": "Dota 2",
+   "tier": 2
+  },
+  {
+   "id": "celeste",
+   "answer": "Celeste",
+   "tier": 2
+  },
+  {
+   "id": "doom-eternal",
+   "answer": "Doom Eternal",
+   "tier": 2
+  },
+  {
+   "id": "resident-evil-4",
+   "answer": "Resident Evil 4",
+   "tier": 2
+  },
+  {
+   "id": "sekiro-shadows-die-twice",
+   "answer": "Sekiro: Shadows Die Twice",
+   "tier": 2
+  },
+  {
+   "id": "dark-souls-iii",
+   "answer": "Dark Souls III",
+   "tier": 2
+  },
+  {
+   "id": "subnautica",
+   "answer": "Subnautica",
+   "tier": 2
+  },
+  {
+   "id": "valheim",
+   "answer": "Valheim",
+   "tier": 2
+  },
+  {
+   "id": "it-takes-two",
+   "answer": "It Takes Two",
+   "tier": 2
+  },
+  {
+   "id": "overcooked-2",
+   "answer": "Overcooked! 2",
+   "tier": 2
+  },
+  {
+   "id": "euro-truck-simulator-2",
+   "answer": "Euro Truck Simulator 2",
+   "tier": 2
+  },
+  {
+   "id": "cities-skylines",
+   "answer": "Cities: Skylines",
+   "tier": 2
+  },
+  {
+   "id": "sid-meier-s-civilization-vi",
+   "answer": "Civilization VI",
+   "tier": 2,
+   "steam": "Sid Meier's Civilization VI"
+  },
+  {
+   "id": "helldivers-2",
+   "answer": "Helldivers 2",
+   "tier": 2
+  },
+  {
+   "id": "monster-hunter-world",
+   "answer": "Monster Hunter: World",
+   "tier": 2
+  },
+  {
+   "id": "street-fighter-6",
+   "answer": "Street Fighter 6",
+   "tier": 2
+  },
+  {
+   "id": "mortal-kombat-1",
+   "answer": "Mortal Kombat 1",
+   "tier": 2
+  },
+  {
+   "id": "forza-horizon-5",
+   "answer": "Forza Horizon 5",
+   "tier": 2
+  },
+  {
+   "id": "halo-the-master-chief-collection",
+   "answer": "Halo",
+   "tier": 2,
+   "steam": "Halo: The Master Chief Collection"
+  },
+  {
+   "id": "ghost-of-tsushima",
+   "answer": "Ghost of Tsushima",
+   "tier": 2
+  },
+  {
+   "id": "horizon-zero-dawn",
+   "answer": "Horizon Zero Dawn",
+   "tier": 2
+  },
+  {
+   "id": "the-last-of-us-part-i",
+   "answer": "The Last of Us",
+   "tier": 2,
+   "steam": "The Last of Us Part I"
+  },
+  {
+   "id": "death-stranding",
+   "answer": "Death Stranding",
+   "tier": 2
+  },
+  {
+   "id": "assassin-s-creed-valhalla",
+   "answer": "Assassin's Creed Valhalla",
+   "tier": 2
+  },
+  {
+   "id": "far-cry-5",
+   "answer": "Far Cry 5",
+   "tier": 2
+  },
+  {
+   "id": "batman-arkham-knight",
+   "answer": "Batman: Arkham Knight",
+   "tier": 2
+  },
+  {
+   "id": "bioshock-infinite",
+   "answer": "BioShock Infinite",
+   "tier": 2
+  },
+  {
+   "id": "borderlands-2",
+   "answer": "Borderlands 2",
+   "tier": 2
+  },
+  {
+   "id": "left-4-dead-2",
+   "answer": "Left 4 Dead 2",
+   "tier": 2
+  },
+  {
+   "id": "the-forest",
+   "answer": "The Forest",
+   "tier": 2
+  },
+  {
+   "id": "sons-of-the-forest",
+   "answer": "Sons of the Forest",
+   "tier": 2
+  },
+  {
+   "id": "ark-survival-evolved",
+   "answer": "ARK: Survival Evolved",
+   "tier": 2
+  },
+  {
+   "id": "don-t-starve-together",
+   "answer": "Don't Starve Together",
+   "tier": 2
+  },
+  {
+   "id": "vampire-survivors",
+   "answer": "Vampire Survivors",
+   "tier": 2
+  },
+  {
+   "id": "cult-of-the-lamb",
+   "answer": "Cult of the Lamb",
+   "tier": 2
+  },
+  {
+   "id": "ori-and-the-will-of-the-wisps",
+   "answer": "Ori and the Will of the Wisps",
+   "tier": 2
+  },
+  {
+   "id": "limbo",
+   "answer": "Limbo",
+   "tier": 2
+  },
+  {
+   "id": "little-nightmares",
+   "answer": "Little Nightmares",
+   "tier": 2
+  },
+  {
+   "id": "untitled-goose-game",
+   "answer": "Untitled Goose Game",
+   "tier": 2
+  },
+  {
+   "id": "human-fall-flat",
+   "answer": "Human: Fall Flat",
+   "tier": 2
+  },
+  {
+   "id": "totally-accurate-battle-simulator",
+   "answer": "Totally Accurate Battle Simulator",
+   "tier": 2
+  },
+  {
+   "id": "raft",
+   "answer": "Raft",
+   "tier": 2
+  },
+  {
+   "id": "grounded",
+   "answer": "Grounded",
+   "tier": 2
+  },
+  {
+   "id": "stray",
+   "answer": "Stray",
+   "tier": 2
+  },
+  {
+   "id": "poppy-playtime",
+   "answer": "Poppy Playtime",
+   "tier": 2
+  },
+  {
+   "id": "bendy-and-the-ink-machine",
+   "answer": "Bendy and the Ink Machine",
+   "tier": 2
+  },
+  {
+   "id": "beat-saber",
+   "answer": "Beat Saber",
+   "tier": 2
+  },
+  {
+   "id": "half-life-alyx",
+   "answer": "Half-Life: Alyx",
+   "tier": 2
+  },
+  {
+   "id": "bloons-td-6",
+   "answer": "Bloons TD 6",
+   "tier": 2
+  },
+  {
+   "id": "tomb-raider",
+   "answer": "Tomb Raider",
+   "tier": 2
+  },
+  {
+   "id": "titanfall-2",
+   "answer": "Titanfall 2",
+   "tier": 2
+  },
+  {
+   "id": "destiny-2",
+   "answer": "Destiny 2",
+   "tier": 2
+  },
+  {
+   "id": "warframe",
+   "answer": "Warframe",
+   "tier": 2
+  },
+  {
+   "id": "brawlhalla",
+   "answer": "Brawlhalla",
+   "tier": 2
+  },
+  {
+   "id": "final-fantasy-vii-remake-intergrade",
+   "answer": "Final Fantasy VII Remake",
+   "tier": 2,
+   "steam": "Final Fantasy VII Remake Intergrade"
+  },
+  {
+   "id": "powerwash-simulator",
+   "answer": "PowerWash Simulator",
+   "tier": 2
+  },
+  {
+   "id": "hello-neighbor",
+   "answer": "Hello Neighbor",
+   "tier": 2
+  },
+  {
+   "id": "satisfactory",
+   "answer": "Satisfactory",
+   "tier": 2
+  },
+  {
+   "id": "factorio",
+   "answer": "Factorio",
+   "tier": 3
+  },
+  {
+   "id": "rimworld",
+   "answer": "RimWorld",
+   "tier": 3
+  },
+  {
+   "id": "slay-the-spire",
+   "answer": "Slay the Spire",
+   "tier": 3
+  },
+  {
+   "id": "dave-the-diver",
+   "answer": "Dave the Diver",
+   "tier": 3
+  },
+  {
+   "id": "balatro",
+   "answer": "Balatro",
+   "tier": 3
+  },
+  {
+   "id": "inside",
+   "answer": "Inside",
+   "tier": 3
+  },
+  {
+   "id": "firewatch",
+   "answer": "Firewatch",
+   "tier": 3
+  },
+  {
+   "id": "what-remains-of-edith-finch",
+   "answer": "What Remains of Edith Finch",
+   "tier": 3
+  },
+  {
+   "id": "outer-wilds",
+   "answer": "Outer Wilds",
+   "tier": 3
+  },
+  {
+   "id": "disco-elysium",
+   "answer": "Disco Elysium",
+   "tier": 3
+  },
+  {
+   "id": "hotline-miami",
+   "answer": "Hotline Miami",
+   "tier": 3
+  },
+  {
+   "id": "katana-zero",
+   "answer": "Katana Zero",
+   "tier": 3,
+   "steam": "Katana ZERO"
+  },
+  {
+   "id": "dead-cells",
+   "answer": "Dead Cells",
+   "tier": 3
+  },
+  {
+   "id": "spelunky-2",
+   "answer": "Spelunky 2",
+   "tier": 3
+  },
+  {
+   "id": "enter-the-gungeon",
+   "answer": "Enter the Gungeon",
+   "tier": 3
+  },
+  {
+   "id": "the-binding-of-isaac-rebirth",
+   "answer": "The Binding of Isaac",
+   "tier": 3,
+   "steam": "The Binding of Isaac: Rebirth"
+  },
+  {
+   "id": "risk-of-rain-2",
+   "answer": "Risk of Rain 2",
+   "tier": 3
+  },
+  {
+   "id": "deep-rock-galactic",
+   "answer": "Deep Rock Galactic",
+   "tier": 3
+  },
+  {
+   "id": "green-hell",
+   "answer": "Green Hell",
+   "tier": 3
+  },
+  {
+   "id": "unpacking",
+   "answer": "Unpacking",
+   "tier": 3
+  },
+  {
+   "id": "a-short-hike",
+   "answer": "A Short Hike",
+   "tier": 3
+  },
+  {
+   "id": "path-of-exile",
+   "answer": "Path of Exile",
+   "tier": 3
+  },
+  {
+   "id": "persona-5-royal",
+   "answer": "Persona 5 Royal",
+   "tier": 3
+  },
+  {
+   "id": "yakuza-like-a-dragon",
+   "answer": "Yakuza: Like a Dragon",
+   "tier": 3
+  },
+  {
+   "id": "nier-automata",
+   "answer": "NieR: Automata",
+   "tier": 3,
+   "steam": "NieR:Automata"
+  },
+  {
+   "id": "sonic-mania",
+   "answer": "Sonic Mania",
+   "tier": 3
+  },
+  {
+   "id": "tetris-effect-connected",
+   "answer": "Tetris Effect",
+   "tier": 3,
+   "steam": "Tetris Effect: Connected"
+  },
+  {
+   "id": "super-meat-boy",
+   "answer": "Super Meat Boy",
+   "tier": 3
+  },
+  {
+   "id": "amnesia-the-dark-descent",
+   "answer": "Amnesia: The Dark Descent",
+   "tier": 3
+  },
+  {
+   "id": "outlast",
+   "answer": "Outlast",
+   "tier": 3
+  },
+  {
+   "id": "control",
+   "answer": "Control",
+   "tier": 3
+  },
+  {
+   "id": "star-wars-jedi-fallen-order",
+   "answer": "Star Wars Jedi: Fallen Order",
+   "tier": 3
+  },
+  {
+   "id": "kingdom-come-deliverance",
+   "answer": "Kingdom Come: Deliverance",
+   "tier": 3
+  },
+  {
+   "id": "age-of-empires-ii-definitive-edition",
+   "answer": "Age of Empires II",
+   "tier": 3,
+   "steam": "Age of Empires II: Definitive Edition"
+  },
+  {
+   "id": "frostpunk",
+   "answer": "Frostpunk",
+   "tier": 3
+  },
+  {
+   "id": "two-point-hospital",
+   "answer": "Two Point Hospital",
+   "tier": 3
+  },
+  {
+   "id": "house-flipper",
+   "answer": "House Flipper",
+   "tier": 3
+  },
+  {
+   "id": "planet-coaster",
+   "answer": "Planet Coaster",
+   "tier": 3
+  },
+  {
+   "id": "jurassic-world-evolution-2",
+   "answer": "Jurassic World Evolution 2",
+   "tier": 3
+  },
+  {
+   "id": "xcom-2",
+   "answer": "XCOM 2",
+   "tier": 3
+  },
+  {
+   "id": "mass-effect-legendary-edition",
+   "answer": "Mass Effect",
+   "tier": 3,
+   "steam": "Mass Effect Legendary Edition"
+  },
+  {
+   "id": "mount--blade-ii-bannerlord",
+   "answer": "Mount & Blade II",
+   "tier": 3,
+   "steam": "Mount & Blade II: Bannerlord"
+  },
+  {
+   "id": "sifu",
+   "answer": "Sifu",
+   "tier": 3
+  },
+  {
+   "id": "hi-fi-rush",
+   "answer": "Hi-Fi Rush",
+   "tier": 3,
+   "steam": "Hi-Fi RUSH"
+  },
+  {
+   "id": "cocoon",
+   "answer": "Cocoon",
+   "tier": 3
+  },
+  {
+   "id": "pizza-tower",
+   "answer": "Pizza Tower",
+   "tier": 3
+  },
+  {
+   "id": "return-of-the-obra-dinn",
+   "answer": "Return of the Obra Dinn",
+   "tier": 4
+  },
+  {
+   "id": "crusader-kings-iii",
+   "answer": "Crusader Kings III",
+   "tier": 4
+  },
+  {
+   "id": "europa-universalis-iv",
+   "answer": "Europa Universalis IV",
+   "tier": 4
+  },
+  {
+   "id": "hearts-of-iron-iv",
+   "answer": "Hearts of Iron IV",
+   "tier": 4
+  },
+  {
+   "id": "stellaris",
+   "answer": "Stellaris",
+   "tier": 4
+  },
+  {
+   "id": "total-war-warhammer-iii",
+   "answer": "Total War: Warhammer III",
+   "tier": 4,
+   "steam": "Total War: WARHAMMER III"
+  },
+  {
+   "id": "into-the-breach",
+   "answer": "Into the Breach",
+   "tier": 4
+  },
+  {
+   "id": "ftl-faster-than-light",
+   "answer": "FTL: Faster Than Light",
+   "tier": 4
+  },
+  {
+   "id": "papers-please",
+   "answer": "Papers, Please",
+   "tier": 4
+  },
+  {
+   "id": "inscryption",
+   "answer": "Inscryption",
+   "tier": 4
+  },
+  {
+   "id": "tunic",
+   "answer": "Tunic",
+   "tier": 4
+  },
+  {
+   "id": "hyper-light-drifter",
+   "answer": "Hyper Light Drifter",
+   "tier": 4
+  },
+  {
+   "id": "gris",
+   "answer": "Gris",
+   "tier": 4
+  },
+  {
+   "id": "journey",
+   "answer": "Journey",
+   "tier": 4
+  },
+  {
+   "id": "oxygen-not-included",
+   "answer": "Oxygen Not Included",
+   "tier": 4
+  },
+  {
+   "id": "kenshi",
+   "answer": "Kenshi",
+   "tier": 4
+  },
+  {
+   "id": "noita",
+   "answer": "Noita",
+   "tier": 4
+  },
+  {
+   "id": "darkest-dungeon",
+   "answer": "Darkest Dungeon",
+   "tier": 4
+  },
+  {
+   "id": "pentiment",
+   "answer": "Pentiment",
+   "tier": 4
+  },
+  {
+   "id": "signalis",
+   "answer": "Signalis",
+   "tier": 4
+  },
+  {
+   "id": "rain-world",
+   "answer": "Rain World",
+   "tier": 4
+  },
+  {
+   "id": "cruelty-squad",
+   "answer": "Cruelty Squad",
+   "tier": 4
+  },
+  {
+   "id": "baba-is-you",
+   "answer": "Baba Is You",
+   "tier": 4
+  },
+  {
+   "id": "the-witness",
+   "answer": "The Witness",
+   "tier": 4
+  },
+  {
+   "id": "opus-magnum",
+   "answer": "Opus Magnum",
+   "tier": 4
+  },
+  {
+   "id": "dredge",
+   "answer": "Dredge",
+   "tier": 4
+  },
+  {
+   "id": "sable",
+   "answer": "Sable",
+   "tier": 4
+  },
+  {
+   "id": "chants-of-sennaar",
+   "answer": "Chants of Sennaar",
+   "tier": 4
+  },
+  {
+   "id": "animal-well",
+   "answer": "Animal Well",
+   "tier": 4
+  },
+  {
+   "id": "hollow-knight-silksong",
+   "answer": "Hollow Knight: Silksong",
+   "tier": 4
+  }
+ ]
+}

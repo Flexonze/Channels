@@ -1,0 +1,1990 @@
+{
+  "source": "wiki-image",
+  "from": [
+    "List of NBA All-Stars"
+  ],
+  "built": "2026-12-10",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "lebron-james",
+      "answer": "LeBron James",
+      "tier": 1,
+      "wiki": "LeBron James",
+      "views": 900002,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.863,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "michael-jordan",
+      "answer": "Michael Jordan",
+      "tier": 1,
+      "wiki": "Michael Jordan",
+      "views": 555205,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Michael_Jordan_in_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.701
+    },
+    {
+      "id": "stephen-curry",
+      "answer": "Stephen Curry",
+      "tier": 1,
+      "wiki": "Stephen Curry",
+      "views": 465355,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Stephen_Curry%2C_Olympic_Games_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Clément Bardot (CC BY-SA 4.0)"
+    },
+    {
+      "id": "shaquille-o-neal",
+      "answer": "Shaquille O'Neal",
+      "tier": 1,
+      "wiki": "Shaquille O'Neal",
+      "views": 433631,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/TechCrunch_Disrupt_2023_-_Day_1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.755,
+      "credit": "TechCrunch (CC BY 2.0)"
+    },
+    {
+      "id": "kobe-bryant",
+      "answer": "Kobe Bryant",
+      "tier": 1,
+      "wiki": "Kobe Bryant",
+      "views": 409043,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kobe_Bryant_Dec_2014.jpg/1280px-Kobe_Bryant_Dec_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.05,
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "victor-wembanyama",
+      "answer": "Victor Wembanyama",
+      "tier": 1,
+      "wiki": "Victor Wembanyama",
+      "views": 396706,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Victor_Wembanyama_San_Antonio_Spurs_2024.jpg/1280px-Victor_Wembanyama_San_Antonio_Spurs_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Frenchieinportland (CC BY 4.0)"
+    },
+    {
+      "id": "luka-doncic",
+      "answer": "Luka Dončić",
+      "tier": 1,
+      "wiki": "Luka Dončić",
+      "views": 387187,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Luka_Don%C4%8Di%C4%87_and_Marines%2C_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.733
+    },
+    {
+      "id": "lamelo-ball",
+      "answer": "LaMelo Ball",
+      "tier": 1,
+      "wiki": "LaMelo Ball",
+      "views": 269922,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/LaMelo_Ball_%28cropped%29.jpg/1280px-LaMelo_Ball_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.745,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "giannis-antetokounmpo",
+      "answer": "Giannis Antetokounmpo",
+      "tier": 1,
+      "wiki": "Giannis Antetokounmpo",
+      "views": 266355,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg/1280px-Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.755,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "kevin-durant",
+      "answer": "Kevin Durant",
+      "tier": 1,
+      "wiki": "Kevin Durant",
+      "views": 264032,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Kevin_Durant%2C_Paris_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Clément Bardot (CC BY-SA 4.0)"
+    },
+    {
+      "id": "magic-johnson",
+      "answer": "Magic Johnson",
+      "tier": 1,
+      "wiki": "Magic Johnson",
+      "views": 243317,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg/1280px-Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.751,
+      "credit": "Daniel Benavides from Austin, TX (CC BY 2.0)"
+    },
+    {
+      "id": "larry-bird",
+      "answer": "Larry Bird",
+      "tier": 1,
+      "wiki": "Larry Bird",
+      "views": 208134,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Larrybird.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.836,
+      "credit": "Kurt Shimala (CC BY-SA 2.0)"
+    },
+    {
+      "id": "kareem-abdul-jabbar",
+      "answer": "Kareem Abdul-Jabbar",
+      "tier": 1,
+      "wiki": "Kareem Abdul-Jabbar",
+      "views": 207697,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kareem_Abdul-Jabbar_May_2014.jpg/1280px-Kareem_Abdul-Jabbar_May_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.722,
+      "credit": "Yahoo from Sunnyvale, California, USA (CC BY 2.0)"
+    },
+    {
+      "id": "dennis-rodman",
+      "answer": "Dennis Rodman",
+      "tier": 1,
+      "wiki": "Dennis Rodman",
+      "views": 204052,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dennis_Rodman_02_%2834649289162%29_%28cropped%29.jpg/1280px-Dennis_Rodman_02_%2834649289162%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.726,
+      "credit": "GabboT (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jaylen-brown",
+      "answer": "Jaylen Brown",
+      "tier": 1,
+      "wiki": "Jaylen Brown",
+      "views": 195717,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Celtics_at_Wizards_2024-12-015_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.551,
+      "credit": "Hameltion (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jalen-brunson",
+      "answer": "Jalen Brunson",
+      "tier": 1,
+      "wiki": "Jalen Brunson",
+      "views": 189785,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Jalen_Brunson_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.682,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "klay-thompson",
+      "answer": "Klay Thompson",
+      "tier": 1,
+      "wiki": "Klay Thompson",
+      "views": 187857,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Klay_Thompson_%28cropped%29.jpg/1280px-Klay_Thompson_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.672,
+      "credit": "Keith Allison from Hanover, MD, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "ben-simmons",
+      "answer": "Ben Simmons",
+      "tier": 1,
+      "wiki": "Ben Simmons",
+      "views": 185295,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Ben_Simmons_for_the_Brooklyn_Nets_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.65,
+      "credit": "Leaf8613 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "nikola-jokic",
+      "answer": "Nikola Jokić",
+      "tier": 1,
+      "wiki": "Nikola Jokić",
+      "views": 184694,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nikola_Jokic_free_throw_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.734,
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "james-harden",
+      "answer": "James Harden",
+      "tier": 1,
+      "wiki": "James Harden",
+      "views": 175649,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Harden_dribbling_midcourt%2C_Cavaliers_vs_Nets_on_January_17%2C_2022_%28cropped%29.jpg/1280px-Harden_dribbling_midcourt%2C_Cavaliers_vs_Nets_on_January_17%2C_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.719,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "paul-george",
+      "answer": "Paul George",
+      "tier": 1,
+      "wiki": "Paul George",
+      "views": 171225,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/1_paul_george_2026_%28cropped%29_%28cropped%29.jpg/1280px-1_paul_george_2026_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.635,
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kyrie-irving",
+      "answer": "Kyrie Irving",
+      "tier": 1,
+      "wiki": "Kyrie Irving",
+      "views": 169324,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Kyrie_Irving_%2851830909437%29_%28cropped%29.jpg/1280px-Kyrie_Irving_%2851830909437%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.682,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "tyrese-maxey",
+      "answer": "Tyrese Maxey",
+      "tier": 1,
+      "wiki": "Tyrese Maxey",
+      "views": 169293,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/1_tyrese_maxey_2026.jpg/1280px-1_tyrese_maxey_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.764,
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "damian-lillard",
+      "answer": "Damian Lillard",
+      "tier": 1,
+      "wiki": "Damian Lillard",
+      "views": 166567,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Damian_Lillard_%282021%29_%28cropped%29.jpg/1280px-Damian_Lillard_%282021%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "deni-avdija",
+      "answer": "Deni Avdija",
+      "tier": 1,
+      "wiki": "Deni Avdija",
+      "views": 165595,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Deni-Avdija.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.668,
+      "credit": "MxMcPhoto (CC BY 4.0)"
+    },
+    {
+      "id": "blake-griffin",
+      "answer": "Blake Griffin",
+      "tier": 1,
+      "wiki": "Blake Griffin",
+      "views": 163076,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Blake_Griffin_with_ball_20131118_Clippers_v_Grizzles.jpg/1280px-Blake_Griffin_with_ball_20131118_Clippers_v_Grizzles.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.737,
+      "credit": "Verse Photography (CC BY-SA 2.0)"
+    },
+    {
+      "id": "charles-barkley",
+      "answer": "Charles Barkley",
+      "tier": 1,
+      "wiki": "Charles Barkley",
+      "views": 161669,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Charles_Barkley_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75
+    },
+    {
+      "id": "ja-morant",
+      "answer": "Ja Morant",
+      "tier": 1,
+      "wiki": "Ja Morant",
+      "views": 158714,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ja_Morant_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.637,
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "shai-gilgeous-alexander",
+      "answer": "Shai Gilgeous-Alexander",
+      "tier": 1,
+      "wiki": "Shai Gilgeous-Alexander",
+      "views": 158292,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2023-08-09_Deutschland_gegen_Kanada_%28Basketball-L%C3%A4nderspiel%29_by_Sandro_Halank%E2%80%93109.jpg/1280px-2023-08-09_Deutschland_gegen_Kanada_%28Basketball-L%C3%A4nderspiel%29_by_Sandro_Halank%E2%80%93109.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.858,
+      "credit": "Sandro Halank, Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "id": "russell-westbrook",
+      "answer": "Russell Westbrook",
+      "tier": 1,
+      "wiki": "Russell Westbrook",
+      "views": 149452,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Russell_Westbrook_%28March_21%2C_2022%29_%28cropped%29.jpg/1280px-Russell_Westbrook_%28March_21%2C_2022%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.699,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "jayson-tatum",
+      "answer": "Jayson Tatum",
+      "tier": 1,
+      "wiki": "Jayson Tatum",
+      "views": 145747,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Celtics_at_Wizards_2024-12-044_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.643,
+      "credit": "Hameltion (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kawhi-leonard",
+      "answer": "Kawhi Leonard",
+      "tier": 1,
+      "wiki": "Kawhi Leonard",
+      "views": 144690,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Kawhi_Leonard_%287440607%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.826
+    },
+    {
+      "id": "kristaps-porzingis",
+      "answer": "Kristaps Porziņģis",
+      "tier": 1,
+      "wiki": "Kristaps Porziņģis",
+      "views": 144564,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Celtics_at_Wizards_2024-12-005_%28cropped%29.jpg/1280px-Celtics_at_Wizards_2024-12-005_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.635,
+      "credit": "Hameltion (CC BY-SA 4.0)"
+    },
+    {
+      "id": "carmelo-anthony",
+      "answer": "Carmelo Anthony",
+      "tier": 1,
+      "wiki": "Carmelo Anthony",
+      "views": 142027,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Carmelo_Anthony_at_2025_NBA_All_Star_Weekend_%28cropped%29.jpg/1280px-Carmelo_Anthony_at_2025_NBA_All_Star_Weekend_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.766,
+      "credit": "Tripsdubs (CC BY 4.0)"
+    },
+    {
+      "id": "anthony-edwards",
+      "answer": "Anthony Edwards",
+      "tier": 1,
+      "wiki": "Anthony Edwards (basketball)",
+      "views": 138291,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_%28cropped%29.jpg/1280px-Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "allen-iverson",
+      "answer": "Allen Iverson",
+      "tier": 1,
+      "wiki": "Allen Iverson",
+      "views": 137068,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Allen_Iverson_08_B.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.874,
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "steve-nash",
+      "answer": "Steve Nash",
+      "tier": 1,
+      "wiki": "Steve Nash",
+      "views": 135348,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/SteveNash2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.689,
+      "credit": "Scott L from Los Angeles, United States of America (CC BY-SA 2.0)"
+    },
+    {
+      "id": "andre-drummond",
+      "answer": "Andre Drummond",
+      "tier": 1,
+      "wiki": "Andre Drummond",
+      "views": 130756,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/1_andre_drummond_2026.jpg/1280px-1_andre_drummond_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.864,
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "dwyane-wade",
+      "answer": "Dwyane Wade",
+      "tier": 1,
+      "wiki": "Dwyane Wade",
+      "views": 128536,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Dwyane_Wade_e1.jpg/1280px-Dwyane_Wade_e1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.829,
+      "credit": "Flickr user Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "anthony-davis",
+      "answer": "Anthony Davis",
+      "tier": 1,
+      "wiki": "Anthony Davis",
+      "views": 128176,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Washington_Wizards_vs._Orlando_Magic_-_55682386582_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.707,
+      "credit": "All-Pro Reels (CC BY-SA 4.0)"
+    },
+    {
+      "id": "gilbert-arenas",
+      "answer": "Gilbert Arenas",
+      "tier": 1,
+      "wiki": "Gilbert Arenas",
+      "views": 127145,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gilbert_arenas_2008.jpg/1280px-Gilbert_arenas_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.933,
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "karl-anthony-towns",
+      "answer": "Karl-Anthony Towns",
+      "tier": 1,
+      "wiki": "Karl-Anthony Towns",
+      "views": 122238,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Karl-Anthony_Towns_%2851914283512%29_%28cropped%29_%28cropped%29.jpg/1280px-Karl-Anthony_Towns_%2851914283512%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.771,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "chris-paul",
+      "answer": "Chris Paul",
+      "tier": 1,
+      "wiki": "Chris Paul",
+      "views": 119213,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Chris_Paul_%282022_All-Star_Weekend%29_%28cropped%29.jpg/1280px-Chris_Paul_%282022_All-Star_Weekend%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.87,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "yao-ming",
+      "answer": "Yao Ming",
+      "tier": 1,
+      "wiki": "Yao Ming",
+      "views": 119201,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Yao_Ming_in_2014_%28cropped%29.jpg/1280px-Yao_Ming_in_2014_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "World Travel & Tourism Council (CC BY 2.0)"
+    },
+    {
+      "id": "joel-embiid",
+      "answer": "Joel Embiid",
+      "tier": 1,
+      "wiki": "Joel Embiid",
+      "views": 118081,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Joel_Embiid_2019.jpg/1280px-Joel_Embiid_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.676,
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "zion-williamson",
+      "answer": "Zion Williamson",
+      "tier": 1,
+      "wiki": "Zion Williamson",
+      "views": 116987,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Zion_Williamson_2020_%28cropped%29.jpg/1280px-Zion_Williamson_2020_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.707,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "karl-malone",
+      "answer": "Karl Malone",
+      "tier": 1,
+      "wiki": "Karl Malone",
+      "views": 114527,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NBA_HOF%E2%80%99er_Karl_Malone_visits_Barksdale_%289%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.845
+    },
+    {
+      "id": "kevin-love",
+      "answer": "Kevin Love",
+      "tier": 1,
+      "wiki": "Kevin Love",
+      "views": 114448,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kevin_Love_and_Kyrie_Irving_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.84,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "peja-stojakovic",
+      "answer": "Peja Stojaković",
+      "tier": 1,
+      "wiki": "Peja Stojaković",
+      "views": 111764,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Peja_Stojakovic_Mavs_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.664,
+      "credit": "Peja_Stojakovic_Mavs.jpg: Keith Allison from Owings Mills, U (CC BY-SA 2.0)"
+    },
+    {
+      "id": "scottie-pippen",
+      "answer": "Scottie Pippen",
+      "tier": 1,
+      "wiki": "Scottie Pippen",
+      "views": 106466,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Scottie_Pippen_5-2-22_%28cropped%29.jpg/1280px-Scottie_Pippen_5-2-22_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.057,
+      "credit": "Sea Cow (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tim-duncan",
+      "answer": "Tim Duncan",
+      "tier": 1,
+      "wiki": "Tim Duncan",
+      "views": 106240,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Tim_Duncan.jpg/1280px-Tim_Duncan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.685,
+      "credit": "Keith Allison from Owings Mills, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "dwight-howard",
+      "answer": "Dwight Howard",
+      "tier": 1,
+      "wiki": "Dwight Howard",
+      "views": 105724,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dwight_Howard_pre-game_%28cropped%29.jpg/1280px-Dwight_Howard_pre-game_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.895,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "devin-booker",
+      "answer": "Devin Booker",
+      "tier": 1,
+      "wiki": "Devin Booker",
+      "views": 105093,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Devin_Booker%2C_Olympic_Games_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.773,
+      "credit": "Clément Bardot (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kevin-garnett",
+      "answer": "Kevin Garnett",
+      "tier": 1,
+      "wiki": "Kevin Garnett",
+      "views": 103782,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Kevin_Garnett_2008-01-13.jpg/1280px-Kevin_Garnett_2008-01-13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.635,
+      "credit": "Keith Allison from Baltimore, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "bam-adebayo",
+      "answer": "Bam Adebayo",
+      "tier": 1,
+      "wiki": "Bam Adebayo",
+      "views": 103272,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bam_Adebayo_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751,
+      "credit": "File:Bam Adebayo.jpg: Joe Glorioso derivative work: Shakeyde (CC BY-SA 2.0)"
+    },
+    {
+      "id": "hakeem-olajuwon",
+      "answer": "Hakeem Olajuwon",
+      "tier": 1,
+      "wiki": "Hakeem Olajuwon",
+      "views": 101693,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nigerian_President_Buhari_Stands_With_Secretary_Kerry%2C_U.S._Delegation_After_They_Attended_His_Inauguration_Ceremony_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.843
+    },
+    {
+      "id": "jason-kidd",
+      "answer": "Jason Kidd",
+      "tier": 1,
+      "wiki": "Jason Kidd",
+      "views": 100943,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jason_Kidd_Nets_coach_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.688,
+      "credit": "File:Jason Kidd Nets coach.jpg: Keith Allison derivative wor (CC BY-SA 3.0)"
+    },
+    {
+      "id": "cade-cunningham",
+      "answer": "Cade Cunningham",
+      "tier": 1,
+      "wiki": "Cade Cunningham",
+      "views": 100581,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/1_cade_cunningham_2024.jpg/1280px-1_cade_cunningham_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.744,
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "amar-e-stoudemire",
+      "answer": "Amar'e Stoudemire",
+      "tier": 1,
+      "wiki": "Amar'e Stoudemire",
+      "views": 99654,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Amar%27e_Stoudemire_free_throw.jpg/1280px-Amar%27e_Stoudemire_free_throw.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.805,
+      "credit": "Keith Allison from Baltimore, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "draymond-green",
+      "answer": "Draymond Green",
+      "tier": 1,
+      "wiki": "Draymond Green",
+      "views": 98792,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Draymond_Green_2022.jpg/1280px-Draymond_Green_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.693,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "jimmy-butler",
+      "answer": "Jimmy Butler",
+      "tier": 2,
+      "wiki": "Jimmy Butler",
+      "views": 97545,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/CES_2026_-_Jimmy_Butler_01_%28cropped%29.jpg/1280px-CES_2026_-_Jimmy_Butler_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.775,
+      "credit": "Xuthoria (CC BY-SA 4.0)"
+    },
+    {
+      "id": "dirk-nowitzki",
+      "answer": "Dirk Nowitzki",
+      "tier": 2,
+      "wiki": "Dirk Nowitzki",
+      "views": 95689,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Dirk_Nowitzki_2_%28cropped%29.jpg/1280px-Dirk_Nowitzki_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.762,
+      "credit": "Keith Allison from Baltimore, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "tony-parker",
+      "answer": "Tony Parker",
+      "tier": 2,
+      "wiki": "Tony Parker",
+      "views": 94848,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tony_Parker_France_20260704_%282%29.jpg/1280px-Tony_Parker_France_20260704_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Zafer (CC BY 4.0)"
+    },
+    {
+      "id": "demar-derozan",
+      "answer": "DeMar DeRozan",
+      "tier": 2,
+      "wiki": "DeMar DeRozan",
+      "views": 93351,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/DeMar_DeRozan_2022.jpg/1280px-DeMar_DeRozan_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.824,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "tyrese-haliburton",
+      "answer": "Tyrese Haliburton",
+      "tier": 2,
+      "wiki": "Tyrese Haliburton",
+      "views": 93101,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/1_tyrese_haliburton_2025_%28cropped_2%29.jpg/1280px-1_tyrese_haliburton_2025_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.651,
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jalen-williams",
+      "answer": "Jalen Williams",
+      "tier": 2,
+      "wiki": "Jalen Williams",
+      "views": 91256,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Jalen_Williams_OKCThunder_2025_NBA_Cup_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.699,
+      "credit": "Daiei Onoguchi (CC BY 4.0)"
+    },
+    {
+      "id": "trae-young",
+      "answer": "Trae Young",
+      "tier": 2,
+      "wiki": "Trae Young",
+      "views": 87253,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Washington_Wizards_vs._Orlando_Magic_%2855682386647%29_HQ_%28cropped%29.jpg/1280px-Washington_Wizards_vs._Orlando_Magic_%2855682386647%29_HQ_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.789,
+      "credit": "All-Pro Reels (CC BY-SA 4.0)"
+    },
+    {
+      "id": "derrick-rose",
+      "answer": "Derrick Rose",
+      "tier": 2,
+      "wiki": "Derrick Rose",
+      "views": 84069,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Derrick_Rose_03.jpg/1280px-Derrick_Rose_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.673,
+      "credit": "Keith Allison from Owings Mills, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "rudy-gobert",
+      "answer": "Rudy Gobert",
+      "tier": 2,
+      "wiki": "Rudy Gobert",
+      "views": 82935,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Rudy_Gobert.jpg/1280px-Rudy_Gobert.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.782,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "donovan-mitchell",
+      "answer": "Donovan Mitchell",
+      "tier": 2,
+      "wiki": "Donovan Mitchell",
+      "views": 81772,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Donovan_Mitchell_Pregame.jpg/1280px-Donovan_Mitchell_Pregame.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "scottie-barnes",
+      "answer": "Scottie Barnes",
+      "tier": 2,
+      "wiki": "Scottie Barnes",
+      "views": 80886,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Scottie_Barnes%2C_Wizards_vs_Raptors_on_October_12%2C_2021.jpg/1280px-Scottie_Barnes%2C_Wizards_vs_Raptors_on_October_12%2C_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.803,
+      "credit": "All-Pro Reels from District of Columbia, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "dejounte-murray",
+      "answer": "Dejounte Murray",
+      "tier": 2,
+      "wiki": "Dejounte Murray",
+      "views": 77264,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dejounte_Murray_2022.jpg/1280px-Dejounte_Murray_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.784,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "jrue-holiday",
+      "answer": "Jrue Holiday",
+      "tier": 2,
+      "wiki": "Jrue Holiday",
+      "views": 76832,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Jrue-Holiday.jpg/1280px-Jrue-Holiday.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.001,
+      "credit": "MxMcPhoto (CC BY 4.0)"
+    },
+    {
+      "id": "julius-erving",
+      "answer": "Julius Erving",
+      "tier": 2,
+      "wiki": "Julius Erving",
+      "views": 74749,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Julius_Erving_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.739,
+      "credit": "Ash Carter (CC BY 2.0)"
+    },
+    {
+      "id": "domantas-sabonis",
+      "answer": "Domantas Sabonis",
+      "tier": 2,
+      "wiki": "Domantas Sabonis",
+      "views": 74634,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Domantas_Sabonis_by_Augustas_Didzgalvis_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.823,
+      "credit": "Augustas Didžgalvis (CC BY-SA 4.0)"
+    },
+    {
+      "id": "isiah-thomas",
+      "answer": "Isiah Thomas",
+      "tier": 2,
+      "wiki": "Isiah Thomas",
+      "views": 74163,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Isiah_Thomas_2007_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.66,
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "d-angelo-russell",
+      "answer": "D'Angelo Russell",
+      "tier": 2,
+      "wiki": "D'Angelo Russell",
+      "views": 72862,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/D%27Angelo_Russell_%2851733686752%29_%28cropped%29_%28cropped%29.jpg/1280px-D%27Angelo_Russell_%2851733686752%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.681,
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "patrick-ewing",
+      "answer": "Patrick Ewing",
+      "tier": 2,
+      "wiki": "Patrick Ewing",
+      "views": 71127,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Patrick_Ewing_2021_%28cropped%29.jpg/1280px-Patrick_Ewing_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.837,
+      "credit": "AlexanderJonesi (CC BY-SA 2.0)"
+    },
+    {
+      "id": "carlos-boozer",
+      "answer": "Carlos Boozer",
+      "tier": 2,
+      "wiki": "Carlos Boozer",
+      "views": 70320,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Carlos_Boozer.jpg/1280px-Carlos_Boozer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.707,
+      "credit": "Keith Allison from Owings Mills, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "john-stockton",
+      "answer": "John Stockton",
+      "tier": 2,
+      "wiki": "John Stockton",
+      "views": 68600,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/John_Stockton_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.695,
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "vince-carter",
+      "answer": "Vince Carter",
+      "tier": 2,
+      "wiki": "Vince Carter",
+      "views": 68420,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Vince_Carter_2013-03-25_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.778,
+      "credit": "Danny Bollinger (CC BY 2.0)"
+    },
+    {
+      "id": "tyler-herro",
+      "answer": "Tyler Herro",
+      "tier": 2,
+      "wiki": "Tyler Herro",
+      "views": 67910,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tyler_Herro_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.724,
+      "credit": "Thomas Savoja (CC BY 2.0)"
+    },
+    {
+      "id": "doc-rivers",
+      "answer": "Doc Rivers",
+      "tier": 2,
+      "wiki": "Doc Rivers",
+      "views": 67547,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rivers_76ers.jpg/1280px-Rivers_76ers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.686,
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "tracy-mcgrady",
+      "answer": "Tracy McGrady",
+      "tier": 2,
+      "wiki": "Tracy McGrady",
+      "views": 67073,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Tracy_McGrady_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.68,
+      "credit": "Keith Allison from Baltimore, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "demarcus-cousins",
+      "answer": "DeMarcus Cousins",
+      "tier": 2,
+      "wiki": "DeMarcus Cousins",
+      "views": 65283,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/1_demarcus_cousins_2019_%28cropped%29.jpg/1280px-1_demarcus_cousins_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.692,
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "brook-lopez",
+      "answer": "Brook Lopez",
+      "tier": 2,
+      "wiki": "Brook Lopez",
+      "views": 62941,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Brook_Lopez_20260826_%284%29_%28cropped%29.JPG/1280px-Brook_Lopez_20260826_%284%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.809,
+      "credit": "User:Zafer (CC BY-SA 4.0)"
+    },
+    {
+      "id": "julius-randle",
+      "answer": "Julius Randle",
+      "tier": 2,
+      "wiki": "Julius Randle",
+      "views": 62552,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Julius_Randle_with_Lakers.jpg/1280px-Julius_Randle_with_Lakers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.715,
+      "credit": "Keith Allison from Hanover, MD, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "alperen-sengun",
+      "answer": "Alperen Şengün",
+      "tier": 2,
+      "wiki": "Alperen Şengün",
+      "views": 60731,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Alperen_%C5%9Eeng%C3%BCn_23_T%C3%BCrkiye_20250823_%2812%29.jpg/1280px-Alperen_%C5%9Eeng%C3%BCn_23_T%C3%BCrkiye_20250823_%2812%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Zafer (CC BY 4.0)"
+    },
+    {
+      "id": "chris-bosh",
+      "answer": "Chris Bosh",
+      "tier": 2,
+      "wiki": "Chris Bosh",
+      "views": 59420,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Chris_Bosh_Open_Congress_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.666,
+      "credit": "Larry D. Moore (CC BY 4.0)"
+    },
+    {
+      "id": "andrew-wiggins",
+      "answer": "Andrew Wiggins",
+      "tier": 2,
+      "wiki": "Andrew Wiggins",
+      "views": 58275,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Andrew_Wiggins_2022.jpg/1280px-Andrew_Wiggins_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.72,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "joe-johnson",
+      "answer": "Joe Johnson",
+      "tier": 2,
+      "wiki": "Joe Johnson (basketball)",
+      "views": 58152,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Joe_Johnson_%2851902632002%29.jpg/1280px-Joe_Johnson_%2851902632002%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "isaiah-thomas",
+      "answer": "Isaiah Thomas",
+      "tier": 2,
+      "wiki": "Isaiah Thomas (basketball)",
+      "views": 57735,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2019_Isaiah_Thomas_%2848823805453%29_%28cropped%29.jpg/1280px-2019_Isaiah_Thomas_%2848823805453%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.711,
+      "credit": "All-Pro Reels from District of Columbia, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "paul-pierce",
+      "answer": "Paul Pierce",
+      "tier": 2,
+      "wiki": "Paul Pierce",
+      "views": 57659,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Paul_Pierce_2008-01-13_%28cropped%29.jpg/1280px-Paul_Pierce_2008-01-13_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.718,
+      "credit": "Keith Allison from Baltimore, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "ben-wallace",
+      "answer": "Ben Wallace",
+      "tier": 2,
+      "wiki": "Ben Wallace (basketball)",
+      "views": 57405,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ben_Wallace_4104263221_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.601,
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "ray-allen",
+      "answer": "Ray Allen",
+      "tier": 2,
+      "wiki": "Ray Allen",
+      "views": 57241,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ray_Allen_161208-A-HE359-046_%2831482070191%29.jpg/1280px-Ray_Allen_161208-A-HE359-046_%2831482070191%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.666,
+      "credit": "7th Army Training Command from Grafenwoehr, Germany (CC BY 2.0)"
+    },
+    {
+      "id": "david-robinson",
+      "answer": "David Robinson",
+      "tier": 2,
+      "wiki": "David Robinson",
+      "views": 56803,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/David_Robinson_%28Team_USA%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751
+    },
+    {
+      "id": "penny-hardaway",
+      "answer": "Penny Hardaway",
+      "tier": 2,
+      "wiki": "Penny Hardaway",
+      "views": 54401,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/HBCUAllstarBasketball4223-118_%2852802377149%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749,
+      "credit": "2C2K Photography from Houston, TX, USA (CC BY 2.0)"
+    },
+    {
+      "id": "chet-holmgren",
+      "answer": "Chet Holmgren",
+      "tier": 2,
+      "wiki": "Chet Holmgren",
+      "views": 53191,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Chet_Holmgren.jpg/1280px-Chet_Holmgren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.764,
+      "credit": "Steve Cheng, Bruin Report Online (CC BY 2.0)"
+    },
+    {
+      "id": "metta-world-peace",
+      "answer": "Metta World Peace",
+      "tier": 2,
+      "wiki": "Metta Sandiford-Artest",
+      "views": 52888,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Metta_World_Peace.jpg/1280px-Metta_World_Peace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.619,
+      "credit": "Keith Allison from Hanover, MD, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "zach-lavine",
+      "answer": "Zach LaVine",
+      "tier": 2,
+      "wiki": "Zach LaVine",
+      "views": 52514,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Zach_LaVine_%282022_All-Star_Weekend%29.jpg/1280px-Zach_LaVine_%282022_All-Star_Weekend%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.887,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "jeff-teague",
+      "answer": "Jeff Teague",
+      "tier": 2,
+      "wiki": "Jeff Teague",
+      "views": 51561,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Teague2-20190120.jpg/1280px-Teague2-20190120.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.608,
+      "credit": "SusanLesch (CC BY 4.0)"
+    },
+    {
+      "id": "gary-payton",
+      "answer": "Gary Payton",
+      "tier": 2,
+      "wiki": "Gary Payton",
+      "views": 51377,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Gary_Payton%2C_Miami_Heat_circa_2007_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751,
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "pau-gasol",
+      "answer": "Pau Gasol",
+      "tier": 2,
+      "wiki": "Pau Gasol",
+      "views": 51250,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/PauCaptura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.764,
+      "credit": "Dabryna (CC BY-SA 4.0)"
+    },
+    {
+      "id": "brandon-ingram",
+      "answer": "Brandon Ingram",
+      "tier": 2,
+      "wiki": "Brandon Ingram",
+      "views": 48809,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Brandon_Ingram_2020_%28cropped2%29.jpg/1280px-Brandon_Ingram_2020_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.791,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "moses-malone",
+      "answer": "Moses Malone",
+      "tier": 2,
+      "wiki": "Moses Malone",
+      "views": 47644,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Moses_Malone_cropped_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.981
+    },
+    {
+      "id": "gordon-hayward",
+      "answer": "Gordon Hayward",
+      "tier": 2,
+      "wiki": "Gordon Hayward",
+      "views": 47489,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gordon_Hayward%2C_Celtics.jpg/1280px-Gordon_Hayward%2C_Celtics.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.71,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "chauncey-billups",
+      "answer": "Chauncey Billups",
+      "tier": 2,
+      "wiki": "Chauncey Billups",
+      "views": 47388,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Billups_coach_%28cropped%29.jpg/1280px-Billups_coach_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.78,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "kyle-lowry",
+      "answer": "Kyle Lowry",
+      "tier": 2,
+      "wiki": "Kyle Lowry",
+      "views": 46456,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/1_kyle_lowry_2026.jpg/1280px-1_kyle_lowry_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.854,
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "rajon-rondo",
+      "answer": "Rajon Rondo",
+      "tier": 2,
+      "wiki": "Rajon Rondo",
+      "views": 45587,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Rajon_Rondo_%2838294689275%29_%28cropped%29.jpg/1280px-Rajon_Rondo_%2838294689275%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.632,
+      "credit": "Keith Allison from Hanover, MD, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "grant-hill",
+      "answer": "Grant Hill",
+      "tier": 2,
+      "wiki": "Grant Hill",
+      "views": 45190,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Grant_Hill_2007-12-08.jpg/1280px-Grant_Hill_2007-12-08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.63,
+      "credit": "Keith Allison from Baltimore, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jamal-murray",
+      "answer": "Jamal Murray",
+      "tier": 2,
+      "wiki": "Jamal Murray",
+      "views": 44994,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Jamal_Murray_free_throw_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.677,
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "paolo-banchero",
+      "answer": "Paolo Banchero",
+      "tier": 2,
+      "wiki": "Paolo Banchero",
+      "views": 44777,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Paolo_Banchero.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Al Ward (CC BY 3.0)"
+    },
+    {
+      "id": "andre-iguodala",
+      "answer": "Andre Iguodala",
+      "tier": 2,
+      "wiki": "Andre Iguodala",
+      "views": 44771,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Heat_Andre_Iguodala_%28cropped%29.jpg/1280px-Heat_Andre_Iguodala_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.777,
+      "credit": "All-Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "john-wall",
+      "answer": "John Wall",
+      "tier": 2,
+      "wiki": "John Wall",
+      "views": 43798,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2019_John_Wall_%2848823815693%29.jpg/1280px-2019_John_Wall_%2848823815693%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "All-Pro Reels from District of Columbia, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jalen-johnson",
+      "answer": "Jalen Johnson",
+      "tier": 2,
+      "wiki": "Jalen Johnson",
+      "views": 43750,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Jalen-Johnson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.779,
+      "credit": "Unknown authorUnknown author (CC BY 4.0)"
+    },
+    {
+      "id": "fred-vanvleet",
+      "answer": "Fred VanVleet",
+      "tier": 2,
+      "wiki": "Fred VanVleet",
+      "views": 43339,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Fred_VanVleet_%2851915270294%29_%28cropped%29.jpg/1280px-Fred_VanVleet_%2851915270294%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.759,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "chris-webber",
+      "answer": "Chris Webber",
+      "tier": 2,
+      "wiki": "Chris Webber",
+      "views": 42733,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Chris_Webber_NBA_Asia_Challenge_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.74,
+      "credit": "inboundpass (CC BY 2.0)"
+    },
+    {
+      "id": "manu-ginobili",
+      "answer": "Manu Ginóbili",
+      "tier": 2,
+      "wiki": "Manu Ginóbili",
+      "views": 40474,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Manu_Ginobili_Spurs-Magic011_%28cropped%29.jpg/1280px-Manu_Ginobili_Spurs-Magic011_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.716,
+      "credit": "Mike (CC BY-SA 2.0)"
+    },
+    {
+      "id": "derrick-coleman",
+      "answer": "Derrick Coleman",
+      "tier": 2,
+      "wiki": "Derrick Coleman",
+      "views": 40437,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Derrick_Coleman_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.71,
+      "credit": "Leech44 (CC BY 3.0)"
+    },
+    {
+      "id": "deandre-jordan",
+      "answer": "DeAndre Jordan",
+      "tier": 2,
+      "wiki": "DeAndre Jordan",
+      "views": 39980,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/DeAndre_Jordan_warmup_20131118_Clippers_v_Grizzles.jpg/1280px-DeAndre_Jordan_warmup_20131118_Clippers_v_Grizzles.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.662,
+      "credit": "Verse Photography (CC BY-SA 2.0)"
+    },
+    {
+      "id": "dominique-wilkins",
+      "answer": "Dominique Wilkins",
+      "tier": 3,
+      "wiki": "Dominique Wilkins",
+      "views": 38472,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dominique_Wilkins_2022.jpg/1280px-Dominique_Wilkins_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.737,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "nikola-vucevic",
+      "answer": "Nikola Vučević",
+      "tier": 3,
+      "wiki": "Nikola Vučević",
+      "views": 38129,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Nikola_Vu%C4%8Devi%C4%87_4_Montenegro_20250823_%285%29_%28cropped%29.jpg/1280px-Nikola_Vu%C4%8Devi%C4%87_4_Montenegro_20250823_%285%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.889,
+      "credit": "Zafer (CC BY 4.0)"
+    },
+    {
+      "id": "mike-conley-jr",
+      "answer": "Mike Conley Jr.",
+      "tier": 3,
+      "wiki": "Mike Conley (basketball)",
+      "views": 37970,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mike_Conley_cropped_20131118_Clippers_v_Grizzles.jpg/1280px-Mike_Conley_cropped_20131118_Clippers_v_Grizzles.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.666,
+      "credit": "Verse Photography (CC BY-SA 2.0)"
+    },
+    {
+      "id": "de-aaron-fox",
+      "answer": "De'Aaron Fox",
+      "tier": 3,
+      "wiki": "De'Aaron Fox",
+      "views": 37903,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/De%27Aaron_Fox_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.631,
+      "credit": "NewishIdeas (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lauri-markkanen",
+      "answer": "Lauri Markkanen",
+      "tier": 3,
+      "wiki": "Lauri Markkanen",
+      "views": 37451,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Lauri_Markkanen%2C_Cavaliers_vs_Rockets_on_December_15%2C_2021_%28cropped%29.jpg/1280px-Lauri_Markkanen%2C_Cavaliers_vs_Rockets_on_December_15%2C_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.71,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "pascal-siakam",
+      "answer": "Pascal Siakam",
+      "tier": 3,
+      "wiki": "Pascal Siakam",
+      "views": 37414,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/1_pascal_siakam_2025_%28cropped%29.jpg/1280px-1_pascal_siakam_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.654,
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "james-worthy",
+      "answer": "James Worthy",
+      "tier": 3,
+      "wiki": "James Worthy",
+      "views": 36856,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/James_Worthy_2011_%28cropped%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.877
+    },
+    {
+      "id": "norman-powell",
+      "answer": "Norman Powell",
+      "tier": 3,
+      "wiki": "Norman Powell",
+      "views": 36501,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Norman_Powell_at_2017_Toronto_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.715,
+      "credit": "GabboT (CC BY-SA 2.0)"
+    },
+    {
+      "id": "clyde-drexler",
+      "answer": "Clyde Drexler",
+      "tier": 3,
+      "wiki": "Clyde Drexler",
+      "views": 35237,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Clyde_Drexler_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.713
+    },
+    {
+      "id": "joakim-noah",
+      "answer": "Joakim Noah",
+      "tier": 3,
+      "wiki": "Joakim Noah",
+      "views": 34896,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Joakim_Noah_3.jpg/1280px-Joakim_Noah_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.659,
+      "credit": "Keith Allison from Owings Mills, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "rasheed-wallace",
+      "answer": "Rasheed Wallace",
+      "tier": 3,
+      "wiki": "Rasheed Wallace",
+      "views": 34357,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Rasheed_Wallace_2_cropped.jpg/1280px-Rasheed_Wallace_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Keith Allison from Baltimore, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "christian-laettner",
+      "answer": "Christian Laettner",
+      "tier": 3,
+      "wiki": "Christian Laettner",
+      "views": 32499,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Christian_Laettner_at_Yahoo_event.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.844,
+      "credit": "Steven Buyansky (CC BY 2.0)"
+    },
+    {
+      "id": "baron-davis",
+      "answer": "Baron Davis",
+      "tier": 3,
+      "wiki": "Baron Davis",
+      "views": 32396,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Collision_2023_-_RCZ_0560_%2853008986428%29_%28cropped%29.jpg/1280px-Collision_2023_-_RCZ_0560_%2853008986428%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.753,
+      "credit": "Collision Conf (CC BY 2.0)"
+    },
+    {
+      "id": "jalen-duren",
+      "answer": "Jalen Duren",
+      "tier": 3,
+      "wiki": "Jalen Duren",
+      "views": 32323,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Jalen_Duren_Free_Throw_01252026_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.718,
+      "credit": "Pikraken (CC BY 4.0)"
+    },
+    {
+      "id": "kemba-walker",
+      "answer": "Kemba Walker",
+      "tier": 3,
+      "wiki": "Kemba Walker",
+      "views": 32308,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Kemba_Walker_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.698,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "alonzo-mourning",
+      "answer": "Alonzo Mourning",
+      "tier": 3,
+      "wiki": "Alonzo Mourning",
+      "views": 31865,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alonzo_Mourning.jpg/1280px-Alonzo_Mourning.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.742,
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "bradley-beal",
+      "answer": "Bradley Beal",
+      "tier": 3,
+      "wiki": "Bradley Beal",
+      "views": 31402,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Bradley_Beal_WSH_Wizards_2022_%28croppedface%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.727,
+      "credit": "All Pro Reels (CC BY-SA 2.0)"
+    },
+    {
+      "id": "khris-middleton",
+      "answer": "Khris Middleton",
+      "tier": 3,
+      "wiki": "Khris Middleton",
+      "views": 31086,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/2025_Khris_Middleton_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751,
+      "credit": "All-Pro Reels (CC BY-SA 4.0)"
+    },
+    {
+      "id": "world-b-free",
+      "answer": "World B. Free",
+      "tier": 3,
+      "wiki": "World B. Free",
+      "views": 30983,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/World_B_Free.jpg/1280px-World_B_Free.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.68,
+      "credit": "TastyPoutine (CC BY-SA 3.0)"
+    },
+    {
+      "id": "kevin-mchale",
+      "answer": "Kevin McHale",
+      "tier": 3,
+      "wiki": "Kevin McHale (basketball)",
+      "views": 30518,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Kevin_McHale_2012_press_conference_-_headshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.775,
+      "credit": "thepanamerican (CC BY-SA 2.0)"
+    },
+    {
+      "id": "robert-parish",
+      "answer": "Robert Parish",
+      "tier": 3,
+      "wiki": "Robert Parish",
+      "views": 29778,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Robert_Parish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.773
+    },
+    {
+      "id": "jaren-jackson-jr",
+      "answer": "Jaren Jackson Jr.",
+      "tier": 3,
+      "wiki": "Jaren Jackson Jr.",
+      "views": 28751,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Jaren_Jackson_%2851814052094%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.759,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "stephon-marbury",
+      "answer": "Stephon Marbury",
+      "tier": 3,
+      "wiki": "Stephon Marbury",
+      "views": 28637,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Stephon_Marbury_%40_Amazon_Fishbowl_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Cheuk-man Kong Camera location47° 35′ 50.36″ N, 122° 19′ 42. (CC BY-SA 2.0)"
+    },
+    {
+      "id": "evan-mobley",
+      "answer": "Evan Mobley",
+      "tier": 3,
+      "wiki": "Evan Mobley",
+      "views": 28538,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Evan_Mobley_%28cropped%29.jpg/1280px-Evan_Mobley_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "kyle-korver",
+      "answer": "Kyle Korver",
+      "tier": 3,
+      "wiki": "Kyle Korver",
+      "views": 28392,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Kyle_Korver_%2825756529437%29_%28cropped%29.jpg/1280px-Kyle_Korver_%2825756529437%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.597,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "darius-garland",
+      "answer": "Darius Garland",
+      "tier": 3,
+      "wiki": "Darius Garland",
+      "views": 27803,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Darius_Garland_2021-2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.782,
+      "credit": "DeAndre Patrick (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bill-laimbeer",
+      "answer": "Bill Laimbeer",
+      "tier": 3,
+      "wiki": "Bill Laimbeer",
+      "views": 27618,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bill_Laimbeer_2_%28cropped%29.jpg/1280px-Bill_Laimbeer_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.71,
+      "credit": "Lorie Shaull (CC BY-SA 4.0)"
+    },
+    {
+      "id": "norm-nixon",
+      "answer": "Norm Nixon",
+      "tier": 3,
+      "wiki": "Norm Nixon",
+      "views": 27129,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Norm_Nixon_%28Crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.694,
+      "credit": "Scott L from Los Angeles, United States of America derivativ (CC BY-SA 2.0)"
+    },
+    {
+      "id": "tim-hardaway",
+      "answer": "Tim Hardaway",
+      "tier": 3,
+      "wiki": "Tim Hardaway",
+      "views": 26576,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/20150902_Quest_Multisport_clinic_Tim_Hardaway_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.781,
+      "credit": "TonyTheTiger (CC BY-SA 4.0)"
+    },
+    {
+      "id": "victor-oladipo",
+      "answer": "Victor Oladipo",
+      "tier": 3,
+      "wiki": "Victor Oladipo",
+      "views": 26434,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Victor_Oladipo_%2839060706270%29_crop.jpg/1280px-Victor_Oladipo_%2839060706270%29_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.998,
+      "credit": "Keith Allison from Hanover, MD, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "shawn-kemp",
+      "answer": "Shawn Kemp",
+      "tier": 3,
+      "wiki": "Shawn Kemp",
+      "views": 26173,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Shawn_Kemp_%289523772347%29_%28cropped%29.jpg/1280px-Shawn_Kemp_%289523772347%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.718,
+      "credit": "Bryan Horowitz: Flickr, website (CC BY-SA 2.0)"
+    },
+    {
+      "id": "reggie-lewis",
+      "answer": "Reggie Lewis",
+      "tier": 3,
+      "wiki": "Reggie Lewis",
+      "views": 24973,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Reggie_Lewis_with_Northeastern_Huskies.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.683
+    },
+    {
+      "id": "zach-randolph",
+      "answer": "Zach Randolph",
+      "tier": 3,
+      "wiki": "Zach Randolph",
+      "views": 24953,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Zach_Randolph_20131118_cropped.jpg/1280px-Zach_Randolph_20131118_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Verse Photography (CC BY-SA 2.0)"
+    },
+    {
+      "id": "kenyon-martin",
+      "answer": "Kenyon Martin",
+      "tier": 3,
+      "wiki": "Kenyon Martin",
+      "views": 24647,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kenyon_Martin_Nuggets.jpg/1280px-Kenyon_Martin_Nuggets.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.745,
+      "credit": "Keith Allison from Owings Mills, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "larry-johnson",
+      "answer": "Larry Johnson",
+      "tier": 3,
+      "wiki": "Larry Johnson (basketball, born 1969)",
+      "views": 24616,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Larry_Johnson_%28cropped%29.jpg/1280px-Larry_Johnson_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.762,
+      "credit": "Bryan Horowitz (CC BY-SA 2.0)"
+    },
+    {
+      "id": "danny-ainge",
+      "answer": "Danny Ainge",
+      "tier": 3,
+      "wiki": "Danny Ainge",
+      "views": 24557,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Danny%2C_calm_as_always.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Aaron Frutman (CC BY 2.0)"
+    },
+    {
+      "id": "deron-williams",
+      "answer": "Deron Williams",
+      "tier": 3,
+      "wiki": "Deron Williams",
+      "views": 24446,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Deron_Williams_Nets_2.jpg/1280px-Deron_Williams_Nets_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.913,
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "chris-mullin",
+      "answer": "Chris Mullin",
+      "tier": 3,
+      "wiki": "Chris Mullin",
+      "views": 23846,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Chris_Mullin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.701
+    },
+    {
+      "id": "juwan-howard",
+      "answer": "Juwan Howard",
+      "tier": 3,
+      "wiki": "Juwan Howard",
+      "views": 23465,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Juwan_Howard_Michigan_%28cropped%29.jpg/1280px-Juwan_Howard_Michigan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.725,
+      "credit": "Marc-Grégor Campredon (CC BY-SA 2.0)"
+    },
+    {
+      "id": "vlade-divac",
+      "answer": "Vlade Divac",
+      "tier": 3,
+      "wiki": "Vlade Divac",
+      "views": 22754,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Vlade_Divac_20260826_%288%29_%28cropped%29.JPG/1280px-Vlade_Divac_20260826_%288%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.675,
+      "credit": "User:Zafer (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jerry-stackhouse",
+      "answer": "Jerry Stackhouse",
+      "tier": 3,
+      "wiki": "Jerry Stackhouse",
+      "views": 22598,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Coach_Jerry_Stackhouse_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.789,
+      "credit": "Gamecock Central (CC BY 2.0)"
+    },
+    {
+      "id": "caron-butler",
+      "answer": "Caron Butler",
+      "tier": 3,
+      "wiki": "Caron Butler",
+      "views": 22533,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Caron_Butler_20260826_%282%29_%28cropped%29.JPG/1280px-Caron_Butler_20260826_%282%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.732,
+      "credit": "User:Zafer (CC BY-SA 4.0)"
+    },
+    {
+      "id": "horace-grant",
+      "answer": "Horace Grant",
+      "tier": 3,
+      "wiki": "Horace Grant",
+      "views": 22116,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Horace_Grant_2014_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.869
+    },
+    {
+      "id": "jermaine-o-neal",
+      "answer": "Jermaine O'Neal",
+      "tier": 3,
+      "wiki": "Jermaine O'Neal",
+      "views": 22042,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Jermaine_O%27Neal_smiling.jpg/1280px-Jermaine_O%27Neal_smiling.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.93,
+      "credit": "Noah Salzman (CC BY-SA 3.0)"
+    },
+    {
+      "id": "andrew-bynum",
+      "answer": "Andrew Bynum",
+      "tier": 3,
+      "wiki": "Andrew Bynum",
+      "views": 22039,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Andrew_Bynum_Mar-2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.801,
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "sam-cassell",
+      "answer": "Sam Cassell",
+      "tier": 3,
+      "wiki": "Sam Cassell",
+      "views": 22014,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Wizards_Assistant_Coach_Sam_Cassell_%28cropped%29.jpg/1280px-Wizards_Assistant_Coach_Sam_Cassell_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.742,
+      "credit": "Geoff Livingston (CC BY-SA 2.0)"
+    },
+    {
+      "id": "george-gervin",
+      "answer": "George Gervin",
+      "tier": 3,
+      "wiki": "George Gervin",
+      "views": 21683,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/George_Gervin_ABA.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.693
+    },
+    {
+      "id": "charles-oakley",
+      "answer": "Charles Oakley",
+      "tier": 3,
+      "wiki": "Charles Oakley",
+      "views": 19668,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Carter_Effect_02_%2836818875360%29.jpg/1280px-Carter_Effect_02_%2836818875360%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.714,
+      "credit": "GabboT (CC BY-SA 2.0)"
+    },
+    {
+      "id": "antoine-walker",
+      "answer": "Antoine Walker",
+      "tier": 4,
+      "wiki": "Antoine Walker",
+      "views": 18568,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/20140614_Antoine_Walker_at_the_Nike_Chi-League_%281%29.JPG/1280px-20140614_Antoine_Walker_at_the_Nike_Chi-League_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "TonyTheTiger (CC BY-SA 3.0)"
+    },
+    {
+      "id": "tyson-chandler",
+      "answer": "Tyson Chandler",
+      "tier": 4,
+      "wiki": "Tyson Chandler",
+      "views": 18303,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Tyson_Chandler_March_2012.jpg/1280px-Tyson_Chandler_March_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.908,
+      "credit": "scott mecum (CC BY 2.0)"
+    },
+    {
+      "id": "shareef-abdur-rahim",
+      "answer": "Shareef Abdur-Rahim",
+      "tier": 4,
+      "wiki": "Shareef Abdur-Rahim",
+      "views": 18120,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/%D0%A8%D0%B0%D1%80%D0%B8%D1%84_%D0%90%D0%B1%D0%B4%D1%83%D1%80-%D0%A0%D0%B0%D1%85%D0%B8%D0%BC_2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.762,
+      "credit": "Sister Circle TV (CC BY 3.0)"
+    },
+    {
+      "id": "jarrett-allen",
+      "answer": "Jarrett Allen",
+      "tier": 4,
+      "wiki": "Jarrett Allen",
+      "views": 17975,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jarrett_Allen_%2851657225262%29_%28cropped%29.jpg/1280px-Jarrett_Allen_%2851657225262%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.745,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "lamarcus-aldridge",
+      "answer": "LaMarcus Aldridge",
+      "tier": 4,
+      "wiki": "LaMarcus Aldridge",
+      "views": 17941,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/LaMarcus_Aldridge_%2851830745547%29_%28cropped%29.jpg/1280px-LaMarcus_Aldridge_%2851830745547%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.698,
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "shawn-marion",
+      "answer": "Shawn Marion",
+      "tier": 4,
+      "wiki": "Shawn Marion",
+      "views": 17929,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Shawn_Marion_2013-03-27_%281%29.jpg/1280px-Shawn_Marion_2013-03-27_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Danny Bollinger (CC BY 2.0)"
+    },
+    {
+      "id": "detlef-schrempf",
+      "answer": "Detlef Schrempf",
+      "tier": 4,
+      "wiki": "Detlef Schrempf",
+      "views": 17927,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Detlef_Schrempf_at_NBA_All-Star_Center_Court_2016_%2824742228990%29.jpg/1280px-Detlef_Schrempf_at_NBA_All-Star_Center_Court_2016_%2824742228990%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "lam_chihang (CC BY 2.0)"
+    },
+    {
+      "id": "elvin-hayes",
+      "answer": "Elvin Hayes",
+      "tier": 4,
+      "wiki": "Elvin Hayes",
+      "views": 17707,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Elvin_Hayes_1975.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.587
+    },
+    {
+      "id": "kenny-anderson",
+      "answer": "Kenny Anderson",
+      "tier": 4,
+      "wiki": "Kenny Anderson (basketball)",
+      "views": 17384,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kenny_Anderson_Montclair_Film_Festival.jpg/1280px-Kenny_Anderson_Montclair_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Neil Grabowsky / Montclair Film Festival (CC BY 2.0)"
+    },
+    {
+      "id": "brandon-roy",
+      "answer": "Brandon Roy",
+      "tier": 4,
+      "wiki": "Brandon Roy",
+      "views": 16981,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Brandon_Roy_pregame_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.76,
+      "credit": "benefit1970 (CC BY 2.0)"
+    },
+    {
+      "id": "luol-deng",
+      "answer": "Luol Deng",
+      "tier": 4,
+      "wiki": "Luol Deng",
+      "views": 16946,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Deng2-20190120_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.759,
+      "credit": "SusanLesch (CC BY 4.0)"
+    },
+    {
+      "id": "jameer-nelson",
+      "answer": "Jameer Nelson",
+      "tier": 4,
+      "wiki": "Jameer Nelson",
+      "views": 16922,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Jameer_Nelson_%2824310641587%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.811,
+      "credit": "Keith Allison from Hanover, MD, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "kevin-johnson",
+      "answer": "Kevin Johnson",
+      "tier": 4,
+      "wiki": "Kevin Johnson (basketball player)",
+      "views": 16857,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kevin_Johnson%2C_Mayor_of_Sacramento%2C_CA%2C_skyline_of_Sacramento_%28a%29.jpg/1280px-Kevin_Johnson%2C_Mayor_of_Sacramento%2C_CA%2C_skyline_of_Sacramento_%28a%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Dianna Miller (CC BY 1.0)"
+    },
+    {
+      "id": "richard-hamilton",
+      "answer": "Richard Hamilton",
+      "tier": 4,
+      "wiki": "Richard Hamilton (basketball)",
+      "views": 16213,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Richard_Hamilton_180422-D-SW162-1588_%2827762040388%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.731,
+      "credit": "Chairman of the Joint Chiefs of Staff from Washington D.C, U (CC BY 2.0)"
+    },
+    {
+      "id": "andrei-kirilenko",
+      "answer": "Andrei Kirilenko",
+      "tier": 4,
+      "wiki": "Andrei Kirilenko",
+      "views": 16022,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Andrei_Kirilenko_in_2024.jpg/1280px-Andrei_Kirilenko_in_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Svklimkin (CC BY 4.0)"
+    },
+    {
+      "id": "mark-jackson",
+      "answer": "Mark Jackson",
+      "tier": 4,
+      "wiki": "Mark Jackson",
+      "views": 15788,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mark_Jackson_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.688,
+      "credit": "Matthew Addie (CC BY 2.0)"
+    },
+    {
+      "id": "dennis-johnson",
+      "answer": "Dennis Johnson",
+      "tier": 4,
+      "wiki": "Dennis Johnson",
+      "views": 15724,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Dennis_Johnson_Lipofsky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.638,
+      "credit": "Steve Lipofsky at basketballphoto.com. (CC BY-SA 3.0)"
+    },
+    {
+      "id": "david-lee",
+      "answer": "David Lee",
+      "tier": 4,
+      "wiki": "David Lee (basketball)",
+      "views": 15458,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/David_Lee_Warriors.jpg/1280px-David_Lee_Warriors.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.934,
+      "credit": "Keith Allison from Owings Mills, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "mo-williams",
+      "answer": "Mo Williams",
+      "tier": 4,
+      "wiki": "Mo Williams",
+      "views": 15202,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Mo_Williams_%2801%29_%28cropped%29.jpg/1280px-Mo_Williams_%2801%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.837,
+      "credit": "2C2K Photography (CC BY 2.0)"
+    },
+    {
+      "id": "maurice-cheeks",
+      "answer": "Maurice Cheeks",
+      "tier": 4,
+      "wiki": "Maurice Cheeks",
+      "views": 15189,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Maurice_Cheeks.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.7,
+      "credit": "Keith Allison from Owings Mills, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "adrian-dantley",
+      "answer": "Adrian Dantley",
+      "tier": 4,
+      "wiki": "Adrian Dantley",
+      "views": 15073,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Adrian_Dantley_%2838259978012%29_%28cropped%29.jpg/1280px-Adrian_Dantley_%2838259978012%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.759
+    },
+    {
+      "id": "david-thompson",
+      "answer": "David Thompson",
+      "tier": 4,
+      "wiki": "David Thompson (basketball)",
+      "views": 14730,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/David_Thompson_NC_State.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.949
+    },
+    {
+      "id": "zydrunas-ilgauskas",
+      "answer": "Žydrūnas Ilgauskas",
+      "tier": 4,
+      "wiki": "Zydrunas Ilgauskas",
+      "views": 14256,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Zydrunas_Ilgauskas_Cavaliers.jpg/1280px-Zydrunas_Ilgauskas_Cavaliers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "elton-brand",
+      "answer": "Elton Brand",
+      "tier": 4,
+      "wiki": "Elton Brand",
+      "views": 14235,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Elton_Brand_10.jpg/1280px-Elton_Brand_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.765,
+      "credit": "Keith Allison (CC BY-SA 2.0)"
+    },
+    {
+      "id": "brad-daugherty",
+      "answer": "Brad Daugherty",
+      "tier": 4,
+      "wiki": "Brad Daugherty",
+      "views": 14132,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Brad_Daugherty_NASCAR_Photography_By_Darryl_Moran_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.77,
+      "credit": "Darryl Moran (CC BY-SA 2.0)"
+    },
+    {
+      "id": "antawn-jamison",
+      "answer": "Antawn Jamison",
+      "tier": 4,
+      "wiki": "Antawn Jamison",
+      "views": 14074,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2019_Antawn_Jamison_%2848824316652%29_%28cropped%29.jpg/1280px-2019_Antawn_Jamison_%2848824316652%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.735,
+      "credit": "All-Pro Reels from District of Columbia, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "artis-gilmore",
+      "answer": "Artis Gilmore",
+      "tier": 4,
+      "wiki": "Artis Gilmore",
+      "views": 13842,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Artis_Gilmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.774,
+      "credit": "Mark Bruner (CC BY-SA 3.0)"
+    },
+    {
+      "id": "nate-archibald",
+      "answer": "Nate Archibald",
+      "tier": 4,
+      "wiki": "Nate Archibald",
+      "views": 13485,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Nate_Archibald_1974.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.507
+    },
+    {
+      "id": "mark-price",
+      "answer": "Mark Price",
+      "tier": 4,
+      "wiki": "Mark Price",
+      "views": 13464,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Mark_Price_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.718,
+      "credit": "Ubcwwong (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bernard-king",
+      "answer": "Bernard King",
+      "tier": 4,
+      "wiki": "Bernard King",
+      "views": 13419,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bernard_King.jpg/1280px-Bernard_King.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.672
+    },
+    {
+      "id": "wally-szczerbiak",
+      "answer": "Wally Szczerbiak",
+      "tier": 4,
+      "wiki": "Wally Szczerbiak",
+      "views": 13407,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Wally_Szczerbiak_Cavs_%28cropped%29.jpg/1280px-Wally_Szczerbiak_Cavs_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.734,
+      "credit": "Keith Allison from Baltimore, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "reggie-theus",
+      "answer": "Reggie Theus",
+      "tier": 4,
+      "wiki": "Reggie Theus",
+      "views": 13331,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Reggie_Theus_in_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.793,
+      "credit": "Renee Viehmann (CC BY 2.0)"
+    }
+  ]
+}

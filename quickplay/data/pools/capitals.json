@@ -1,0 +1,1550 @@
+{
+  "source": "list",
+  "from": [
+    "List of national capitals"
+  ],
+  "built": "2026-12-22",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Fix a tier that is clearly off with qp pool-edit.",
+  "items": [
+    {
+      "id": "washington-d-c",
+      "answer": "Washington, D.C.",
+      "tier": 1,
+      "wiki": "Washington, D.C.",
+      "views": 380046,
+      "clue": [
+        "United States"
+      ]
+    },
+    {
+      "id": "london",
+      "answer": "London",
+      "tier": 1,
+      "wiki": "London",
+      "views": 378707,
+      "clue": [
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": "berlin",
+      "answer": "Berlin",
+      "tier": 1,
+      "wiki": "Berlin",
+      "views": 265548,
+      "clue": [
+        "Germany"
+      ]
+    },
+    {
+      "id": "paris",
+      "answer": "Paris",
+      "tier": 1,
+      "wiki": "Paris",
+      "views": 255407,
+      "clue": [
+        "France"
+      ]
+    },
+    {
+      "id": "tokyo",
+      "answer": "Tokyo",
+      "tier": 1,
+      "wiki": "Tokyo",
+      "views": 246402,
+      "clue": [
+        "Japan"
+      ]
+    },
+    {
+      "id": "rome",
+      "answer": "Rome",
+      "tier": 1,
+      "wiki": "Rome",
+      "views": 184072,
+      "clue": [
+        "Italy"
+      ]
+    },
+    {
+      "id": "prague",
+      "answer": "Prague",
+      "tier": 1,
+      "wiki": "Prague",
+      "views": 172116,
+      "clue": [
+        "Czech Republic"
+      ]
+    },
+    {
+      "id": "moscow",
+      "answer": "Moscow",
+      "tier": 1,
+      "wiki": "Moscow",
+      "views": 159523,
+      "clue": [
+        "Russia"
+      ]
+    },
+    {
+      "id": "vienna",
+      "answer": "Vienna",
+      "tier": 1,
+      "wiki": "Vienna",
+      "views": 158091,
+      "clue": [
+        "Austria"
+      ]
+    },
+    {
+      "id": "beijing",
+      "answer": "Beijing",
+      "tier": 1,
+      "wiki": "Beijing",
+      "views": 154989,
+      "clue": [
+        "China"
+      ]
+    },
+    {
+      "id": "bangkok",
+      "answer": "Bangkok",
+      "tier": 1,
+      "wiki": "Bangkok",
+      "views": 139696,
+      "clue": [
+        "Thailand"
+      ]
+    },
+    {
+      "id": "budapest",
+      "answer": "Budapest",
+      "tier": 1,
+      "wiki": "Budapest",
+      "views": 138923,
+      "clue": [
+        "Hungary"
+      ]
+    },
+    {
+      "id": "seoul",
+      "answer": "Seoul",
+      "tier": 1,
+      "wiki": "Seoul",
+      "views": 136538,
+      "clue": [
+        "South Korea"
+      ]
+    },
+    {
+      "id": "amsterdam",
+      "answer": "Amsterdam",
+      "tier": 1,
+      "wiki": "Amsterdam",
+      "views": 134391,
+      "clue": [
+        "Netherlands"
+      ]
+    },
+    {
+      "id": "madrid",
+      "answer": "Madrid",
+      "tier": 1,
+      "wiki": "Madrid",
+      "views": 132108,
+      "clue": [
+        "Spain"
+      ]
+    },
+    {
+      "id": "belgrade",
+      "answer": "Belgrade",
+      "tier": 2,
+      "wiki": "Belgrade",
+      "views": 124858,
+      "clue": [
+        "Serbia"
+      ]
+    },
+    {
+      "id": "dublin",
+      "answer": "Dublin",
+      "tier": 1,
+      "wiki": "Dublin",
+      "views": 118422,
+      "clue": [
+        "Ireland"
+      ]
+    },
+    {
+      "id": "kuala-lumpur",
+      "answer": "Kuala Lumpur",
+      "tier": 1,
+      "wiki": "Kuala Lumpur",
+      "views": 118028,
+      "clue": [
+        "Malaysia"
+      ]
+    },
+    {
+      "id": "abu-dhabi",
+      "answer": "Abu Dhabi",
+      "tier": 2,
+      "wiki": "Abu Dhabi",
+      "views": 117471,
+      "clue": [
+        "United Arab Emirates"
+      ]
+    },
+    {
+      "id": "lisbon",
+      "answer": "Lisbon",
+      "tier": 1,
+      "wiki": "Lisbon",
+      "views": 116720,
+      "clue": [
+        "Portugal"
+      ]
+    },
+    {
+      "id": "warsaw",
+      "answer": "Warsaw",
+      "tier": 1,
+      "wiki": "Warsaw",
+      "views": 116189,
+      "clue": [
+        "Poland"
+      ]
+    },
+    {
+      "id": "buenos-aires",
+      "answer": "Buenos Aires",
+      "tier": 1,
+      "wiki": "Buenos Aires",
+      "views": 114160,
+      "clue": [
+        "Argentina"
+      ]
+    },
+    {
+      "id": "athens",
+      "answer": "Athens",
+      "tier": 1,
+      "wiki": "Athens",
+      "views": 110688,
+      "clue": [
+        "Greece"
+      ]
+    },
+    {
+      "id": "copenhagen",
+      "answer": "Copenhagen",
+      "tier": 1,
+      "wiki": "Copenhagen",
+      "views": 110241,
+      "clue": [
+        "Denmark"
+      ]
+    },
+    {
+      "id": "ottawa",
+      "answer": "Ottawa",
+      "tier": 1,
+      "wiki": "Ottawa",
+      "views": 110148,
+      "clue": [
+        "Canada"
+      ]
+    },
+    {
+      "id": "canberra",
+      "answer": "Canberra",
+      "tier": 1,
+      "wiki": "Canberra",
+      "views": 107800,
+      "clue": [
+        "Australia"
+      ]
+    },
+    {
+      "id": "stockholm",
+      "answer": "Stockholm",
+      "tier": 1,
+      "wiki": "Stockholm",
+      "views": 107611,
+      "clue": [
+        "Sweden"
+      ]
+    },
+    {
+      "id": "cairo",
+      "answer": "Cairo",
+      "tier": 1,
+      "wiki": "Cairo",
+      "views": 102136,
+      "clue": [
+        "Egypt"
+      ]
+    },
+    {
+      "id": "dhaka",
+      "answer": "Dhaka",
+      "tier": 2,
+      "wiki": "Dhaka",
+      "views": 101347,
+      "clue": [
+        "Bangladesh"
+      ]
+    },
+    {
+      "id": "new-delhi",
+      "answer": "New Delhi",
+      "tier": 1,
+      "wiki": "New Delhi",
+      "views": 100211,
+      "clue": [
+        "India"
+      ]
+    },
+    {
+      "id": "hanoi",
+      "answer": "Hanoi",
+      "tier": 1,
+      "wiki": "Hanoi",
+      "views": 99343,
+      "clue": [
+        "Vietnam"
+      ]
+    },
+    {
+      "id": "ulaanbaatar",
+      "answer": "Ulaanbaatar",
+      "tier": 2,
+      "wiki": "Ulaanbaatar",
+      "views": 97311,
+      "clue": [
+        "Mongolia"
+      ]
+    },
+    {
+      "id": "manila",
+      "answer": "Manila",
+      "tier": 1,
+      "wiki": "Manila",
+      "views": 94985,
+      "clue": [
+        "Philippines"
+      ]
+    },
+    {
+      "id": "tallinn",
+      "answer": "Tallinn",
+      "tier": 2,
+      "wiki": "Tallinn",
+      "views": 93447,
+      "clue": [
+        "Estonia"
+      ]
+    },
+    {
+      "id": "pyongyang",
+      "answer": "Pyongyang",
+      "tier": 1,
+      "wiki": "Pyongyang",
+      "views": 90037,
+      "clue": [
+        "North Korea"
+      ]
+    },
+    {
+      "id": "baku",
+      "answer": "Baku",
+      "tier": 3,
+      "wiki": "Baku",
+      "views": 89313,
+      "clue": [
+        "Azerbaijan"
+      ]
+    },
+    {
+      "id": "riyadh",
+      "answer": "Riyadh",
+      "tier": 2,
+      "wiki": "Riyadh",
+      "views": 87831,
+      "clue": [
+        "Saudi Arabia"
+      ]
+    },
+    {
+      "id": "bratislava",
+      "answer": "Bratislava",
+      "tier": 2,
+      "wiki": "Bratislava",
+      "views": 87123,
+      "clue": [
+        "Slovakia"
+      ]
+    },
+    {
+      "id": "addis-ababa",
+      "answer": "Addis Ababa",
+      "tier": 2,
+      "wiki": "Addis Ababa",
+      "views": 86387,
+      "clue": [
+        "Ethiopia"
+      ]
+    },
+    {
+      "id": "reykjavik",
+      "answer": "Reykjavík",
+      "tier": 1,
+      "wiki": "Reykjavík",
+      "views": 85829,
+      "clue": [
+        "Iceland"
+      ]
+    },
+    {
+      "id": "kyiv",
+      "answer": "Kyiv",
+      "tier": 1,
+      "wiki": "Kyiv",
+      "views": 84823,
+      "clue": [
+        "Ukraine"
+      ]
+    },
+    {
+      "id": "tbilisi",
+      "answer": "Tbilisi",
+      "tier": 3,
+      "wiki": "Tbilisi",
+      "views": 84667,
+      "clue": [
+        "Georgia"
+      ]
+    },
+    {
+      "id": "kinshasa",
+      "answer": "Kinshasa",
+      "tier": 3,
+      "wiki": "Kinshasa",
+      "views": 84416,
+      "clue": [
+        "Democratic Republic of the Congo"
+      ]
+    },
+    {
+      "id": "helsinki",
+      "answer": "Helsinki",
+      "tier": 1,
+      "wiki": "Helsinki",
+      "views": 84231,
+      "clue": [
+        "Finland"
+      ]
+    },
+    {
+      "id": "damascus",
+      "answer": "Damascus",
+      "tier": 2,
+      "wiki": "Damascus",
+      "views": 83753,
+      "clue": [
+        "Syria"
+      ]
+    },
+    {
+      "id": "tashkent",
+      "answer": "Tashkent",
+      "tier": 3,
+      "wiki": "Tashkent",
+      "views": 81798,
+      "clue": [
+        "Uzbekistan"
+      ]
+    },
+    {
+      "id": "oslo",
+      "answer": "Oslo",
+      "tier": 1,
+      "wiki": "Oslo",
+      "views": 80351,
+      "clue": [
+        "Norway"
+      ]
+    },
+    {
+      "id": "sarajevo",
+      "answer": "Sarajevo",
+      "tier": 2,
+      "wiki": "Sarajevo",
+      "views": 80073,
+      "clue": [
+        "Bosnia and Herzegovina"
+      ]
+    },
+    {
+      "id": "ljubljana",
+      "answer": "Ljubljana",
+      "tier": 3,
+      "wiki": "Ljubljana",
+      "views": 78775,
+      "clue": [
+        "Slovenia"
+      ]
+    },
+    {
+      "id": "baghdad",
+      "answer": "Baghdad",
+      "tier": 1,
+      "wiki": "Baghdad",
+      "views": 77750,
+      "clue": [
+        "Iraq"
+      ]
+    },
+    {
+      "id": "wellington",
+      "answer": "Wellington",
+      "tier": 2,
+      "wiki": "Wellington",
+      "views": 77332,
+      "clue": [
+        "New Zealand"
+      ]
+    },
+    {
+      "id": "brasilia",
+      "answer": "Brasília",
+      "tier": 1,
+      "wiki": "Brasília",
+      "views": 76424,
+      "clue": [
+        "Brazil"
+      ]
+    },
+    {
+      "id": "bucharest",
+      "answer": "Bucharest",
+      "tier": 2,
+      "wiki": "Bucharest",
+      "views": 74779,
+      "clue": [
+        "Romania"
+      ]
+    },
+    {
+      "id": "tehran",
+      "answer": "Tehran",
+      "tier": 2,
+      "wiki": "Tehran",
+      "views": 71871,
+      "clue": [
+        "Iran"
+      ]
+    },
+    {
+      "id": "bogota",
+      "answer": "Bogotá",
+      "tier": 1,
+      "wiki": "Bogotá",
+      "views": 70610,
+      "clue": [
+        "Colombia"
+      ]
+    },
+    {
+      "id": "beirut",
+      "answer": "Beirut",
+      "tier": 2,
+      "wiki": "Beirut",
+      "views": 69921,
+      "clue": [
+        "Lebanon"
+      ]
+    },
+    {
+      "id": "sofia",
+      "answer": "Sofia",
+      "tier": 2,
+      "wiki": "Sofia",
+      "views": 67971,
+      "clue": [
+        "Bulgaria"
+      ]
+    },
+    {
+      "id": "nairobi",
+      "answer": "Nairobi",
+      "tier": 1,
+      "wiki": "Nairobi",
+      "views": 67599,
+      "clue": [
+        "Kenya"
+      ]
+    },
+    {
+      "id": "vilnius",
+      "answer": "Vilnius",
+      "tier": 3,
+      "wiki": "Vilnius",
+      "views": 66562,
+      "clue": [
+        "Lithuania"
+      ]
+    },
+    {
+      "id": "lima",
+      "answer": "Lima",
+      "tier": 1,
+      "wiki": "Lima",
+      "views": 66267,
+      "clue": [
+        "Peru"
+      ]
+    },
+    {
+      "id": "astana",
+      "answer": "Astana",
+      "tier": 3,
+      "wiki": "Astana",
+      "views": 65694,
+      "clue": [
+        "Kazakhstan"
+      ]
+    },
+    {
+      "id": "santiago",
+      "answer": "Santiago",
+      "tier": 1,
+      "wiki": "Santiago",
+      "views": 65074,
+      "clue": [
+        "Chile"
+      ]
+    },
+    {
+      "id": "kathmandu",
+      "answer": "Kathmandu",
+      "tier": 2,
+      "wiki": "Kathmandu",
+      "views": 64416,
+      "clue": [
+        "Nepal"
+      ]
+    },
+    {
+      "id": "riga",
+      "answer": "Riga",
+      "tier": 2,
+      "wiki": "Riga",
+      "views": 64337,
+      "clue": [
+        "Latvia"
+      ]
+    },
+    {
+      "id": "ankara",
+      "answer": "Ankara",
+      "tier": 2,
+      "wiki": "Ankara",
+      "views": 63792,
+      "clue": [
+        "Turkey"
+      ]
+    },
+    {
+      "id": "doha",
+      "answer": "Doha",
+      "tier": 2,
+      "wiki": "Doha",
+      "views": 62939,
+      "clue": [
+        "Qatar"
+      ]
+    },
+    {
+      "id": "mogadishu",
+      "answer": "Mogadishu",
+      "tier": 2,
+      "wiki": "Mogadishu",
+      "views": 58626,
+      "clue": [
+        "Somalia"
+      ]
+    },
+    {
+      "id": "islamabad",
+      "answer": "Islamabad",
+      "tier": 2,
+      "wiki": "Islamabad",
+      "views": 58583,
+      "clue": [
+        "Pakistan"
+      ]
+    },
+    {
+      "id": "yerevan",
+      "answer": "Yerevan",
+      "tier": 3,
+      "wiki": "Yerevan",
+      "views": 58452,
+      "clue": [
+        "Armenia"
+      ]
+    },
+    {
+      "id": "minsk",
+      "answer": "Minsk",
+      "tier": 2,
+      "wiki": "Minsk",
+      "views": 56498,
+      "clue": [
+        "Belarus"
+      ]
+    },
+    {
+      "id": "phnom-penh",
+      "answer": "Phnom Penh",
+      "tier": 2,
+      "wiki": "Phnom Penh",
+      "views": 55608,
+      "clue": [
+        "Cambodia"
+      ]
+    },
+    {
+      "id": "kampala",
+      "answer": "Kampala",
+      "tier": 3,
+      "wiki": "Kampala",
+      "views": 55461,
+      "clue": [
+        "Uganda"
+      ]
+    },
+    {
+      "id": "kabul",
+      "answer": "Kabul",
+      "tier": 2,
+      "wiki": "Kabul",
+      "views": 55393,
+      "clue": [
+        "Afghanistan"
+      ]
+    },
+    {
+      "id": "dakar",
+      "answer": "Dakar",
+      "tier": 3,
+      "wiki": "Dakar",
+      "views": 53498,
+      "clue": [
+        "Senegal"
+      ]
+    },
+    {
+      "id": "nassau",
+      "answer": "Nassau",
+      "tier": 2,
+      "wiki": "Nassau, Bahamas",
+      "views": 53365,
+      "clue": [
+        "Bahamas"
+      ]
+    },
+    {
+      "id": "zagreb",
+      "answer": "Zagreb",
+      "tier": 2,
+      "wiki": "Zagreb",
+      "views": 52779,
+      "clue": [
+        "Croatia"
+      ]
+    },
+    {
+      "id": "havana",
+      "answer": "Havana",
+      "tier": 1,
+      "wiki": "Havana",
+      "views": 51606,
+      "clue": [
+        "Cuba"
+      ]
+    },
+    {
+      "id": "port-au-prince",
+      "answer": "Port-au-Prince",
+      "tier": 2,
+      "wiki": "Port-au-Prince",
+      "views": 51329,
+      "clue": [
+        "Haiti"
+      ]
+    },
+    {
+      "id": "montevideo",
+      "answer": "Montevideo",
+      "tier": 2,
+      "wiki": "Montevideo",
+      "views": 49852,
+      "clue": [
+        "Uruguay"
+      ]
+    },
+    {
+      "id": "santo-domingo",
+      "answer": "Santo Domingo",
+      "tier": 2,
+      "wiki": "Santo Domingo",
+      "views": 49617,
+      "clue": [
+        "Dominican Republic"
+      ]
+    },
+    {
+      "id": "valletta",
+      "answer": "Valletta",
+      "tier": 3,
+      "wiki": "Valletta",
+      "views": 49081,
+      "clue": [
+        "Malta"
+      ]
+    },
+    {
+      "id": "skopje",
+      "answer": "Skopje",
+      "tier": 3,
+      "wiki": "Skopje",
+      "views": 47477,
+      "clue": [
+        "North Macedonia"
+      ]
+    },
+    {
+      "id": "tirana",
+      "answer": "Tirana",
+      "tier": 3,
+      "wiki": "Tirana",
+      "views": 46592,
+      "clue": [
+        "Albania"
+      ]
+    },
+    {
+      "id": "harare",
+      "answer": "Harare",
+      "tier": 3,
+      "wiki": "Harare",
+      "views": 45748,
+      "clue": [
+        "Zimbabwe"
+      ]
+    },
+    {
+      "id": "nuuk",
+      "answer": "Nuuk",
+      "tier": 3,
+      "wiki": "Nuuk",
+      "views": 45617,
+      "clue": [
+        "Greenland"
+      ]
+    },
+    {
+      "id": "bern",
+      "answer": "Bern",
+      "tier": 2,
+      "wiki": "Bern",
+      "views": 45226,
+      "clue": [
+        "Switzerland"
+      ]
+    },
+    {
+      "id": "port-moresby",
+      "answer": "Port Moresby",
+      "tier": 3,
+      "wiki": "Port Moresby",
+      "views": 44462,
+      "clue": [
+        "Papua New Guinea"
+      ]
+    },
+    {
+      "id": "amman",
+      "answer": "Amman",
+      "tier": 2,
+      "wiki": "Amman",
+      "views": 43778,
+      "clue": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "muscat",
+      "answer": "Muscat",
+      "tier": 3,
+      "wiki": "Muscat",
+      "views": 43777,
+      "clue": [
+        "Oman"
+      ]
+    },
+    {
+      "id": "nicosia",
+      "answer": "Nicosia",
+      "tier": 3,
+      "wiki": "Nicosia",
+      "views": 42761,
+      "clue": [
+        "Cyprus"
+      ]
+    },
+    {
+      "id": "abuja",
+      "answer": "Abuja",
+      "tier": 3,
+      "wiki": "Abuja",
+      "views": 42750,
+      "clue": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "chisinau",
+      "answer": "Chișinău",
+      "tier": 4,
+      "wiki": "Chișinău",
+      "views": 42502,
+      "clue": [
+        "Moldova"
+      ]
+    },
+    {
+      "id": "accra",
+      "answer": "Accra",
+      "tier": 2,
+      "wiki": "Accra",
+      "views": 41868,
+      "clue": [
+        "Ghana"
+      ]
+    },
+    {
+      "id": "georgetown",
+      "answer": "Georgetown",
+      "tier": 3,
+      "wiki": "Georgetown, Guyana",
+      "views": 41527,
+      "clue": [
+        "Guyana"
+      ]
+    },
+    {
+      "id": "tripoli",
+      "answer": "Tripoli",
+      "tier": 2,
+      "wiki": "Tripoli, Libya",
+      "views": 41398,
+      "clue": [
+        "Libya"
+      ]
+    },
+    {
+      "id": "port-of-spain",
+      "answer": "Port of Spain",
+      "tier": 3,
+      "wiki": "Port of Spain",
+      "views": 40289,
+      "clue": [
+        "Trinidad and Tobago"
+      ]
+    },
+    {
+      "id": "luanda",
+      "answer": "Luanda",
+      "tier": 3,
+      "wiki": "Luanda",
+      "views": 40022,
+      "clue": [
+        "Angola"
+      ]
+    },
+    {
+      "id": "quito",
+      "answer": "Quito",
+      "tier": 2,
+      "wiki": "Quito",
+      "views": 39975,
+      "clue": [
+        "Ecuador"
+      ]
+    },
+    {
+      "id": "male",
+      "answer": "Malé",
+      "tier": 3,
+      "wiki": "Malé",
+      "views": 39671,
+      "clue": [
+        "Maldives"
+      ]
+    },
+    {
+      "id": "ashgabat",
+      "answer": "Ashgabat",
+      "tier": 3,
+      "wiki": "Ashgabat",
+      "views": 39309,
+      "clue": [
+        "Turkmenistan"
+      ]
+    },
+    {
+      "id": "bishkek",
+      "answer": "Bishkek",
+      "tier": 3,
+      "wiki": "Bishkek",
+      "views": 39110,
+      "clue": [
+        "Kyrgyzstan"
+      ]
+    },
+    {
+      "id": "khartoum",
+      "answer": "Khartoum",
+      "tier": 3,
+      "wiki": "Khartoum",
+      "views": 38983,
+      "clue": [
+        "Sudan"
+      ]
+    },
+    {
+      "id": "kingston",
+      "answer": "Kingston",
+      "tier": 2,
+      "wiki": "Kingston, Jamaica",
+      "views": 37894,
+      "clue": [
+        "Jamaica"
+      ]
+    },
+    {
+      "id": "caracas",
+      "answer": "Caracas",
+      "tier": 2,
+      "wiki": "Caracas",
+      "views": 37576,
+      "clue": [
+        "Venezuela"
+      ]
+    },
+    {
+      "id": "rabat",
+      "answer": "Rabat",
+      "tier": 3,
+      "wiki": "Rabat",
+      "views": 37280,
+      "clue": [
+        "Morocco"
+      ]
+    },
+    {
+      "id": "brussels",
+      "answer": "Brussels",
+      "tier": 1,
+      "wiki": "City of Brussels",
+      "views": 36338,
+      "clue": [
+        "Belgium"
+      ]
+    },
+    {
+      "id": "windhoek",
+      "answer": "Windhoek",
+      "tier": 4,
+      "wiki": "Windhoek",
+      "views": 36026,
+      "clue": [
+        "Namibia"
+      ]
+    },
+    {
+      "id": "nouakchott",
+      "answer": "Nouakchott",
+      "tier": 4,
+      "wiki": "Nouakchott",
+      "views": 35644,
+      "clue": [
+        "Mauritania"
+      ]
+    },
+    {
+      "id": "asuncion",
+      "answer": "Asunción",
+      "tier": 3,
+      "wiki": "Asunción",
+      "views": 35031,
+      "clue": [
+        "Paraguay"
+      ]
+    },
+    {
+      "id": "monrovia",
+      "answer": "Monrovia",
+      "tier": 3,
+      "wiki": "Monrovia",
+      "views": 34765,
+      "clue": [
+        "Liberia"
+      ]
+    },
+    {
+      "id": "ouagadougou",
+      "answer": "Ouagadougou",
+      "tier": 4,
+      "wiki": "Ouagadougou",
+      "views": 33643,
+      "clue": [
+        "Burkina Faso"
+      ]
+    },
+    {
+      "id": "vientiane",
+      "answer": "Vientiane",
+      "tier": 4,
+      "wiki": "Vientiane",
+      "views": 33104,
+      "clue": [
+        "Laos"
+      ]
+    },
+    {
+      "id": "naypyidaw",
+      "answer": "Naypyidaw",
+      "tier": 3,
+      "wiki": "Naypyidaw",
+      "views": 31141,
+      "clue": [
+        "Myanmar"
+      ]
+    },
+    {
+      "id": "antananarivo",
+      "answer": "Antananarivo",
+      "tier": 3,
+      "wiki": "Antananarivo",
+      "views": 31023,
+      "clue": [
+        "Madagascar"
+      ]
+    },
+    {
+      "id": "asmara",
+      "answer": "Asmara",
+      "tier": 4,
+      "wiki": "Asmara",
+      "views": 30646,
+      "clue": [
+        "Eritrea"
+      ]
+    },
+    {
+      "id": "kigali",
+      "answer": "Kigali",
+      "tier": 3,
+      "wiki": "Kigali",
+      "views": 28996,
+      "clue": [
+        "Rwanda"
+      ]
+    },
+    {
+      "id": "dushanbe",
+      "answer": "Dushanbe",
+      "tier": 4,
+      "wiki": "Dushanbe",
+      "views": 28535,
+      "clue": [
+        "Tajikistan"
+      ]
+    },
+    {
+      "id": "podgorica",
+      "answer": "Podgorica",
+      "tier": 3,
+      "wiki": "Podgorica",
+      "views": 28007,
+      "clue": [
+        "Montenegro"
+      ]
+    },
+    {
+      "id": "san-jose",
+      "answer": "San José",
+      "tier": 2,
+      "wiki": "San José, Costa Rica",
+      "views": 26640,
+      "clue": [
+        "Costa Rica"
+      ]
+    },
+    {
+      "id": "vaduz",
+      "answer": "Vaduz",
+      "tier": 4,
+      "wiki": "Vaduz",
+      "views": 25621,
+      "clue": [
+        "Liechtenstein"
+      ]
+    },
+    {
+      "id": "paramaribo",
+      "answer": "Paramaribo",
+      "tier": 3,
+      "wiki": "Paramaribo",
+      "views": 25065,
+      "clue": [
+        "Suriname"
+      ]
+    },
+    {
+      "id": "tegucigalpa",
+      "answer": "Tegucigalpa",
+      "tier": 3,
+      "wiki": "Tegucigalpa",
+      "views": 24301,
+      "clue": [
+        "Honduras"
+      ]
+    },
+    {
+      "id": "conakry",
+      "answer": "Conakry",
+      "tier": 4,
+      "wiki": "Conakry",
+      "views": 24099,
+      "clue": [
+        "Guinea"
+      ]
+    },
+    {
+      "id": "thimphu",
+      "answer": "Thimphu",
+      "tier": 3,
+      "wiki": "Thimphu",
+      "views": 23992,
+      "clue": [
+        "Bhutan"
+      ]
+    },
+    {
+      "id": "gaborone",
+      "answer": "Gaborone",
+      "tier": 4,
+      "wiki": "Gaborone",
+      "views": 23640,
+      "clue": [
+        "Botswana"
+      ]
+    },
+    {
+      "id": "maputo",
+      "answer": "Maputo",
+      "tier": 3,
+      "wiki": "Maputo",
+      "views": 23523,
+      "clue": [
+        "Mozambique"
+      ]
+    },
+    {
+      "id": "bamako",
+      "answer": "Bamako",
+      "tier": 3,
+      "wiki": "Bamako",
+      "views": 23353,
+      "clue": [
+        "Mali"
+      ]
+    },
+    {
+      "id": "juba",
+      "answer": "Juba",
+      "tier": 3,
+      "wiki": "Juba",
+      "views": 22531,
+      "clue": [
+        "South Sudan"
+      ]
+    },
+    {
+      "id": "bandar-seri-begawan",
+      "answer": "Bandar Seri Begawan",
+      "tier": 4,
+      "wiki": "Bandar Seri Begawan",
+      "views": 22117,
+      "clue": [
+        "Brunei"
+      ]
+    },
+    {
+      "id": "freetown",
+      "answer": "Freetown",
+      "tier": 4,
+      "wiki": "Freetown",
+      "views": 21565,
+      "clue": [
+        "Sierra Leone"
+      ]
+    },
+    {
+      "id": "suva",
+      "answer": "Suva",
+      "tier": 3,
+      "wiki": "Suva",
+      "views": 21031,
+      "clue": [
+        "Fiji"
+      ]
+    },
+    {
+      "id": "yaounde",
+      "answer": "Yaoundé",
+      "tier": 4,
+      "wiki": "Yaoundé",
+      "views": 20998,
+      "clue": [
+        "Cameroon"
+      ]
+    },
+    {
+      "id": "manama",
+      "answer": "Manama",
+      "tier": 3,
+      "wiki": "Manama",
+      "views": 20818,
+      "clue": [
+        "Bahrain"
+      ]
+    },
+    {
+      "id": "n-djamena",
+      "answer": "N'Djamena",
+      "tier": 4,
+      "wiki": "N'Djamena",
+      "views": 20390,
+      "clue": [
+        "Chad"
+      ]
+    },
+    {
+      "id": "lusaka",
+      "answer": "Lusaka",
+      "tier": 4,
+      "wiki": "Lusaka",
+      "views": 19821,
+      "clue": [
+        "Zambia"
+      ]
+    },
+    {
+      "id": "port-louis",
+      "answer": "Port Louis",
+      "tier": 4,
+      "wiki": "Port Louis",
+      "views": 19604,
+      "clue": [
+        "Mauritius"
+      ]
+    },
+    {
+      "id": "bangui",
+      "answer": "Bangui",
+      "tier": 4,
+      "wiki": "Bangui",
+      "views": 19586,
+      "clue": [
+        "Central African Republic"
+      ]
+    },
+    {
+      "id": "dodoma",
+      "answer": "Dodoma",
+      "tier": 4,
+      "wiki": "Dodoma",
+      "views": 18989,
+      "clue": [
+        "Tanzania"
+      ]
+    },
+    {
+      "id": "banjul",
+      "answer": "Banjul",
+      "tier": 4,
+      "wiki": "Banjul",
+      "views": 18568,
+      "clue": [
+        "Gambia"
+      ]
+    },
+    {
+      "id": "apia",
+      "answer": "Apia",
+      "tier": 4,
+      "wiki": "Apia",
+      "views": 17650,
+      "clue": [
+        "Samoa"
+      ]
+    },
+    {
+      "id": "niamey",
+      "answer": "Niamey",
+      "tier": 4,
+      "wiki": "Niamey",
+      "views": 16639,
+      "clue": [
+        "Niger"
+      ]
+    },
+    {
+      "id": "managua",
+      "answer": "Managua",
+      "tier": 3,
+      "wiki": "Managua",
+      "views": 15854,
+      "clue": [
+        "Nicaragua"
+      ]
+    },
+    {
+      "id": "bridgetown",
+      "answer": "Bridgetown",
+      "tier": 4,
+      "wiki": "Bridgetown",
+      "views": 15537,
+      "clue": [
+        "Barbados"
+      ]
+    },
+    {
+      "id": "libreville",
+      "answer": "Libreville",
+      "tier": 4,
+      "wiki": "Libreville",
+      "views": 14785,
+      "clue": [
+        "Gabon"
+      ]
+    },
+    {
+      "id": "victoria",
+      "answer": "Victoria",
+      "tier": 4,
+      "wiki": "Victoria, Seychelles",
+      "views": 13923,
+      "clue": [
+        "Seychelles"
+      ]
+    },
+    {
+      "id": "port-vila",
+      "answer": "Port Vila",
+      "tier": 4,
+      "wiki": "Port Vila",
+      "views": 13794,
+      "clue": [
+        "Vanuatu"
+      ]
+    },
+    {
+      "id": "lilongwe",
+      "answer": "Lilongwe",
+      "tier": 4,
+      "wiki": "Lilongwe",
+      "views": 13337,
+      "clue": [
+        "Malawi"
+      ]
+    },
+    {
+      "id": "praia",
+      "answer": "Praia",
+      "tier": 4,
+      "wiki": "Praia",
+      "views": 13193,
+      "clue": [
+        "Cape Verde"
+      ]
+    },
+    {
+      "id": "lome",
+      "answer": "Lomé",
+      "tier": 4,
+      "wiki": "Lomé",
+      "views": 12977,
+      "clue": [
+        "Togo"
+      ]
+    },
+    {
+      "id": "honiara",
+      "answer": "Honiara",
+      "tier": 4,
+      "wiki": "Honiara",
+      "views": 12315,
+      "clue": [
+        "Solomon Islands"
+      ]
+    },
+    {
+      "id": "belmopan",
+      "answer": "Belmopan",
+      "tier": 4,
+      "wiki": "Belmopan",
+      "views": 12138,
+      "clue": [
+        "Belize"
+      ]
+    },
+    {
+      "id": "maseru",
+      "answer": "Maseru",
+      "tier": 4,
+      "wiki": "Maseru",
+      "views": 11473,
+      "clue": [
+        "Lesotho"
+      ]
+    },
+    {
+      "id": "funafuti",
+      "answer": "Funafuti",
+      "tier": 4,
+      "wiki": "Funafuti",
+      "views": 11107,
+      "clue": [
+        "Tuvalu"
+      ]
+    },
+    {
+      "id": "castries",
+      "answer": "Castries",
+      "tier": 4,
+      "wiki": "Castries",
+      "views": 8782,
+      "clue": [
+        "Saint Lucia"
+      ]
+    }
+  ]
+}

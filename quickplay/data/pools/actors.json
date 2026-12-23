@@ -1,0 +1,1960 @@
+{
+  "source": "wiki-image",
+  "from": [
+    "List of actors with more than one Academy Award nomination in the acting categories"
+  ],
+  "built": "2026-12-07",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "michael-caine",
+      "answer": "Michael Caine",
+      "tier": 1,
+      "wiki": "Michael Caine",
+      "views": 4782775,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Michael_Caine_1967_further_crop.tif/lossless-page1-1280px-Michael_Caine_1967_further_crop.tif.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.751,
+      "credit": "Unknown author (CC BY 4.0)"
+    },
+    {
+      "id": "sylvester-stallone",
+      "answer": "Sylvester Stallone",
+      "tier": 1,
+      "wiki": "Sylvester Stallone",
+      "views": 1691751,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/P20251206DT-0472_%283x4_cropped_on_Stallone_with_moderate_headroom%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751
+    },
+    {
+      "id": "jennifer-lawrence",
+      "answer": "Jennifer Lawrence",
+      "tier": 1,
+      "wiki": "Jennifer Lawrence",
+      "views": 1097634,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jennifer_Lawrence%2C_Cannes_Film_Festival_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.808,
+      "credit": "Ciné Zooms 2 (CC BY 3.0)"
+    },
+    {
+      "id": "ian-mckellen",
+      "answer": "Ian McKellen",
+      "tier": 1,
+      "wiki": "Ian McKellen",
+      "views": 1062003,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/SDCC13_-_Ian_McKellen.jpg/1280px-SDCC13_-_Ian_McKellen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.697,
+      "credit": "Gage Skidmore (CC BY-SA 2.0)"
+    },
+    {
+      "id": "heath-ledger",
+      "answer": "Heath Ledger",
+      "tier": 1,
+      "wiki": "Heath Ledger",
+      "views": 972001,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Heath_Ledger_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.021,
+      "credit": "Howie (CC BY-SA 2.0)"
+    },
+    {
+      "id": "anne-hathaway",
+      "answer": "Anne Hathaway",
+      "tier": 1,
+      "wiki": "Anne Hathaway",
+      "views": 965602,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/AnneHathaway-byPhilipRomano-Crop.jpg/1280px-AnneHathaway-byPhilipRomano-Crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.665,
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "scarlett-johansson",
+      "answer": "Scarlett Johansson",
+      "tier": 1,
+      "wiki": "Scarlett Johansson",
+      "views": 861266,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scarlett_Johansson-8588.jpg/1280px-Scarlett_Johansson-8588.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "johnny-depp",
+      "answer": "Johnny Depp",
+      "tier": 1,
+      "wiki": "Johnny Depp",
+      "views": 842121,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Johnny_Depp_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.727,
+      "credit": "Harald Krichel (CC BY-SA 3.0)"
+    },
+    {
+      "id": "clint-eastwood",
+      "answer": "Clint Eastwood",
+      "tier": 1,
+      "wiki": "Clint Eastwood",
+      "views": 799787,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667
+    },
+    {
+      "id": "tom-cruise",
+      "answer": "Tom Cruise",
+      "tier": 1,
+      "wiki": "Tom Cruise",
+      "views": 784167,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg/1280px-Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Kevin Paul (CC BY 4.0)"
+    },
+    {
+      "id": "robert-de-niro",
+      "answer": "Robert De Niro",
+      "tier": 1,
+      "wiki": "Robert De Niro",
+      "views": 781018,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg/1280px-Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.749,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "brad-pitt",
+      "answer": "Brad Pitt",
+      "tier": 1,
+      "wiki": "Brad Pitt",
+      "views": 776269,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brad_Pitt-69858.jpg/1280px-Brad_Pitt-69858.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "keira-knightley",
+      "answer": "Keira Knightley",
+      "tier": 1,
+      "wiki": "Keira Knightley",
+      "views": 764559,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Knightley_Bafta_2015_07.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.79,
+      "credit": "The Standard (CC BY-SA 3.0)"
+    },
+    {
+      "id": "john-malkovich",
+      "answer": "John Malkovich",
+      "tier": 1,
+      "wiki": "John Malkovich",
+      "views": 755404,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/John_Malkovich%2C_Berlinale_2023_%28cropped%29.jpg/1280px-John_Malkovich%2C_Berlinale_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Elena Ternovaja (CC BY-SA 3.0)"
+    },
+    {
+      "id": "nicole-kidman",
+      "answer": "Nicole Kidman",
+      "tier": 1,
+      "wiki": "Nicole Kidman",
+      "views": 701655,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg/1280px-MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Martin Kraft (CC BY-SA 4.0)"
+    },
+    {
+      "id": "timothee-chalamet",
+      "answer": "Timothée Chalamet",
+      "tier": 1,
+      "wiki": "Timothée Chalamet",
+      "views": 696916,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg/1280px-Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.74,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jessica-chastain",
+      "answer": "Jessica Chastain",
+      "tier": 1,
+      "wiki": "Jessica Chastain",
+      "views": 684596,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Jessica_Chastain-64631_%28cropped%29.jpg/1280px-Jessica_Chastain-64631_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.829,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "woody-harrelson",
+      "answer": "Woody Harrelson",
+      "tier": 1,
+      "wiki": "Woody Harrelson",
+      "views": 684548,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Woody_Harrelson_191020-N-NU281-1028_%28cropped%29.jpg/1280px-Woody_Harrelson_191020-N-NU281-1028_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667
+    },
+    {
+      "id": "olivia-colman",
+      "answer": "Olivia Colman",
+      "tier": 1,
+      "wiki": "Olivia Colman",
+      "views": 673049,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Olivia_Colman_2022_%28cropped_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "gary-oldman",
+      "answer": "Gary Oldman",
+      "tier": 1,
+      "wiki": "Gary Oldman",
+      "views": 656584,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Gary_Oldman_%2813925515511%29_%28cropped%29.jpg/1280px-Gary_Oldman_%2813925515511%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America (CC BY-SA 2.0)"
+    },
+    {
+      "id": "saoirse-ronan",
+      "answer": "Saoirse Ronan",
+      "tier": 1,
+      "wiki": "Saoirse Ronan",
+      "views": 637799,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/MKr349648_Saoirse_Ronan_%28The_Outrun%2C_Berlinale_2024%29.jpg/1280px-MKr349648_Saoirse_Ronan_%28The_Outrun%2C_Berlinale_2024%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Martin Kraft (CC BY-SA 4.0)"
+    },
+    {
+      "id": "philip-seymour-hoffman",
+      "answer": "Philip Seymour Hoffman",
+      "tier": 1,
+      "wiki": "Philip Seymour Hoffman",
+      "views": 620084,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Philip_Seymour_Hoffman_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Georges Biard (CC BY-SA 3.0)"
+    },
+    {
+      "id": "ryan-gosling",
+      "answer": "Ryan Gosling",
+      "tier": 1,
+      "wiki": "Ryan Gosling",
+      "views": 604332,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg/1280px-GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.977,
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "robin-williams",
+      "answer": "Robin Williams",
+      "tier": 1,
+      "wiki": "Robin Williams",
+      "views": 598305,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Robin_Williams_1996_%28cropped%29_2.jpg/1280px-Robin_Williams_1996_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.749,
+      "credit": "Kingkongphoto & www.celebrity-photos.com from Laurel, Maryla (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jack-nicholson",
+      "answer": "Jack Nicholson",
+      "tier": 1,
+      "wiki": "Jack Nicholson",
+      "views": 597971,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Jack_Nicholson_2002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.737,
+      "credit": "Georges Biard (CC BY-SA 3.0)"
+    },
+    {
+      "id": "helen-mirren",
+      "answer": "Helen Mirren",
+      "tier": 1,
+      "wiki": "Helen Mirren",
+      "views": 596029,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Helen_Mirren_-_Tribute_Awards_-_TIFF_2026-2.jpg/1280px-Helen_Mirren_-_Tribute_Awards_-_TIFF_2026-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.668,
+      "credit": "Sarran Hamilton (CC BY-SA 4.0)"
+    },
+    {
+      "id": "james-stewart",
+      "answer": "James Stewart",
+      "tier": 1,
+      "wiki": "James Stewart",
+      "views": 583155,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Annex_-_Stewart%2C_James_%28Call_Northside_777%29_01.jpg/1280px-Annex_-_Stewart%2C_James_%28Call_Northside_777%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.792
+    },
+    {
+      "id": "glenn-close",
+      "answer": "Glenn Close",
+      "tier": 1,
+      "wiki": "Glenn Close",
+      "views": 571012,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Glenn_Close_TIFF_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Max Surprenant (CC BY 4.0)"
+    },
+    {
+      "id": "leonardo-dicaprio",
+      "answer": "Leonardo DiCaprio",
+      "tier": 1,
+      "wiki": "Leonardo DiCaprio",
+      "views": 566893,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/LeoPTABFI191125-28_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.72,
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "john-wayne",
+      "answer": "John Wayne",
+      "tier": 1,
+      "wiki": "John Wayne",
+      "views": 566250,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/John_Wayne_-_still_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.722
+    },
+    {
+      "id": "judi-dench",
+      "answer": "Judi Dench",
+      "tier": 1,
+      "wiki": "Judi Dench",
+      "views": 541919,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Judi_Dench_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "natalie-portman",
+      "answer": "Natalie Portman",
+      "tier": 1,
+      "wiki": "Natalie Portman",
+      "views": 541041,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/NataliePortman.jpg/1280px-NataliePortman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Colleen Sturtevant (CC BY 4.0)"
+    },
+    {
+      "id": "ralph-fiennes",
+      "answer": "Ralph Fiennes",
+      "tier": 1,
+      "wiki": "Ralph Fiennes",
+      "views": 536552,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/ConclaveBFILFF101024_%2816_of_44%29_%2854062064271%29_%28cropped%29.jpg/1280px-ConclaveBFILFF101024_%2816_of_44%29_%2854062064271%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "john-travolta",
+      "answer": "John Travolta",
+      "tier": 1,
+      "wiki": "John Travolta",
+      "views": 533430,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/John_Travolta_in_2024_%28cropped%29.jpg/1280px-John_Travolta_in_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "RON RAFFETY (CC BY-SA 2.0)"
+    },
+    {
+      "id": "matt-damon",
+      "answer": "Matt Damon",
+      "tier": 1,
+      "wiki": "Matt Damon",
+      "views": 525473,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/MattDamon-byPhilipRomano2.jpg/1280px-MattDamon-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.665,
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "andrew-garfield",
+      "answer": "Andrew Garfield",
+      "tier": 1,
+      "wiki": "Andrew Garfield",
+      "views": 523872,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg/1280px-Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "robert-downey-jr",
+      "answer": "Robert Downey Jr.",
+      "tier": 1,
+      "wiki": "Robert Downey Jr.",
+      "views": 518993,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg/1280px-RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "angelina-jolie",
+      "answer": "Angelina Jolie",
+      "tier": 1,
+      "wiki": "Angelina Jolie",
+      "views": 511014,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Angelina_Jolie-643531_%28cropped%29.jpg/1280px-Angelina_Jolie-643531_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.748,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "al-pacino",
+      "answer": "Al Pacino",
+      "tier": 1,
+      "wiki": "Al Pacino",
+      "views": 508026,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg/1280px-Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.713,
+      "credit": "Jorge Jaramillo (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ethan-hawke",
+      "answer": "Ethan Hawke",
+      "tier": 1,
+      "wiki": "Ethan Hawke",
+      "views": 496402,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/BlueMoonBFILFF161025-53_%2854875551295%29_%28cropped_2%29.jpg/1280px-BlueMoonBFILFF161025-53_%2854875551295%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.768,
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "nicolas-cage",
+      "answer": "Nicolas Cage",
+      "tier": 1,
+      "wiki": "Nicolas Cage",
+      "views": 493954,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg/1280px-Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Kevin Paul (CC BY 4.0)"
+    },
+    {
+      "id": "cynthia-erivo",
+      "answer": "Cynthia Erivo",
+      "tier": 1,
+      "wiki": "Cynthia Erivo",
+      "views": 490688,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Cynthia_Erivo_-_Wicked-FYC-2_%28cropped%29.jpg/1280px-Cynthia_Erivo_-_Wicked-FYC-2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.794,
+      "credit": "Kevin Paul (CC BY 4.0)"
+    },
+    {
+      "id": "julia-roberts",
+      "answer": "Julia Roberts",
+      "tier": 1,
+      "wiki": "Julia Roberts",
+      "views": 486780,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Julia_Roberts_2025.jpg/1280px-Julia_Roberts_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "sam-rockwell",
+      "answer": "Sam Rockwell",
+      "tier": 1,
+      "wiki": "Sam Rockwell",
+      "views": 484240,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sam_Rockwell-3953.jpg/1280px-Sam_Rockwell-3953.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "sandra-bullock",
+      "answer": "Sandra Bullock",
+      "tier": 1,
+      "wiki": "Sandra Bullock",
+      "views": 478965,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg/1280px-Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Kevin Paul (CC BY 4.0)"
+    },
+    {
+      "id": "jodie-foster",
+      "answer": "Jodie Foster",
+      "tier": 1,
+      "wiki": "Jodie Foster",
+      "views": 474556,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Jodie_Foster_Taxi_Driver_Tribeca_Festival_2026-20_%28cropped%29.jpg/1280px-Jodie_Foster_Taxi_Driver_Tribeca_Festival_2026-20_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "rachel-weisz",
+      "answer": "Rachel Weisz",
+      "tier": 1,
+      "wiki": "Rachel Weisz",
+      "views": 473660,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Rachel_Weisz-62940_%28cropped%29.jpg/1280px-Rachel_Weisz-62940_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "dustin-hoffman",
+      "answer": "Dustin Hoffman",
+      "tier": 1,
+      "wiki": "Dustin Hoffman",
+      "views": 468386,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg/1280px-Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Sara Komatsu (CC BY-SA 4.0)"
+    },
+    {
+      "id": "meryl-streep",
+      "answer": "Meryl Streep",
+      "tier": 1,
+      "wiki": "Meryl Streep",
+      "views": 457164,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg/1280px-Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Ministry of culture, sports and Tourism- Lee Jeong-woo (CC BY-SA 4.0)"
+    },
+    {
+      "id": "billy-bob-thornton",
+      "answer": "Billy Bob Thornton",
+      "tier": 1,
+      "wiki": "Billy Bob Thornton",
+      "views": 448337,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Billy_Bob_Thornton_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.711,
+      "credit": "Emmanuelle CHOUSSY (CC BY-SA 4.0)"
+    },
+    {
+      "id": "emma-thompson",
+      "answer": "Emma Thompson",
+      "tier": 1,
+      "wiki": "Emma Thompson",
+      "views": 445522,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Kalai Ramu (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tom-hanks",
+      "answer": "Tom Hanks",
+      "tier": 1,
+      "wiki": "Tom Hanks",
+      "views": 442335,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/TomHanksPrincEdw031223_%2811_of_41%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.721,
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "judy-garland",
+      "answer": "Judy Garland",
+      "tier": 1,
+      "wiki": "Judy Garland",
+      "views": 436145,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Judy_Garland_publicity_photo.png/1280px-Judy_Garland_publicity_photo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.833
+    },
+    {
+      "id": "christian-bale",
+      "answer": "Christian Bale",
+      "tier": 1,
+      "wiki": "Christian Bale",
+      "views": 432055,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Christian_Bale-7837.jpg/1280px-Christian_Bale-7837.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "morgan-freeman",
+      "answer": "Morgan Freeman",
+      "tier": 1,
+      "wiki": "Morgan Freeman",
+      "views": 430674,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg/1280px-Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75
+    },
+    {
+      "id": "naomi-watts",
+      "answer": "Naomi Watts",
+      "tier": 1,
+      "wiki": "Naomi Watts",
+      "views": 426295,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Naomi_Watts_at_the_2024_New_York_Film_Festival_2_%28cropped%29.jpg/1280px-Naomi_Watts_at_the_2024_New_York_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.683,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "marisa-tomei",
+      "answer": "Marisa Tomei",
+      "tier": 1,
+      "wiki": "Marisa Tomei",
+      "views": 425083,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Marisa_Tomei_Photo_Op_GalaxyCon_Raleigh_2024_%28cropped%29.jpg/1280px-Marisa_Tomei_Photo_Op_GalaxyCon_Raleigh_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Super Festivals from Ft. Lauderdale, USA (CC BY 2.0)"
+    },
+    {
+      "id": "hilary-swank",
+      "answer": "Hilary Swank",
+      "tier": 1,
+      "wiki": "Hilary Swank",
+      "views": 425023,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hilary_Swank_at_28th_Tokyo_International_Film_Festival.jpg/1280px-Hilary_Swank_at_28th_Tokyo_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.825,
+      "credit": "Dick Thomas Johnson from Tokyo, Japan (CC BY 2.0)"
+    },
+    {
+      "id": "charlize-theron",
+      "answer": "Charlize Theron",
+      "tier": 1,
+      "wiki": "Charlize Theron",
+      "views": 424586,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/CharlizeTheron-byPhilipRomano2.jpg/1280px-CharlizeTheron-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.665,
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "helena-bonham-carter",
+      "answer": "Helena Bonham Carter",
+      "tier": 1,
+      "wiki": "Helena Bonham Carter",
+      "views": 418071,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/MerchantIvoryCurzMayfair201124_%2816_of_28%29_%2854154554145%29_%28cropped%29.jpg/1280px-MerchantIvoryCurzMayfair201124_%2816_of_28%29_%2854154554145%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "penelope-cruz",
+      "answer": "Penélope Cruz",
+      "tier": 2,
+      "wiki": "Penélope Cruz",
+      "views": 417805,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Penelope_Cruz_Venice_Film_Festival.jpg/1280px-Penelope_Cruz_Venice_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "elizabeth-taylor",
+      "answer": "Elizabeth Taylor",
+      "tier": 2,
+      "wiki": "Elizabeth Taylor",
+      "views": 417559,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Taylor%2C_Elizabeth_posed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.784
+    },
+    {
+      "id": "marlon-brando",
+      "answer": "Marlon Brando",
+      "tier": 2,
+      "wiki": "Marlon Brando",
+      "views": 417208,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Marlon_Brando_publicity_for_One-Eyed_Jacks.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.779
+    },
+    {
+      "id": "kirk-douglas",
+      "answer": "Kirk Douglas",
+      "tier": 2,
+      "wiki": "Kirk Douglas",
+      "views": 416409,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Studio_publicity_Kirk_Douglas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.801
+    },
+    {
+      "id": "willem-dafoe",
+      "answer": "Willem Dafoe",
+      "tier": 2,
+      "wiki": "Willem Dafoe",
+      "views": 403960,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Willem_Dafoe_at_78th_Locarno_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.788,
+      "credit": "Kalai Ramu (CC BY-SA 4.0)"
+    },
+    {
+      "id": "emma-stone",
+      "answer": "Emma Stone",
+      "tier": 2,
+      "wiki": "Emma Stone",
+      "views": 402639,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Emma_Stone_at_the_2025_Venice_Film_Festival-6313_%28cropped%29.jpg/1280px-Emma_Stone_at_the_2025_Venice_Film_Festival-6313_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.752,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "julie-andrews",
+      "answer": "Julie Andrews",
+      "tier": 2,
+      "wiki": "Julie Andrews",
+      "views": 401191,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Julie_Andrews_Park_Hyatt%2C_Sydney%2C_Australia_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Eva Rinaldi (CC BY-SA 2.0)"
+    },
+    {
+      "id": "denzel-washington",
+      "answer": "Denzel Washington",
+      "tier": 2,
+      "wiki": "Denzel Washington",
+      "views": 397128,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg/1280px-Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.714,
+      "credit": "Gabriel Hutchinson (CC BY-SA 4.0)"
+    },
+    {
+      "id": "michelle-williams",
+      "answer": "Michelle Williams",
+      "tier": 2,
+      "wiki": "Michelle Williams (actress)",
+      "views": 395004,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/MichelleWilliams-byPhilipRomano.jpg/1280px-MichelleWilliams-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.665,
+      "credit": "PhilipRomanoPhoto (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bradley-cooper",
+      "answer": "Bradley Cooper",
+      "tier": 2,
+      "wiki": "Bradley Cooper",
+      "views": 388662,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bradley_Cooper_Is_This_Thing_On-41_%28cropped%29.jpg/1280px-Bradley_Cooper_Is_This_Thing_On-41_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "goldie-hawn",
+      "answer": "Goldie Hawn",
+      "tier": 2,
+      "wiki": "Goldie Hawn",
+      "views": 388466,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Goldie_Hawn_in_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.747,
+      "credit": "Peabody Awards (CC BY-SA 3.0)"
+    },
+    {
+      "id": "sissy-spacek",
+      "answer": "Sissy Spacek",
+      "tier": 2,
+      "wiki": "Sissy Spacek",
+      "views": 387025,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sissy_Spacek_by_David_Shankbone_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.854,
+      "credit": "David Shankbone (CC BY 2.0)"
+    },
+    {
+      "id": "jeremy-renner",
+      "answer": "Jeremy Renner",
+      "tier": 2,
+      "wiki": "Jeremy Renner",
+      "views": 384232,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Jeremy_Renner_at_TIFF_2025_%28cropped%29.jpg/1280px-Jeremy_Renner_at_TIFF_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Max Surprenant (CC BY 4.0)"
+    },
+    {
+      "id": "will-smith",
+      "answer": "Will Smith",
+      "tier": 2,
+      "wiki": "Will Smith",
+      "views": 383822,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg/1280px-TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.739,
+      "credit": "TechCrunch (CC BY 2.0)"
+    },
+    {
+      "id": "diane-keaton",
+      "answer": "Diane Keaton",
+      "tier": 2,
+      "wiki": "Diane Keaton",
+      "views": 379277,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Diane_Keaton_2012-1_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.858,
+      "credit": "es:Ruven Afanador (CC BY-SA 3.0)"
+    },
+    {
+      "id": "javier-bardem",
+      "answer": "Javier Bardem",
+      "tier": 2,
+      "wiki": "Javier Bardem",
+      "views": 373511,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Javier_Bardem_-_Bunker_-_TIFF_2026-12.jpg/1280px-Javier_Bardem_-_Bunker_-_TIFF_2026-12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.659,
+      "credit": "Sarran Hamilton (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kate-hudson",
+      "answer": "Kate Hudson",
+      "tier": 2,
+      "wiki": "Kate Hudson",
+      "views": 370036,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Kate_Hudson_-_Song_Sung_Blue.jpg/1280px-Kate_Hudson_-_Song_Sung_Blue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Kevin Paul (CC BY 4.0)"
+    },
+    {
+      "id": "robert-duvall",
+      "answer": "Robert Duvall",
+      "tier": 2,
+      "wiki": "Robert Duvall",
+      "views": 367150,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Robert_Duvall_%28actor%2C_at_home%2C_New_York_City_apartment%2C_1984%29_%28cropped%29.jpg/1280px-Robert_Duvall_%28actor%2C_at_home%2C_New_York_City_apartment%2C_1984%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75
+    },
+    {
+      "id": "winona-ryder",
+      "answer": "Winona Ryder",
+      "tier": 2,
+      "wiki": "Winona Ryder",
+      "views": 366143,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Winona_Ryder-63849_%28cropped%29.jpg/1280px-Winona_Ryder-63849_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.742,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "reese-witherspoon",
+      "answer": "Reese Witherspoon",
+      "tier": 2,
+      "wiki": "Reese Witherspoon",
+      "views": 365937,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Reese_Witherspoon_at_Nashville_Film_Festival_2026_%28cropped_head_room%29.jpg/1280px-Reese_Witherspoon_at_Nashville_Film_Festival_2026_%28cropped_head_room%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.741,
+      "credit": "CaseyJNewell (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tommy-lee-jones",
+      "answer": "Tommy Lee Jones",
+      "tier": 2,
+      "wiki": "Tommy Lee Jones",
+      "views": 363996,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%22Ad_Astra%22_Screening_at_National_Geographic_NHQ201909160025_%28cropped%29.jpg/1280px-%22Ad_Astra%22_Screening_at_National_Geographic_NHQ201909160025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75
+    },
+    {
+      "id": "sally-field",
+      "answer": "Sally Field",
+      "tier": 2,
+      "wiki": "Sally Field",
+      "views": 361237,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Sally_Field_-_Grauman%27s_Egyptian_Theatre_-_Norma_Rae.jpg/1280px-Sally_Field_-_Grauman%27s_Egyptian_Theatre_-_Norma_Rae.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Kevin Paul (CC BY 4.0)"
+    },
+    {
+      "id": "george-clooney",
+      "answer": "George Clooney",
+      "tier": 2,
+      "wiki": "George Clooney",
+      "views": 359641,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/George_Clooney_Jay_Kelly-19_%28cropped%29.jpg/1280px-George_Clooney_Jay_Kelly-19_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "joaquin-phoenix",
+      "answer": "Joaquin Phoenix",
+      "tier": 2,
+      "wiki": "Joaquin Phoenix",
+      "views": 355882,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Joaquin_Phoenix-64908_%28cropped%29.jpg/1280px-Joaquin_Phoenix-64908_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.726,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "julianne-moore",
+      "answer": "Julianne Moore",
+      "tier": 2,
+      "wiki": "Julianne Moore",
+      "views": 347997,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472_%28cropped_2%29.jpg/1280px-Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.742,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "audrey-hepburn",
+      "answer": "Audrey Hepburn",
+      "tier": 2,
+      "wiki": "Audrey Hepburn",
+      "views": 347958,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/AudreyKHepburn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.723
+    },
+    {
+      "id": "viggo-mortensen",
+      "answer": "Viggo Mortensen",
+      "tier": 2,
+      "wiki": "Viggo Mortensen",
+      "views": 345666,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Viggo_Mortensen%2C_director_y_actor%2C_en_AWFF_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.73,
+      "credit": "Unknown author (CC BY-SA 2.0)"
+    },
+    {
+      "id": "mahershala-ali",
+      "answer": "Mahershala Ali",
+      "tier": 2,
+      "wiki": "Mahershala Ali",
+      "views": 342742,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mahershala_Ali_at_TIFF_2026_01.jpg/1280px-Mahershala_Ali_at_TIFF_2026_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.714,
+      "credit": "Gabriel Hutchinson (CC BY-SA 4.0)"
+    },
+    {
+      "id": "anthony-hopkins",
+      "answer": "Anthony Hopkins",
+      "tier": 2,
+      "wiki": "Anthony Hopkins",
+      "views": 342714,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg/1280px-Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.833,
+      "credit": "Omar David Sandoval Sida (CC BY-SA 4.0)"
+    },
+    {
+      "id": "natalie-wood",
+      "answer": "Natalie Wood",
+      "tier": 2,
+      "wiki": "Natalie Wood",
+      "views": 342691,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Natalie_Wood_Allan_Warren.jpg/1280px-Natalie_Wood_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.661,
+      "credit": "Allan warren (CC BY-SA 3.0)"
+    },
+    {
+      "id": "charlie-chaplin",
+      "answer": "Charlie Chaplin",
+      "tier": 2,
+      "wiki": "Charlie Chaplin",
+      "views": 339508,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Charlie_Chaplin_portrait_Getty_1739411952.jpg/1280px-Charlie_Chaplin_portrait_Getty_1739411952.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.702
+    },
+    {
+      "id": "warren-beatty",
+      "answer": "Warren Beatty",
+      "tier": 2,
+      "wiki": "Warren Beatty",
+      "views": 336215,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Warren_Beatty.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.713,
+      "credit": "Kingkongphoto & www.celebrity-photos.com from Laurel Marylan (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jane-fonda",
+      "answer": "Jane Fonda",
+      "tier": 2,
+      "wiki": "Jane Fonda",
+      "views": 335639,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Jane_Fonda_gaslit-65.jpg/1280px-Jane_Fonda_gaslit-65.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "joe-pesci",
+      "answer": "Joe Pesci",
+      "tier": 2,
+      "wiki": "Joe Pesci",
+      "views": 334478,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/JoePesci-2009.jpg/1280px-JoePesci-2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "yausser (CC BY 2.0)"
+    },
+    {
+      "id": "cate-blanchett",
+      "answer": "Cate Blanchett",
+      "tier": 2,
+      "wiki": "Cate Blanchett",
+      "views": 333789,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Cate_Blanchett-63298_%28cropped_2%29.jpg/1280px-Cate_Blanchett-63298_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.749,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "cary-grant",
+      "answer": "Cary Grant",
+      "tier": 2,
+      "wiki": "Cary Grant",
+      "views": 331158,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Cary-grant-lead.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.792
+    },
+    {
+      "id": "vanessa-redgrave",
+      "answer": "Vanessa Redgrave",
+      "tier": 2,
+      "wiki": "Vanessa Redgrave",
+      "views": 329765,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/VanRedgrveRoseKng090219-9_%2846997099482%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.857,
+      "credit": "Raph_PH (CC BY 2.0)"
+    },
+    {
+      "id": "kate-winslet",
+      "answer": "Kate Winslet",
+      "tier": 2,
+      "wiki": "Kate Winslet",
+      "views": 328775,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/KateWinslet_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.799,
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "michelle-pfeiffer",
+      "answer": "Michelle Pfeiffer",
+      "tier": 2,
+      "wiki": "Michelle Pfeiffer",
+      "views": 327629,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Michelle_Pfeiffer_Ant-Man_%26_The_Wasp_premiere.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.736,
+      "credit": "joyparris (CC BY 3.0)"
+    },
+    {
+      "id": "daniel-day-lewis",
+      "answer": "Daniel Day-Lewis",
+      "tier": 2,
+      "wiki": "Daniel Day-Lewis",
+      "views": 327424,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Daniel_Day-Lewis_Anemone-15_%28cropped%29.jpg/1280px-Daniel_Day-Lewis_Anemone-15_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kenneth-branagh",
+      "answer": "Kenneth Branagh",
+      "tier": 2,
+      "wiki": "Kenneth Branagh",
+      "views": 326983,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kenneth_Branagh_portrait_at_TIFF_2026.jpg/1280px-Kenneth_Branagh_portrait_at_TIFF_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "K6ka (CC BY-SA 4.0)"
+    },
+    {
+      "id": "christopher-walken",
+      "answer": "Christopher Walken",
+      "tier": 2,
+      "wiki": "Christopher Walken",
+      "views": 324388,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Christopher_Walken_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.74,
+      "credit": "Pierre Vogel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "carey-mulligan",
+      "answer": "Carey Mulligan",
+      "tier": 2,
+      "wiki": "Carey Mulligan",
+      "views": 321318,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Carey_Mulligan_at_the_2025_Sundance_Film_Festival_%28cropped%29.jpg/1280px-Carey_Mulligan_at_the_2025_Sundance_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Everwest (CC BY 4.0)"
+    },
+    {
+      "id": "talia-shire",
+      "answer": "Talia Shire",
+      "tier": 2,
+      "wiki": "Talia Shire",
+      "views": 318215,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Talia_Shire_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.781
+    },
+    {
+      "id": "margot-robbie",
+      "answer": "Margot Robbie",
+      "tier": 2,
+      "wiki": "Margot Robbie",
+      "views": 317642,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg/1280px-Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667
+    },
+    {
+      "id": "susan-sarandon",
+      "answer": "Susan Sarandon",
+      "tier": 2,
+      "wiki": "Susan Sarandon",
+      "views": 317337,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Premios_Goya_2026_-_Susan_Sarandon_%28cropped%29.jpg/1280px-Premios_Goya_2026_-_Susan_Sarandon_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.771,
+      "credit": "Pedro J Pacheco (CC BY-SA 4.0)"
+    },
+    {
+      "id": "amy-adams",
+      "answer": "Amy Adams",
+      "tier": 2,
+      "wiki": "Amy Adams",
+      "views": 316798,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Amy_Adams_at_the_2024_Toronto_International_Film_Festival._03_%28cropped%29.jpg/1280px-Amy_Adams_at_the_2024_Toronto_International_Film_Festival._03_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.771,
+      "credit": "Sara Komatsu (CC BY-SA 4.0)"
+    },
+    {
+      "id": "sean-penn",
+      "answer": "Sean Penn",
+      "tier": 2,
+      "wiki": "Sean Penn",
+      "views": 316386,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Superpower_%282023%29-60523_%28cropped%29.jpg/1280px-Superpower_%282023%29-60523_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.699,
+      "credit": "Harald Krichel (CC BY-SA 3.0)"
+    },
+    {
+      "id": "edward-norton",
+      "answer": "Edward Norton",
+      "tier": 2,
+      "wiki": "Edward Norton",
+      "views": 312979,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ed_Norton_and_Shauna_Robertson_TIFF_2025_%28cropped%29.jpg/1280px-Ed_Norton_and_Shauna_Robertson_TIFF_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Max Surprenant (CC BY 4.0)"
+    },
+    {
+      "id": "jude-law",
+      "answer": "Jude Law",
+      "tier": 2,
+      "wiki": "Jude Law",
+      "views": 310974,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jude_Law-7806_%28cropped%29.jpg/1280px-Jude_Law-7806_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.719,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jessie-buckley",
+      "answer": "Jessie Buckley",
+      "tier": 2,
+      "wiki": "Jessie Buckley",
+      "views": 308995,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Jessie_Buckley_at_the_Toronto_International_Film_Festival_01.jpg_%28Cropped_%26_Centered%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Jay Dixit (CC BY 4.0)"
+    },
+    {
+      "id": "annette-bening",
+      "answer": "Annette Bening",
+      "tier": 2,
+      "wiki": "Annette Bening",
+      "views": 308957,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/AnnetteBeningSept2013TIFF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "gdcgraphics (CC BY-SA 2.0)"
+    },
+    {
+      "id": "adam-driver",
+      "answer": "Adam Driver",
+      "tier": 2,
+      "wiki": "Adam Driver",
+      "views": 308423,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Adam_Driver_at_the_2026_New_York_Film_Festival-084_%28cropped%29.jpg/1280px-Adam_Driver_at_the_2026_New_York_Film_Festival-084_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "michael-fassbender",
+      "answer": "Michael Fassbender",
+      "tier": 2,
+      "wiki": "Michael Fassbender",
+      "views": 307131,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Michael_Fassbender_at_the_2026_Cannes_Film_Festival_02_%28cropped%29.jpg/1280px-Michael_Fassbender_at_the_2026_Cannes_Film_Festival_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.671,
+      "credit": "Gabriel Hutchinson (CC BY-SA 4.0)"
+    },
+    {
+      "id": "richard-harris",
+      "answer": "Richard Harris",
+      "tier": 2,
+      "wiki": "Richard Harris",
+      "views": 295961,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Richard_Harris_1985_%281%29.jpg/1280px-Richard_Harris_1985_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "City of Boston Archives (CC BY 2.0)"
+    },
+    {
+      "id": "russell-crowe",
+      "answer": "Russell Crowe",
+      "tier": 2,
+      "wiki": "Russell Crowe",
+      "views": 293596,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Russell_Crowe_Venice_2026.jpg/1280px-Russell_Crowe_Venice_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "paul-newman",
+      "answer": "Paul Newman",
+      "tier": 2,
+      "wiki": "Paul Newman",
+      "views": 293322,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Paul_Newman_-_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.799
+    },
+    {
+      "id": "gene-hackman",
+      "answer": "Gene Hackman",
+      "tier": 2,
+      "wiki": "Gene Hackman",
+      "views": 285944,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Gene_Hackman_in_the_White_House%2C_1987.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.666
+    },
+    {
+      "id": "mark-ruffalo",
+      "answer": "Mark Ruffalo",
+      "tier": 2,
+      "wiki": "Mark Ruffalo",
+      "views": 285887,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg/1280px-Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.751,
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America (CC BY-SA 2.0)"
+    },
+    {
+      "id": "samantha-morton",
+      "answer": "Samantha Morton",
+      "tier": 2,
+      "wiki": "Samantha Morton",
+      "views": 283382,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/SamanthaMorton-byPhilipRomano.jpg/1280px-SamanthaMorton-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.665,
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jessica-lange",
+      "answer": "Jessica Lange",
+      "tier": 3,
+      "wiki": "Jessica Lange",
+      "views": 279637,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Lange_PF_2013.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.739,
+      "credit": "iDominick (CC BY-SA 2.0)"
+    },
+    {
+      "id": "whoopi-goldberg",
+      "answer": "Whoopi Goldberg",
+      "tier": 3,
+      "wiki": "Whoopi Goldberg",
+      "views": 279637,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/WhoopiGoldberg-byPhilipRomano2.jpg/1280px-WhoopiGoldberg-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.665,
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jon-voight",
+      "answer": "Jon Voight",
+      "tier": 3,
+      "wiki": "Jon Voight",
+      "views": 275450,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Jon_Voight_2024_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.858
+    },
+    {
+      "id": "christopher-plummer",
+      "answer": "Christopher Plummer",
+      "tier": 3,
+      "wiki": "Christopher Plummer",
+      "views": 275026,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Christopher_Plummer_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.715
+    },
+    {
+      "id": "kathy-bates",
+      "answer": "Kathy Bates",
+      "tier": 3,
+      "wiki": "Kathy Bates",
+      "views": 271407,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kathy_Bates_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.687,
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "maggie-smith",
+      "answer": "Maggie Smith",
+      "tier": 3,
+      "wiki": "Maggie Smith",
+      "views": 269451,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Maggie_Smith_-_Vintage_%28trim%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.853
+    },
+    {
+      "id": "james-dean",
+      "answer": "James Dean",
+      "tier": 3,
+      "wiki": "James Dean",
+      "views": 268878,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/James_Dean_in_Rebel_Without_a_Cause_%28HQ%29.jpg/1280px-James_Dean_in_Rebel_Without_a_Cause_%28HQ%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.811
+    },
+    {
+      "id": "laura-linney",
+      "answer": "Laura Linney",
+      "tier": 3,
+      "wiki": "Laura Linney",
+      "views": 262105,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Laura_Linney_Berlinale_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.693,
+      "credit": "Maximilian Bühn (CC BY-SA 4.0)"
+    },
+    {
+      "id": "rooney-mara",
+      "answer": "Rooney Mara",
+      "tier": 3,
+      "wiki": "Rooney Mara",
+      "views": 256969,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kate_and_Rooney_Mara-9186_%28cropped%29.jpg/1280px-Kate_and_Rooney_Mara-9186_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "sigourney-weaver",
+      "answer": "Sigourney Weaver",
+      "tier": 3,
+      "wiki": "Sigourney Weaver",
+      "views": 255601,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sigourney_Weaver_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg/1280px-Sigourney_Weaver_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Desmond Herzfelder (CC BY 4.0)"
+    },
+    {
+      "id": "grace-kelly",
+      "answer": "Grace Kelly",
+      "tier": 3,
+      "wiki": "Grace Kelly",
+      "views": 255512,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Grace_Kelly_1956_%28cropped%29.jpg/1280px-Grace_Kelly_1956_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.724,
+      "credit": "Los Angeles Times (CC BY 4.0)"
+    },
+    {
+      "id": "ben-kingsley",
+      "answer": "Ben Kingsley",
+      "tier": 3,
+      "wiki": "Ben Kingsley",
+      "views": 254114,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ben_Kingsley_by_Gage_Skidmore.jpg/1280px-Ben_Kingsley_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.706,
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "janet-mcteer",
+      "answer": "Janet McTeer",
+      "tier": 3,
+      "wiki": "Janet McTeer",
+      "views": 251448,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Janet_McTeer_Berlin_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.69,
+      "credit": "Siebbi (CC BY-SA 3.0)"
+    },
+    {
+      "id": "renee-zellweger",
+      "answer": "Renée Zellweger",
+      "tier": 3,
+      "wiki": "Renée Zellweger",
+      "views": 248509,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ren%C3%A9e_Zellweger_Berlinale_2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.736,
+      "credit": "Siebbi (CC BY 3.0)"
+    },
+    {
+      "id": "j-k-simmons",
+      "answer": "J. K. Simmons",
+      "tier": 3,
+      "wiki": "J. K. Simmons",
+      "views": 248401,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/JK_Simmons_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/1280px-JK_Simmons_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Jay Dixit (CC BY-SA 4.0)"
+    },
+    {
+      "id": "richard-burton",
+      "answer": "Richard Burton",
+      "tier": 3,
+      "wiki": "Richard Burton",
+      "views": 246879,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Richard_Burton_1956.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.844
+    },
+    {
+      "id": "john-lithgow",
+      "answer": "John Lithgow",
+      "tier": 3,
+      "wiki": "John Lithgow",
+      "views": 242464,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/John_Lithgow_at_Met_Opera_Opening_in_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.746,
+      "credit": "Rubenstein (CC BY 2.0)"
+    },
+    {
+      "id": "geena-davis",
+      "answer": "Geena Davis",
+      "tier": 3,
+      "wiki": "Geena Davis",
+      "views": 240370,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Geena_Davis_at_53rd_Saturn_Awards_2026-01.jpg/1280px-Geena_Davis_at_53rd_Saturn_Awards_2026-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Kevin Paul (CC BY 4.0)"
+    },
+    {
+      "id": "bette-midler",
+      "answer": "Bette Midler",
+      "tier": 3,
+      "wiki": "Bette Midler",
+      "views": 239166,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bette_Midler_2021_Kennedy_Center_Honors_%28cropped%29.jpg/1280px-Bette_Midler_2021_Kennedy_Center_Honors_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75
+    },
+    {
+      "id": "jonah-hill",
+      "answer": "Jonah Hill",
+      "tier": 3,
+      "wiki": "Jonah Hill",
+      "views": 237848,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Jonah_Hill-4939_%28cropped%29_%28cropped%29.jpg/1280px-Jonah_Hill-4939_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.76,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "anjelica-huston",
+      "answer": "Anjelica Huston",
+      "tier": 3,
+      "wiki": "Anjelica Huston",
+      "views": 236727,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Anjelica_Huston_at_Los_Angeles_Comic_Con_2024.jpg/1280px-Anjelica_Huston_at_Los_Angeles_Comic_Con_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Kevin Paul (CC BY 4.0)"
+    },
+    {
+      "id": "laura-dern",
+      "answer": "Laura Dern",
+      "tier": 3,
+      "wiki": "Laura Dern",
+      "views": 235652,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Laura_Dern_Is_This_Thing_On-21_%28cropped%29.jpg/1280px-Laura_Dern_Is_This_Thing_On-21_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "shirley-maclaine",
+      "answer": "Shirley MacLaine",
+      "tier": 3,
+      "wiki": "Shirley MacLaine",
+      "views": 232620,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Shirley_MacLaine_-_1960.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.769
+    },
+    {
+      "id": "benedict-cumberbatch",
+      "answer": "Benedict Cumberbatch",
+      "tier": 3,
+      "wiki": "Benedict Cumberbatch",
+      "views": 232183,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Benedict_Cumberbatch-67555.jpg/1280px-Benedict_Cumberbatch-67555.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "adrien-brody",
+      "answer": "Adrien Brody",
+      "tier": 3,
+      "wiki": "Adrien Brody",
+      "views": 232169,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/AdrienBrody-byPhilipRomano.jpg/1280px-AdrienBrody-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.665,
+      "credit": "PhilipRomanoPhoto (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ed-harris",
+      "answer": "Ed Harris",
+      "tier": 3,
+      "wiki": "Ed Harris",
+      "views": 231591,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/EdHarris-byPhilipRomano.jpg/1280px-EdHarris-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.665,
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "colman-domingo",
+      "answer": "Colman Domingo",
+      "tier": 3,
+      "wiki": "Colman Domingo",
+      "views": 231502,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Colman_Domingo_at_Ralph_Lauren_dinner_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.74
+    },
+    {
+      "id": "colin-firth",
+      "answer": "Colin Firth",
+      "tier": 3,
+      "wiki": "Colin Firth",
+      "views": 229940,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Colin_Firth_%2836124162705%29_%28cropped%29.jpg/1280px-Colin_Firth_%2836124162705%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.744,
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America (CC BY-SA 2.0)"
+    },
+    {
+      "id": "dianne-wiest",
+      "answer": "Dianne Wiest",
+      "tier": 3,
+      "wiki": "Dianne Wiest",
+      "views": 228443,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Dianne_Wiest_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.604
+    },
+    {
+      "id": "gregory-peck",
+      "answer": "Gregory Peck",
+      "tier": 3,
+      "wiki": "Gregory Peck",
+      "views": 223793,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Gregory_Peck_1948.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.787
+    },
+    {
+      "id": "jeff-bridges",
+      "answer": "Jeff Bridges",
+      "tier": 3,
+      "wiki": "Jeff Bridges",
+      "views": 221194,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Jeff_Bridges_by_Gage_Skidmore_4.jpg/1280px-Jeff_Bridges_by_Gage_Skidmore_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.793,
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "joan-cusack",
+      "answer": "Joan Cusack",
+      "tier": 3,
+      "wiki": "Joan Cusack",
+      "views": 220792,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Fan_Expo_2016_-_Cusack_02_%2833090356786%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.685,
+      "credit": "GabboT (CC BY-SA 2.0)"
+    },
+    {
+      "id": "angela-lansbury",
+      "answer": "Angela Lansbury",
+      "tier": 3,
+      "wiki": "Angela Lansbury",
+      "views": 220082,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Studio_publicity_Angela_Lansbury.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.751
+    },
+    {
+      "id": "casey-affleck",
+      "answer": "Casey Affleck",
+      "tier": 3,
+      "wiki": "Casey Affleck",
+      "views": 215883,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Casey_Affleck_at_the_83rd_Venice_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "LucaFazPhoto (CC BY-SA 4.0)"
+    },
+    {
+      "id": "mary-mcdonnell",
+      "answer": "Mary McDonnell",
+      "tier": 3,
+      "wiki": "Mary McDonnell",
+      "views": 211306,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Mary_McDonnell_Dragon_Con_September_5_2026_0335.JPG/1280px-Mary_McDonnell_Dragon_Con_September_5_2026_0335.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.773,
+      "credit": "John Manard (CC BY-SA 4.0)"
+    },
+    {
+      "id": "angela-bassett",
+      "answer": "Angela Bassett",
+      "tier": 3,
+      "wiki": "Angela Bassett",
+      "views": 210964,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Angela_Basset_at_the_2025_Cannes_Film_Festival_04_%28cropped%29.jpg/1280px-Angela_Basset_at_the_2025_Cannes_Film_Festival_04_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Gabriel Hutchinson (CC BY-SA 4.0)"
+    },
+    {
+      "id": "sophia-loren",
+      "answer": "Sophia Loren",
+      "tier": 3,
+      "wiki": "Sophia Loren",
+      "views": 210906,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Gala_de_%C3%8Enchidere_TIFF_2016_%2827490660976%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.765,
+      "credit": "Nuță Lucian from Cluj-Napoca, Romania (CC BY 2.0)"
+    },
+    {
+      "id": "melissa-mccarthy",
+      "answer": "Melissa McCarthy",
+      "tier": 3,
+      "wiki": "Melissa McCarthy",
+      "views": 208581,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Melissa_McCarthy_in_2018_%28cropped%29.jpg/1280px-Melissa_McCarthy_in_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.703,
+      "credit": "https://www.flickr.com/photos/greg2600 (CC BY-SA 2.0)"
+    },
+    {
+      "id": "katharine-hepburn",
+      "answer": "Katharine Hepburn",
+      "tier": 3,
+      "wiki": "Katharine Hepburn",
+      "views": 206280,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Katharine_Hepburn_publicity_photograph.jpg/1280px-Katharine_Hepburn_publicity_photograph.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.755
+    },
+    {
+      "id": "christoph-waltz",
+      "answer": "Christoph Waltz",
+      "tier": 3,
+      "wiki": "Christoph Waltz",
+      "views": 204615,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Christoph_Waltz_at_82nd_Venice_International_Film_Festival-1_%28cropped%29.jpg/1280px-Christoph_Waltz_at_82nd_Venice_International_Film_Festival-1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.716,
+      "credit": "LucaFazPhoto (CC BY-SA 4.0)"
+    },
+    {
+      "id": "laurence-olivier",
+      "answer": "Laurence Olivier",
+      "tier": 3,
+      "wiki": "Laurence Olivier",
+      "views": 203597,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lord_Olivier_6_Allan_Warren.jpg/1280px-Lord_Olivier_6_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.692,
+      "credit": "Allan warren (CC BY-SA 3.0)"
+    },
+    {
+      "id": "amy-madigan",
+      "answer": "Amy Madigan",
+      "tier": 3,
+      "wiki": "Amy Madigan",
+      "views": 200209,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Amy_Madigan_%2840389212382%29.jpg/1280px-Amy_Madigan_%2840389212382%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.772,
+      "credit": "Greg2600 (CC BY-SA 2.0)"
+    },
+    {
+      "id": "michael-shannon",
+      "answer": "Michael Shannon",
+      "tier": 3,
+      "wiki": "Michael Shannon",
+      "views": 200135,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/MichaelShannon-byPhilipRomano.jpg/1280px-MichaelShannon-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "PhilipRomanoPhoto (CC BY 4.0)"
+    },
+    {
+      "id": "ingrid-bergman",
+      "answer": "Ingrid Bergman",
+      "tier": 3,
+      "wiki": "Ingrid Bergman",
+      "views": 199158,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ingrid_Bergman_by_Whitey_Schafer_1940.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.768
+    },
+    {
+      "id": "jamie-foxx",
+      "answer": "Jamie Foxx",
+      "tier": 3,
+      "wiki": "Jamie Foxx",
+      "views": 199126,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/TIFF_2019_jamie_foxx_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.753,
+      "credit": "John Bauld from Toronto, Canada (CC BY 2.0)"
+    },
+    {
+      "id": "ann-margret",
+      "answer": "Ann-Margret",
+      "tier": 3,
+      "wiki": "Ann-Margret",
+      "views": 197569,
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/18/Ann_Margret_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.796
+    },
+    {
+      "id": "humphrey-bogart",
+      "answer": "Humphrey Bogart",
+      "tier": 3,
+      "wiki": "Humphrey Bogart",
+      "views": 196062,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Humphrey_Bogart_by_Elmer_Fryer_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.738
+    },
+    {
+      "id": "catherine-keener",
+      "answer": "Catherine Keener",
+      "tier": 3,
+      "wiki": "Catherine Keener",
+      "views": 195224,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Catherine_Keener_-_The_40-Year-Old-Virgin.jpg/1280px-Catherine_Keener_-_The_40-Year-Old-Virgin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "Kevin Paul (CC BY 4.0)"
+    },
+    {
+      "id": "clark-gable",
+      "answer": "Clark Gable",
+      "tier": 4,
+      "wiki": "Clark Gable",
+      "views": 192597,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Clark_Gable_Publicity_Photo%2C_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.784
+    },
+    {
+      "id": "eddie-redmayne",
+      "answer": "Eddie Redmayne",
+      "tier": 4,
+      "wiki": "Eddie Redmayne",
+      "views": 191554,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Eddie_Redmayne_Broadway_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.547
+    },
+    {
+      "id": "william-hurt",
+      "answer": "William Hurt",
+      "tier": 4,
+      "wiki": "William Hurt",
+      "views": 190719,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/History_of_Violence_002_%287271227040%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.627,
+      "credit": "GabboT (CC BY-SA 2.0)"
+    },
+    {
+      "id": "nick-nolte",
+      "answer": "Nick Nolte",
+      "tier": 4,
+      "wiki": "Nick Nolte",
+      "views": 184759,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Nick_Nolte_2008_%282544500287%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Alain Zirah (CC BY 2.0)"
+    },
+    {
+      "id": "anne-bancroft",
+      "answer": "Anne Bancroft",
+      "tier": 4,
+      "wiki": "Anne Bancroft",
+      "views": 184626,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Anne_Bancroft_1952.jpg/1280px-Anne_Bancroft_1952.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8
+    },
+    {
+      "id": "bette-davis",
+      "answer": "Bette Davis",
+      "tier": 4,
+      "wiki": "Bette Davis",
+      "views": 183571,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/BetteDavis1935.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.835
+    },
+    {
+      "id": "burgess-meredith",
+      "answer": "Burgess Meredith",
+      "tier": 4,
+      "wiki": "Burgess Meredith",
+      "views": 182572,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Burgess_Meredith_1954.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.781
+    },
+    {
+      "id": "burt-lancaster",
+      "answer": "Burt Lancaster",
+      "tier": 4,
+      "wiki": "Burt Lancaster",
+      "views": 181659,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Burt_Lancaster_-_publicity_1947.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.816
+    },
+    {
+      "id": "vivien-leigh",
+      "answer": "Vivien Leigh",
+      "tier": 4,
+      "wiki": "Vivien Leigh",
+      "views": 180777,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Vivien_Leigh_Scarlet.jpg/1280px-Vivien_Leigh_Scarlet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.814
+    },
+    {
+      "id": "viola-davis",
+      "answer": "Viola Davis",
+      "tier": 4,
+      "wiki": "Viola Davis",
+      "views": 179516,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Viola_Davis_2026_%28cropped%29.jpg/1280px-Viola_Davis_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Maryland GovPics (CC BY 4.0)"
+    },
+    {
+      "id": "peter-sellers",
+      "answer": "Peter Sellers",
+      "tier": 4,
+      "wiki": "Peter Sellers",
+      "views": 177825,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Peter_Sellers_at_home_in_Belgravia%2C_London%2C_1973.jpg/1280px-Peter_Sellers_at_home_in_Belgravia%2C_London%2C_1973.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.932,
+      "credit": "Photograph by Allan Warren Derivative by Keraunoscopia (CC BY-SA 3.0)"
+    },
+    {
+      "id": "helen-hunt",
+      "answer": "Helen Hunt",
+      "tier": 4,
+      "wiki": "Helen Hunt",
+      "views": 177448,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Helen_Hunt_GalaxyCon_Des_Moines_September%2C12%2C2026_1691.jpg/1280px-Helen_Hunt_GalaxyCon_Des_Moines_September%2C12%2C2026_1691.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.8,
+      "credit": "John Manard (CC BY-SA 4.0)"
+    },
+    {
+      "id": "joan-crawford",
+      "answer": "Joan Crawford",
+      "tier": 4,
+      "wiki": "Joan Crawford",
+      "views": 175377,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/JCrawford39.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.724
+    },
+    {
+      "id": "henry-fonda",
+      "answer": "Henry Fonda",
+      "tier": 4,
+      "wiki": "Henry Fonda",
+      "views": 173823,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Henry_Fonda_in_Warlock.jpg/1280px-Henry_Fonda_in_Warlock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.754
+    },
+    {
+      "id": "john-hurt",
+      "answer": "John Hurt",
+      "tier": 4,
+      "wiki": "John Hurt",
+      "views": 173680,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/John_Hurt_at_the_2009_Tribeca_Film_Festival.jpg/1280px-John_Hurt_at_the_2009_Tribeca_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.799,
+      "credit": "David Shankbone (CC BY 3.0)"
+    },
+    {
+      "id": "peter-falk",
+      "answer": "Peter Falk",
+      "tier": 4,
+      "wiki": "Peter Falk",
+      "views": 173071,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Peter_Falk_NBC_1967_You_Don%27t_Say%21_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.741
+    },
+    {
+      "id": "james-woods",
+      "answer": "James Woods",
+      "tier": 4,
+      "wiki": "James Woods",
+      "views": 172169,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/James_Woods_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.666,
+      "credit": "Toglenn (CC BY-SA 3.0)"
+    },
+    {
+      "id": "frances-mcdormand",
+      "answer": "Frances McDormand",
+      "tier": 4,
+      "wiki": "Frances McDormand",
+      "views": 170015,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Frances_McDormand_2015_%28cropped%29.jpg/1280px-Frances_McDormand_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.814,
+      "credit": "Red Carpet Report on Mingle Media TV (CC BY-SA 2.0)"
+    },
+    {
+      "id": "paul-giamatti",
+      "answer": "Paul Giamatti",
+      "tier": 4,
+      "wiki": "Paul Giamatti",
+      "views": 163526,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Paul_Giamatti_at_the_2026_New_York_Film_Festival-032.jpg/1280px-Paul_Giamatti_at_the_2026_New_York_Film_Festival-032.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "benicio-del-toro",
+      "answer": "Benicio del Toro",
+      "tier": 4,
+      "wiki": "Benicio del Toro",
+      "views": 161969,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Benicio_del_Toro-7624.jpg/1280px-Benicio_del_Toro-7624.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "mickey-rooney",
+      "answer": "Mickey Rooney",
+      "tier": 4,
+      "wiki": "Mickey Rooney",
+      "views": 161368,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Mickey_Rooney_still.jpg/1280px-Mickey_Rooney_still.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.787
+    },
+    {
+      "id": "faye-dunaway",
+      "answer": "Faye Dunaway",
+      "tier": 4,
+      "wiki": "Faye Dunaway",
+      "views": 160652,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Faye_Dunaway_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.698,
+      "credit": "JacobsT21 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ellen-burstyn",
+      "answer": "Ellen Burstyn",
+      "tier": 4,
+      "wiki": "Ellen Burstyn",
+      "views": 154434,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ellen_Burstyn_at_the_2009_Tribeca_Film_Festival.jpg/1280px-Ellen_Burstyn_at_the_2009_Tribeca_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.784,
+      "credit": "David Shankbone (CC BY 3.0)"
+    },
+    {
+      "id": "piper-laurie",
+      "answer": "Piper Laurie",
+      "tier": 4,
+      "wiki": "Piper Laurie",
+      "views": 152500,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Piper_Laurie%2C_August_1954.jpg/1280px-Piper_Laurie%2C_August_1954.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.726
+    },
+    {
+      "id": "daniel-kaluuya",
+      "answer": "Daniel Kaluuya",
+      "tier": 4,
+      "wiki": "Daniel Kaluuya",
+      "views": 150092,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Daniel_Kaluuya_in_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Marlene Landu (CC BY-SA 4.0)"
+    },
+    {
+      "id": "marcia-gay-harden",
+      "answer": "Marcia Gay Harden",
+      "tier": 4,
+      "wiki": "Marcia Gay Harden",
+      "views": 148961,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Marcia_Gay_Harden_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "MingleMediaTVNetwork (CC BY-SA 2.0)"
+    },
+    {
+      "id": "montgomery-clift",
+      "answer": "Montgomery Clift",
+      "tier": 4,
+      "wiki": "Montgomery Clift",
+      "views": 147729,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/MontgomeryClift.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.871
+    },
+    {
+      "id": "william-holden",
+      "answer": "William Holden",
+      "tier": 4,
+      "wiki": "William Holden",
+      "views": 147609,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/WILLIAMHolden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.8
+    },
+    {
+      "id": "jack-lemmon",
+      "answer": "Jack Lemmon",
+      "tier": 4,
+      "wiki": "Jack Lemmon",
+      "views": 147301,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Jack_Lemmon_-_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.792
+    },
+    {
+      "id": "emily-watson",
+      "answer": "Emily Watson",
+      "tier": 4,
+      "wiki": "Emily Watson",
+      "views": 143967,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Emily_Watson.jpg/1280px-Emily_Watson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.882,
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "richard-dreyfuss",
+      "answer": "Richard Dreyfuss",
+      "tier": 4,
+      "wiki": "Richard Dreyfuss",
+      "views": 143733,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Richard_Dreyfuss_%2853303254573%29.jpg/1280px-Richard_Dreyfuss_%2853303254573%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "John Manard for Super Festivals/Galaxy Con from Ft. Lauderda (CC BY 2.0)"
+    },
+    {
+      "id": "sidney-poitier",
+      "answer": "Sidney Poitier",
+      "tier": 4,
+      "wiki": "Sidney Poitier",
+      "views": 143283,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Sidney_Poitier_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.82
+    }
+  ]
+}

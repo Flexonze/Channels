@@ -1,0 +1,1277 @@
+{
+  "note": "queue: topics to try. Since 2026-12-21 a run picks topics by views, not by queue order: the weekly report scores every topic on the watch time of its videos' first 7 days (data/learned.json), and qp new takes the best-scoring topic that suits the day's game and hasn't run lately; a topic with no numbers yet starts at its kind of question's score, and the queue's order only decides between equal scores. Each day has a game (data/formats.json); a topic can be queued again for a new game. topics: every topic's definition, done ones included. kind is the question kind in data/kinds.json; source is where items and media come from (see SOURCES in scripts/lib/media.ts); from lists the Wikipedia pages the pool's answers come from; category picks its playlist (data/playlists.json). season (MM-DD) is when people care (the holiday, the event, the turn of the year): the topic runs from two weeks before its first day (seasonLeadDays in data/formats.json) to its last, with a boost. retired says why a topic never comes back. qp queue adds and drops topics.",
+  "queue": [
+    "hits-80s",
+    "hits-70s",
+    "tv-90s",
+    "one-hit-wonders",
+    "classic-rock",
+    "movie-songs",
+    "games",
+    "footballers",
+    "nba-players",
+    "animated-movie-frames",
+    "movie-quotes",
+    "actors",
+    "tv-themes",
+    "general-knowledge"
+  ],
+  "topics": {
+    "logos": {
+      "kind": "logo",
+      "source": "simple-icons",
+      "title": {
+        "lead": "guess the",
+        "highlight": "logo"
+      },
+      "noun": "logos",
+      "thing": [
+        "brand",
+        "brands"
+      ],
+      "prompt": [
+        "what",
+        "logo*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer}",
+          "{answer} (company)",
+          "{answer}, Inc."
+        ],
+        "accept": "(company|brand|corporation|manufacturer|automaker|carmaker|service|platform|app\\b|application|software|cryptocurrency|league|retailer|airline|website|network|browser|engine|operating system|developer|publisher|video game|subsidiary|chain|organization|organisation|agency|marketplace|conglomerate|multinational|franchise|streaming)",
+        "query": "{answer} company",
+        "prefer": "\\b(Inc\\.|company|brand|service|software|automobile|airline|plc|Group|AG)\\b"
+      },
+      "category": "brands"
+    },
+    "flags": {
+      "kind": "image",
+      "source": "flag-icons",
+      "title": {
+        "lead": "guess the",
+        "highlight": "flag"
+      },
+      "noun": "flags",
+      "thing": [
+        "country",
+        "countries"
+      ],
+      "prompt": [
+        "whose",
+        "flag*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "wiki": {
+        "exact": [
+          "Flag of {answer}",
+          "Flag of the {answer}"
+        ],
+        "query": "Flag of {answer}"
+      },
+      "category": "world"
+    },
+    "movies": {
+      "kind": "emoji",
+      "source": "fluent",
+      "title": {
+        "lead": "guess the",
+        "highlight": "movie"
+      },
+      "noun": "movies",
+      "prompt": [
+        "what",
+        "movie*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} ({year} film)",
+          "{answer} (film)",
+          "{answer}"
+        ],
+        "accept": "film|movie|animated",
+        "query": "{answer} {year} film",
+        "prefer": "film\\)"
+      },
+      "category": "screen",
+      "retired": "Dropped on 2026-12-15 with the growth plan: 12 long video views as an emoji quiz"
+    },
+    "games": {
+      "kind": "screens",
+      "source": "steam",
+      "title": {
+        "lead": "guess the",
+        "highlight": "game"
+      },
+      "noun": "games",
+      "prompt": [
+        "what",
+        "game*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} (video game)",
+          "{answer}"
+        ],
+        "accept": "video game|game",
+        "query": "{answer} video game",
+        "prefer": "video game\\)"
+      },
+      "category": "games"
+    },
+    "youtubers": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "youtuber"
+      },
+      "noun": "youtubers",
+      "prompt": [
+        "which",
+        "youtuber*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of most-subscribed YouTube channels",
+        "List of YouTubers"
+      ],
+      "notes": "People only: a photo of the person, never a channel logo or avatar. Skip channels run by companies or groups.",
+      "category": "people"
+    },
+    "tv-emoji": {
+      "kind": "emoji",
+      "source": "fluent",
+      "title": {
+        "lead": "guess the",
+        "highlight": "tv show"
+      },
+      "noun": "tv shows",
+      "prompt": [
+        "what",
+        "show*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Primetime Emmy Award for Outstanding Drama Series",
+        "Primetime Emmy Award for Outstanding Comedy Series",
+        "List of animated television series"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} (TV series)",
+          "{answer} ({year} TV series)",
+          "{answer}"
+        ],
+        "accept": "(television|TV|animated|web) (series|sitcom|show|program|programme|drama|comedy|miniseries)|sitcom|miniseries|soap opera|anthology series",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(streaming service|television (channel|network|station)|programming block|cable (channel|network))\\b|^\\d{4} in "
+      },
+      "category": "screen",
+      "retired": "Dropped on 2026-12-15 with the growth plan: 3 long video views"
+    },
+    "celebrities": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "celebrity"
+      },
+      "noun": "celebrities",
+      "prompt": [
+        "which",
+        "celebrity*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of most-followed Instagram accounts",
+        "Time 100"
+      ],
+      "category": "people"
+    },
+    "movie-frames": {
+      "kind": "screens",
+      "source": "filmgrab",
+      "title": {
+        "lead": "guess the",
+        "highlight": "movie"
+      },
+      "noun": "movies",
+      "prompt": [
+        "what",
+        "movie*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of highest-grossing films",
+        "AFI's 100 Years...100 Movies"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} ({year} film)",
+          "{answer} (film)",
+          "{answer}"
+        ],
+        "accept": "\\bfilm\\b|\\bmovie\\b",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|media) (series|franchise)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|animation) studio\\b"
+      },
+      "category": "screen"
+    },
+    "footballers": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "footballer"
+      },
+      "noun": "footballers",
+      "prompt": [
+        "which",
+        "footballer*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Ballon d'Or",
+        "List of men's footballers with 50 or more international goals"
+      ],
+      "category": "sports"
+    },
+    "hits-2010s": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the 2010s",
+        "highlight": "song"
+      },
+      "noun": "songs",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Billboard Year-End Hot 100 singles of 2015",
+        "List of Spotify streaming records"
+      ],
+      "category": "music"
+    },
+    "world-leaders": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "world leader"
+      },
+      "noun": "world leaders",
+      "prompt": [
+        "which",
+        "leader*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of current heads of state and government"
+      ],
+      "category": "people",
+      "retired": "Dropped on 2026-12-15 with the growth plan: 3 long video views"
+    },
+    "finish-the-lyric": {
+      "kind": "text",
+      "source": "lrclib",
+      "title": {
+        "lead": "finish the",
+        "highlight": "lyric"
+      },
+      "noun": "lyrics",
+      "prompt": [
+        "finish",
+        "the",
+        "|",
+        "lyric*"
+      ],
+      "from": [
+        "List of best-selling singles",
+        "List of Spotify streaming records"
+      ],
+      "category": "music"
+    },
+    "landmarks": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "landmark"
+      },
+      "noun": "landmarks",
+      "prompt": [
+        "which",
+        "landmark*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "New 7 Wonders of the World",
+        "Lists of World Heritage Sites"
+      ],
+      "category": "world",
+      "retired": "Dropped on 2026-12-15 with the growth plan: 1 long video view"
+    },
+    "disney-emoji": {
+      "kind": "emoji",
+      "source": "fluent",
+      "title": {
+        "lead": "guess the disney",
+        "highlight": "movie"
+      },
+      "noun": "disney movies",
+      "prompt": [
+        "what",
+        "movie*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of Walt Disney Animation Studios films",
+        "List of Pixar films",
+        "List of Walt Disney Pictures films"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} ({year} film)",
+          "{answer} (film)",
+          "{answer}"
+        ],
+        "accept": "\\bfilm\\b|\\bmovie\\b",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|media) (series|franchise)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|animation) studio\\b"
+      },
+      "category": "screen",
+      "retired": "Dropped on 2026-12-15 with the growth plan: 8 long video views"
+    },
+    "actors": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "actor"
+      },
+      "noun": "actors",
+      "prompt": [
+        "which",
+        "actor*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of actors with more than one Academy Award nomination in the acting categories"
+      ],
+      "category": "screen"
+    },
+    "tv-frames": {
+      "kind": "screens",
+      "source": "tvmaze",
+      "title": {
+        "lead": "guess the",
+        "highlight": "tv show"
+      },
+      "noun": "tv shows",
+      "prompt": [
+        "what",
+        "show*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Primetime Emmy Award for Outstanding Drama Series",
+        "Primetime Emmy Award for Outstanding Comedy Series"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} (TV series)",
+          "{answer} ({year} TV series)",
+          "{answer}"
+        ],
+        "accept": "(television|TV|animated|web) (series|sitcom|show|program|programme|drama|comedy|miniseries)|sitcom|miniseries|soap opera|anthology series",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(streaming service|television (channel|network|station)|programming block|cable (channel|network))\\b|^\\d{4} in "
+      },
+      "category": "screen"
+    },
+    "singers": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "singer"
+      },
+      "noun": "singers",
+      "prompt": [
+        "which",
+        "singer*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of best-selling music artists",
+        "List of most-streamed artists on Spotify"
+      ],
+      "notes": "Solo singers only, not bands.",
+      "category": "music"
+    },
+    "hits-2000s": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the 2000s",
+        "highlight": "song"
+      },
+      "noun": "songs",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of Billboard Hot 100 number-one singles of the 2000s"
+      ],
+      "category": "music"
+    },
+    "dog-breeds": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "dog breed"
+      },
+      "noun": "dog breeds",
+      "prompt": [
+        "which",
+        "breed*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of dog breeds"
+      ],
+      "category": "culture",
+      "retired": "Dropped on 2026-12-15 with the growth plan: 1 long video view"
+    },
+    "car-brands": {
+      "kind": "logo",
+      "source": "simple-icons",
+      "title": {
+        "lead": "guess the car",
+        "highlight": "brand"
+      },
+      "noun": "car brands",
+      "prompt": [
+        "which",
+        "brand*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "simple-icons"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer}",
+          "{answer} (automobile)",
+          "{answer} (company)"
+        ],
+        "accept": "automobile|car|vehicle|motor|manufacturer"
+      },
+      "notes": "Logos that spell the brand name are out, as with the logos topic. Motorcycle and truck brands are fine if cars run short.",
+      "category": "brands",
+      "retired": "Dropped on 2026-12-15 with the growth plan: simple-icons has too few car logos that don't spell the name"
+    },
+    "nba-players": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "nba player"
+      },
+      "noun": "nba players",
+      "prompt": [
+        "which",
+        "player*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of NBA All-Stars"
+      ],
+      "category": "sports"
+    },
+    "song-emoji": {
+      "kind": "emoji",
+      "source": "fluent",
+      "title": {
+        "lead": "guess the",
+        "highlight": "song"
+      },
+      "noun": "songs",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of best-selling singles",
+        "List of Spotify streaming records"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} (song)",
+          "{answer}"
+        ],
+        "accept": "song|single"
+      },
+      "category": "music",
+      "retired": "Dropped on 2026-12-15 with the growth plan: 6 long video views"
+    },
+    "football-clubs": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the football",
+        "highlight": "club"
+      },
+      "noun": "clubs",
+      "prompt": [
+        "which",
+        "club*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of football clubs by competitive honours won"
+      ],
+      "notes": "The image is the club crest. Crests that spell out the club's name are out.",
+      "category": "sports"
+    },
+    "movie-frames-90s": {
+      "kind": "screens",
+      "source": "filmgrab",
+      "title": {
+        "lead": "guess the 90s",
+        "highlight": "movie"
+      },
+      "noun": "90s movies",
+      "prompt": [
+        "what",
+        "movie*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "AFI's 100 Years...100 Movies",
+        "List of highest-grossing films"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} ({year} film)",
+          "{answer} (film)",
+          "{answer}"
+        ],
+        "accept": "\\bfilm\\b|\\bmovie\\b",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|media) (series|franchise)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|animation) studio\\b"
+      },
+      "notes": "Films released 1990 to 1999 only.",
+      "category": "screen"
+    },
+    "paintings": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "painting"
+      },
+      "noun": "paintings",
+      "prompt": [
+        "which",
+        "painting*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of most expensive paintings"
+      ],
+      "category": "culture",
+      "retired": "Dropped by the person on 2026-12-21"
+    },
+    "rap-songs": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the rap",
+        "highlight": "song"
+      },
+      "noun": "rap songs",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of Spotify streaming records"
+      ],
+      "category": "music"
+    },
+    "rappers": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "rapper"
+      },
+      "noun": "rappers",
+      "prompt": [
+        "which",
+        "rapper*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of hip-hop musicians",
+        "List of most-streamed artists on Spotify"
+      ],
+      "category": "music"
+    },
+    "capitals": {
+      "kind": "text",
+      "source": "list",
+      "title": {
+        "lead": "guess the",
+        "highlight": "capital"
+      },
+      "noun": "capitals",
+      "prompt": [
+        "what's",
+        "the",
+        "|",
+        "capital?*"
+      ],
+      "from": [
+        "List of national capitals"
+      ],
+      "notes": "The clue is the country's name; the answer is its capital.",
+      "category": "world"
+    },
+    "cartoon-characters": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the cartoon",
+        "highlight": "character"
+      },
+      "noun": "characters",
+      "prompt": [
+        "which",
+        "character*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of animated television series"
+      ],
+      "category": "screen",
+      "retired": "couldn't fill a pool of 60 items (2026-12-22)"
+    },
+    "book-emoji": {
+      "kind": "emoji",
+      "source": "fluent",
+      "title": {
+        "lead": "guess the",
+        "highlight": "book"
+      },
+      "noun": "books",
+      "prompt": [
+        "what",
+        "book*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of best-selling books"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} (novel)",
+          "{answer} (book)",
+          "{answer}"
+        ],
+        "accept": "novel|book|written"
+      },
+      "category": "culture",
+      "retired": "Dropped on 2026-12-15 with the growth plan: emoji quizzes average a handful of views"
+    },
+    "cities": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "city"
+      },
+      "noun": "cities",
+      "prompt": [
+        "which",
+        "city*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of largest cities"
+      ],
+      "notes": "Skyline photos. Skip collages and photos with the city's name in them.",
+      "category": "world",
+      "retired": "Dropped on 2026-12-15 with the growth plan: photos of places did worst of all (landmarks, 1 view)"
+    },
+    "animated-movie-frames": {
+      "kind": "screens",
+      "source": "filmgrab",
+      "title": {
+        "lead": "guess the animated",
+        "highlight": "movie"
+      },
+      "noun": "animated movies",
+      "prompt": [
+        "what",
+        "movie*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of highest-grossing animated films",
+        "List of Pixar films"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} ({year} film)",
+          "{answer} (film)",
+          "{answer}"
+        ],
+        "accept": "\\bfilm\\b|\\bmovie\\b",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|media) (series|franchise)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|animation) studio\\b"
+      },
+      "category": "screen"
+    },
+    "movie-quotes": {
+      "kind": "text",
+      "source": "list",
+      "title": {
+        "lead": "guess the movie from the",
+        "highlight": "quote"
+      },
+      "noun": "quotes",
+      "prompt": [
+        "which",
+        "movie*",
+        "|",
+        "is",
+        "it",
+        "from?"
+      ],
+      "from": [
+        "AFI's 100 Years...100 Movie Quotes"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} ({year} film)",
+          "{answer} (film)",
+          "{answer}"
+        ],
+        "accept": "\\bfilm\\b|\\bmovie\\b",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|media) (series|franchise)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|animation) studio\\b"
+      },
+      "notes": "The clue is the quote; the answer is the film. Leave out quotes that name the film.",
+      "category": "screen"
+    },
+    "tv-themes": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the tv",
+        "highlight": "theme"
+      },
+      "noun": "themes",
+      "thing": [
+        "tv show",
+        "tv shows"
+      ],
+      "prompt": [
+        "which",
+        "show*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of television theme music"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} (TV series)",
+          "{answer}"
+        ],
+        "accept": "(television|TV|animated|web) (series|sitcom|show|program|programme|drama|comedy|miniseries)|sitcom|miniseries|soap opera|anthology series",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(streaming service|television (channel|network|station)|programming block|cable (channel|network))\\b|^\\d{4} in "
+      },
+      "category": "music"
+    },
+    "christmas-songs": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the christmas",
+        "highlight": "song"
+      },
+      "noun": "christmas songs",
+      "prompt": [
+        "what",
+        "christmas",
+        "|",
+        "song*",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of Christmas hit singles in the United States",
+        "List of best-selling Christmas singles in the United States"
+      ],
+      "category": "music",
+      "season": {
+        "from": "12-10",
+        "to": "12-25"
+      },
+      "notes": "Put the best-known recording's artist in the key column: a Christmas standard has dozens of covers."
+    },
+    "christmas-movies": {
+      "kind": "screens",
+      "source": "filmgrab",
+      "title": {
+        "lead": "guess the christmas",
+        "highlight": "movie"
+      },
+      "noun": "christmas movies",
+      "prompt": [
+        "which",
+        "christmas",
+        "|",
+        "movie*",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of Christmas films"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} ({year} film)",
+          "{answer} (film)",
+          "{answer}"
+        ],
+        "accept": "\\bfilm\\b|\\bmovie\\b",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|media) (series|franchise)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|animation) studio\\b"
+      },
+      "category": "screen",
+      "season": {
+        "from": "12-10",
+        "to": "12-25"
+      },
+      "notes": "Films people watch at Christmas, with a Christmas setting.",
+      "retired": "couldn't fill a pool of 60 items (2026-12-15)"
+    },
+    "songs-2026": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the 2026",
+        "highlight": "song"
+      },
+      "noun": "songs of 2026",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Billboard Year-End Hot 100 singles of 2026",
+        "List of Billboard Hot 100 top-ten singles in 2026",
+        "List of Billboard Hot 100 number ones of 2026"
+      ],
+      "category": "music",
+      "season": {
+        "from": "12-26",
+        "to": "01-12"
+      },
+      "notes": "The 2026 year in review: songs that charted in 2026. The top-ten list also holds old Christmas songs that charted again (All I Want for Christmas Is You, Last Christmas): leave those out."
+    },
+    "movies-2026": {
+      "kind": "screens",
+      "source": "filmgrab",
+      "title": {
+        "lead": "guess the 2026",
+        "highlight": "movie"
+      },
+      "noun": "movies of 2026",
+      "prompt": [
+        "which",
+        "movie*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of American films of 2026",
+        "2026 in film"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} ({year} film)",
+          "{answer} (film)",
+          "{answer}"
+        ],
+        "accept": "\\bfilm\\b|\\bmovie\\b",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|media) (series|franchise)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|animation) studio\\b"
+      },
+      "category": "screen",
+      "season": {
+        "from": "12-26",
+        "to": "01-12"
+      },
+      "notes": "The 2026 year in review: films released in 2026. Most frames will come from trailers."
+    },
+    "nfl-players": {
+      "kind": "image",
+      "source": "wiki-image",
+      "title": {
+        "lead": "guess the",
+        "highlight": "nfl player"
+      },
+      "noun": "nfl players",
+      "prompt": [
+        "which",
+        "player*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Super Bowl Most Valuable Player Award",
+        "List of Pro Football Hall of Fame inductees",
+        "AP NFL Most Valuable Player Award"
+      ],
+      "category": "sports",
+      "season": {
+        "from": "01-13",
+        "to": "02-14"
+      },
+      "notes": "For the weeks before the Super Bowl. Photos where a name on the jersey can be read are out."
+    },
+    "best-picture": {
+      "kind": "screens",
+      "source": "filmgrab",
+      "title": {
+        "lead": "guess the oscar",
+        "highlight": "winner"
+      },
+      "noun": "oscar winners",
+      "thing": [
+        "movie",
+        "movies"
+      ],
+      "prompt": [
+        "which",
+        "oscar",
+        "|",
+        "winner*",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Academy Award for Best Picture"
+      ],
+      "wiki": {
+        "exact": [
+          "{answer} ({year} film)",
+          "{answer} (film)",
+          "{answer}"
+        ],
+        "accept": "\\bfilm\\b|\\bmovie\\b",
+        "reject": "\\bborn (\\w+ \\d{1,2}, )?(1[89]|20)\\d\\d\\b|\\(\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\s*[–-]\\s*\\w+ \\d{1,2}, (1[89]|20)\\d\\d\\)|\\b(is|was) an? ([\\w-]+ ){0,3}(actor|actress|comedian|writer|producer|director|animator|screenwriter|showrunner|singer|musician|presenter|cartoonist|filmmaker)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|media) (series|franchise)\\b|^[^.]*?\\bis an? ([\\w-]+ ){0,4}(film|animation) studio\\b"
+      },
+      "category": "screen",
+      "season": {
+        "from": "02-20",
+        "to": "03-20"
+      },
+      "notes": "Best Picture winners and nominees, for awards season."
+    },
+    "hits-90s": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the 90s",
+        "highlight": "song"
+      },
+      "noun": "90s songs",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Billboard Year-End Hot 100 singles of 1995",
+        "Billboard Year-End Hot 100 singles of 1993",
+        "Billboard Year-End Hot 100 singles of 1997",
+        "Billboard Year-End Hot 100 singles of 1998",
+        "Billboard Year-End Hot 100 singles of 1999"
+      ],
+      "notes": "The hits people still sing, from the top 40 of each year. Same recipe as hits-2000s and hits-2010s, the channel's two biggest videos.",
+      "category": "music"
+    },
+    "hits-80s": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the 80s",
+        "highlight": "song"
+      },
+      "noun": "80s songs",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Billboard Year-End Hot 100 singles of 1985",
+        "Billboard Year-End Hot 100 singles of 1983",
+        "Billboard Year-End Hot 100 singles of 1984",
+        "Billboard Year-End Hot 100 singles of 1987",
+        "Billboard Year-End Hot 100 singles of 1989"
+      ],
+      "notes": "The hits people still sing, from the top 40 of each year.",
+      "category": "music"
+    },
+    "hits-70s": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the 70s",
+        "highlight": "song"
+      },
+      "noun": "70s songs",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Billboard Year-End Hot 100 singles of 1977",
+        "Billboard Year-End Hot 100 singles of 1973",
+        "Billboard Year-End Hot 100 singles of 1975",
+        "Billboard Year-End Hot 100 singles of 1978",
+        "Billboard Year-End Hot 100 singles of 1979"
+      ],
+      "notes": "The hits people still sing, from the top 40 of each year.",
+      "category": "music"
+    },
+    "one-hit-wonders": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the",
+        "highlight": "one-hit wonder"
+      },
+      "noun": "one-hit wonders",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of one-hit wonders in the United States"
+      ],
+      "notes": "1970 to 2015, only songs most people would know in two seconds. The answer is the song; the artist shows under it.",
+      "category": "music"
+    },
+    "movie-songs": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the movie",
+        "highlight": "song"
+      },
+      "noun": "movie songs",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Academy Award for Best Original Song",
+        "AFI's 100 Years...100 Songs"
+      ],
+      "notes": "Songs known from a film, 1975 on. The answer is the song. Skip versions nobody heard in the film.",
+      "category": "music"
+    },
+    "classic-rock": {
+      "kind": "audio",
+      "source": "deezer",
+      "title": {
+        "lead": "guess the rock",
+        "highlight": "song"
+      },
+      "noun": "rock songs",
+      "prompt": [
+        "what",
+        "song*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Rolling Stone's 500 Greatest Songs of All Time",
+        "List of Billboard Mainstream Rock number-one songs of the 1980s",
+        "List of Billboard Mainstream Rock number-one songs of the 1990s"
+      ],
+      "notes": "Rock anthems from the 70s to the 90s that non-fans know too.",
+      "category": "music"
+    },
+    "tv-90s": {
+      "kind": "screens",
+      "source": "tvmaze",
+      "title": {
+        "lead": "guess the 90s",
+        "highlight": "tv show"
+      },
+      "noun": "90s tv shows",
+      "prompt": [
+        "what",
+        "show*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "Top-rated United States television programs of 1995–96",
+        "Top-rated United States television programs by season"
+      ],
+      "notes": "Shows people watched in the 1990s: the 1990 to 2000 seasons of the second page, plus well-known cable and kids' shows from other list pages if it's short. Nostalgia for people in their thirties and forties, the channel's biggest age group, and nothing in it plays a song.",
+      "category": "screen",
+      "wiki": {
+        "accept": "television|tv|series|sitcom|show"
+      }
+    },
+    "blockbusters": {
+      "kind": "screens",
+      "source": "filmgrab",
+      "title": {
+        "lead": "guess the",
+        "highlight": "blockbuster"
+      },
+      "noun": "blockbusters",
+      "prompt": [
+        "what",
+        "movie*",
+        "|",
+        "is",
+        "this?"
+      ],
+      "from": [
+        "List of highest-grossing films in the United States and Canada",
+        "AFI's 100 Years...100 Movies"
+      ],
+      "notes": "The biggest films ever, so nearly every one is familiar. Movie scenes keep people watching longer than any other picture quiz.",
+      "category": "screen"
+    },
+    "general-knowledge": {
+      "kind": "text",
+      "source": "trivia",
+      "title": {
+        "lead": "general",
+        "highlight": "knowledge"
+      },
+      "noun": "questions",
+      "thing": [
+        "answer",
+        "answers"
+      ],
+      "prompt": [
+        "what's",
+        "your",
+        "|",
+        "answer?*"
+      ],
+      "from": [
+        "Wikipedia:Vital articles"
+      ],
+      "notes": "Original questions, each answered in the intro of the Wikipedia page it names. No clips or pictures, so nothing in it can be claimed. For more, add questions to the pool with the same rules: under 90 characters, one clear answer, three wrong ones that could be right.",
+      "category": "trivia",
+      "games": [
+        "choices"
+      ],
+      "bet": {
+        "score": 3,
+        "until": "2027-03-01"
+      }
+    }
+  }
+}

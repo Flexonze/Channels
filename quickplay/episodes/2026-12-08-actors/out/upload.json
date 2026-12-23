@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-08-actors",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "8:44",
+    "title": "Actor Quiz: Guess 50 Movie Stars from Easy to Impossible",
+    "titleOptions": [
+      "Actor Quiz: Guess 50 Movie Stars from Easy to Impossible",
+      "Guess the Actor | 50 Famous Faces from Easy to Impossible",
+      "Can You Name These 50 Actors? From Blockbusters to Old Hollywood"
+    ],
+    "description": "Fifty Oscar-nominated actors, one photo each. It opens with faces from this year's blockbusters and works back to the legends of classic Hollywood. Keep score and see how far you get before the impossible round.\n\nChapters\n0:00 Level 1: Easy\n2:11 Level 2: Medium\n4:34 Level 3: Hard\n6:40 Level 4: Impossible\n8:15 How did you do?\n\nCredits\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Carefree\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Wallpaper\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Harald Krichel (CC BY-SA 3.0)\nQ2: Colleen Sturtevant (CC BY 4.0)\nQ3: Georges Biard (CC BY-SA 3.0)\nQ4, Q13: Raph_PH (CC BY 4.0)\nQ5, Q12: PhilipRomano (CC BY-SA 4.0)\nQ7: Raph_PH (CC BY 2.0)\nQ8: Ministry of culture, sports and Tourism- Lee Jeong-woo (CC BY-SA 4.0)\nQ9: Martin Kraft (CC BY-SA 4.0)\nQ11: Sarran Hamilton (CC BY-SA 4.0)\nQ14: Gage Skidmore (CC BY-SA 2.0)\nQ15: RON RAFFETY (CC BY-SA 2.0)\nQ17: PhilipRomanoPhoto (CC BY-SA 4.0)\nQ19: CaseyJNewell (CC BY-SA 4.0)\nQ20: Kingkongphoto & www.celebrity-photos.com from Laurel Marylan (CC BY-SA 2.0)\nQ21: Unknown author (CC BY-SA 2.0)\nQ22: Bryan Berlin (CC BY-SA 4.0)\nQ23: Max Surprenant (CC BY 4.0)\nQ24: Sara Komatsu (CC BY-SA 4.0)\nQ26: Jay Dixit (CC BY 4.0)\nQ27: Colleen Sturtevant (CC BY-SA 4.0)\nQ29: Omar David Sandoval Sida (CC BY-SA 4.0)\nQ30: Harald Krichel (CC BY-SA 4.0)\nQ31: LucaFazPhoto (CC BY-SA 4.0)\nQ32, Q48: John Manard (CC BY-SA 4.0)\nQ34, Q38: Gage Skidmore (CC BY-SA 3.0)\nQ40: Desmond Herzfelder (CC BY 4.0)\nQ41: iDominick (CC BY-SA 2.0)\nQ43: David Shankbone (CC BY 3.0)\nQ46: John Manard for Super Festivals/Galaxy Con from Ft. Lauderda (CC BY 2.0)\nQ50: Toglenn (CC BY-SA 3.0)",
+    "tags": [
+      "guess the actor",
+      "actor quiz",
+      "movie quiz",
+      "famous actors",
+      "hollywood quiz",
+      "oscar quiz",
+      "celebrity quiz",
+      "guess the celebrity",
+      "movie trivia",
+      "film trivia",
+      "picture quiz",
+      "face quiz",
+      "easy to impossible quiz",
+      "quiz game"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 50 actors did you name? Drop your score, and the face that stumped you."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:60",
+    "title": "8 Oscar-nominated faces. How many can you name? #shorts",
+    "description": "Eight famous actors, a few seconds each. How many did you get? #actors #movies #quiz\n\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Colleen Sturtevant (CC BY 4.0)\nQ2: Sarran Hamilton (CC BY-SA 4.0)\nQ3: Sara Komatsu (CC BY-SA 4.0)\nQ4: Jay Dixit (CC BY 4.0)\nQ5: Harald Krichel (CC BY-SA 4.0)\nQ6, Q8: John Manard (CC BY-SA 4.0)\nQ7: Desmond Herzfelder (CC BY 4.0)",
+    "tags": [
+      "guess the actor",
+      "actor quiz",
+      "movie quiz",
+      "famous actors",
+      "hollywood quiz",
+      "oscar quiz",
+      "celebrity quiz",
+      "guess the celebrity",
+      "movie trivia",
+      "film trivia",
+      "picture quiz",
+      "face quiz",
+      "easy to impossible quiz",
+      "quiz game"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

@@ -1,0 +1,1420 @@
+{
+  "source": "fluent",
+  "from": [
+    "List of Walt Disney Animation Studios films",
+    "List of Pixar films",
+    "List of Walt Disney Pictures films"
+  ],
+  "built": "2026-12-04",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "the-nightmare-before-christmas",
+      "answer": "The Nightmare Before Christmas",
+      "tier": 1,
+      "wiki": "The Nightmare Before Christmas",
+      "views": 395869,
+      "year": 1993
+    },
+    {
+      "id": "hocus-pocus",
+      "answer": "Hocus Pocus",
+      "tier": 1,
+      "wiki": "Hocus Pocus (1993 film)",
+      "views": 292867,
+      "year": 1993
+    },
+    {
+      "id": "coco",
+      "answer": "Coco",
+      "tier": 1,
+      "wiki": "Coco (2017 film)",
+      "views": 197991,
+      "year": 2017
+    },
+    {
+      "id": "the-lion-king",
+      "answer": "The Lion King",
+      "tier": 1,
+      "wiki": "The Lion King",
+      "views": 162258,
+      "year": 1994
+    },
+    {
+      "id": "hoppers",
+      "answer": "Hoppers",
+      "tier": 1,
+      "wiki": "Hoppers (film)",
+      "views": 148662,
+      "year": 2026
+    },
+    {
+      "id": "cars",
+      "answer": "Cars",
+      "tier": 1,
+      "wiki": "Cars (film)",
+      "views": 143417,
+      "year": 2006
+    },
+    {
+      "id": "moana",
+      "answer": "Moana",
+      "tier": 1,
+      "wiki": "Moana (2016 film)",
+      "views": 143401,
+      "year": 2016
+    },
+    {
+      "id": "toy-story",
+      "answer": "Toy Story",
+      "tier": 1,
+      "wiki": "Toy Story",
+      "views": 141112,
+      "year": 1995
+    },
+    {
+      "id": "monsters-inc",
+      "answer": "Monsters, Inc.",
+      "tier": 1,
+      "wiki": "Monsters, Inc.",
+      "views": 132282,
+      "year": 2001
+    },
+    {
+      "id": "ratatouille",
+      "answer": "Ratatouille",
+      "tier": 1,
+      "wiki": "Ratatouille (film)",
+      "views": 131390,
+      "year": 2007
+    },
+    {
+      "id": "frozen",
+      "answer": "Frozen",
+      "tier": 1,
+      "wiki": "Frozen (2013 film)",
+      "views": 129231,
+      "year": 2013
+    },
+    {
+      "id": "bridge-to-terabithia",
+      "answer": "Bridge to Terabithia",
+      "tier": 1,
+      "wiki": "Bridge to Terabithia (2007 film)",
+      "views": 127058,
+      "year": 2007
+    },
+    {
+      "id": "mary-poppins",
+      "answer": "Mary Poppins",
+      "tier": 1,
+      "wiki": "Mary Poppins (film)",
+      "views": 126051,
+      "year": 1964
+    },
+    {
+      "id": "pirates-of-the-caribbean",
+      "answer": "Pirates of the Caribbean",
+      "tier": 1,
+      "wiki": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "views": 115396,
+      "year": 2003
+    },
+    {
+      "id": "beauty-and-the-beast",
+      "answer": "Beauty and the Beast",
+      "tier": 1,
+      "wiki": "Beauty and the Beast (1991 film)",
+      "views": 111843,
+      "year": 1991
+    },
+    {
+      "id": "the-incredibles",
+      "answer": "The Incredibles",
+      "tier": 1,
+      "wiki": "The Incredibles",
+      "views": 109540,
+      "year": 2004
+    },
+    {
+      "id": "encanto",
+      "answer": "Encanto",
+      "tier": 1,
+      "wiki": "Encanto",
+      "views": 107720,
+      "year": 2021
+    },
+    {
+      "id": "the-muppet-christmas-carol",
+      "answer": "The Muppet Christmas Carol",
+      "tier": 1,
+      "wiki": "The Muppet Christmas Carol",
+      "views": 106578,
+      "year": 1992
+    },
+    {
+      "id": "the-parent-trap",
+      "answer": "The Parent Trap",
+      "tier": 1,
+      "wiki": "The Parent Trap (1998 film)",
+      "views": 105288,
+      "year": 1998
+    },
+    {
+      "id": "finding-nemo",
+      "answer": "Finding Nemo",
+      "tier": 1,
+      "wiki": "Finding Nemo",
+      "views": 102487,
+      "year": 2003
+    },
+    {
+      "id": "aladdin",
+      "answer": "Aladdin",
+      "tier": 1,
+      "wiki": "Aladdin (1992 Disney film)",
+      "views": 102007,
+      "year": 1992
+    },
+    {
+      "id": "the-hunchback-of-notre-dame",
+      "answer": "The Hunchback of Notre Dame",
+      "tier": 1,
+      "wiki": "The Hunchback of Notre Dame (1996 film)",
+      "views": 99288,
+      "year": 1996
+    },
+    {
+      "id": "up",
+      "answer": "Up",
+      "tier": 1,
+      "wiki": "Up (2009 film)",
+      "views": 98292,
+      "year": 2009
+    },
+    {
+      "id": "wall-e",
+      "answer": "WALL-E",
+      "tier": 1,
+      "wiki": "WALL-E",
+      "views": 97465,
+      "year": 2008
+    },
+    {
+      "id": "cruella",
+      "answer": "Cruella",
+      "tier": 1,
+      "wiki": "Cruella (film)",
+      "views": 92251,
+      "year": 2021
+    },
+    {
+      "id": "the-little-mermaid",
+      "answer": "The Little Mermaid",
+      "tier": 1,
+      "wiki": "The Little Mermaid (1989 film)",
+      "views": 92171,
+      "year": 1989
+    },
+    {
+      "id": "mulan",
+      "answer": "Mulan",
+      "tier": 1,
+      "wiki": "Mulan (1998 film)",
+      "views": 91375,
+      "year": 1998
+    },
+    {
+      "id": "zootopia",
+      "answer": "Zootopia",
+      "tier": 1,
+      "wiki": "Zootopia",
+      "views": 90541,
+      "year": 2016
+    },
+    {
+      "id": "tangled",
+      "answer": "Tangled",
+      "tier": 1,
+      "wiki": "Tangled",
+      "views": 89712,
+      "year": 2010
+    },
+    {
+      "id": "remember-the-titans",
+      "answer": "Remember the Titans",
+      "tier": 1,
+      "wiki": "Remember the Titans",
+      "views": 88936,
+      "year": 2000
+    },
+    {
+      "id": "the-emperor-s-new-groove",
+      "answer": "The Emperor's New Groove",
+      "tier": 1,
+      "wiki": "The Emperor's New Groove",
+      "views": 86872,
+      "year": 2000
+    },
+    {
+      "id": "john-carter",
+      "answer": "John Carter",
+      "tier": 1,
+      "wiki": "John Carter (film)",
+      "views": 86478,
+      "year": 2012
+    },
+    {
+      "id": "hercules",
+      "answer": "Hercules",
+      "tier": 1,
+      "wiki": "Hercules (1997 film)",
+      "views": 85361,
+      "year": 1997
+    },
+    {
+      "id": "a-bug-s-life",
+      "answer": "A Bug's Life",
+      "tier": 1,
+      "wiki": "A Bug's Life",
+      "views": 84785,
+      "year": 1998
+    },
+    {
+      "id": "maleficent",
+      "answer": "Maleficent",
+      "tier": 1,
+      "wiki": "Maleficent (film)",
+      "views": 84703,
+      "year": 2014
+    },
+    {
+      "id": "the-princess-and-the-frog",
+      "answer": "The Princess and the Frog",
+      "tier": 1,
+      "wiki": "The Princess and the Frog",
+      "views": 84318,
+      "year": 2009
+    },
+    {
+      "id": "big-hero-6",
+      "answer": "Big Hero 6",
+      "tier": 1,
+      "wiki": "Big Hero 6 (film)",
+      "views": 81780,
+      "year": 2014
+    },
+    {
+      "id": "fantasia",
+      "answer": "Fantasia",
+      "tier": 1,
+      "wiki": "Fantasia (1940 film)",
+      "views": 81296,
+      "year": 1940
+    },
+    {
+      "id": "tarzan",
+      "answer": "Tarzan",
+      "tier": 1,
+      "wiki": "Tarzan (1999 film)",
+      "views": 80195,
+      "year": 1999
+    },
+    {
+      "id": "lilo-stitch",
+      "answer": "Lilo & Stitch",
+      "tier": 1,
+      "wiki": "Lilo & Stitch",
+      "views": 79748,
+      "year": 2002
+    },
+    {
+      "id": "the-princess-diaries",
+      "answer": "The Princess Diaries",
+      "tier": 1,
+      "wiki": "The Princess Diaries (film)",
+      "views": 78510,
+      "year": 2001
+    },
+    {
+      "id": "atlantis-the-lost-empire",
+      "answer": "Atlantis: The Lost Empire",
+      "tier": 1,
+      "wiki": "Atlantis: The Lost Empire",
+      "views": 77201,
+      "year": 2001
+    },
+    {
+      "id": "treasure-planet",
+      "answer": "Treasure Planet",
+      "tier": 1,
+      "wiki": "Treasure Planet",
+      "views": 76750,
+      "year": 2002
+    },
+    {
+      "id": "elio",
+      "answer": "Elio",
+      "tier": 1,
+      "wiki": "Elio (film)",
+      "views": 76653,
+      "year": 2025
+    },
+    {
+      "id": "the-jungle-book",
+      "answer": "The Jungle Book",
+      "tier": 1,
+      "wiki": "The Jungle Book (1967 film)",
+      "views": 75720,
+      "year": 1967
+    },
+    {
+      "id": "holes",
+      "answer": "Holes",
+      "tier": 1,
+      "wiki": "Holes (film)",
+      "views": 75144,
+      "year": 2003
+    },
+    {
+      "id": "brave",
+      "answer": "Brave",
+      "tier": 1,
+      "wiki": "Brave (2012 film)",
+      "views": 75047,
+      "year": 2012
+    },
+    {
+      "id": "meet-the-robinsons",
+      "answer": "Meet the Robinsons",
+      "tier": 1,
+      "wiki": "Meet the Robinsons",
+      "views": 74763,
+      "year": 2007
+    },
+    {
+      "id": "frankenweenie",
+      "answer": "Frankenweenie",
+      "tier": 1,
+      "wiki": "Frankenweenie (2012 film)",
+      "views": 74288,
+      "year": 2012
+    },
+    {
+      "id": "inside-out",
+      "answer": "Inside Out",
+      "tier": 1,
+      "wiki": "Inside Out",
+      "views": 74205,
+      "year": 2015
+    },
+    {
+      "id": "wish",
+      "answer": "Wish",
+      "tier": 1,
+      "wiki": "Wish (film)",
+      "views": 73998,
+      "year": 2023
+    },
+    {
+      "id": "the-fox-and-the-hound",
+      "answer": "The Fox and the Hound",
+      "tier": 1,
+      "wiki": "The Fox and the Hound",
+      "views": 73679,
+      "year": 1981
+    },
+    {
+      "id": "soul",
+      "answer": "Soul",
+      "tier": 1,
+      "wiki": "Soul (2020 film)",
+      "views": 72649,
+      "year": 2020
+    },
+    {
+      "id": "bambi",
+      "answer": "Bambi",
+      "tier": 2,
+      "wiki": "Bambi",
+      "views": 71966,
+      "year": 1942
+    },
+    {
+      "id": "the-santa-clause",
+      "answer": "The Santa Clause",
+      "tier": 2,
+      "wiki": "The Santa Clause",
+      "views": 70919,
+      "year": 1994
+    },
+    {
+      "id": "elemental",
+      "answer": "Elemental",
+      "tier": 2,
+      "wiki": "Elemental (2023 film)",
+      "views": 69552,
+      "year": 2023
+    },
+    {
+      "id": "pocahontas",
+      "answer": "Pocahontas",
+      "tier": 2,
+      "wiki": "Pocahontas (1995 film)",
+      "views": 68589,
+      "year": 1995
+    },
+    {
+      "id": "wreck-it-ralph",
+      "answer": "Wreck-It Ralph",
+      "tier": 2,
+      "wiki": "Wreck-It Ralph",
+      "views": 68197,
+      "year": 2012
+    },
+    {
+      "id": "101-dalmatians",
+      "answer": "101 Dalmatians",
+      "tier": 2,
+      "wiki": "One Hundred and One Dalmatians",
+      "views": 67162,
+      "year": 1961
+    },
+    {
+      "id": "tomorrowland",
+      "answer": "Tomorrowland",
+      "tier": 2,
+      "wiki": "Tomorrowland (film)",
+      "views": 67073,
+      "year": 2015
+    },
+    {
+      "id": "monsters-university",
+      "answer": "Monsters University",
+      "tier": 2,
+      "wiki": "Monsters University",
+      "views": 65229,
+      "year": 2013
+    },
+    {
+      "id": "luca",
+      "answer": "Luca",
+      "tier": 2,
+      "wiki": "Luca (2021 film)",
+      "views": 65042,
+      "year": 2021
+    },
+    {
+      "id": "james-and-the-giant-peach",
+      "answer": "James and the Giant Peach",
+      "tier": 2,
+      "wiki": "James and the Giant Peach (film)",
+      "views": 64610,
+      "year": 1996
+    },
+    {
+      "id": "turning-red",
+      "answer": "Turning Red",
+      "tier": 2,
+      "wiki": "Turning Red",
+      "views": 59389,
+      "year": 2022
+    },
+    {
+      "id": "the-aristocats",
+      "answer": "The Aristocats",
+      "tier": 2,
+      "wiki": "The Aristocats",
+      "views": 59108,
+      "year": 1970
+    },
+    {
+      "id": "into-the-woods",
+      "answer": "Into the Woods",
+      "tier": 2,
+      "wiki": "Into the Woods (film)",
+      "views": 58226,
+      "year": 2014
+    },
+    {
+      "id": "national-treasure",
+      "answer": "National Treasure",
+      "tier": 2,
+      "wiki": "National Treasure (film)",
+      "views": 57947,
+      "year": 2004
+    },
+    {
+      "id": "raya-and-the-last-dragon",
+      "answer": "Raya and the Last Dragon",
+      "tier": 2,
+      "wiki": "Raya and the Last Dragon",
+      "views": 57538,
+      "year": 2021
+    },
+    {
+      "id": "sleeping-beauty",
+      "answer": "Sleeping Beauty",
+      "tier": 2,
+      "wiki": "Sleeping Beauty (1959 film)",
+      "views": 56287,
+      "year": 1959
+    },
+    {
+      "id": "the-haunted-mansion",
+      "answer": "The Haunted Mansion",
+      "tier": 2,
+      "wiki": "The Haunted Mansion (2003 film)",
+      "views": 55796,
+      "year": 2003
+    },
+    {
+      "id": "pinocchio",
+      "answer": "Pinocchio",
+      "tier": 2,
+      "wiki": "Pinocchio (1940 film)",
+      "views": 55673,
+      "year": 1940
+    },
+    {
+      "id": "tron",
+      "answer": "Tron",
+      "tier": 2,
+      "wiki": "Tron",
+      "views": 55421,
+      "year": 1982
+    },
+    {
+      "id": "onward",
+      "answer": "Onward",
+      "tier": 2,
+      "wiki": "Onward (film)",
+      "views": 54871,
+      "year": 2020
+    },
+    {
+      "id": "enchanted",
+      "answer": "Enchanted",
+      "tier": 2,
+      "wiki": "Enchanted (film)",
+      "views": 53004,
+      "year": 2007
+    },
+    {
+      "id": "snow-white-and-the-seven-dwarfs",
+      "answer": "Snow White and the Seven Dwarfs",
+      "tier": 2,
+      "wiki": "Snow White and the Seven Dwarfs (film)",
+      "views": 52854,
+      "year": 1937
+    },
+    {
+      "id": "sky-high",
+      "answer": "Sky High",
+      "tier": 2,
+      "wiki": "Sky High (2005 film)",
+      "views": 51524,
+      "year": 2005
+    },
+    {
+      "id": "the-adventures-of-ichabod-and-mr-toad",
+      "answer": "The Adventures of Ichabod and Mr. Toad",
+      "tier": 2,
+      "wiki": "The Adventures of Ichabod and Mr. Toad",
+      "views": 51417,
+      "year": 1949
+    },
+    {
+      "id": "a-goofy-movie",
+      "answer": "A Goofy Movie",
+      "tier": 2,
+      "wiki": "A Goofy Movie",
+      "views": 50689,
+      "year": 1995
+    },
+    {
+      "id": "brother-bear",
+      "answer": "Brother Bear",
+      "tier": 2,
+      "wiki": "Brother Bear",
+      "views": 50263,
+      "year": 2003
+    },
+    {
+      "id": "lightyear",
+      "answer": "Lightyear",
+      "tier": 2,
+      "wiki": "Lightyear (film)",
+      "views": 50178,
+      "year": 2022
+    },
+    {
+      "id": "chicken-little",
+      "answer": "Chicken Little",
+      "tier": 2,
+      "wiki": "Chicken Little (2005 film)",
+      "views": 50152,
+      "year": 2005
+    },
+    {
+      "id": "return-to-oz",
+      "answer": "Return to Oz",
+      "tier": 2,
+      "wiki": "Return to Oz",
+      "views": 49973,
+      "year": 1985
+    },
+    {
+      "id": "oliver-company",
+      "answer": "Oliver & Company",
+      "tier": 2,
+      "wiki": "Oliver & Company",
+      "views": 48769,
+      "year": 1988
+    },
+    {
+      "id": "lady-and-the-tramp",
+      "answer": "Lady and the Tramp",
+      "tier": 2,
+      "wiki": "Lady and the Tramp",
+      "views": 48698,
+      "year": 1955
+    },
+    {
+      "id": "the-lone-ranger",
+      "answer": "The Lone Ranger",
+      "tier": 2,
+      "wiki": "The Lone Ranger (2013 film)",
+      "views": 48615,
+      "year": 2013
+    },
+    {
+      "id": "cinderella",
+      "answer": "Cinderella",
+      "tier": 2,
+      "wiki": "Cinderella (1950 film)",
+      "views": 48547,
+      "year": 1950
+    },
+    {
+      "id": "the-black-cauldron",
+      "answer": "The Black Cauldron",
+      "tier": 2,
+      "wiki": "The Black Cauldron (film)",
+      "views": 48446,
+      "year": 1985
+    },
+    {
+      "id": "honey-i-shrunk-the-kids",
+      "answer": "Honey, I Shrunk the Kids",
+      "tier": 2,
+      "wiki": "Honey, I Shrunk the Kids",
+      "views": 48353,
+      "year": 1989
+    },
+    {
+      "id": "the-good-dinosaur",
+      "answer": "The Good Dinosaur",
+      "tier": 2,
+      "wiki": "The Good Dinosaur",
+      "views": 47354,
+      "year": 2015
+    },
+    {
+      "id": "robin-hood",
+      "answer": "Robin Hood",
+      "tier": 2,
+      "wiki": "Robin Hood (1973 film)",
+      "views": 46899,
+      "year": 1973
+    },
+    {
+      "id": "peter-pan",
+      "answer": "Peter Pan",
+      "tier": 2,
+      "wiki": "Peter Pan (1953 film)",
+      "views": 46372,
+      "year": 1953
+    },
+    {
+      "id": "dinosaur",
+      "answer": "Dinosaur",
+      "tier": 2,
+      "wiki": "Dinosaur (2000 film)",
+      "views": 46208,
+      "year": 2000
+    },
+    {
+      "id": "oz-the-great-and-powerful",
+      "answer": "Oz the Great and Powerful",
+      "tier": 2,
+      "wiki": "Oz the Great and Powerful",
+      "views": 46039,
+      "year": 2013
+    },
+    {
+      "id": "cool-runnings",
+      "answer": "Cool Runnings",
+      "tier": 2,
+      "wiki": "Cool Runnings",
+      "views": 45898,
+      "year": 1993
+    },
+    {
+      "id": "invincible",
+      "answer": "Invincible",
+      "tier": 2,
+      "wiki": "Invincible (2006 film)",
+      "views": 45473,
+      "year": 2006
+    },
+    {
+      "id": "the-bfg",
+      "answer": "The BFG",
+      "tier": 2,
+      "wiki": "The BFG (2016 film)",
+      "views": 45360,
+      "year": 2016
+    },
+    {
+      "id": "homeward-bound-the-incredible-journey",
+      "answer": "Homeward Bound: The Incredible Journey",
+      "tier": 2,
+      "wiki": "Homeward Bound: The Incredible Journey",
+      "views": 45347,
+      "year": 1993
+    },
+    {
+      "id": "strange-world",
+      "answer": "Strange World",
+      "tier": 2,
+      "wiki": "Strange World (film)",
+      "views": 45222,
+      "year": 2022
+    },
+    {
+      "id": "dumbo",
+      "answer": "Dumbo",
+      "tier": 2,
+      "wiki": "Dumbo",
+      "views": 44105,
+      "year": 1941
+    },
+    {
+      "id": "the-rescuers",
+      "answer": "The Rescuers",
+      "tier": 2,
+      "wiki": "The Rescuers",
+      "views": 43740,
+      "year": 1977
+    },
+    {
+      "id": "freaky-friday",
+      "answer": "Freaky Friday",
+      "tier": 2,
+      "wiki": "Freaky Friday (2003 film)",
+      "views": 43691,
+      "year": 2003
+    },
+    {
+      "id": "the-rocketeer",
+      "answer": "The Rocketeer",
+      "tier": 2,
+      "wiki": "The Rocketeer (film)",
+      "views": 43497,
+      "year": 1991
+    },
+    {
+      "id": "tuck-everlasting",
+      "answer": "Tuck Everlasting",
+      "tier": 2,
+      "wiki": "Tuck Everlasting (2002 film)",
+      "views": 42664,
+      "year": 2002
+    },
+    {
+      "id": "alice-in-wonderland",
+      "answer": "Alice in Wonderland",
+      "tier": 2,
+      "wiki": "Alice in Wonderland (1951 film)",
+      "views": 41403,
+      "year": 1951
+    },
+    {
+      "id": "christopher-robin",
+      "answer": "Christopher Robin",
+      "tier": 2,
+      "wiki": "Christopher Robin (film)",
+      "views": 40923,
+      "year": 2018
+    },
+    {
+      "id": "bolt",
+      "answer": "Bolt",
+      "tier": 2,
+      "wiki": "Bolt (2008 film)",
+      "views": 40665,
+      "year": 2008
+    },
+    {
+      "id": "the-mighty-ducks",
+      "answer": "The Mighty Ducks",
+      "tier": 3,
+      "wiki": "The Mighty Ducks (film)",
+      "views": 39942,
+      "year": 1992
+    },
+    {
+      "id": "the-great-mouse-detective",
+      "answer": "The Great Mouse Detective",
+      "tier": 3,
+      "wiki": "The Great Mouse Detective",
+      "views": 38770,
+      "year": 1986
+    },
+    {
+      "id": "saving-mr-banks",
+      "answer": "Saving Mr. Banks",
+      "tier": 3,
+      "wiki": "Saving Mr. Banks",
+      "views": 38234,
+      "year": 2013
+    },
+    {
+      "id": "jungle-cruise",
+      "answer": "Jungle Cruise",
+      "tier": 3,
+      "wiki": "Jungle Cruise (film)",
+      "views": 37905,
+      "year": 2021
+    },
+    {
+      "id": "planes",
+      "answer": "Planes",
+      "tier": 3,
+      "wiki": "Planes (film)",
+      "views": 37692,
+      "year": 2013
+    },
+    {
+      "id": "newsies",
+      "answer": "Newsies",
+      "tier": 3,
+      "wiki": "Newsies",
+      "views": 36787,
+      "year": 1992
+    },
+    {
+      "id": "the-sorcerer-s-apprentice",
+      "answer": "The Sorcerer's Apprentice",
+      "tier": 3,
+      "wiki": "The Sorcerer's Apprentice (2010 film)",
+      "views": 36542,
+      "year": 2010
+    },
+    {
+      "id": "george-of-the-jungle",
+      "answer": "George of the Jungle",
+      "tier": 3,
+      "wiki": "George of the Jungle (film)",
+      "views": 36148,
+      "year": 1997
+    },
+    {
+      "id": "flubber",
+      "answer": "Flubber",
+      "tier": 3,
+      "wiki": "Flubber (film)",
+      "views": 35888,
+      "year": 1997
+    },
+    {
+      "id": "bedknobs-and-broomsticks",
+      "answer": "Bedknobs and Broomsticks",
+      "tier": 3,
+      "wiki": "Bedknobs and Broomsticks",
+      "views": 35763,
+      "year": 1971
+    },
+    {
+      "id": "bedtime-stories",
+      "answer": "Bedtime Stories",
+      "tier": 3,
+      "wiki": "Bedtime Stories (film)",
+      "views": 35465,
+      "year": 2008
+    },
+    {
+      "id": "the-sword-in-the-stone",
+      "answer": "The Sword in the Stone",
+      "tier": 3,
+      "wiki": "The Sword in the Stone (1963 film)",
+      "views": 35181,
+      "year": 1963
+    },
+    {
+      "id": "the-pacifier",
+      "answer": "The Pacifier",
+      "tier": 3,
+      "wiki": "The Pacifier",
+      "views": 34706,
+      "year": 2005
+    },
+    {
+      "id": "the-muppets",
+      "answer": "The Muppets",
+      "tier": 3,
+      "wiki": "The Muppets (2011 film)",
+      "views": 34065,
+      "year": 2011
+    },
+    {
+      "id": "old-yeller",
+      "answer": "Old Yeller",
+      "tier": 3,
+      "wiki": "Old Yeller (film)",
+      "views": 31441,
+      "year": 1957
+    },
+    {
+      "id": "mcfarland-usa",
+      "answer": "McFarland, USA",
+      "tier": 3,
+      "wiki": "McFarland, USA",
+      "views": 31375,
+      "year": 2015
+    },
+    {
+      "id": "air-bud",
+      "answer": "Air Bud",
+      "tier": 3,
+      "wiki": "Air Bud",
+      "views": 31148,
+      "year": 1997
+    },
+    {
+      "id": "angels-in-the-outfield",
+      "answer": "Angels in the Outfield",
+      "tier": 3,
+      "wiki": "Angels in the Outfield (1994 film)",
+      "views": 30655,
+      "year": 1994
+    },
+    {
+      "id": "the-rookie",
+      "answer": "The Rookie",
+      "tier": 3,
+      "wiki": "The Rookie (2002 film)",
+      "views": 30279,
+      "year": 2002
+    },
+    {
+      "id": "home-on-the-range",
+      "answer": "Home on the Range",
+      "tier": 3,
+      "wiki": "Home on the Range (2004 film)",
+      "views": 29624,
+      "year": 2004
+    },
+    {
+      "id": "togo",
+      "answer": "Togo",
+      "tier": 3,
+      "wiki": "Togo (film)",
+      "views": 29143,
+      "year": 2019
+    },
+    {
+      "id": "the-game-plan",
+      "answer": "The Game Plan",
+      "tier": 3,
+      "wiki": "The Game Plan (film)",
+      "views": 29062,
+      "year": 2007
+    },
+    {
+      "id": "inspector-gadget",
+      "answer": "Inspector Gadget",
+      "tier": 3,
+      "wiki": "Inspector Gadget (film)",
+      "views": 28553,
+      "year": 1999
+    },
+    {
+      "id": "a-wrinkle-in-time",
+      "answer": "A Wrinkle in Time",
+      "tier": 3,
+      "wiki": "A Wrinkle in Time (2018 film)",
+      "views": 28226,
+      "year": 2018
+    },
+    {
+      "id": "the-many-adventures-of-winnie-the-pooh",
+      "answer": "The Many Adventures of Winnie the Pooh",
+      "tier": 3,
+      "wiki": "The Many Adventures of Winnie the Pooh",
+      "views": 27531,
+      "year": 1977
+    },
+    {
+      "id": "mars-needs-moms",
+      "answer": "Mars Needs Moms",
+      "tier": 3,
+      "wiki": "Mars Needs Moms",
+      "views": 26865,
+      "year": 2011
+    },
+    {
+      "id": "the-three-caballeros",
+      "answer": "The Three Caballeros",
+      "tier": 3,
+      "wiki": "The Three Caballeros",
+      "views": 25083,
+      "year": 1945
+    },
+    {
+      "id": "mighty-joe-young",
+      "answer": "Mighty Joe Young",
+      "tier": 3,
+      "wiki": "Mighty Joe Young (1998 film)",
+      "views": 24632,
+      "year": 1998
+    },
+    {
+      "id": "flight-of-the-navigator",
+      "answer": "Flight of the Navigator",
+      "tier": 3,
+      "wiki": "Flight of the Navigator",
+      "views": 24434,
+      "year": 1986
+    },
+    {
+      "id": "20-000-leagues-under-the-sea",
+      "answer": "20,000 Leagues Under the Sea",
+      "tier": 3,
+      "wiki": "20,000 Leagues Under the Sea (1954 film)",
+      "views": 24212,
+      "year": 1954
+    },
+    {
+      "id": "around-the-world-in-80-days",
+      "answer": "Around the World in 80 Days",
+      "tier": 3,
+      "wiki": "Around the World in 80 Days (2004 film)",
+      "views": 23794,
+      "year": 2004
+    },
+    {
+      "id": "the-black-hole",
+      "answer": "The Black Hole",
+      "tier": 3,
+      "wiki": "The Black Hole (1979 film)",
+      "views": 23774,
+      "year": 1979
+    },
+    {
+      "id": "glory-road",
+      "answer": "Glory Road",
+      "tier": 3,
+      "wiki": "Glory Road (film)",
+      "views": 23380,
+      "year": 2006
+    },
+    {
+      "id": "eight-below",
+      "answer": "Eight Below",
+      "tier": 3,
+      "wiki": "Eight Below",
+      "views": 23193,
+      "year": 2006
+    },
+    {
+      "id": "pete-s-dragon",
+      "answer": "Pete's Dragon",
+      "tier": 3,
+      "wiki": "Pete's Dragon (1977 film)",
+      "views": 22590,
+      "year": 1977
+    },
+    {
+      "id": "artemis-fowl",
+      "answer": "Artemis Fowl",
+      "tier": 3,
+      "wiki": "Artemis Fowl (film)",
+      "views": 22116,
+      "year": 2020
+    },
+    {
+      "id": "blank-check",
+      "answer": "Blank Check",
+      "tier": 3,
+      "wiki": "Blank Check (film)",
+      "views": 21957,
+      "year": 1994
+    },
+    {
+      "id": "miracle",
+      "answer": "Miracle",
+      "tier": 3,
+      "wiki": "Miracle (2004 film)",
+      "views": 21663,
+      "year": 2004
+    },
+    {
+      "id": "the-lizzie-mcguire-movie",
+      "answer": "The Lizzie McGuire Movie",
+      "tier": 3,
+      "wiki": "The Lizzie McGuire Movie",
+      "views": 21219,
+      "year": 2003
+    },
+    {
+      "id": "ice-princess",
+      "answer": "Ice Princess",
+      "tier": 3,
+      "wiki": "Ice Princess",
+      "views": 20912,
+      "year": 2005
+    },
+    {
+      "id": "g-force",
+      "answer": "G-Force",
+      "tier": 3,
+      "wiki": "G-Force (film)",
+      "views": 20283,
+      "year": 2009
+    },
+    {
+      "id": "swiss-family-robinson",
+      "answer": "Swiss Family Robinson",
+      "tier": 3,
+      "wiki": "Swiss Family Robinson (1960 film)",
+      "views": 20072,
+      "year": 1960
+    },
+    {
+      "id": "secretariat",
+      "answer": "Secretariat",
+      "tier": 4,
+      "wiki": "Secretariat (film)",
+      "views": 19483,
+      "year": 2010
+    },
+    {
+      "id": "confessions-of-a-teenage-drama-queen",
+      "answer": "Confessions of a Teenage Drama Queen",
+      "tier": 4,
+      "wiki": "Confessions of a Teenage Drama Queen",
+      "views": 18790,
+      "year": 2004
+    },
+    {
+      "id": "heavyweights",
+      "answer": "Heavyweights",
+      "tier": 4,
+      "wiki": "Heavyweights",
+      "views": 18459,
+      "year": 1995
+    },
+    {
+      "id": "escape-to-witch-mountain",
+      "answer": "Escape to Witch Mountain",
+      "tier": 4,
+      "wiki": "Escape to Witch Mountain (1975 film)",
+      "views": 18269,
+      "year": 1975
+    },
+    {
+      "id": "the-love-bug",
+      "answer": "The Love Bug",
+      "tier": 4,
+      "wiki": "The Love Bug",
+      "views": 17954,
+      "year": 1969
+    },
+    {
+      "id": "old-dogs",
+      "answer": "Old Dogs",
+      "tier": 4,
+      "wiki": "Old Dogs (film)",
+      "views": 17717,
+      "year": 2009
+    },
+    {
+      "id": "pollyanna",
+      "answer": "Pollyanna",
+      "tier": 4,
+      "wiki": "Pollyanna (1960 film)",
+      "views": 16936,
+      "year": 1960
+    },
+    {
+      "id": "max-keeble-s-big-move",
+      "answer": "Max Keeble's Big Move",
+      "tier": 4,
+      "wiki": "Max Keeble's Big Move",
+      "views": 16712,
+      "year": 2001
+    },
+    {
+      "id": "queen-of-katwe",
+      "answer": "Queen of Katwe",
+      "tier": 4,
+      "wiki": "Queen of Katwe",
+      "views": 16625,
+      "year": 2016
+    },
+    {
+      "id": "jungle-2-jungle",
+      "answer": "Jungle 2 Jungle",
+      "tier": 4,
+      "wiki": "Jungle 2 Jungle",
+      "views": 16619,
+      "year": 1997
+    },
+    {
+      "id": "hannah-montana-the-movie",
+      "answer": "Hannah Montana: The Movie",
+      "tier": 4,
+      "wiki": "Hannah Montana: The Movie",
+      "views": 16508,
+      "year": 2009
+    },
+    {
+      "id": "white-fang",
+      "answer": "White Fang",
+      "tier": 4,
+      "wiki": "White Fang (1991 film)",
+      "views": 15947,
+      "year": 1991
+    },
+    {
+      "id": "the-tigger-movie",
+      "answer": "The Tigger Movie",
+      "tier": 4,
+      "wiki": "The Tigger Movie",
+      "views": 15744,
+      "year": 2000
+    },
+    {
+      "id": "beverly-hills-chihuahua",
+      "answer": "Beverly Hills Chihuahua",
+      "tier": 4,
+      "wiki": "Beverly Hills Chihuahua",
+      "views": 15729,
+      "year": 2008
+    },
+    {
+      "id": "underdog",
+      "answer": "Underdog",
+      "tier": 4,
+      "wiki": "Underdog (2007 film)",
+      "views": 15557,
+      "year": 2007
+    },
+    {
+      "id": "the-odd-life-of-timothy-green",
+      "answer": "The Odd Life of Timothy Green",
+      "tier": 4,
+      "wiki": "The Odd Life of Timothy Green",
+      "views": 15308,
+      "year": 2012
+    },
+    {
+      "id": "tinker-bell",
+      "answer": "Tinker Bell",
+      "tier": 4,
+      "wiki": "Tinker Bell (film)",
+      "views": 15203,
+      "year": 2008
+    },
+    {
+      "id": "snow-dogs",
+      "answer": "Snow Dogs",
+      "tier": 4,
+      "wiki": "Snow Dogs",
+      "views": 15197,
+      "year": 2002
+    },
+    {
+      "id": "the-absent-minded-professor",
+      "answer": "The Absent-Minded Professor",
+      "tier": 4,
+      "wiki": "The Absent-Minded Professor",
+      "views": 14916,
+      "year": 1961
+    },
+    {
+      "id": "million-dollar-arm",
+      "answer": "Million Dollar Arm",
+      "tier": 4,
+      "wiki": "Million Dollar Arm",
+      "views": 14010,
+      "year": 2014
+    },
+    {
+      "id": "iron-will",
+      "answer": "Iron Will",
+      "tier": 4,
+      "wiki": "Iron Will",
+      "views": 12759,
+      "year": 1994
+    },
+    {
+      "id": "recess-school-s-out",
+      "answer": "Recess: School's Out",
+      "tier": 4,
+      "wiki": "Recess: School's Out",
+      "views": 12334,
+      "year": 2001
+    },
+    {
+      "id": "the-country-bears",
+      "answer": "The Country Bears",
+      "tier": 4,
+      "wiki": "The Country Bears",
+      "views": 11515,
+      "year": 2002
+    },
+    {
+      "id": "a-kid-in-king-arthur-s-court",
+      "answer": "A Kid in King Arthur's Court",
+      "tier": 4,
+      "wiki": "A Kid in King Arthur's Court",
+      "views": 11185,
+      "year": 1995
+    },
+    {
+      "id": "the-one-and-only-ivan",
+      "answer": "The One and Only Ivan",
+      "tier": 4,
+      "wiki": "The One and Only Ivan (film)",
+      "views": 10896,
+      "year": 2020
+    },
+    {
+      "id": "the-shaggy-dog",
+      "answer": "The Shaggy Dog",
+      "tier": 4,
+      "wiki": "The Shaggy Dog (1959 film)",
+      "views": 10441,
+      "year": 1959
+    },
+    {
+      "id": "that-darn-cat",
+      "answer": "That Darn Cat!",
+      "tier": 4,
+      "wiki": "That Darn Cat!",
+      "views": 8583,
+      "year": 1965
+    },
+    {
+      "id": "college-road-trip",
+      "answer": "College Road Trip",
+      "tier": 4,
+      "wiki": "College Road Trip",
+      "views": 6467,
+      "year": 2008
+    }
+  ]
+}

@@ -1,0 +1,1163 @@
+{
+  "source": "filmgrab",
+  "from": [
+    "AFI's 100 Years...100 Movies",
+    "List of highest-grossing films"
+  ],
+  "built": "2026-12-14",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "eyes-wide-shut",
+      "answer": "Eyes Wide Shut",
+      "tier": 1,
+      "wiki": "Eyes Wide Shut",
+      "views": 462341,
+      "year": 1999
+    },
+    {
+      "id": "the-nightmare-before-christmas",
+      "answer": "The Nightmare Before Christmas",
+      "tier": 1,
+      "wiki": "The Nightmare Before Christmas",
+      "views": 368602,
+      "year": 1993
+    },
+    {
+      "id": "the-sixth-sense",
+      "answer": "The Sixth Sense",
+      "tier": 1,
+      "wiki": "The Sixth Sense",
+      "views": 295876,
+      "year": 1999
+    },
+    {
+      "id": "the-silence-of-the-lambs",
+      "answer": "The Silence of the Lambs",
+      "tier": 1,
+      "wiki": "The Silence of the Lambs (film)",
+      "views": 294755,
+      "year": 1991
+    },
+    {
+      "id": "the-shawshank-redemption",
+      "answer": "The Shawshank Redemption",
+      "tier": 1,
+      "wiki": "The Shawshank Redemption",
+      "views": 290872,
+      "year": 1994
+    },
+    {
+      "id": "titanic",
+      "answer": "Titanic",
+      "tier": 1,
+      "wiki": "Titanic (1997 film)",
+      "views": 246670,
+      "year": 1997
+    },
+    {
+      "id": "hocus-pocus",
+      "answer": "Hocus Pocus",
+      "tier": 1,
+      "wiki": "Hocus Pocus (1993 film)",
+      "views": 241115,
+      "year": 1993
+    },
+    {
+      "id": "goldeneye",
+      "answer": "GoldenEye",
+      "tier": 1,
+      "wiki": "GoldenEye",
+      "views": 237910,
+      "year": 1995
+    },
+    {
+      "id": "the-matrix",
+      "answer": "The Matrix",
+      "tier": 1,
+      "wiki": "The Matrix",
+      "views": 237786,
+      "year": 1999
+    },
+    {
+      "id": "contact",
+      "answer": "Contact",
+      "tier": 1,
+      "wiki": "Contact (1997 American film)",
+      "views": 233761,
+      "year": 1997
+    },
+    {
+      "id": "pulp-fiction",
+      "answer": "Pulp Fiction",
+      "tier": 1,
+      "wiki": "Pulp Fiction",
+      "views": 230887,
+      "year": 1994
+    },
+    {
+      "id": "scream",
+      "answer": "Scream",
+      "tier": 1,
+      "wiki": "Scream (1996 film)",
+      "views": 220808,
+      "year": 1996
+    },
+    {
+      "id": "good-will-hunting",
+      "answer": "Good Will Hunting",
+      "tier": 1,
+      "wiki": "Good Will Hunting",
+      "views": 216064,
+      "year": 1997
+    },
+    {
+      "id": "forrest-gump",
+      "answer": "Forrest Gump",
+      "tier": 1,
+      "wiki": "Forrest Gump",
+      "views": 200141,
+      "year": 1994
+    },
+    {
+      "id": "seven",
+      "answer": "Seven",
+      "tier": 1,
+      "wiki": "Seven (1995 film)",
+      "views": 197106,
+      "year": 1995
+    },
+    {
+      "id": "goodfellas",
+      "answer": "Goodfellas",
+      "tier": 1,
+      "wiki": "Goodfellas",
+      "views": 196401,
+      "year": 1990
+    },
+    {
+      "id": "the-mummy",
+      "answer": "The Mummy",
+      "tier": 1,
+      "wiki": "The Mummy (1999 film)",
+      "views": 192353,
+      "year": 1999
+    },
+    {
+      "id": "a-few-good-men",
+      "answer": "A Few Good Men",
+      "tier": 1,
+      "wiki": "A Few Good Men",
+      "views": 190006,
+      "year": 1992
+    },
+    {
+      "id": "the-green-mile",
+      "answer": "The Green Mile",
+      "tier": 1,
+      "wiki": "The Green Mile (film)",
+      "views": 186314,
+      "year": 1999
+    },
+    {
+      "id": "fight-club",
+      "answer": "Fight Club",
+      "tier": 1,
+      "wiki": "Fight Club",
+      "views": 183259,
+      "year": 1999
+    },
+    {
+      "id": "schindler-s-list",
+      "answer": "Schindler's List",
+      "tier": 1,
+      "wiki": "Schindler's List",
+      "views": 176686,
+      "year": 1993
+    },
+    {
+      "id": "the-truman-show",
+      "answer": "The Truman Show",
+      "tier": 1,
+      "wiki": "The Truman Show",
+      "views": 175110,
+      "year": 1998
+    },
+    {
+      "id": "edward-scissorhands",
+      "answer": "Edward Scissorhands",
+      "tier": 1,
+      "wiki": "Edward Scissorhands",
+      "views": 172886,
+      "year": 1990
+    },
+    {
+      "id": "sleepy-hollow",
+      "answer": "Sleepy Hollow",
+      "tier": 1,
+      "wiki": "Sleepy Hollow (film)",
+      "views": 171700,
+      "year": 1999
+    },
+    {
+      "id": "saving-private-ryan",
+      "answer": "Saving Private Ryan",
+      "tier": 1,
+      "wiki": "Saving Private Ryan",
+      "views": 165761,
+      "year": 1998
+    },
+    {
+      "id": "jurassic-park",
+      "answer": "Jurassic Park",
+      "tier": 1,
+      "wiki": "Jurassic Park",
+      "views": 159189,
+      "year": 1993
+    },
+    {
+      "id": "bram-stoker-s-dracula",
+      "answer": "Bram Stoker's Dracula",
+      "tier": 1,
+      "wiki": "Bram Stoker's Dracula (1992 film)",
+      "views": 157478,
+      "year": 1992
+    },
+    {
+      "id": "jumanji",
+      "answer": "Jumanji",
+      "tier": 1,
+      "wiki": "Jumanji (film)",
+      "views": 156155,
+      "year": 1995
+    },
+    {
+      "id": "sense-and-sensibility",
+      "answer": "Sense and Sensibility",
+      "tier": 1,
+      "wiki": "Sense and Sensibility (1995 film)",
+      "views": 153485,
+      "year": 1995
+    },
+    {
+      "id": "event-horizon",
+      "answer": "Event Horizon",
+      "tier": 1,
+      "wiki": "Event Horizon (film)",
+      "views": 152536,
+      "year": 1997
+    },
+    {
+      "id": "fargo",
+      "answer": "Fargo",
+      "tier": 1,
+      "wiki": "Fargo (1996 film)",
+      "views": 150260,
+      "year": 1996
+    },
+    {
+      "id": "the-usual-suspects",
+      "answer": "The Usual Suspects",
+      "tier": 1,
+      "wiki": "The Usual Suspects",
+      "views": 148054,
+      "year": 1995
+    },
+    {
+      "id": "casino",
+      "answer": "Casino",
+      "tier": 1,
+      "wiki": "Casino (1995 film)",
+      "views": 141388,
+      "year": 1995
+    },
+    {
+      "id": "misery",
+      "answer": "Misery",
+      "tier": 1,
+      "wiki": "Misery (film)",
+      "views": 139996,
+      "year": 1990
+    },
+    {
+      "id": "american-beauty",
+      "answer": "American Beauty",
+      "tier": 1,
+      "wiki": "American Beauty (1999 film)",
+      "views": 139668,
+      "year": 1999
+    },
+    {
+      "id": "the-big-lebowski",
+      "answer": "The Big Lebowski",
+      "tier": 1,
+      "wiki": "The Big Lebowski",
+      "views": 139225,
+      "year": 1998
+    },
+    {
+      "id": "casper",
+      "answer": "Casper",
+      "tier": 1,
+      "wiki": "Casper (film)",
+      "views": 131613,
+      "year": 1995
+    },
+    {
+      "id": "interview-with-the-vampire",
+      "answer": "Interview with the Vampire",
+      "tier": 1,
+      "wiki": "Interview with the Vampire (film)",
+      "views": 131434,
+      "year": 1994
+    },
+    {
+      "id": "magnolia",
+      "answer": "Magnolia",
+      "tier": 1,
+      "wiki": "Magnolia (film)",
+      "views": 129374,
+      "year": 1999
+    },
+    {
+      "id": "trainspotting",
+      "answer": "Trainspotting",
+      "tier": 1,
+      "wiki": "Trainspotting (film)",
+      "views": 125163,
+      "year": 1996
+    },
+    {
+      "id": "the-crow",
+      "answer": "The Crow",
+      "tier": 2,
+      "wiki": "The Crow (1994 film)",
+      "views": 124519,
+      "year": 1994
+    },
+    {
+      "id": "true-romance",
+      "answer": "True Romance",
+      "tier": 2,
+      "wiki": "True Romance",
+      "views": 122766,
+      "year": 1993
+    },
+    {
+      "id": "the-addams-family",
+      "answer": "The Addams Family",
+      "tier": 2,
+      "wiki": "The Addams Family (1991 film)",
+      "views": 122083,
+      "year": 1991
+    },
+    {
+      "id": "the-talented-mr-ripley",
+      "answer": "The Talented Mr. Ripley",
+      "tier": 2,
+      "wiki": "The Talented Mr. Ripley (film)",
+      "views": 121924,
+      "year": 1999
+    },
+    {
+      "id": "death-becomes-her",
+      "answer": "Death Becomes Her",
+      "tier": 2,
+      "wiki": "Death Becomes Her",
+      "views": 121119,
+      "year": 1992
+    },
+    {
+      "id": "tombstone",
+      "answer": "Tombstone",
+      "tier": 2,
+      "wiki": "Tombstone (film)",
+      "views": 119276,
+      "year": 1993
+    },
+    {
+      "id": "reservoir-dogs",
+      "answer": "Reservoir Dogs",
+      "tier": 2,
+      "wiki": "Reservoir Dogs",
+      "views": 118264,
+      "year": 1992
+    },
+    {
+      "id": "office-space",
+      "answer": "Office Space",
+      "tier": 2,
+      "wiki": "Office Space",
+      "views": 117670,
+      "year": 1999
+    },
+    {
+      "id": "romeo-juliet",
+      "answer": "Romeo + Juliet",
+      "tier": 2,
+      "wiki": "Romeo + Juliet",
+      "views": 115857,
+      "year": 1996
+    },
+    {
+      "id": "boogie-nights",
+      "answer": "Boogie Nights",
+      "tier": 2,
+      "wiki": "Boogie Nights",
+      "views": 114357,
+      "year": 1997
+    },
+    {
+      "id": "braveheart",
+      "answer": "Braveheart",
+      "tier": 2,
+      "wiki": "Braveheart",
+      "views": 113930,
+      "year": 1995
+    },
+    {
+      "id": "from-dusk-till-dawn",
+      "answer": "From Dusk till Dawn",
+      "tier": 2,
+      "wiki": "From Dusk till Dawn",
+      "views": 112884,
+      "year": 1996
+    },
+    {
+      "id": "being-john-malkovich",
+      "answer": "Being John Malkovich",
+      "tier": 2,
+      "wiki": "Being John Malkovich",
+      "views": 111881,
+      "year": 1999
+    },
+    {
+      "id": "pretty-woman",
+      "answer": "Pretty Woman",
+      "tier": 2,
+      "wiki": "Pretty Woman",
+      "views": 110241,
+      "year": 1990
+    },
+    {
+      "id": "cape-fear",
+      "answer": "Cape Fear",
+      "tier": 2,
+      "wiki": "Cape Fear (1991 film)",
+      "views": 108869,
+      "year": 1991
+    },
+    {
+      "id": "american-history-x",
+      "answer": "American History X",
+      "tier": 2,
+      "wiki": "American History X",
+      "views": 108095,
+      "year": 1998
+    },
+    {
+      "id": "starship-troopers",
+      "answer": "Starship Troopers",
+      "tier": 2,
+      "wiki": "Starship Troopers (film)",
+      "views": 107861,
+      "year": 1997
+    },
+    {
+      "id": "the-fifth-element",
+      "answer": "The Fifth Element",
+      "tier": 2,
+      "wiki": "The Fifth Element",
+      "views": 107474,
+      "year": 1997
+    },
+    {
+      "id": "the-craft",
+      "answer": "The Craft",
+      "tier": 2,
+      "wiki": "The Craft (film)",
+      "views": 106737,
+      "year": 1996
+    },
+    {
+      "id": "lost-highway",
+      "answer": "Lost Highway",
+      "tier": 2,
+      "wiki": "Lost Highway (film)",
+      "views": 105897,
+      "year": 1997
+    },
+    {
+      "id": "hook",
+      "answer": "Hook",
+      "tier": 2,
+      "wiki": "Hook (film)",
+      "views": 103824,
+      "year": 1991
+    },
+    {
+      "id": "basic-instinct",
+      "answer": "Basic Instinct",
+      "tier": 2,
+      "wiki": "Basic Instinct",
+      "views": 103546,
+      "year": 1992
+    },
+    {
+      "id": "the-hunt-for-red-october",
+      "answer": "The Hunt for Red October",
+      "tier": 2,
+      "wiki": "The Hunt for Red October (film)",
+      "views": 103378,
+      "year": 1990
+    },
+    {
+      "id": "mrs-doubtfire",
+      "answer": "Mrs. Doubtfire",
+      "tier": 2,
+      "wiki": "Mrs. Doubtfire",
+      "views": 100918,
+      "year": 1993
+    },
+    {
+      "id": "l-a-confidential",
+      "answer": "L.A. Confidential",
+      "tier": 2,
+      "wiki": "L.A. Confidential (film)",
+      "views": 100848,
+      "year": 1997
+    },
+    {
+      "id": "total-recall",
+      "answer": "Total Recall",
+      "tier": 2,
+      "wiki": "Total Recall (1990 film)",
+      "views": 100335,
+      "year": 1990
+    },
+    {
+      "id": "12-monkeys",
+      "answer": "12 Monkeys",
+      "tier": 2,
+      "wiki": "12 Monkeys",
+      "views": 99287,
+      "year": 1995
+    },
+    {
+      "id": "my-cousin-vinny",
+      "answer": "My Cousin Vinny",
+      "tier": 2,
+      "wiki": "My Cousin Vinny",
+      "views": 99283,
+      "year": 1992
+    },
+    {
+      "id": "armageddon",
+      "answer": "Armageddon",
+      "tier": 2,
+      "wiki": "Armageddon (1998 film)",
+      "views": 97966,
+      "year": 1998
+    },
+    {
+      "id": "dazed-and-confused",
+      "answer": "Dazed and Confused",
+      "tier": 2,
+      "wiki": "Dazed and Confused (film)",
+      "views": 96842,
+      "year": 1993
+    },
+    {
+      "id": "jerry-maguire",
+      "answer": "Jerry Maguire",
+      "tier": 2,
+      "wiki": "Jerry Maguire",
+      "views": 96593,
+      "year": 1996
+    },
+    {
+      "id": "the-parent-trap",
+      "answer": "The Parent Trap",
+      "tier": 2,
+      "wiki": "The Parent Trap (1998 film)",
+      "views": 96482,
+      "year": 1998
+    },
+    {
+      "id": "batman-returns",
+      "answer": "Batman Returns",
+      "tier": 2,
+      "wiki": "Batman Returns",
+      "views": 95943,
+      "year": 1992
+    },
+    {
+      "id": "independence-day",
+      "answer": "Independence Day",
+      "tier": 2,
+      "wiki": "Independence Day (1996 film)",
+      "views": 95083,
+      "year": 1996
+    },
+    {
+      "id": "ghost",
+      "answer": "Ghost",
+      "tier": 2,
+      "wiki": "Ghost (1990 film)",
+      "views": 91582,
+      "year": 1990
+    },
+    {
+      "id": "point-break",
+      "answer": "Point Break",
+      "tier": 2,
+      "wiki": "Point Break",
+      "views": 90995,
+      "year": 1991
+    },
+    {
+      "id": "jfk",
+      "answer": "JFK",
+      "tier": 2,
+      "wiki": "JFK (film)",
+      "views": 90555,
+      "year": 1991
+    },
+    {
+      "id": "legends-of-the-fall",
+      "answer": "Legends of the Fall",
+      "tier": 2,
+      "wiki": "Legends of the Fall",
+      "views": 90236,
+      "year": 1994
+    },
+    {
+      "id": "unforgiven",
+      "answer": "Unforgiven",
+      "tier": 2,
+      "wiki": "Unforgiven",
+      "views": 89931,
+      "year": 1992
+    },
+    {
+      "id": "the-fugitive",
+      "answer": "The Fugitive",
+      "tier": 2,
+      "wiki": "The Fugitive (1993 film)",
+      "views": 88585,
+      "year": 1993
+    },
+    {
+      "id": "jackie-brown",
+      "answer": "Jackie Brown",
+      "tier": 3,
+      "wiki": "Jackie Brown",
+      "views": 87771,
+      "year": 1997
+    },
+    {
+      "id": "thelma-louise",
+      "answer": "Thelma & Louise",
+      "tier": 3,
+      "wiki": "Thelma & Louise",
+      "views": 87727,
+      "year": 1991
+    },
+    {
+      "id": "the-game",
+      "answer": "The Game",
+      "tier": 3,
+      "wiki": "The Game (1997 film)",
+      "views": 87305,
+      "year": 1997
+    },
+    {
+      "id": "the-last-of-the-mohicans",
+      "answer": "The Last of the Mohicans",
+      "tier": 3,
+      "wiki": "The Last of the Mohicans (1992 film)",
+      "views": 86269,
+      "year": 1992
+    },
+    {
+      "id": "groundhog-day",
+      "answer": "Groundhog Day",
+      "tier": 3,
+      "wiki": "Groundhog Day (film)",
+      "views": 86150,
+      "year": 1993
+    },
+    {
+      "id": "the-mask",
+      "answer": "The Mask",
+      "tier": 3,
+      "wiki": "The Mask (1994 film)",
+      "views": 85274,
+      "year": 1994
+    },
+    {
+      "id": "gattaca",
+      "answer": "Gattaca",
+      "tier": 3,
+      "wiki": "Gattaca",
+      "views": 84973,
+      "year": 1997
+    },
+    {
+      "id": "men-in-black",
+      "answer": "Men in Black",
+      "tier": 3,
+      "wiki": "Men in Black (1997 film)",
+      "views": 84451,
+      "year": 1997
+    },
+    {
+      "id": "the-thin-red-line",
+      "answer": "The Thin Red Line",
+      "tier": 3,
+      "wiki": "The Thin Red Line (1998 film)",
+      "views": 84303,
+      "year": 1998
+    },
+    {
+      "id": "mars-attacks",
+      "answer": "Mars Attacks!",
+      "tier": 3,
+      "wiki": "Mars Attacks!",
+      "views": 82596,
+      "year": 1996
+    },
+    {
+      "id": "the-iron-giant",
+      "answer": "The Iron Giant",
+      "tier": 3,
+      "wiki": "The Iron Giant",
+      "views": 82059,
+      "year": 1999
+    },
+    {
+      "id": "scent-of-a-woman",
+      "answer": "Scent of a Woman",
+      "tier": 3,
+      "wiki": "Scent of a Woman (1992 film)",
+      "views": 80728,
+      "year": 1992
+    },
+    {
+      "id": "the-age-of-innocence",
+      "answer": "The Age of Innocence",
+      "tier": 3,
+      "wiki": "The Age of Innocence (1993 film)",
+      "views": 78679,
+      "year": 1993
+    },
+    {
+      "id": "speed",
+      "answer": "Speed",
+      "tier": 3,
+      "wiki": "Speed (1994 film)",
+      "views": 78646,
+      "year": 1994
+    },
+    {
+      "id": "army-of-darkness",
+      "answer": "Army of Darkness",
+      "tier": 3,
+      "wiki": "Army of Darkness",
+      "views": 78503,
+      "year": 1993
+    },
+    {
+      "id": "candyman",
+      "answer": "Candyman",
+      "tier": 3,
+      "wiki": "Candyman (1992 film)",
+      "views": 77354,
+      "year": 1992
+    },
+    {
+      "id": "clueless",
+      "answer": "Clueless",
+      "tier": 3,
+      "wiki": "Clueless",
+      "views": 76024,
+      "year": 1995
+    },
+    {
+      "id": "alien-3",
+      "answer": "Alien 3",
+      "tier": 3,
+      "wiki": "Alien 3",
+      "views": 75531,
+      "year": 1992
+    },
+    {
+      "id": "wild-at-heart",
+      "answer": "Wild at Heart",
+      "tier": 3,
+      "wiki": "Wild at Heart (film)",
+      "views": 75417,
+      "year": 1990
+    },
+    {
+      "id": "dances-with-wolves",
+      "answer": "Dances with Wolves",
+      "tier": 3,
+      "wiki": "Dances With Wolves",
+      "views": 74974,
+      "year": 1990
+    },
+    {
+      "id": "tremors",
+      "answer": "Tremors",
+      "tier": 3,
+      "wiki": "Tremors (1990 film)",
+      "views": 74656,
+      "year": 1990
+    },
+    {
+      "id": "natural-born-killers",
+      "answer": "Natural Born Killers",
+      "tier": 3,
+      "wiki": "Natural Born Killers",
+      "views": 74234,
+      "year": 1994
+    },
+    {
+      "id": "true-lies",
+      "answer": "True Lies",
+      "tier": 3,
+      "wiki": "True Lies",
+      "views": 73095,
+      "year": 1994
+    },
+    {
+      "id": "carlito-s-way",
+      "answer": "Carlito's Way",
+      "tier": 3,
+      "wiki": "Carlito's Way",
+      "views": 72361,
+      "year": 1993
+    },
+    {
+      "id": "before-sunrise",
+      "answer": "Before Sunrise",
+      "tier": 3,
+      "wiki": "Before Sunrise",
+      "views": 71760,
+      "year": 1995
+    },
+    {
+      "id": "girl-interrupted",
+      "answer": "Girl, Interrupted",
+      "tier": 3,
+      "wiki": "Girl, Interrupted (film)",
+      "views": 71705,
+      "year": 1999
+    },
+    {
+      "id": "demolition-man",
+      "answer": "Demolition Man",
+      "tier": 3,
+      "wiki": "Demolition Man (film)",
+      "views": 71640,
+      "year": 1993
+    },
+    {
+      "id": "awakenings",
+      "answer": "Awakenings",
+      "tier": 3,
+      "wiki": "Awakenings",
+      "views": 70338,
+      "year": 1990
+    },
+    {
+      "id": "twister",
+      "answer": "Twister",
+      "tier": 3,
+      "wiki": "Twister (1996 film)",
+      "views": 68013,
+      "year": 1996
+    },
+    {
+      "id": "the-bodyguard",
+      "answer": "The Bodyguard",
+      "tier": 3,
+      "wiki": "The Bodyguard (1992 film)",
+      "views": 67027,
+      "year": 1992
+    },
+    {
+      "id": "apollo-13",
+      "answer": "Apollo 13",
+      "tier": 3,
+      "wiki": "Apollo 13 (film)",
+      "views": 66768,
+      "year": 1995
+    },
+    {
+      "id": "fear-and-loathing-in-las-vegas",
+      "answer": "Fear and Loathing in Las Vegas",
+      "tier": 3,
+      "wiki": "Fear and Loathing in Las Vegas (film)",
+      "views": 66295,
+      "year": 1998
+    },
+    {
+      "id": "dark-city",
+      "answer": "Dark City",
+      "tier": 3,
+      "wiki": "Dark City (1998 film)",
+      "views": 66160,
+      "year": 1998
+    },
+    {
+      "id": "four-weddings-and-a-funeral",
+      "answer": "Four Weddings and a Funeral",
+      "tier": 3,
+      "wiki": "Four Weddings and a Funeral",
+      "views": 66032,
+      "year": 1994
+    },
+    {
+      "id": "glengarry-glen-ross",
+      "answer": "Glengarry Glen Ross",
+      "tier": 3,
+      "wiki": "Glengarry Glen Ross (film)",
+      "views": 65333,
+      "year": 1992
+    },
+    {
+      "id": "the-fisher-king",
+      "answer": "The Fisher King",
+      "tier": 3,
+      "wiki": "The Fisher King",
+      "views": 62140,
+      "year": 1991
+    },
+    {
+      "id": "the-insider",
+      "answer": "The Insider",
+      "tier": 3,
+      "wiki": "The Insider (film)",
+      "views": 59724,
+      "year": 1999
+    },
+    {
+      "id": "wayne-s-world",
+      "answer": "Wayne's World",
+      "tier": 3,
+      "wiki": "Wayne's World (film)",
+      "views": 59065,
+      "year": 1992
+    },
+    {
+      "id": "the-piano",
+      "answer": "The Piano",
+      "tier": 3,
+      "wiki": "The Piano",
+      "views": 58155,
+      "year": 1993
+    },
+    {
+      "id": "alien-resurrection",
+      "answer": "Alien Resurrection",
+      "tier": 3,
+      "wiki": "Alien Resurrection",
+      "views": 56112,
+      "year": 1997
+    },
+    {
+      "id": "leaving-las-vegas",
+      "answer": "Leaving Las Vegas",
+      "tier": 4,
+      "wiki": "Leaving Las Vegas",
+      "views": 55947,
+      "year": 1995
+    },
+    {
+      "id": "galaxy-quest",
+      "answer": "Galaxy Quest",
+      "tier": 4,
+      "wiki": "Galaxy Quest",
+      "views": 54855,
+      "year": 1999
+    },
+    {
+      "id": "babe",
+      "answer": "Babe",
+      "tier": 4,
+      "wiki": "Babe (film)",
+      "views": 53916,
+      "year": 1995
+    },
+    {
+      "id": "bound",
+      "answer": "Bound",
+      "tier": 4,
+      "wiki": "Bound (1996 film)",
+      "views": 52925,
+      "year": 1996
+    },
+    {
+      "id": "the-mask-of-zorro",
+      "answer": "The Mask of Zorro",
+      "tier": 4,
+      "wiki": "The Mask of Zorro",
+      "views": 52478,
+      "year": 1998
+    },
+    {
+      "id": "desperado",
+      "answer": "Desperado",
+      "tier": 4,
+      "wiki": "Desperado (film)",
+      "views": 52290,
+      "year": 1995
+    },
+    {
+      "id": "the-birdcage",
+      "answer": "The Birdcage",
+      "tier": 4,
+      "wiki": "The Birdcage",
+      "views": 51972,
+      "year": 1996
+    },
+    {
+      "id": "the-witches",
+      "answer": "The Witches",
+      "tier": 4,
+      "wiki": "The Witches (1990 film)",
+      "views": 51075,
+      "year": 1990
+    },
+    {
+      "id": "barton-fink",
+      "answer": "Barton Fink",
+      "tier": 4,
+      "wiki": "Barton Fink",
+      "views": 50354,
+      "year": 1991
+    },
+    {
+      "id": "my-own-private-idaho",
+      "answer": "My Own Private Idaho",
+      "tier": 4,
+      "wiki": "My Own Private Idaho",
+      "views": 48221,
+      "year": 1991
+    },
+    {
+      "id": "last-action-hero",
+      "answer": "Last Action Hero",
+      "tier": 4,
+      "wiki": "Last Action Hero",
+      "views": 47135,
+      "year": 1993
+    },
+    {
+      "id": "pleasantville",
+      "answer": "Pleasantville",
+      "tier": 4,
+      "wiki": "Pleasantville (film)",
+      "views": 47031,
+      "year": 1998
+    },
+    {
+      "id": "the-quick-and-the-dead",
+      "answer": "The Quick and the Dead",
+      "tier": 4,
+      "wiki": "The Quick and the Dead (1995 film)",
+      "views": 47029,
+      "year": 1995
+    },
+    {
+      "id": "dick-tracy",
+      "answer": "Dick Tracy",
+      "tier": 4,
+      "wiki": "Dick Tracy (1990 film)",
+      "views": 46967,
+      "year": 1990
+    },
+    {
+      "id": "hackers",
+      "answer": "Hackers",
+      "tier": 4,
+      "wiki": "Hackers (film)",
+      "views": 45523,
+      "year": 1995
+    },
+    {
+      "id": "ronin",
+      "answer": "Ronin",
+      "tier": 4,
+      "wiki": "Ronin (film)",
+      "views": 45002,
+      "year": 1998
+    },
+    {
+      "id": "malcolm-x",
+      "answer": "Malcolm X",
+      "tier": 4,
+      "wiki": "Malcolm X (1992 film)",
+      "views": 44690,
+      "year": 1992
+    },
+    {
+      "id": "the-straight-story",
+      "answer": "The Straight Story",
+      "tier": 4,
+      "wiki": "The Straight Story",
+      "views": 44426,
+      "year": 1999
+    },
+    {
+      "id": "strange-days",
+      "answer": "Strange Days",
+      "tier": 4,
+      "wiki": "Strange Days (film)",
+      "views": 43779,
+      "year": 1995
+    },
+    {
+      "id": "back-to-the-future-part-iii",
+      "answer": "Back to the Future Part III",
+      "tier": 4,
+      "wiki": "Back to the Future Part III",
+      "views": 43380,
+      "year": 1990
+    },
+    {
+      "id": "miller-s-crossing",
+      "answer": "Miller's Crossing",
+      "tier": 4,
+      "wiki": "Miller's Crossing",
+      "views": 42930,
+      "year": 1990
+    },
+    {
+      "id": "the-rocketeer",
+      "answer": "The Rocketeer",
+      "tier": 4,
+      "wiki": "The Rocketeer (film)",
+      "views": 42500,
+      "year": 1991
+    },
+    {
+      "id": "rushmore",
+      "answer": "Rushmore",
+      "tier": 4,
+      "wiki": "Rushmore (film)",
+      "views": 39848,
+      "year": 1998
+    },
+    {
+      "id": "dead-man-walking",
+      "answer": "Dead Man Walking",
+      "tier": 4,
+      "wiki": "Dead Man Walking (film)",
+      "views": 38995,
+      "year": 1995
+    }
+  ]
+}

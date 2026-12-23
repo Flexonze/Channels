@@ -1,0 +1,7362 @@
+{
+  "id": "2027-01-03-hits-90s",
+  "date": "2027-01-03",
+  "format": "hits-90s",
+  "mode": "classic",
+  "style": "photo",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the 90s",
+    "highlight": "song"
+  },
+  "noun": "90s songs",
+  "prompt": [
+    "what",
+    "song*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "target": 960,
+  "levels": [
+    {
+      "key": "easy",
+      "count": 25,
+      "seconds": 8
+    },
+    {
+      "key": "medium",
+      "count": 25,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 14,
+      "seconds": 6
+    },
+    {
+      "key": "impossible",
+      "count": 7,
+      "seconds": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "you-oughta-know",
+      "answer": "You Oughta Know",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/you-oughta-know.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Alanis Morissette",
+        "art": "ep/audio/you-oughta-know.jpg",
+        "checked": true
+      },
+      "byline": "Alanis Morissette",
+      "line": "You Oughta Know. And no, she's never said who it's about.",
+      "fact": "Alanis Morissette has never said who the song is about.",
+      "factSource": "https://en.wikipedia.org/wiki/You_Oughta_Know"
+    },
+    {
+      "id": "torn",
+      "answer": "Torn",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/torn.mp3",
+        "start": 5,
+        "seconds": 6,
+        "artist": "Natalie Imbruglia",
+        "art": "ep/audio/torn.jpg",
+        "checked": true
+      },
+      "byline": "Natalie Imbruglia",
+      "line": "Torn. Somebody else had already put it out. In Danish.",
+      "fact": "Danish singer Lis Sørensen released it in Danish in 1993.",
+      "factSource": "https://en.wikipedia.org/wiki/Torn_(song)"
+    },
+    {
+      "id": "man-i-feel-like-a-woman",
+      "answer": "Man! I Feel Like a Woman!",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/man-i-feel-like-a-woman.mp3",
+        "start": 17.5,
+        "seconds": 6,
+        "artist": "Shania Twain",
+        "art": "ep/audio/man-i-feel-like-a-woman.jpg",
+        "checked": true
+      },
+      "byline": "Shania Twain",
+      "line": "Man! I Feel Like a Woman! The video's a nod to Addicted to Love. Except this time, the blank-eyed models are guys.",
+      "fact": "The video pays homage to Robert Palmer's Addicted to Love.",
+      "factSource": "https://en.wikipedia.org/wiki/Man!_I_Feel_Like_a_Woman!"
+    },
+    {
+      "id": "all-star",
+      "answer": "All Star",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/all-star.mp3",
+        "start": 9.5,
+        "seconds": 6,
+        "artist": "Smash Mouth",
+        "art": "ep/audio/all-star.jpg",
+        "checked": true
+      },
+      "byline": "Smash Mouth",
+      "line": "All Star. The label heard the album and said, we need more singles. So, they went and wrote that.",
+      "fact": "It was written after the label asked for songs that could be singles.",
+      "factSource": "https://en.wikipedia.org/wiki/All_Star_(song)"
+    },
+    {
+      "id": "semi-charmed-life",
+      "answer": "Semi-Charmed Life",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/semi-charmed-life.mp3",
+        "start": 8.5,
+        "seconds": 6,
+        "artist": "Third Eye Blind",
+        "art": "ep/audio/semi-charmed-life.jpg",
+        "checked": true
+      },
+      "byline": "Third Eye Blind",
+      "line": "Semi-Charmed Life."
+    },
+    {
+      "id": "i-don-t-want-to-miss-a-thing",
+      "answer": "I Don't Want to Miss a Thing",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-don-t-want-to-miss-a-thing.mp3",
+        "start": 13.5,
+        "seconds": 6,
+        "artist": "Aerosmith",
+        "art": "ep/audio/i-don-t-want-to-miss-a-thing.jpg",
+        "checked": true
+      },
+      "byline": "Aerosmith",
+      "line": "I Don't Want to Miss a Thing. The songwriter was picturing Celine Dion. She got Aerosmith.",
+      "fact": "Songwriter Diane Warren first pictured Celine Dion singing it.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Don%27t_Want_to_Miss_a_Thing"
+    },
+    {
+      "id": "november-rain",
+      "answer": "November Rain",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/november-rain.mp3",
+        "start": 22,
+        "seconds": 6,
+        "artist": "Guns N' Roses",
+        "art": "ep/audio/november-rain.jpg",
+        "checked": true
+      },
+      "byline": "Guns N' Roses",
+      "line": "November Rain. The whole thing's almost nine minutes long. You got six seconds.",
+      "fact": "At almost nine minutes, it was the longest US top ten hit of its time.",
+      "factSource": "https://en.wikipedia.org/wiki/November_Rain",
+      "aside": "Give it a second."
+    },
+    {
+      "id": "iris",
+      "answer": "Iris",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/iris.mp3",
+        "start": 17.5,
+        "seconds": 6,
+        "artist": "The Goo Goo Dolls",
+        "art": "ep/audio/iris.jpg",
+        "checked": true
+      },
+      "byline": "The Goo Goo Dolls",
+      "line": "Iris. They wrote that one for a movie, City of Angels.",
+      "fact": "It was written for the soundtrack of the 1998 film City of Angels.",
+      "factSource": "https://en.wikipedia.org/wiki/Iris_(song)"
+    },
+    {
+      "id": "ironic",
+      "answer": "Ironic",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/ironic.mp3",
+        "start": 5.5,
+        "seconds": 6,
+        "artist": "Alanis Morissette",
+        "art": "ep/audio/ironic.jpg",
+        "checked": true
+      },
+      "byline": "Alanis Morissette",
+      "line": "Ironic. And people still argue about whether any of it actually is.",
+      "fact": "The lyrics started a debate over what irony really means.",
+      "factSource": "https://en.wikipedia.org/wiki/Ironic_(song)"
+    },
+    {
+      "id": "baby-one-more-time",
+      "answer": "...Baby One More Time",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/baby-one-more-time.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Britney Spears",
+        "art": "ep/audio/baby-one-more-time.jpg",
+        "checked": true
+      },
+      "byline": "Britney Spears",
+      "line": "Baby One More Time. Her very first single, and it went to number one in over 20 countries. So, no pressure on the second one.",
+      "fact": "Britney Spears' debut single topped the charts in over 20 countries.",
+      "factSource": "https://en.wikipedia.org/wiki/...Baby_One_More_Time"
+    },
+    {
+      "id": "barbie-girl",
+      "answer": "Barbie Girl",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/barbie-girl.mp3",
+        "start": 2,
+        "seconds": 6,
+        "artist": "Aqua",
+        "art": "ep/audio/barbie-girl.jpg",
+        "checked": true
+      },
+      "byline": "Aqua",
+      "line": "Barbie Girl. The people who make Barbie took them to court over it. And then, 25 years later, they used it in the movie.",
+      "fact": "Mattel went to court over it, then licensed it for the Barbie movie.",
+      "factSource": "https://en.wikipedia.org/wiki/Barbie_Girl"
+    },
+    {
+      "id": "basket-case",
+      "answer": "Basket Case",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/basket-case.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Green Day",
+        "art": "ep/audio/basket-case.jpg",
+        "checked": true
+      },
+      "byline": "Green Day",
+      "line": "Basket Case. They shot the video in an abandoned mental institution. A real one.",
+      "fact": "The video was filmed in an abandoned mental institution in California.",
+      "factSource": "https://en.wikipedia.org/wiki/Basket_Case_(song)"
+    },
+    {
+      "id": "wind-of-change",
+      "answer": "Wind of Change",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/wind-of-change.mp3",
+        "start": 22,
+        "seconds": 6,
+        "artist": "Scorpions",
+        "art": "ep/audio/wind-of-change.jpg",
+        "checked": true
+      },
+      "byline": "Scorpions",
+      "line": "Wind of Change. The singer wrote it after they'd visited the Soviet Union. And there's a version in Russian.",
+      "fact": "The lyrics were written after the band visited the Soviet Union.",
+      "factSource": "https://en.wikipedia.org/wiki/Wind_of_Change_(Scorpions_song)"
+    },
+    {
+      "id": "black-hole-sun",
+      "answer": "Black Hole Sun",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/black-hole-sun.mp3",
+        "start": 17.5,
+        "seconds": 6,
+        "artist": "Soundgarden",
+        "art": "ep/audio/black-hole-sun.jpg",
+        "checked": true
+      },
+      "byline": "Soundgarden",
+      "line": "Black Hole Sun."
+    },
+    {
+      "id": "i-ll-be-there-for-you",
+      "answer": "I'll Be There for You",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-ll-be-there-for-you.mp3",
+        "start": 10.5,
+        "seconds": 6,
+        "artist": "The Rembrandts",
+        "art": "ep/audio/i-ll-be-there-for-you.jpg",
+        "checked": true
+      },
+      "byline": "The Rembrandts",
+      "line": "I'll Be There for You. The Friends song, yes. They'd asked R.E.M. for one first, and R.E.M. said no.",
+      "fact": "R.E.M. turned the Friends theme down before this song was written.",
+      "factSource": "https://en.wikipedia.org/wiki/I%27ll_Be_There_for_You_(The_Rembrandts_song)",
+      "aside": "You know where to clap."
+    },
+    {
+      "id": "kiss-from-a-rose",
+      "answer": "Kiss from a Rose",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/kiss-from-a-rose.mp3",
+        "start": 13,
+        "seconds": 6,
+        "artist": "Seal",
+        "art": "ep/audio/kiss-from-a-rose.jpg",
+        "checked": true
+      },
+      "byline": "Seal",
+      "line": "Kiss from a Rose. It came out, and then a Batman movie picked it up, and that's what got it to number one.",
+      "fact": "Its re-release with Batman Forever helped it top the US chart.",
+      "factSource": "https://en.wikipedia.org/wiki/Kiss_from_a_Rose"
+    },
+    {
+      "id": "achy-breaky-heart",
+      "answer": "Achy Breaky Heart",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/achy-breaky-heart.mp3",
+        "start": 23,
+        "seconds": 6,
+        "artist": "Billy Ray Cyrus",
+        "art": "ep/audio/achy-breaky-heart.jpg",
+        "checked": true
+      },
+      "byline": "Billy Ray Cyrus",
+      "line": "Achy Breaky Heart. If you've ever been dragged into a line dance, that's the one to blame.",
+      "fact": "Its music video brought the line dance into the mainstream.",
+      "factSource": "https://en.wikipedia.org/wiki/Achy_Breaky_Heart"
+    },
+    {
+      "id": "wannabe",
+      "answer": "Wannabe",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/wannabe.mp3",
+        "start": 10,
+        "seconds": 6,
+        "artist": "Spice Girls",
+        "art": "ep/audio/wannabe.jpg",
+        "checked": true
+      },
+      "byline": "Spice Girls",
+      "line": "Wannabe. Everybody gets that one."
+    },
+    {
+      "id": "i-want-it-that-way",
+      "answer": "I Want It That Way",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-want-it-that-way.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Backstreet Boys",
+        "art": "ep/audio/i-want-it-that-way.jpg",
+        "checked": true
+      },
+      "byline": "Backstreet Boys",
+      "line": "I Want It That Way. Number one in more than 25 countries. And in America, it stopped at six.",
+      "fact": "It hit number one in over 25 countries, but only number six in the US.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Want_It_That_Way",
+      "aside": "Go on, sing it."
+    },
+    {
+      "id": "groove-is-in-the-heart",
+      "answer": "Groove Is in the Heart",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/groove-is-in-the-heart.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Deee-Lite",
+        "art": "ep/audio/groove-is-in-the-heart.jpg",
+        "checked": true
+      },
+      "byline": "Deee-Lite",
+      "line": "Groove Is in the Heart. That was their first single. Imagine having to follow that.",
+      "fact": "It was Deee-Lite's debut single, released in July 1990.",
+      "factSource": "https://en.wikipedia.org/wiki/Groove_Is_in_the_Heart"
+    },
+    {
+      "id": "don-t-look-back-in-anger",
+      "answer": "Don't Look Back in Anger",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/don-t-look-back-in-anger.mp3",
+        "start": 11.5,
+        "seconds": 6,
+        "artist": "Oasis",
+        "art": "ep/audio/don-t-look-back-in-anger.jpg",
+        "checked": true
+      },
+      "byline": "Oasis",
+      "line": "Don't Look Back in Anger. That's Noel singing, not Liam. First time they'd done that on a single.",
+      "fact": "It was the first Oasis single with Noel Gallagher on lead vocals.",
+      "factSource": "https://en.wikipedia.org/wiki/Don%27t_Look_Back_in_Anger"
+    },
+    {
+      "id": "bitter-sweet-symphony",
+      "answer": "Bitter Sweet Symphony",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/bitter-sweet-symphony.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "The Verve",
+        "art": "ep/audio/bitter-sweet-symphony.jpg",
+        "checked": true
+      },
+      "byline": "The Verve",
+      "line": "Bitter Sweet Symphony. For years, the royalties went to Mick Jagger and Keith Richards. They gave the song back in 2019.",
+      "fact": "Its royalties went to Mick Jagger and Keith Richards until 2019.",
+      "factSource": "https://en.wikipedia.org/wiki/Bitter_Sweet_Symphony"
+    },
+    {
+      "id": "pretty-fly-for-a-white-guy",
+      "answer": "Pretty Fly (for a White Guy)",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/pretty-fly-for-a-white-guy.mp3",
+        "start": 9.5,
+        "seconds": 6,
+        "artist": "The Offspring",
+        "art": "ep/audio/pretty-fly-for-a-white-guy.jpg",
+        "checked": true
+      },
+      "byline": "The Offspring",
+      "line": "Pretty Fly for a White Guy. Number one in ten countries. Number 53 in America.",
+      "fact": "It reached number one in 10 countries but only number 53 in the US.",
+      "factSource": "https://en.wikipedia.org/wiki/Pretty_Fly_(For_a_White_Guy)"
+    },
+    {
+      "id": "don-t-speak",
+      "answer": "Don't Speak",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/don-t-speak.mp3",
+        "start": 13.5,
+        "seconds": 6,
+        "artist": "No Doubt",
+        "art": "ep/audio/don-t-speak.jpg",
+        "checked": true
+      },
+      "byline": "No Doubt",
+      "line": "Don't Speak. It's about Gwen's breakup, with a guy in the band. So, picture that tour bus.",
+      "fact": "Gwen Stefani rewrote it about her breakup with bandmate Tony Kanal.",
+      "factSource": "https://en.wikipedia.org/wiki/Don%27t_Speak"
+    },
+    {
+      "id": "macarena",
+      "answer": "Macarena",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/macarena.mp3",
+        "start": 1.5,
+        "seconds": 6,
+        "artist": "Los del Río",
+        "art": "ep/audio/macarena.jpg",
+        "checked": true
+      },
+      "byline": "Los del Río",
+      "line": "Macarena. Fourteen weeks at number one. And you still know the dance.",
+      "fact": "The Bayside Boys mix spent 14 weeks at number one in the US.",
+      "factSource": "https://en.wikipedia.org/wiki/Macarena",
+      "aside": "Arms out."
+    },
+    {
+      "id": "the-power-of-love",
+      "answer": "The Power of Love",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/the-power-of-love.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "Céline Dion",
+        "art": "ep/audio/the-power-of-love.jpg",
+        "checked": true
+      },
+      "byline": "Céline Dion",
+      "line": "The Power of Love. And that's a cover. Jennifer Rush had it first, in 1984.",
+      "fact": "Jennifer Rush recorded the original version in 1984.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Power_of_Love_(Jennifer_Rush_song)"
+    },
+    {
+      "id": "i-don-t-want-to-wait",
+      "answer": "I Don't Want to Wait",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-don-t-want-to-wait.mp3",
+        "start": 4,
+        "seconds": 5,
+        "artist": "Paula Cole",
+        "art": "ep/audio/i-don-t-want-to-wait.jpg",
+        "checked": true
+      },
+      "byline": "Paula Cole",
+      "line": "I Don't Want to Wait. Or, as most of us know it, the Dawson's Creek song.",
+      "fact": "Its chorus became the opening theme of Dawson's Creek.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Don%27t_Want_to_Wait",
+      "aside": "Think teen drama."
+    },
+    {
+      "id": "this-is-how-we-do-it",
+      "answer": "This Is How We Do It",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/this-is-how-we-do-it.mp3",
+        "start": 9,
+        "seconds": 5,
+        "artist": "Montell Jordan",
+        "art": "ep/audio/this-is-how-we-do-it.jpg",
+        "checked": true
+      },
+      "byline": "Montell Jordan",
+      "line": "This Is How We Do It."
+    },
+    {
+      "id": "mmm-mmm-mmm-mmm",
+      "answer": "Mmm Mmm Mmm Mmm",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/mmm-mmm-mmm-mmm.mp3",
+        "start": 12,
+        "seconds": 5,
+        "artist": "Crash Test Dummies",
+        "art": "ep/audio/mmm-mmm-mmm-mmm.jpg",
+        "checked": true
+      },
+      "byline": "Crash Test Dummies",
+      "line": "That's the one with only humming for a name. Weird Al did a parody of it, and the band got up and played it with him.",
+      "fact": "Weird Al Yankovic parodied it, and the band performed it with him.",
+      "factSource": "https://en.wikipedia.org/wiki/Mmm_Mmm_Mmm_Mmm"
+    },
+    {
+      "id": "hold-on",
+      "answer": "Hold On",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hold-on.mp3",
+        "start": 7,
+        "seconds": 5,
+        "artist": "Wilson Phillips",
+        "art": "ep/audio/hold-on.jpg",
+        "checked": true
+      },
+      "byline": "Wilson Phillips",
+      "line": "Hold On. The biggest single of 1990, in America.",
+      "fact": "It was the most successful single of 1990 in the US.",
+      "factSource": "https://en.wikipedia.org/wiki/Hold_On_(Wilson_Phillips_song)"
+    },
+    {
+      "id": "show-me-love",
+      "answer": "Show Me Love",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/show-me-love.mp3",
+        "start": 17,
+        "seconds": 5,
+        "artist": "Robin S.",
+        "art": "ep/audio/show-me-love.jpg",
+        "checked": true
+      },
+      "byline": "Robin S.",
+      "line": "Show Me Love. It first came out in 1990. Two years later, a Swedish producer remixed it, and off it went.",
+      "fact": "It took off after a 1992 remix by Swedish producer StoneBridge.",
+      "factSource": "https://en.wikipedia.org/wiki/Show_Me_Love_(Robin_S._song)"
+    },
+    {
+      "id": "one-of-us",
+      "answer": "One of Us",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/one-of-us.mp3",
+        "start": 16.5,
+        "seconds": 5,
+        "artist": "Joan Osborne",
+        "art": "ep/audio/one-of-us.jpg",
+        "checked": true
+      },
+      "byline": "Joan Osborne",
+      "line": "One of Us. Written by a guy from the Hooters. The band. Not the restaurant.",
+      "fact": "It was written by Eric Bazilian of the band the Hooters.",
+      "factSource": "https://en.wikipedia.org/wiki/One_of_Us_(Joan_Osborne_song)"
+    },
+    {
+      "id": "the-humpty-dance",
+      "answer": "The Humpty Dance",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/the-humpty-dance.mp3",
+        "start": 17,
+        "seconds": 5,
+        "artist": "Digital Underground",
+        "art": "ep/audio/the-humpty-dance.jpg",
+        "checked": true
+      },
+      "byline": "Digital Underground",
+      "line": "The Humpty Dance. That's Humpty Hump on vocals. Who is just Shock G, being somebody else.",
+      "fact": "It's performed by Humpty Hump, the alter ego of Shock G.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Humpty_Dance"
+    },
+    {
+      "id": "she-s-so-high",
+      "answer": "She's So High",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/she-s-so-high.mp3",
+        "start": 3,
+        "seconds": 5,
+        "artist": "Tal Bachman",
+        "art": "ep/audio/she-s-so-high.jpg",
+        "checked": true
+      },
+      "byline": "Tal Bachman",
+      "line": "She's So High."
+    },
+    {
+      "id": "what-s-up",
+      "answer": "What's Up?",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/what-s-up.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "4 Non Blondes",
+        "art": "ep/audio/what-s-up.jpg",
+        "checked": true
+      },
+      "byline": "4 Non Blondes",
+      "line": "What's Up? If you said What's Going On, I'd give it to you. But it's What's Up."
+    },
+    {
+      "id": "missing",
+      "answer": "Missing",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/missing.mp3",
+        "start": 4,
+        "seconds": 5,
+        "artist": "Everything but the Girl",
+        "art": "ep/audio/missing.jpg",
+        "checked": true
+      },
+      "byline": "Everything but the Girl",
+      "line": "Missing. Not much happened with it, until Todd Terry made a remix. And then it was everywhere.",
+      "fact": "It only became a hit after Todd Terry remixed it.",
+      "factSource": "https://en.wikipedia.org/wiki/Missing_(Everything_but_the_Girl_song)"
+    },
+    {
+      "id": "stay-i-missed-you",
+      "answer": "Stay (I Missed You)",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/stay-i-missed-you.mp3",
+        "start": 17,
+        "seconds": 5,
+        "artist": "Lisa Loeb",
+        "art": "ep/audio/stay-i-missed-you.jpg",
+        "checked": true
+      },
+      "byline": "Lisa Loeb",
+      "line": "Stay. So, her neighbor heard it, and got it into a movie. Her neighbor was Ethan Hawke.",
+      "fact": "Her neighbor Ethan Hawke got it into the film Reality Bites.",
+      "factSource": "https://en.wikipedia.org/wiki/Stay_(I_Missed_You)"
+    },
+    {
+      "id": "come-undone",
+      "answer": "Come Undone",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/come-undone.mp3",
+        "start": 5,
+        "seconds": 5,
+        "artist": "Duran Duran",
+        "art": "ep/audio/come-undone.jpg",
+        "checked": true
+      },
+      "byline": "Duran Duran",
+      "line": "That's Come Undone. Duran Duran."
+    },
+    {
+      "id": "rhythm-is-a-dancer",
+      "answer": "Rhythm Is a Dancer",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/rhythm-is-a-dancer.mp3",
+        "start": 6.5,
+        "seconds": 5,
+        "artist": "Snap!",
+        "art": "ep/audio/rhythm-is-a-dancer.jpg",
+        "checked": true
+      },
+      "byline": "Snap!",
+      "line": "Rhythm Is a Dancer. The rapper heard it and said no thanks. And then he did the rap anyway.",
+      "fact": "Rapper Turbo B rejected it at first, then added a rap to it.",
+      "factSource": "https://en.wikipedia.org/wiki/Rhythm_Is_a_Dancer"
+    },
+    {
+      "id": "i-ll-make-love-to-you",
+      "answer": "I'll Make Love to You",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-ll-make-love-to-you.mp3",
+        "start": 11.5,
+        "seconds": 5,
+        "artist": "Boyz II Men",
+        "art": "ep/audio/i-ll-make-love-to-you.jpg",
+        "checked": true
+      },
+      "byline": "Boyz II Men",
+      "line": "I'll Make Love to You. That one got 14 weeks at number one, too. Very different dance, though.",
+      "fact": "It spent 14 weeks at number one on the Billboard Hot 100.",
+      "factSource": "https://en.wikipedia.org/wiki/I%27ll_Make_Love_to_You"
+    },
+    {
+      "id": "shiny-happy-people",
+      "answer": "Shiny Happy People",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/shiny-happy-people.mp3",
+        "start": 7.5,
+        "seconds": 5,
+        "artist": "R.E.M.",
+        "art": "ep/audio/shiny-happy-people.jpg",
+        "checked": true
+      },
+      "byline": "R.E.M.",
+      "line": "Shiny Happy People. And the other voice on that is Kate, from the B-52s.",
+      "fact": "It features guest vocals by Kate Pierson of the B-52s.",
+      "factSource": "https://en.wikipedia.org/wiki/Shiny_Happy_People"
+    },
+    {
+      "id": "streets-of-philadelphia",
+      "answer": "Streets of Philadelphia",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/streets-of-philadelphia.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "Bruce Springsteen",
+        "art": "ep/audio/streets-of-philadelphia.jpg",
+        "checked": true
+      },
+      "byline": "Bruce Springsteen",
+      "line": "Streets of Philadelphia. That one song got Springsteen an Oscar, and four Grammys.",
+      "fact": "It won the Oscar for Best Original Song and four Grammy Awards.",
+      "factSource": "https://en.wikipedia.org/wiki/Streets_of_Philadelphia",
+      "aside": "It's from a movie."
+    },
+    {
+      "id": "how-bizarre",
+      "answer": "How Bizarre",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/how-bizarre.mp3",
+        "start": 2,
+        "seconds": 5,
+        "artist": "OMC",
+        "art": "ep/audio/how-bizarre.jpg",
+        "checked": true
+      },
+      "byline": "OMC",
+      "line": "How Bizarre. They were from New Zealand, and they made exactly one album.",
+      "fact": "OMC, from New Zealand, released it on their only album.",
+      "factSource": "https://en.wikipedia.org/wiki/How_Bizarre"
+    },
+    {
+      "id": "enjoy-the-silence",
+      "answer": "Enjoy the Silence",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/enjoy-the-silence.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Depeche Mode",
+        "art": "ep/audio/enjoy-the-silence.jpg",
+        "checked": true
+      },
+      "byline": "Depeche Mode",
+      "line": "Enjoy the Silence. It was written as a ballad, until somebody else in the band wanted to dance.",
+      "fact": "It was written as a ballad, then re-arranged for the dance floor.",
+      "factSource": "https://en.wikipedia.org/wiki/Enjoy_the_Silence"
+    },
+    {
+      "id": "heart-shaped-box",
+      "answer": "Heart-Shaped Box",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/heart-shaped-box.mp3",
+        "start": 4,
+        "seconds": 5,
+        "artist": "Nirvana",
+        "art": "ep/audio/heart-shaped-box.jpg",
+        "checked": true
+      },
+      "byline": "Nirvana",
+      "line": "Heart-Shaped Box."
+    },
+    {
+      "id": "closing-time",
+      "answer": "Closing Time",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/closing-time.mp3",
+        "start": 2,
+        "seconds": 5,
+        "artist": "Semisonic",
+        "art": "ep/audio/closing-time.jpg",
+        "checked": true
+      },
+      "byline": "Semisonic",
+      "line": "Closing Time. It's about getting kicked out of a bar. And also, according to the drummer, about being born.",
+      "fact": "It's about leaving a bar, and also about becoming a father.",
+      "factSource": "https://en.wikipedia.org/wiki/Closing_Time_(Semisonic_song)"
+    },
+    {
+      "id": "breakfast-at-tiffany-s",
+      "answer": "Breakfast at Tiffany's",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/breakfast-at-tiffany-s.mp3",
+        "start": 3.5,
+        "seconds": 5,
+        "artist": "Deep Blue Something",
+        "art": "ep/audio/breakfast-at-tiffany-s.jpg",
+        "checked": true
+      },
+      "byline": "Deep Blue Something",
+      "line": "Breakfast at Tiffany's. And because of the title, radio stations kept having them on at breakfast time. At six in the morning.",
+      "fact": "Because of its title, radio stations had the band on at breakfast.",
+      "factSource": "https://en.wikipedia.org/wiki/Breakfast_at_Tiffany%27s_(song)"
+    },
+    {
+      "id": "always",
+      "answer": "Always",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/always.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Bon Jovi",
+        "art": "ep/audio/always.jpg",
+        "checked": true
+      },
+      "byline": "Bon Jovi",
+      "line": "Bon Jovi. Always."
+    },
+    {
+      "id": "your-woman",
+      "answer": "Your Woman",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/your-woman.mp3",
+        "start": 12.5,
+        "seconds": 5,
+        "artist": "White Town",
+        "art": "ep/audio/your-woman.jpg",
+        "checked": true
+      },
+      "byline": "White Town",
+      "line": "Your Woman. And that trumpet in it? That's from a record made in 1932.",
+      "fact": "Its muted trumpet is sampled from a 1932 recording.",
+      "factSource": "https://en.wikipedia.org/wiki/Your_Woman"
+    },
+    {
+      "id": "friday-i-m-in-love",
+      "answer": "Friday I'm in Love",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/friday-i-m-in-love.mp3",
+        "start": 21,
+        "seconds": 5,
+        "artist": "The Cure",
+        "art": "ep/audio/friday-i-m-in-love.jpg",
+        "checked": true
+      },
+      "byline": "The Cure",
+      "line": "Friday I'm in Love. Robert Smith called it naive, and happy. And he meant that nicely.",
+      "fact": "Robert Smith called it \"a very naïve, happy type of pop song\".",
+      "factSource": "https://en.wikipedia.org/wiki/Friday_I%27m_in_Love",
+      "aside": "Check your calendar."
+    },
+    {
+      "id": "only-wanna-be-with-you",
+      "answer": "Only Wanna Be with You",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/only-wanna-be-with-you.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Hootie & the Blowfish",
+        "art": "ep/audio/only-wanna-be-with-you.jpg",
+        "checked": true
+      },
+      "byline": "Hootie & the Blowfish",
+      "line": "Only Wanna Be with You. Post Malone did a cover of it. For Pokémon.",
+      "fact": "Post Malone covered it for the 25th anniversary of Pokémon.",
+      "factSource": "https://en.wikipedia.org/wiki/Only_Wanna_Be_with_You"
+    },
+    {
+      "id": "no-rain",
+      "answer": "No Rain",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/no-rain.mp3",
+        "start": 12.5,
+        "seconds": 5,
+        "artist": "Blind Melon",
+        "art": "ep/audio/no-rain.jpg",
+        "checked": true
+      },
+      "byline": "Blind Melon",
+      "line": "No Rain. If you're thinking of the Bee Girl, yes, that's the video.",
+      "fact": "Its music video is known for the \"Bee Girl\" character.",
+      "factSource": "https://en.wikipedia.org/wiki/No_Rain"
+    },
+    {
+      "id": "tha-crossroads",
+      "answer": "Tha Crossroads",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/tha-crossroads.mp3",
+        "start": 5.5,
+        "seconds": 5,
+        "artist": "Bone Thugs-N-Harmony",
+        "art": "ep/audio/tha-crossroads.jpg",
+        "checked": true
+      },
+      "byline": "Bone Thugs-N-Harmony",
+      "line": "{Tha|The} Crossroads. They made that for Eazy-E, who'd been their mentor.",
+      "fact": "It's dedicated to the group's late mentor, Eazy-E.",
+      "factSource": "https://en.wikipedia.org/wiki/Tha_Crossroads"
+    },
+    {
+      "id": "i-ll-stand-by-you",
+      "answer": "I'll Stand by You",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-ll-stand-by-you.mp3",
+        "start": 21,
+        "seconds": 5,
+        "artist": "The Pretenders",
+        "art": "ep/audio/i-ll-stand-by-you.jpg",
+        "checked": true
+      },
+      "byline": "The Pretenders",
+      "line": "I'll Stand by You. That's the Pretenders."
+    },
+    {
+      "id": "if-you-had-my-love",
+      "answer": "If You Had My Love",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/if-you-had-my-love.mp3",
+        "start": 21,
+        "seconds": 5,
+        "artist": "Jennifer Lopez",
+        "art": "ep/audio/if-you-had-my-love.jpg",
+        "checked": true
+      },
+      "byline": "Jennifer Lopez",
+      "line": "If You Had My Love. She was an actress with a first single. Five weeks at number one.",
+      "fact": "Jennifer Lopez's debut single spent five weeks at number one.",
+      "factSource": "https://en.wikipedia.org/wiki/If_You_Had_My_Love"
+    },
+    {
+      "id": "men-in-black",
+      "answer": "Men in Black",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/men-in-black.mp3",
+        "start": 2,
+        "seconds": 5,
+        "artist": "Will Smith",
+        "art": "ep/audio/men-in-black.jpg",
+        "checked": true
+      },
+      "byline": "Will Smith",
+      "line": "Men in Black. He starred in the movie, and then he rapped over the credits.",
+      "fact": "It plays over the closing credits of the film he starred in.",
+      "factSource": "https://en.wikipedia.org/wiki/Men_in_Black_(song)"
+    },
+    {
+      "id": "it-ain-t-over-til-it-s-over",
+      "answer": "It Ain't Over 'til It's Over",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/it-ain-t-over-til-it-s-over.mp3",
+        "start": 2,
+        "seconds": 5,
+        "artist": "Lenny Kravitz",
+        "art": "ep/audio/it-ain-t-over-til-it-s-over.jpg",
+        "checked": true
+      },
+      "byline": "Lenny Kravitz",
+      "line": "It Ain't Over 'til It's Over. Which is a Yogi Berra line. He just sang it.",
+      "fact": "The title line is a quote from Yogi Berra.",
+      "factSource": "https://en.wikipedia.org/wiki/It_Ain%27t_Over_%27til_It%27s_Over"
+    },
+    {
+      "id": "back-for-good",
+      "answer": "Back for Good",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/back-for-good.mp3",
+        "start": 16.5,
+        "seconds": 5,
+        "artist": "Take That",
+        "art": "ep/audio/back-for-good.jpg",
+        "checked": true
+      },
+      "byline": "Take That",
+      "line": "Back for Good. Number one in 31 countries.",
+      "fact": "The ballad topped the charts in 31 countries.",
+      "factSource": "https://en.wikipedia.org/wiki/Back_for_Good_(song)"
+    },
+    {
+      "id": "ray-of-light",
+      "answer": "Ray of Light",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/ray-of-light.mp3",
+        "start": 19,
+        "seconds": 5,
+        "artist": "Madonna",
+        "art": "ep/audio/ray-of-light.jpg",
+        "checked": true
+      },
+      "byline": "Madonna",
+      "line": "Ray of Light."
+    },
+    {
+      "id": "slide",
+      "answer": "Slide",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/slide.mp3",
+        "start": 18.5,
+        "seconds": 5,
+        "artist": "The Goo Goo Dolls",
+        "art": "ep/audio/slide.jpg",
+        "checked": true
+      },
+      "byline": "The Goo Goo Dolls",
+      "line": "Slide. The Goo Goo Dolls, again.",
+      "aside": "You've met this band."
+    },
+    {
+      "id": "c-est-la-vie",
+      "answer": "C'est la Vie",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/c-est-la-vie.mp3",
+        "start": 22,
+        "seconds": 5,
+        "artist": "B*Witched",
+        "art": "ep/audio/c-est-la-vie.jpg",
+        "checked": true
+      },
+      "byline": "B*Witched",
+      "line": "C'est la Vie. No girl group that young had ever had a number one in the UK.",
+      "fact": "They became the youngest girl group ever to have a UK number one.",
+      "factSource": "https://en.wikipedia.org/wiki/C%27est_la_Vie_(B*Witched_song)"
+    },
+    {
+      "id": "always-be-my-baby",
+      "answer": "Always Be My Baby",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/always-be-my-baby.mp3",
+        "start": 16,
+        "seconds": 5,
+        "artist": "Mariah Carey",
+        "art": "ep/audio/always-be-my-baby.jpg",
+        "checked": true
+      },
+      "byline": "Mariah Carey",
+      "line": "Always Be My Baby. By that point, it was her eleventh number one. She'd stopped counting, probably.",
+      "fact": "It was Mariah Carey's eleventh number one on the Billboard Hot 100.",
+      "factSource": "https://en.wikipedia.org/wiki/Always_Be_My_Baby"
+    },
+    {
+      "id": "come-out-and-play",
+      "answer": "Come Out and Play",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/come-out-and-play.mp3",
+        "start": 8,
+        "seconds": 5,
+        "artist": "The Offspring",
+        "art": "ep/audio/come-out-and-play.jpg",
+        "checked": true
+      },
+      "byline": "The Offspring",
+      "line": "Come Out and Play. If you said Keep 'Em Separated, take the points. That's the subtitle.",
+      "fact": "It's sometimes subtitled \"Keep 'Em Separated\".",
+      "factSource": "https://en.wikipedia.org/wiki/Come_Out_and_Play_(The_Offspring_song)"
+    },
+    {
+      "id": "learn-to-fly",
+      "answer": "Learn to Fly",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/learn-to-fly.mp3",
+        "start": 8,
+        "seconds": 5,
+        "artist": "Foo Fighters",
+        "art": "ep/audio/learn-to-fly.jpg",
+        "checked": true
+      },
+      "byline": "Foo Fighters",
+      "line": "Learn to Fly. No hidden meaning. Dave Grohl wanted to be a pilot.",
+      "fact": "Dave Grohl wrote it about wanting to learn how to be a pilot.",
+      "factSource": "https://en.wikipedia.org/wiki/Learn_to_Fly"
+    },
+    {
+      "id": "save-tonight",
+      "answer": "Save Tonight",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/save-tonight.mp3",
+        "start": 14.5,
+        "seconds": 4,
+        "artist": "Eagle-Eye Cherry",
+        "art": "ep/audio/save-tonight.jpg",
+        "checked": true
+      },
+      "byline": "Eagle-Eye Cherry",
+      "line": "Save Tonight. Eagle-Eye Cherry."
+    },
+    {
+      "id": "steal-my-sunshine",
+      "answer": "Steal My Sunshine",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/steal-my-sunshine.mp3",
+        "start": 4,
+        "seconds": 4,
+        "artist": "Len",
+        "art": "ep/audio/steal-my-sunshine.jpg",
+        "checked": true
+      },
+      "byline": "Len",
+      "line": "Steal My Sunshine. That's a brother and sister. And when they wrote it, they weren't speaking to each other.",
+      "fact": "The siblings who sing it weren't speaking when it was written.",
+      "factSource": "https://en.wikipedia.org/wiki/Steal_My_Sunshine"
+    },
+    {
+      "id": "you-are-not-alone",
+      "answer": "You Are Not Alone",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/you-are-not-alone.mp3",
+        "start": 4,
+        "seconds": 4,
+        "artist": "Michael Jackson",
+        "art": "ep/audio/you-are-not-alone.jpg",
+        "checked": true
+      },
+      "byline": "Michael Jackson",
+      "line": "You Are Not Alone. It was the first song ever to start at number one in America, instead of climbing up there.",
+      "fact": "It was the first song ever to debut at number one on the Hot 100.",
+      "factSource": "https://en.wikipedia.org/wiki/You_Are_Not_Alone"
+    },
+    {
+      "id": "truly-madly-deeply",
+      "answer": "Truly Madly Deeply",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/truly-madly-deeply.mp3",
+        "start": 7.5,
+        "seconds": 4,
+        "artist": "Savage Garden",
+        "art": "ep/audio/truly-madly-deeply.jpg",
+        "checked": true
+      },
+      "byline": "Savage Garden",
+      "line": "Truly Madly Deeply. The first version was called Magical Kisses. I think we can all agree on that change.",
+      "fact": "It's a reworking of an earlier song called Magical Kisses.",
+      "factSource": "https://en.wikipedia.org/wiki/Truly_Madly_Deeply_(song)"
+    },
+    {
+      "id": "to-be-with-you",
+      "answer": "To Be with You",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/to-be-with-you.mp3",
+        "start": 14.5,
+        "seconds": 4,
+        "artist": "Mr. Big",
+        "art": "ep/audio/to-be-with-you.jpg",
+        "checked": true
+      },
+      "byline": "Mr. Big",
+      "line": "To Be with You. It was the very last song on the album. And it went to number one.",
+      "fact": "The album's closing track spent three weeks at number one in the US.",
+      "factSource": "https://en.wikipedia.org/wiki/To_Be_with_You"
+    },
+    {
+      "id": "don-t-let-go-love",
+      "answer": "Don't Let Go (Love)",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/don-t-let-go-love.mp3",
+        "start": 5.5,
+        "seconds": 4,
+        "artist": "En Vogue",
+        "art": "ep/audio/don-t-let-go-love.jpg",
+        "checked": true
+      },
+      "byline": "En Vogue",
+      "line": "Don't Let Go. En Vogue."
+    },
+    {
+      "id": "i-want-you-back",
+      "answer": "I Want You Back",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-want-you-back.mp3",
+        "start": 9.5,
+        "seconds": 4,
+        "artist": "*NSYNC",
+        "art": "ep/audio/i-want-you-back.jpg",
+        "checked": true
+      },
+      "byline": "*NSYNC",
+      "line": "And I Want You Back. Germany got that one more than a year before America did.",
+      "fact": "It came out in Germany more than a year before the US.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Want_You_Back_(NSYNC_song)"
+    }
+  ],
+  "teaser": [
+    2,
+    1,
+    9
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "black-or-white",
+      "how-do-i-live",
+      "under-the-bridge",
+      "everything-i-do-i-do-it-for-you",
+      "blue-da-ba-dee",
+      "more-than-words",
+      "genie-in-a-bottle",
+      "the-rhythm-of-the-night",
+      "i-swear"
+    ],
+    "medium": [
+      "end-of-the-road",
+      "1979",
+      "ordinary-world",
+      "jump",
+      "regulate",
+      "fields-of-gold",
+      "i-have-nothing"
+    ],
+    "hard": [
+      "the-freshmen",
+      "big-poppa",
+      "boom-boom-boom-boom",
+      "shine",
+      "epic"
+    ],
+    "impossible": [
+      "here-comes-the-hotstepper",
+      "i-love-you-always-forever",
+      "two-princes",
+      "i-can-t-make-you-love-me"
+    ]
+  },
+  "log": [
+    "2026-12-23T00:56:11.278Z created with 71 questions",
+    "2026-12-23T00:59:48.780Z swap Q10: It Must Have Been Love -> ...Baby One More Time",
+    "2026-12-23T00:59:52.120Z swap Q11: The Boy Is Mine -> Barbie Girl",
+    "2026-12-23T00:59:55.288Z swap Q16: Tears in Heaven -> Kiss from a Rose",
+    "2026-12-23T00:59:58.649Z swap Q28: I Got 5 on It -> This Is How We Do It",
+    "2026-12-23T01:00:04.452Z swap Q32: One Headlight -> One of Us",
+    "2026-12-23T01:00:07.286Z swap Q35: That's the Way Love Goes -> All I Wanna Do",
+    "2026-12-23T01:00:10.379Z swap Q39: Ready or Not -> Rhythm Is a Dancer",
+    "2026-12-23T01:00:14.347Z swap Q43: All That She Wants -> How Bizarre",
+    "2026-12-23T01:00:17.255Z swap Q44: O.P.P. -> Enjoy the Silence",
+    "2026-12-23T01:00:21.169Z swap Q52: My Own Worst Enemy -> No Rain",
+    "2026-12-23T01:00:24.256Z swap Q54: Be My Lover -> I'll Stand by You",
+    "2026-12-23T01:00:27.966Z swap Q55: Doo Wop (That Thing) -> If You Had My Love",
+    "2026-12-23T01:00:31.438Z swap Q56: Too Close -> Men in Black",
+    "2026-12-23T01:00:34.567Z swap Q62: Good Vibrations -> Always Be My Baby",
+    "2026-12-23T01:00:37.647Z swap Q64: Poison -> Learn to Fly",
+    "2026-12-23T01:00:55.935Z swap Q35: All I Wanna Do -> The Sign",
+    "2026-12-23T01:02:14.740Z swap Q35: The Sign -> What's Up?",
+    "2026-12-23T01:07:16.130Z voice: long 16:58",
+    "2026-12-23T01:27:29.532Z rendered",
+    "2026-12-23T01:31:23.267Z mastered from the kept render",
+    "2026-12-23T01:31:32.375Z rendered",
+    "2026-12-23T01:32:04.934Z packaged",
+    "2026-12-23T01:33:32.973Z uploaded long: https://youtu.be/-v4RcweDJrI",
+    "2026-12-23T01:33:39.080Z uploaded short mini: https://youtube.com/shorts/YwyluqI9TjE",
+    "2026-12-23T01:33:44.130Z uploaded short choices: https://youtube.com/shorts/NkDr5qi0jnc",
+    "2026-12-23T01:33:48.511Z uploaded short missing-letters: https://youtube.com/shorts/EA-5eXwiXFw",
+    "2026-12-23T01:34:45.043Z uploaded"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 6,
+      "items": [
+        {
+          "q": 2
+        },
+        {
+          "q": 18
+        },
+        {
+          "q": 3
+        },
+        {
+          "q": 10
+        },
+        {
+          "q": 14
+        }
+      ]
+    },
+    {
+      "kind": "choices",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 23,
+          "options": [
+            "Torn",
+            "Don't Speak",
+            "You Oughta Know",
+            "Ironic"
+          ]
+        },
+        {
+          "q": 4,
+          "options": [
+            "All Star",
+            "One Week",
+            "Closing Time",
+            "Semi-Charmed Life"
+          ]
+        },
+        {
+          "q": 15,
+          "options": [
+            "Kiss from a Rose",
+            "End of the Road",
+            "I Swear",
+            "Tears in Heaven"
+          ]
+        },
+        {
+          "q": 38,
+          "options": [
+            "What Is Love",
+            "Show Me Love",
+            "Rhythm Is a Dancer",
+            "Mr. Vain"
+          ]
+        },
+        {
+          "q": 43,
+          "options": [
+            "Losing My Religion",
+            "Enjoy the Silence",
+            "Friday I'm in Love",
+            "Black Hole Sun"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "missing-letters",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 11
+        },
+        {
+          "q": 8
+        },
+        {
+          "q": 17
+        },
+        {
+          "q": 6
+        },
+        {
+          "q": 24
+        },
+        {
+          "q": 45
+        }
+      ]
+    }
+  ],
+  "host": {
+    "intro": "71 songs from the 90s. Somewhere, there's a mixtape with all of these on it.",
+    "level:2": "Two points each now. And if you had that mixtape, subscribe. There's a new quiz every day.",
+    "level:3": "50 down, 21 to go. Three points each now, and a little less time.",
+    "level:4": "Last seven. Five points each, for four seconds of song. No rewinding.",
+    "outro": "And stop the tape. That was the 90s. A perfect score was 152. So, what'd you get? Tell me in the comments. And tell me which one you knew every word to.",
+    "subscribe": "If you made it through all 71, you're my kind of people. Subscribe, and I'll see you in the next one.",
+    "mini:answer:0": "Man! I Feel Like a Woman!",
+    "mini:answer:1": "I Want It That Way.",
+    "mini:answer:2": "All Star.",
+    "mini:answer:3": "That's Barbie Girl.",
+    "mini:answer:4": "And I'll Be There for You. Did you get all five?",
+    "choices:answer:0": "B. Don't Speak.",
+    "choices:answer:1": "That's D, Semi-Charmed Life.",
+    "choices:answer:2": "A. Kiss from a Rose.",
+    "choices:answer:3": "It's C, Rhythm Is a Dancer.",
+    "choices:answer:4": "And B, Enjoy the Silence. How many did you get?",
+    "missing-letters:answer:0": "Basket Case.",
+    "missing-letters:answer:1": "That's Ironic.",
+    "missing-letters:answer:2": "Wannabe.",
+    "missing-letters:answer:3": "November Rain.",
+    "missing-letters:answer:4": "Macarena.",
+    "missing-letters:answer:5": "And Closing Time. Did you get all six?"
+  },
+  "copy": {
+    "titles": [
+      "90s Song Quiz: 71 Hits, Easy to Impossible",
+      "Guess the 90s Song | 71 Hits from Easy to Impossible",
+      "Can You Name These 71 Songs from the 90s?"
+    ],
+    "title": "90s Song Quiz: 71 Hits, Easy to Impossible",
+    "description": "71 hits from the 90s, and a few seconds of each to name it. This is a long one, so get comfortable.\n\nIt starts with songs like You Oughta Know, Torn and All Star, and gets harder through four levels, with shorter clips and less time to think. Later levels are worth more points, and a perfect score is 152.",
+    "tags": [
+      "90s music quiz",
+      "guess the song",
+      "guess the 90s song",
+      "90s songs",
+      "90s hits",
+      "music quiz",
+      "name that tune",
+      "song quiz",
+      "90s quiz",
+      "throwback songs",
+      "90s pop",
+      "90s rock",
+      "nostalgia",
+      "quiz",
+      "trivia"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Guess the 90s song from one short clip #shorts",
+        "description": "Five 90s hits, a few seconds of each. How many can you name?\n#90s #musicquiz #guessthesong"
+      },
+      "choices": {
+        "title": "Which 90s song is this? A, B, C or D #shorts",
+        "description": "Five 90s songs, four choices each.\n#90s #musicquiz #quiz"
+      },
+      "missing-letters": {
+        "title": "Guess the 90s song with most letters missing #shorts",
+        "description": "Six 90s hits, and most of the letters are gone.\n#90s #wordgame #quiz"
+      }
+    },
+    "pinnedComment": "What did you score out of 152? And which one did you know every word to?"
+  },
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/87230996f62e8e33.wav",
+        "frames": 167,
+        "text": "71 songs from the 90s. Somewhere, there's a mixtape with all of these on it.",
+        "turn": 76,
+        "words": [
+          [
+            "71",
+            0
+          ],
+          [
+            "songs",
+            14
+          ],
+          [
+            "from",
+            34
+          ],
+          [
+            "the",
+            44
+          ],
+          [
+            "90s.",
+            47
+          ],
+          [
+            "Somewhere,",
+            76
+          ],
+          [
+            "there's",
+            103
+          ],
+          [
+            "a",
+            109
+          ],
+          [
+            "mixtape",
+            112
+          ],
+          [
+            "with",
+            126
+          ],
+          [
+            "all",
+            131
+          ],
+          [
+            "of",
+            143
+          ],
+          [
+            "these",
+            148
+          ],
+          [
+            "on",
+            153
+          ],
+          [
+            "it.",
+            160
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/08f6957d7aef8a4e.wav",
+        "frames": 165,
+        "text": "Two points each now. And if you had that mixtape, subscribe. There's a new quiz every day.",
+        "turn": 19,
+        "words": [
+          [
+            "Two",
+            0
+          ],
+          [
+            "points",
+            4
+          ],
+          [
+            "each",
+            13
+          ],
+          [
+            "now.",
+            19
+          ],
+          [
+            "And",
+            38
+          ],
+          [
+            "if",
+            42
+          ],
+          [
+            "you",
+            46
+          ],
+          [
+            "had",
+            49
+          ],
+          [
+            "that",
+            56
+          ],
+          [
+            "mixtape,",
+            62
+          ],
+          [
+            "subscribe.",
+            84
+          ],
+          [
+            "There's",
+            113
+          ],
+          [
+            "a",
+            119
+          ],
+          [
+            "new",
+            122
+          ],
+          [
+            "quiz",
+            126
+          ],
+          [
+            "every",
+            134
+          ],
+          [
+            "day.",
+            148
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/80efe8170d443b1c.wav",
+        "frames": 149,
+        "text": "50 down, 21 to go. Three points each now, and a little less time.",
+        "turn": 40,
+        "words": [
+          [
+            "50",
+            0
+          ],
+          [
+            "down,",
+            7
+          ],
+          [
+            "21",
+            28
+          ],
+          [
+            "to",
+            40
+          ],
+          [
+            "go.",
+            47
+          ],
+          [
+            "Three",
+            67
+          ],
+          [
+            "points",
+            74
+          ],
+          [
+            "each",
+            83
+          ],
+          [
+            "now,",
+            91
+          ],
+          [
+            "and",
+            101
+          ],
+          [
+            "a",
+            113
+          ],
+          [
+            "little",
+            118
+          ],
+          [
+            "less",
+            124
+          ],
+          [
+            "time.",
+            132
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/fa5fd115cad86af0.wav",
+        "frames": 156,
+        "text": "Last seven. Five points each, for four seconds of song. No rewinding.",
+        "turn": 38,
+        "words": [
+          [
+            "Last",
+            0
+          ],
+          [
+            "seven.",
+            9
+          ],
+          [
+            "Five",
+            38
+          ],
+          [
+            "points",
+            47
+          ],
+          [
+            "each,",
+            55
+          ],
+          [
+            "for",
+            65
+          ],
+          [
+            "four",
+            76
+          ],
+          [
+            "seconds",
+            86
+          ],
+          [
+            "of",
+            95
+          ],
+          [
+            "song.",
+            101
+          ],
+          [
+            "No",
+            121
+          ],
+          [
+            "rewinding.",
+            131
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/eade1fa5cb0de03d.wav",
+        "frames": 120,
+        "text": "You Oughta Know. And no, she's never said who it's about.",
+        "turn": 35,
+        "words": [
+          [
+            "You",
+            0
+          ],
+          [
+            "Oughta",
+            6
+          ],
+          [
+            "Know.",
+            16
+          ],
+          [
+            "And",
+            35
+          ],
+          [
+            "no,",
+            50
+          ],
+          [
+            "she's",
+            70
+          ],
+          [
+            "never",
+            79
+          ],
+          [
+            "said",
+            87
+          ],
+          [
+            "who",
+            97
+          ],
+          [
+            "it's",
+            102
+          ],
+          [
+            "about.",
+            107
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/21d5bad3ecfecaa2.wav",
+        "frames": 129,
+        "text": "Torn. Somebody else had already put it out. In Danish.",
+        "turn": 23,
+        "words": [
+          [
+            "Torn.",
+            0
+          ],
+          [
+            "Somebody",
+            23
+          ],
+          [
+            "else",
+            40
+          ],
+          [
+            "had",
+            49
+          ],
+          [
+            "already",
+            56
+          ],
+          [
+            "put",
+            68
+          ],
+          [
+            "it",
+            76
+          ],
+          [
+            "out.",
+            79
+          ],
+          [
+            "In",
+            100
+          ],
+          [
+            "Danish.",
+            107
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/16764c1f01478320.wav",
+        "frames": 241,
+        "text": "Man! I Feel Like a Woman! The video's a nod to Addicted to Love. Except this time, the blank-eyed models are guys.",
+        "turn": 26,
+        "words": [
+          [
+            "Man!",
+            0
+          ],
+          [
+            "I",
+            26
+          ],
+          [
+            "Feel",
+            30
+          ],
+          [
+            "Like",
+            38
+          ],
+          [
+            "a",
+            44
+          ],
+          [
+            "Woman!",
+            48
+          ],
+          [
+            "The",
+            80
+          ],
+          [
+            "video's",
+            84
+          ],
+          [
+            "a",
+            93
+          ],
+          [
+            "nod",
+            99
+          ],
+          [
+            "to",
+            103
+          ],
+          [
+            "Addicted",
+            112
+          ],
+          [
+            "to",
+            122
+          ],
+          [
+            "Love.",
+            130
+          ],
+          [
+            "Except",
+            148
+          ],
+          [
+            "this",
+            158
+          ],
+          [
+            "time,",
+            167
+          ],
+          [
+            "the",
+            184
+          ],
+          [
+            "blank-eyed",
+            186
+          ],
+          [
+            "models",
+            200
+          ],
+          [
+            "are",
+            212
+          ],
+          [
+            "guys.",
+            219
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/3e35fbef1e6a2085.wav",
+        "frames": 180,
+        "text": "All Star. The label heard the album and said, we need more singles. So, they went and wrote that.",
+        "turn": 31,
+        "words": [
+          [
+            "All",
+            0
+          ],
+          [
+            "Star.",
+            6
+          ],
+          [
+            "The",
+            31
+          ],
+          [
+            "label",
+            37
+          ],
+          [
+            "heard",
+            44
+          ],
+          [
+            "the",
+            52
+          ],
+          [
+            "album",
+            56
+          ],
+          [
+            "and",
+            65
+          ],
+          [
+            "said,",
+            70
+          ],
+          [
+            "we",
+            86
+          ],
+          [
+            "need",
+            92
+          ],
+          [
+            "more",
+            98
+          ],
+          [
+            "singles.",
+            104
+          ],
+          [
+            "So,",
+            133
+          ],
+          [
+            "they",
+            142
+          ],
+          [
+            "went",
+            153
+          ],
+          [
+            "and",
+            158
+          ],
+          [
+            "wrote",
+            162
+          ],
+          [
+            "that.",
+            167
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/57f7067e09c7aacb.wav",
+        "frames": 36,
+        "text": "Semi-Charmed Life.",
+        "words": [
+          [
+            "Semi-Charmed",
+            0
+          ],
+          [
+            "Life.",
+            22
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/2e214907160f139d.wav",
+        "frames": 170,
+        "text": "I Don't Want to Miss a Thing. The songwriter was picturing Celine Dion. She got Aerosmith.",
+        "turn": 57,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Don't",
+            5
+          ],
+          [
+            "Want",
+            17
+          ],
+          [
+            "to",
+            20
+          ],
+          [
+            "Miss",
+            23
+          ],
+          [
+            "a",
+            27
+          ],
+          [
+            "Thing.",
+            31
+          ],
+          [
+            "The",
+            57
+          ],
+          [
+            "songwriter",
+            61
+          ],
+          [
+            "was",
+            76
+          ],
+          [
+            "picturing",
+            82
+          ],
+          [
+            "Celine",
+            95
+          ],
+          [
+            "Dion.",
+            104
+          ],
+          [
+            "She",
+            133
+          ],
+          [
+            "got",
+            139
+          ],
+          [
+            "Aerosmith.",
+            145
+          ]
+        ]
+      },
+      "aside:6": {
+        "src": "ep/voice/fdc9a7fd1a706f11.wav",
+        "frames": 29,
+        "text": "Give it a second.",
+        "words": [
+          [
+            "Give",
+            0
+          ],
+          [
+            "it",
+            7
+          ],
+          [
+            "a",
+            10
+          ],
+          [
+            "second.",
+            13
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/2b070d9593311c13.wav",
+        "frames": 156,
+        "text": "November Rain. The whole thing's almost nine minutes long. You got six seconds.",
+        "turn": 42,
+        "words": [
+          [
+            "November",
+            0
+          ],
+          [
+            "Rain.",
+            11
+          ],
+          [
+            "The",
+            42
+          ],
+          [
+            "whole",
+            46
+          ],
+          [
+            "thing's",
+            51
+          ],
+          [
+            "almost",
+            61
+          ],
+          [
+            "nine",
+            67
+          ],
+          [
+            "minutes",
+            80
+          ],
+          [
+            "long.",
+            89
+          ],
+          [
+            "You",
+            113
+          ],
+          [
+            "got",
+            118
+          ],
+          [
+            "six",
+            122
+          ],
+          [
+            "seconds.",
+            132
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/cfcaf3fe9b2d03e3.wav",
+        "frames": 114,
+        "text": "Iris. They wrote that one for a movie, City of Angels.",
+        "turn": 26,
+        "words": [
+          [
+            "Iris.",
+            0
+          ],
+          [
+            "They",
+            26
+          ],
+          [
+            "wrote",
+            34
+          ],
+          [
+            "that",
+            40
+          ],
+          [
+            "one",
+            44
+          ],
+          [
+            "for",
+            49
+          ],
+          [
+            "a",
+            56
+          ],
+          [
+            "movie,",
+            59
+          ],
+          [
+            "City",
+            80
+          ],
+          [
+            "of",
+            89
+          ],
+          [
+            "Angels.",
+            94
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/def180ad1dea10d1.wav",
+        "frames": 131,
+        "text": "Ironic. And people still argue about whether any of it actually is.",
+        "turn": 27,
+        "words": [
+          [
+            "Ironic.",
+            0
+          ],
+          [
+            "And",
+            27
+          ],
+          [
+            "people",
+            38
+          ],
+          [
+            "still",
+            45
+          ],
+          [
+            "argue",
+            57
+          ],
+          [
+            "about",
+            69
+          ],
+          [
+            "whether",
+            77
+          ],
+          [
+            "any",
+            85
+          ],
+          [
+            "of",
+            95
+          ],
+          [
+            "it",
+            100
+          ],
+          [
+            "actually",
+            103
+          ],
+          [
+            "is.",
+            113
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/fd73d7e0885b9010.wav",
+        "frames": 260,
+        "text": "Baby One More Time. Her very first single, and it went to number one in over 20 countries. So, no pressure on the second one.",
+        "turn": 54,
+        "words": [
+          [
+            "Baby",
+            0
+          ],
+          [
+            "One",
+            10
+          ],
+          [
+            "More",
+            21
+          ],
+          [
+            "Time.",
+            27
+          ],
+          [
+            "Her",
+            54
+          ],
+          [
+            "very",
+            59
+          ],
+          [
+            "first",
+            71
+          ],
+          [
+            "single,",
+            82
+          ],
+          [
+            "and",
+            104
+          ],
+          [
+            "it",
+            107
+          ],
+          [
+            "went",
+            109
+          ],
+          [
+            "to",
+            112
+          ],
+          [
+            "number",
+            117
+          ],
+          [
+            "one",
+            125
+          ],
+          [
+            "in",
+            136
+          ],
+          [
+            "over",
+            142
+          ],
+          [
+            "20",
+            149
+          ],
+          [
+            "countries.",
+            164
+          ],
+          [
+            "So,",
+            193
+          ],
+          [
+            "no",
+            204
+          ],
+          [
+            "pressure",
+            220
+          ],
+          [
+            "on",
+            229
+          ],
+          [
+            "the",
+            236
+          ],
+          [
+            "second",
+            239
+          ],
+          [
+            "one.",
+            246
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/afa7768a78a2210b.wav",
+        "frames": 228,
+        "text": "Barbie Girl. The people who make Barbie took them to court over it. And then, 25 years later, they used it in the movie.",
+        "turn": 35,
+        "words": [
+          [
+            "Barbie",
+            0
+          ],
+          [
+            "Girl.",
+            10
+          ],
+          [
+            "The",
+            35
+          ],
+          [
+            "people",
+            40
+          ],
+          [
+            "who",
+            47
+          ],
+          [
+            "make",
+            52
+          ],
+          [
+            "Barbie",
+            57
+          ],
+          [
+            "took",
+            70
+          ],
+          [
+            "them",
+            79
+          ],
+          [
+            "to",
+            85
+          ],
+          [
+            "court",
+            88
+          ],
+          [
+            "over",
+            99
+          ],
+          [
+            "it.",
+            107
+          ],
+          [
+            "And",
+            127
+          ],
+          [
+            "then,",
+            130
+          ],
+          [
+            "25",
+            147
+          ],
+          [
+            "years",
+            158
+          ],
+          [
+            "later,",
+            167
+          ],
+          [
+            "they",
+            187
+          ],
+          [
+            "used",
+            190
+          ],
+          [
+            "it",
+            200
+          ],
+          [
+            "in",
+            205
+          ],
+          [
+            "the",
+            208
+          ],
+          [
+            "movie.",
+            211
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/96af82d28abc0954.wav",
+        "frames": 166,
+        "text": "Basket Case. They shot the video in an abandoned mental institution. A real one.",
+        "turn": 40,
+        "words": [
+          [
+            "Basket",
+            0
+          ],
+          [
+            "Case.",
+            11
+          ],
+          [
+            "They",
+            40
+          ],
+          [
+            "shot",
+            46
+          ],
+          [
+            "the",
+            53
+          ],
+          [
+            "video",
+            57
+          ],
+          [
+            "in",
+            67
+          ],
+          [
+            "an",
+            73
+          ],
+          [
+            "abandoned",
+            77
+          ],
+          [
+            "mental",
+            89
+          ],
+          [
+            "institution.",
+            103
+          ],
+          [
+            "A",
+            136
+          ],
+          [
+            "real",
+            140
+          ],
+          [
+            "one.",
+            149
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/278814dfca3e3be6.wav",
+        "frames": 193,
+        "text": "Wind of Change. The singer wrote it after they'd visited the Soviet Union. And there's a version in Russian.",
+        "turn": 45,
+        "words": [
+          [
+            "Wind",
+            0
+          ],
+          [
+            "of",
+            9
+          ],
+          [
+            "Change.",
+            13
+          ],
+          [
+            "The",
+            45
+          ],
+          [
+            "singer",
+            49
+          ],
+          [
+            "wrote",
+            56
+          ],
+          [
+            "it",
+            66
+          ],
+          [
+            "after",
+            70
+          ],
+          [
+            "they'd",
+            79
+          ],
+          [
+            "visited",
+            84
+          ],
+          [
+            "the",
+            94
+          ],
+          [
+            "Soviet",
+            101
+          ],
+          [
+            "Union.",
+            111
+          ],
+          [
+            "And",
+            140
+          ],
+          [
+            "there's",
+            149
+          ],
+          [
+            "a",
+            160
+          ],
+          [
+            "version",
+            162
+          ],
+          [
+            "in",
+            169
+          ],
+          [
+            "Russian.",
+            176
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/a8ab15af6e1d8c7d.wav",
+        "frames": 38,
+        "text": "Black Hole Sun.",
+        "words": [
+          [
+            "Black",
+            0
+          ],
+          [
+            "Hole",
+            8
+          ],
+          [
+            "Sun.",
+            17
+          ]
+        ]
+      },
+      "aside:14": {
+        "src": "ep/voice/d04d7306e44dbe6a.wav",
+        "frames": 32,
+        "text": "You know where to clap.",
+        "words": [
+          [
+            "You",
+            0
+          ],
+          [
+            "know",
+            6
+          ],
+          [
+            "where",
+            10
+          ],
+          [
+            "to",
+            16
+          ],
+          [
+            "clap.",
+            19
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/2f2563dac4c28d39.wav",
+        "frames": 209,
+        "text": "I'll Be There for You. The Friends song, yes. They'd asked R.E.M. for one first, and R.E.M. said no.",
+        "turn": 23,
+        "words": [
+          [
+            "I'll",
+            0
+          ],
+          [
+            "Be",
+            6
+          ],
+          [
+            "There",
+            10
+          ],
+          [
+            "for",
+            17
+          ],
+          [
+            "You.",
+            23
+          ],
+          [
+            "The",
+            41
+          ],
+          [
+            "Friends",
+            46
+          ],
+          [
+            "song,",
+            54
+          ],
+          [
+            "yes.",
+            74
+          ],
+          [
+            "They'd",
+            100
+          ],
+          [
+            "asked",
+            108
+          ],
+          [
+            "R.E.M.",
+            114
+          ],
+          [
+            "for",
+            126
+          ],
+          [
+            "one",
+            135
+          ],
+          [
+            "first,",
+            140
+          ],
+          [
+            "and",
+            162
+          ],
+          [
+            "R.E.M.",
+            167
+          ],
+          [
+            "said",
+            180
+          ],
+          [
+            "no.",
+            191
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/e0a6404b26f82303.wav",
+        "frames": 197,
+        "text": "Kiss from a Rose. It came out, and then a Batman movie picked it up, and that's what got it to number one.",
+        "turn": 44,
+        "words": [
+          [
+            "Kiss",
+            0
+          ],
+          [
+            "from",
+            5
+          ],
+          [
+            "a",
+            13
+          ],
+          [
+            "Rose.",
+            17
+          ],
+          [
+            "It",
+            44
+          ],
+          [
+            "came",
+            48
+          ],
+          [
+            "out,",
+            55
+          ],
+          [
+            "and",
+            62
+          ],
+          [
+            "then",
+            77
+          ],
+          [
+            "a",
+            85
+          ],
+          [
+            "Batman",
+            88
+          ],
+          [
+            "movie",
+            98
+          ],
+          [
+            "picked",
+            109
+          ],
+          [
+            "it",
+            117
+          ],
+          [
+            "up,",
+            122
+          ],
+          [
+            "and",
+            135
+          ],
+          [
+            "that's",
+            142
+          ],
+          [
+            "what",
+            154
+          ],
+          [
+            "got",
+            158
+          ],
+          [
+            "it",
+            163
+          ],
+          [
+            "to",
+            167
+          ],
+          [
+            "number",
+            170
+          ],
+          [
+            "one.",
+            176
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/2a1c21868d4634d1.wav",
+        "frames": 161,
+        "text": "Achy Breaky Heart. If you've ever been dragged into a line dance, that's the one to blame.",
+        "turn": 46,
+        "words": [
+          [
+            "Achy",
+            0
+          ],
+          [
+            "Breaky",
+            10
+          ],
+          [
+            "Heart.",
+            20
+          ],
+          [
+            "If",
+            46
+          ],
+          [
+            "you've",
+            52
+          ],
+          [
+            "ever",
+            58
+          ],
+          [
+            "been",
+            67
+          ],
+          [
+            "dragged",
+            73
+          ],
+          [
+            "into",
+            82
+          ],
+          [
+            "a",
+            89
+          ],
+          [
+            "line",
+            95
+          ],
+          [
+            "dance,",
+            101
+          ],
+          [
+            "that's",
+            122
+          ],
+          [
+            "the",
+            134
+          ],
+          [
+            "one",
+            137
+          ],
+          [
+            "to",
+            141
+          ],
+          [
+            "blame.",
+            145
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/3314130aabace778.wav",
+        "frames": 75,
+        "text": "Wannabe. Everybody gets that one.",
+        "turn": 12,
+        "words": [
+          [
+            "Wannabe.",
+            0
+          ],
+          [
+            "Everybody",
+            33
+          ],
+          [
+            "gets",
+            44
+          ],
+          [
+            "that",
+            53
+          ],
+          [
+            "one.",
+            61
+          ]
+        ]
+      },
+      "aside:18": {
+        "src": "ep/voice/ed87fbe7ab7e66bc.wav",
+        "frames": 39,
+        "text": "Go on, sing it.",
+        "words": [
+          [
+            "Go",
+            0
+          ],
+          [
+            "on,",
+            6
+          ],
+          [
+            "sing",
+            22
+          ],
+          [
+            "it.",
+            29
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/ae539b82191c2d53.wav",
+        "frames": 204,
+        "text": "I Want It That Way. Number one in more than 25 countries. And in America, it stopped at six.",
+        "turn": 47,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Want",
+            5
+          ],
+          [
+            "It",
+            13
+          ],
+          [
+            "That",
+            17
+          ],
+          [
+            "Way.",
+            26
+          ],
+          [
+            "Number",
+            47
+          ],
+          [
+            "one",
+            56
+          ],
+          [
+            "in",
+            67
+          ],
+          [
+            "more",
+            73
+          ],
+          [
+            "than",
+            79
+          ],
+          [
+            "25",
+            83
+          ],
+          [
+            "countries.",
+            103
+          ],
+          [
+            "And",
+            136
+          ],
+          [
+            "in",
+            140
+          ],
+          [
+            "America,",
+            143
+          ],
+          [
+            "it",
+            167
+          ],
+          [
+            "stopped",
+            170
+          ],
+          [
+            "at",
+            178
+          ],
+          [
+            "six.",
+            183
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/f27c35c25979b5b2.wav",
+        "frames": 149,
+        "text": "Groove Is in the Heart. That was their first single. Imagine having to follow that.",
+        "turn": 46,
+        "words": [
+          [
+            "Groove",
+            0
+          ],
+          [
+            "Is",
+            13
+          ],
+          [
+            "in",
+            16
+          ],
+          [
+            "the",
+            19
+          ],
+          [
+            "Heart.",
+            22
+          ],
+          [
+            "That",
+            46
+          ],
+          [
+            "was",
+            51
+          ],
+          [
+            "their",
+            55
+          ],
+          [
+            "first",
+            59
+          ],
+          [
+            "single.",
+            66
+          ],
+          [
+            "Imagine",
+            94
+          ],
+          [
+            "having",
+            104
+          ],
+          [
+            "to",
+            114
+          ],
+          [
+            "follow",
+            119
+          ],
+          [
+            "that.",
+            128
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/eb0919704d17f069.wav",
+        "frames": 182,
+        "text": "Don't Look Back in Anger. That's Noel singing, not Liam. First time they'd done that on a single.",
+        "turn": 59,
+        "words": [
+          [
+            "Don't",
+            0
+          ],
+          [
+            "Look",
+            10
+          ],
+          [
+            "Back",
+            14
+          ],
+          [
+            "in",
+            22
+          ],
+          [
+            "Anger.",
+            27
+          ],
+          [
+            "That's",
+            59
+          ],
+          [
+            "Noel",
+            65
+          ],
+          [
+            "singing,",
+            73
+          ],
+          [
+            "not",
+            96
+          ],
+          [
+            "Liam.",
+            100
+          ],
+          [
+            "First",
+            126
+          ],
+          [
+            "time",
+            134
+          ],
+          [
+            "they'd",
+            142
+          ],
+          [
+            "done",
+            149
+          ],
+          [
+            "that",
+            154
+          ],
+          [
+            "on",
+            158
+          ],
+          [
+            "a",
+            162
+          ],
+          [
+            "single.",
+            165
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/01560a1346ffeaef.wav",
+        "frames": 239,
+        "text": "Bitter Sweet Symphony. For years, the royalties went to Mick Jagger and Keith Richards. They gave the song back in 2019.",
+        "turn": 53,
+        "words": [
+          [
+            "Bitter",
+            0
+          ],
+          [
+            "Sweet",
+            10
+          ],
+          [
+            "Symphony.",
+            19
+          ],
+          [
+            "For",
+            53
+          ],
+          [
+            "years,",
+            61
+          ],
+          [
+            "the",
+            84
+          ],
+          [
+            "royalties",
+            86
+          ],
+          [
+            "went",
+            100
+          ],
+          [
+            "to",
+            106
+          ],
+          [
+            "Mick",
+            110
+          ],
+          [
+            "Jagger",
+            117
+          ],
+          [
+            "and",
+            131
+          ],
+          [
+            "Keith",
+            136
+          ],
+          [
+            "Richards.",
+            143
+          ],
+          [
+            "They",
+            174
+          ],
+          [
+            "gave",
+            179
+          ],
+          [
+            "the",
+            183
+          ],
+          [
+            "song",
+            188
+          ],
+          [
+            "back",
+            194
+          ],
+          [
+            "in",
+            203
+          ],
+          [
+            "2019.",
+            210
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/19f167fc930ab6f5.wav",
+        "frames": 190,
+        "text": "Pretty Fly for a White Guy. Number one in ten countries. Number 53 in America.",
+        "turn": 33,
+        "words": [
+          [
+            "Pretty",
+            0
+          ],
+          [
+            "Fly",
+            6
+          ],
+          [
+            "for",
+            16
+          ],
+          [
+            "a",
+            23
+          ],
+          [
+            "White",
+            27
+          ],
+          [
+            "Guy.",
+            33
+          ],
+          [
+            "Number",
+            56
+          ],
+          [
+            "one",
+            66
+          ],
+          [
+            "in",
+            79
+          ],
+          [
+            "ten",
+            85
+          ],
+          [
+            "countries.",
+            96
+          ],
+          [
+            "Number",
+            126
+          ],
+          [
+            "53",
+            134
+          ],
+          [
+            "in",
+            149
+          ],
+          [
+            "America.",
+            167
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/10d0b88dabea6e96.wav",
+        "frames": 183,
+        "text": "Don't Speak. It's about Gwen's breakup, with a guy in the band. So, picture that tour bus.",
+        "turn": 38,
+        "words": [
+          [
+            "Don't",
+            0
+          ],
+          [
+            "Speak.",
+            12
+          ],
+          [
+            "It's",
+            38
+          ],
+          [
+            "about",
+            44
+          ],
+          [
+            "Gwen's",
+            49
+          ],
+          [
+            "breakup,",
+            62
+          ],
+          [
+            "with",
+            76
+          ],
+          [
+            "a",
+            89
+          ],
+          [
+            "guy",
+            92
+          ],
+          [
+            "in",
+            97
+          ],
+          [
+            "the",
+            101
+          ],
+          [
+            "band.",
+            103
+          ],
+          [
+            "So,",
+            126
+          ],
+          [
+            "picture",
+            133
+          ],
+          [
+            "that",
+            148
+          ],
+          [
+            "tour",
+            157
+          ],
+          [
+            "bus.",
+            165
+          ]
+        ]
+      },
+      "aside:24": {
+        "src": "ep/voice/253c3113791a9ec8.wav",
+        "frames": 30,
+        "text": "Arms out.",
+        "words": [
+          [
+            "Arms",
+            0
+          ],
+          [
+            "out.",
+            10
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/9e9388185121c120.wav",
+        "frames": 146,
+        "text": "Macarena. Fourteen weeks at number one. And you still know the dance.",
+        "turn": 30,
+        "words": [
+          [
+            "Macarena.",
+            0
+          ],
+          [
+            "Fourteen",
+            30
+          ],
+          [
+            "weeks",
+            44
+          ],
+          [
+            "at",
+            59
+          ],
+          [
+            "number",
+            66
+          ],
+          [
+            "one.",
+            73
+          ],
+          [
+            "And",
+            95
+          ],
+          [
+            "you",
+            102
+          ],
+          [
+            "still",
+            106
+          ],
+          [
+            "know",
+            117
+          ],
+          [
+            "the",
+            124
+          ],
+          [
+            "dance.",
+            127
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/ccd74687adacd500.wav",
+        "frames": 185,
+        "text": "The Power of Love. And that's a cover. Jennifer Rush had it first, in 1984.",
+        "turn": 53,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Power",
+            4
+          ],
+          [
+            "of",
+            17
+          ],
+          [
+            "Love.",
+            27
+          ],
+          [
+            "And",
+            53
+          ],
+          [
+            "that's",
+            63
+          ],
+          [
+            "a",
+            72
+          ],
+          [
+            "cover.",
+            74
+          ],
+          [
+            "Jennifer",
+            97
+          ],
+          [
+            "Rush",
+            107
+          ],
+          [
+            "had",
+            119
+          ],
+          [
+            "it",
+            127
+          ],
+          [
+            "first,",
+            129
+          ],
+          [
+            "in",
+            139
+          ],
+          [
+            "1984.",
+            152
+          ]
+        ]
+      },
+      "aside:26": {
+        "src": "ep/voice/ef89e40a8130753d.wav",
+        "frames": 44,
+        "text": "Think teen drama.",
+        "words": [
+          [
+            "Think",
+            0
+          ],
+          [
+            "teen",
+            7
+          ],
+          [
+            "drama.",
+            19
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/238175a87dd3a1c7.wav",
+        "frames": 153,
+        "text": "I Don't Want to Wait. Or, as most of us know it, the Dawson's Creek song.",
+        "turn": 49,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Don't",
+            4
+          ],
+          [
+            "Want",
+            14
+          ],
+          [
+            "to",
+            17
+          ],
+          [
+            "Wait.",
+            23
+          ],
+          [
+            "Or,",
+            49
+          ],
+          [
+            "as",
+            67
+          ],
+          [
+            "most",
+            74
+          ],
+          [
+            "of",
+            82
+          ],
+          [
+            "us",
+            87
+          ],
+          [
+            "know",
+            91
+          ],
+          [
+            "it,",
+            97
+          ],
+          [
+            "the",
+            112
+          ],
+          [
+            "Dawson's",
+            114
+          ],
+          [
+            "Creek",
+            128
+          ],
+          [
+            "song.",
+            134
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/a5680720136e8c5d.wav",
+        "frames": 38,
+        "text": "This Is How We Do It.",
+        "words": [
+          [
+            "This",
+            0
+          ],
+          [
+            "Is",
+            8
+          ],
+          [
+            "How",
+            13
+          ],
+          [
+            "We",
+            18
+          ],
+          [
+            "Do",
+            23
+          ],
+          [
+            "It.",
+            29
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/f28e4ef6f1641846.wav",
+        "frames": 179,
+        "text": "That's the one with only humming for a name. Weird Al did a parody of it, and the band got up and played it with him.",
+        "turn": 52,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "one",
+            13
+          ],
+          [
+            "with",
+            17
+          ],
+          [
+            "only",
+            23
+          ],
+          [
+            "humming",
+            30
+          ],
+          [
+            "for",
+            42
+          ],
+          [
+            "a",
+            52
+          ],
+          [
+            "name.",
+            55
+          ],
+          [
+            "Weird",
+            75
+          ],
+          [
+            "Al",
+            81
+          ],
+          [
+            "did",
+            88
+          ],
+          [
+            "a",
+            93
+          ],
+          [
+            "parody",
+            95
+          ],
+          [
+            "of",
+            105
+          ],
+          [
+            "it,",
+            113
+          ],
+          [
+            "and",
+            121
+          ],
+          [
+            "the",
+            127
+          ],
+          [
+            "band",
+            131
+          ],
+          [
+            "got",
+            138
+          ],
+          [
+            "up",
+            144
+          ],
+          [
+            "and",
+            149
+          ],
+          [
+            "played",
+            152
+          ],
+          [
+            "it",
+            160
+          ],
+          [
+            "with",
+            164
+          ],
+          [
+            "him.",
+            169
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/39d24e47e784ae30.wav",
+        "frames": 122,
+        "text": "Hold On. The biggest single of 1990, in America.",
+        "turn": 27,
+        "words": [
+          [
+            "Hold",
+            0
+          ],
+          [
+            "On.",
+            5
+          ],
+          [
+            "The",
+            27
+          ],
+          [
+            "biggest",
+            30
+          ],
+          [
+            "single",
+            40
+          ],
+          [
+            "of",
+            55
+          ],
+          [
+            "1990,",
+            61
+          ],
+          [
+            "in",
+            86
+          ],
+          [
+            "America.",
+            101
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/bb7499d8510dec30.wav",
+        "frames": 230,
+        "text": "Show Me Love. It first came out in 1990. Two years later, a Swedish producer remixed it, and off it went.",
+        "turn": 38,
+        "words": [
+          [
+            "Show",
+            0
+          ],
+          [
+            "Me",
+            7
+          ],
+          [
+            "Love.",
+            11
+          ],
+          [
+            "It",
+            38
+          ],
+          [
+            "first",
+            42
+          ],
+          [
+            "came",
+            49
+          ],
+          [
+            "out",
+            56
+          ],
+          [
+            "in",
+            62
+          ],
+          [
+            "1990.",
+            68
+          ],
+          [
+            "Two",
+            107
+          ],
+          [
+            "years",
+            113
+          ],
+          [
+            "later,",
+            119
+          ],
+          [
+            "a",
+            138
+          ],
+          [
+            "Swedish",
+            140
+          ],
+          [
+            "producer",
+            149
+          ],
+          [
+            "remixed",
+            164
+          ],
+          [
+            "it,",
+            182
+          ],
+          [
+            "and",
+            198
+          ],
+          [
+            "off",
+            202
+          ],
+          [
+            "it",
+            213
+          ],
+          [
+            "went.",
+            217
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/7a8fef4156b4f119.wav",
+        "frames": 153,
+        "text": "One of Us. Written by a guy from the Hooters. The band. Not the restaurant.",
+        "turn": 35,
+        "words": [
+          [
+            "One",
+            0
+          ],
+          [
+            "of",
+            7
+          ],
+          [
+            "Us.",
+            11
+          ],
+          [
+            "Written",
+            35
+          ],
+          [
+            "by",
+            42
+          ],
+          [
+            "a",
+            50
+          ],
+          [
+            "guy",
+            54
+          ],
+          [
+            "from",
+            59
+          ],
+          [
+            "the",
+            65
+          ],
+          [
+            "Hooters.",
+            70
+          ],
+          [
+            "The",
+            98
+          ],
+          [
+            "band.",
+            102
+          ],
+          [
+            "Not",
+            125
+          ],
+          [
+            "the",
+            133
+          ],
+          [
+            "restaurant.",
+            137
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/daa4ff3c626f68ad.wav",
+        "frames": 177,
+        "text": "The Humpty Dance. That's Humpty Hump on vocals. Who is just Shock G, being somebody else.",
+        "turn": 41,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Humpty",
+            5
+          ],
+          [
+            "Dance.",
+            17
+          ],
+          [
+            "That's",
+            41
+          ],
+          [
+            "Humpty",
+            50
+          ],
+          [
+            "Hump",
+            61
+          ],
+          [
+            "on",
+            70
+          ],
+          [
+            "vocals.",
+            74
+          ],
+          [
+            "Who",
+            96
+          ],
+          [
+            "is",
+            104
+          ],
+          [
+            "just",
+            108
+          ],
+          [
+            "Shock",
+            116
+          ],
+          [
+            "G,",
+            131
+          ],
+          [
+            "being",
+            134
+          ],
+          [
+            "somebody",
+            149
+          ],
+          [
+            "else.",
+            161
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/b93112296d3948c0.wav",
+        "frames": 46,
+        "text": "She's So High.",
+        "words": [
+          [
+            "She's",
+            0
+          ],
+          [
+            "So",
+            11
+          ],
+          [
+            "High.",
+            22
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/2f17183741fa2885.wav",
+        "frames": 168,
+        "text": "What's Up? If you said What's Going On, I'd give it to you. But it's What's Up.",
+        "turn": 34,
+        "words": [
+          [
+            "What's",
+            0
+          ],
+          [
+            "Up?",
+            10
+          ],
+          [
+            "If",
+            34
+          ],
+          [
+            "you",
+            38
+          ],
+          [
+            "said",
+            43
+          ],
+          [
+            "What's",
+            50
+          ],
+          [
+            "Going",
+            65
+          ],
+          [
+            "On,",
+            70
+          ],
+          [
+            "I'd",
+            89
+          ],
+          [
+            "give",
+            97
+          ],
+          [
+            "it",
+            100
+          ],
+          [
+            "to",
+            104
+          ],
+          [
+            "you.",
+            109
+          ],
+          [
+            "But",
+            124
+          ],
+          [
+            "it's",
+            133
+          ],
+          [
+            "What's",
+            146
+          ],
+          [
+            "Up.",
+            161
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/05ae358aff62c5f0.wav",
+        "frames": 200,
+        "text": "Missing. Not much happened with it, until Todd Terry made a remix. And then it was everywhere.",
+        "turn": 29,
+        "words": [
+          [
+            "Missing.",
+            0
+          ],
+          [
+            "Not",
+            29
+          ],
+          [
+            "much",
+            36
+          ],
+          [
+            "happened",
+            43
+          ],
+          [
+            "with",
+            52
+          ],
+          [
+            "it,",
+            59
+          ],
+          [
+            "until",
+            64
+          ],
+          [
+            "Todd",
+            79
+          ],
+          [
+            "Terry",
+            90
+          ],
+          [
+            "made",
+            101
+          ],
+          [
+            "a",
+            108
+          ],
+          [
+            "remix.",
+            111
+          ],
+          [
+            "And",
+            138
+          ],
+          [
+            "then",
+            145
+          ],
+          [
+            "it",
+            152
+          ],
+          [
+            "was",
+            165
+          ],
+          [
+            "everywhere.",
+            170
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/1489474e846be004.wav",
+        "frames": 189,
+        "text": "Stay. So, her neighbor heard it, and got it into a movie. Her neighbor was Ethan Hawke.",
+        "turn": 31,
+        "words": [
+          [
+            "Stay.",
+            0
+          ],
+          [
+            "So,",
+            31
+          ],
+          [
+            "her",
+            53
+          ],
+          [
+            "neighbor",
+            57
+          ],
+          [
+            "heard",
+            65
+          ],
+          [
+            "it,",
+            77
+          ],
+          [
+            "and",
+            83
+          ],
+          [
+            "got",
+            94
+          ],
+          [
+            "it",
+            101
+          ],
+          [
+            "into",
+            106
+          ],
+          [
+            "a",
+            112
+          ],
+          [
+            "movie.",
+            116
+          ],
+          [
+            "Her",
+            142
+          ],
+          [
+            "neighbor",
+            146
+          ],
+          [
+            "was",
+            152
+          ],
+          [
+            "Ethan",
+            160
+          ],
+          [
+            "Hawke.",
+            169
+          ]
+        ]
+      },
+      "answer:37": {
+        "src": "ep/voice/6ac71c1b884b4979.wav",
+        "frames": 83,
+        "text": "That's Come Undone. Duran Duran.",
+        "turn": 50,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Come",
+            14
+          ],
+          [
+            "Undone.",
+            22
+          ],
+          [
+            "Duran",
+            50
+          ],
+          [
+            "Duran.",
+            60
+          ]
+        ]
+      },
+      "answer:38": {
+        "src": "ep/voice/9ad760b138303d56.wav",
+        "frames": 186,
+        "text": "Rhythm Is a Dancer. The rapper heard it and said no thanks. And then he did the rap anyway.",
+        "turn": 56,
+        "words": [
+          [
+            "Rhythm",
+            0
+          ],
+          [
+            "Is",
+            12
+          ],
+          [
+            "a",
+            20
+          ],
+          [
+            "Dancer.",
+            23
+          ],
+          [
+            "The",
+            56
+          ],
+          [
+            "rapper",
+            59
+          ],
+          [
+            "heard",
+            67
+          ],
+          [
+            "it",
+            77
+          ],
+          [
+            "and",
+            81
+          ],
+          [
+            "said",
+            87
+          ],
+          [
+            "no",
+            102
+          ],
+          [
+            "thanks.",
+            110
+          ],
+          [
+            "And",
+            133
+          ],
+          [
+            "then",
+            139
+          ],
+          [
+            "he",
+            145
+          ],
+          [
+            "did",
+            152
+          ],
+          [
+            "the",
+            156
+          ],
+          [
+            "rap",
+            160
+          ],
+          [
+            "anyway.",
+            166
+          ]
+        ]
+      },
+      "answer:39": {
+        "src": "ep/voice/9432fed5bfdb1428.wav",
+        "frames": 183,
+        "text": "I'll Make Love to You. That one got 14 weeks at number one, too. Very different dance, though.",
+        "turn": 28,
+        "words": [
+          [
+            "I'll",
+            0
+          ],
+          [
+            "Make",
+            7
+          ],
+          [
+            "Love",
+            11
+          ],
+          [
+            "to",
+            21
+          ],
+          [
+            "You.",
+            28
+          ],
+          [
+            "That",
+            48
+          ],
+          [
+            "one",
+            56
+          ],
+          [
+            "got",
+            59
+          ],
+          [
+            "14",
+            65
+          ],
+          [
+            "weeks",
+            80
+          ],
+          [
+            "at",
+            89
+          ],
+          [
+            "number",
+            94
+          ],
+          [
+            "one,",
+            100
+          ],
+          [
+            "too.",
+            107
+          ],
+          [
+            "Very",
+            129
+          ],
+          [
+            "different",
+            142
+          ],
+          [
+            "dance,",
+            155
+          ],
+          [
+            "though.",
+            167
+          ]
+        ]
+      },
+      "answer:40": {
+        "src": "ep/voice/9cc4a9bb6ced78a3.wav",
+        "frames": 162,
+        "text": "Shiny Happy People. And the other voice on that is Kate, from the B-52s.",
+        "turn": 56,
+        "words": [
+          [
+            "Shiny",
+            0
+          ],
+          [
+            "Happy",
+            11
+          ],
+          [
+            "People.",
+            23
+          ],
+          [
+            "And",
+            56
+          ],
+          [
+            "the",
+            62
+          ],
+          [
+            "other",
+            67
+          ],
+          [
+            "voice",
+            74
+          ],
+          [
+            "on",
+            83
+          ],
+          [
+            "that",
+            89
+          ],
+          [
+            "is",
+            95
+          ],
+          [
+            "Kate,",
+            101
+          ],
+          [
+            "from",
+            110
+          ],
+          [
+            "the",
+            125
+          ],
+          [
+            "B-52s.",
+            128
+          ]
+        ]
+      },
+      "aside:41": {
+        "src": "ep/voice/9b6a23c340620964.wav",
+        "frames": 33,
+        "text": "It's from a movie.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "from",
+            7
+          ],
+          [
+            "a",
+            10
+          ],
+          [
+            "movie.",
+            14
+          ]
+        ]
+      },
+      "answer:41": {
+        "src": "ep/voice/c2d7ff33443b50f8.wav",
+        "frames": 184,
+        "text": "Streets of Philadelphia. That one song got Springsteen an Oscar, and four Grammys.",
+        "turn": 57,
+        "words": [
+          [
+            "Streets",
+            0
+          ],
+          [
+            "of",
+            15
+          ],
+          [
+            "Philadelphia.",
+            19
+          ],
+          [
+            "That",
+            57
+          ],
+          [
+            "one",
+            64
+          ],
+          [
+            "song",
+            73
+          ],
+          [
+            "got",
+            83
+          ],
+          [
+            "Springsteen",
+            92
+          ],
+          [
+            "an",
+            111
+          ],
+          [
+            "Oscar,",
+            113
+          ],
+          [
+            "and",
+            128
+          ],
+          [
+            "four",
+            146
+          ],
+          [
+            "Grammys.",
+            159
+          ]
+        ]
+      },
+      "answer:42": {
+        "src": "ep/voice/5523184582eb0474.wav",
+        "frames": 141,
+        "text": "How Bizarre. They were from New Zealand, and they made exactly one album.",
+        "turn": 38,
+        "words": [
+          [
+            "How",
+            0
+          ],
+          [
+            "Bizarre.",
+            7
+          ],
+          [
+            "They",
+            38
+          ],
+          [
+            "were",
+            43
+          ],
+          [
+            "from",
+            47
+          ],
+          [
+            "New",
+            52
+          ],
+          [
+            "Zealand,",
+            57
+          ],
+          [
+            "and",
+            70
+          ],
+          [
+            "they",
+            82
+          ],
+          [
+            "made",
+            85
+          ],
+          [
+            "exactly",
+            91
+          ],
+          [
+            "one",
+            106
+          ],
+          [
+            "album.",
+            121
+          ]
+        ]
+      },
+      "answer:43": {
+        "src": "ep/voice/e69b25e7e9c62ddd.wav",
+        "frames": 177,
+        "text": "Enjoy the Silence. It was written as a ballad, until somebody else in the band wanted to dance.",
+        "turn": 54,
+        "words": [
+          [
+            "Enjoy",
+            0
+          ],
+          [
+            "the",
+            11
+          ],
+          [
+            "Silence.",
+            19
+          ],
+          [
+            "It",
+            54
+          ],
+          [
+            "was",
+            58
+          ],
+          [
+            "written",
+            62
+          ],
+          [
+            "as",
+            70
+          ],
+          [
+            "a",
+            76
+          ],
+          [
+            "ballad,",
+            79
+          ],
+          [
+            "until",
+            94
+          ],
+          [
+            "somebody",
+            107
+          ],
+          [
+            "else",
+            121
+          ],
+          [
+            "in",
+            128
+          ],
+          [
+            "the",
+            133
+          ],
+          [
+            "band",
+            135
+          ],
+          [
+            "wanted",
+            142
+          ],
+          [
+            "to",
+            151
+          ],
+          [
+            "dance.",
+            156
+          ]
+        ]
+      },
+      "answer:44": {
+        "src": "ep/voice/e065b5049e23557d.wav",
+        "frames": 39,
+        "text": "Heart-Shaped Box.",
+        "words": [
+          [
+            "Heart-Shaped",
+            0
+          ],
+          [
+            "Box.",
+            14
+          ]
+        ]
+      },
+      "answer:45": {
+        "src": "ep/voice/ded0bf6364d3310d.wav",
+        "frames": 202,
+        "text": "Closing Time. It's about getting kicked out of a bar. And also, according to the drummer, about being born.",
+        "turn": 38,
+        "words": [
+          [
+            "Closing",
+            0
+          ],
+          [
+            "Time.",
+            8
+          ],
+          [
+            "It's",
+            38
+          ],
+          [
+            "about",
+            43
+          ],
+          [
+            "getting",
+            47
+          ],
+          [
+            "kicked",
+            55
+          ],
+          [
+            "out",
+            64
+          ],
+          [
+            "of",
+            69
+          ],
+          [
+            "a",
+            73
+          ],
+          [
+            "bar.",
+            74
+          ],
+          [
+            "And",
+            93
+          ],
+          [
+            "also,",
+            107
+          ],
+          [
+            "according",
+            129
+          ],
+          [
+            "to",
+            137
+          ],
+          [
+            "the",
+            145
+          ],
+          [
+            "drummer,",
+            147
+          ],
+          [
+            "about",
+            169
+          ],
+          [
+            "being",
+            175
+          ],
+          [
+            "born.",
+            183
+          ]
+        ]
+      },
+      "answer:46": {
+        "src": "ep/voice/6df9d9609ad94ef0.wav",
+        "frames": 227,
+        "text": "Breakfast at Tiffany's. And because of the title, radio stations kept having them on at breakfast time. At six in the morning.",
+        "turn": 50,
+        "words": [
+          [
+            "Breakfast",
+            0
+          ],
+          [
+            "at",
+            12
+          ],
+          [
+            "Tiffany's.",
+            21
+          ],
+          [
+            "And",
+            50
+          ],
+          [
+            "because",
+            59
+          ],
+          [
+            "of",
+            69
+          ],
+          [
+            "the",
+            73
+          ],
+          [
+            "title,",
+            77
+          ],
+          [
+            "radio",
+            98
+          ],
+          [
+            "stations",
+            107
+          ],
+          [
+            "kept",
+            119
+          ],
+          [
+            "having",
+            130
+          ],
+          [
+            "them",
+            142
+          ],
+          [
+            "on",
+            146
+          ],
+          [
+            "at",
+            152
+          ],
+          [
+            "breakfast",
+            155
+          ],
+          [
+            "time.",
+            164
+          ],
+          [
+            "At",
+            188
+          ],
+          [
+            "six",
+            196
+          ],
+          [
+            "in",
+            203
+          ],
+          [
+            "the",
+            208
+          ],
+          [
+            "morning.",
+            211
+          ]
+        ]
+      },
+      "answer:47": {
+        "src": "ep/voice/d501703f1235e58f.wav",
+        "frames": 63,
+        "text": "Bon Jovi. Always.",
+        "turn": 37,
+        "words": [
+          [
+            "Bon",
+            0
+          ],
+          [
+            "Jovi.",
+            8
+          ],
+          [
+            "Always.",
+            37
+          ]
+        ]
+      },
+      "answer:48": {
+        "src": "ep/voice/12f0af60aa7787d1.wav",
+        "frames": 165,
+        "text": "Your Woman. And that trumpet in it? That's from a record made in 1932.",
+        "turn": 43,
+        "words": [
+          [
+            "Your",
+            0
+          ],
+          [
+            "Woman.",
+            8
+          ],
+          [
+            "And",
+            43
+          ],
+          [
+            "that",
+            48
+          ],
+          [
+            "trumpet",
+            52
+          ],
+          [
+            "in",
+            64
+          ],
+          [
+            "it?",
+            70
+          ],
+          [
+            "That's",
+            85
+          ],
+          [
+            "from",
+            95
+          ],
+          [
+            "a",
+            98
+          ],
+          [
+            "record",
+            102
+          ],
+          [
+            "made",
+            109
+          ],
+          [
+            "in",
+            117
+          ],
+          [
+            "1932.",
+            124
+          ]
+        ]
+      },
+      "aside:49": {
+        "src": "ep/voice/18f967cba4091bfa.wav",
+        "frames": 33,
+        "text": "Check your calendar.",
+        "words": [
+          [
+            "Check",
+            0
+          ],
+          [
+            "your",
+            6
+          ],
+          [
+            "calendar.",
+            11
+          ]
+        ]
+      },
+      "answer:49": {
+        "src": "ep/voice/c05ca25a2f6f6afe.wav",
+        "frames": 189,
+        "text": "Friday I'm in Love. Robert Smith called it naive, and happy. And he meant that nicely.",
+        "turn": 53,
+        "words": [
+          [
+            "Friday",
+            0
+          ],
+          [
+            "I'm",
+            9
+          ],
+          [
+            "in",
+            22
+          ],
+          [
+            "Love.",
+            25
+          ],
+          [
+            "Robert",
+            53
+          ],
+          [
+            "Smith",
+            63
+          ],
+          [
+            "called",
+            72
+          ],
+          [
+            "it",
+            83
+          ],
+          [
+            "naive,",
+            88
+          ],
+          [
+            "and",
+            103
+          ],
+          [
+            "happy.",
+            121
+          ],
+          [
+            "And",
+            150
+          ],
+          [
+            "he",
+            154
+          ],
+          [
+            "meant",
+            157
+          ],
+          [
+            "that",
+            163
+          ],
+          [
+            "nicely.",
+            168
+          ]
+        ]
+      },
+      "answer:50": {
+        "src": "ep/voice/4aaa60719bd97a6d.wav",
+        "frames": 132,
+        "text": "Only Wanna Be with You. Post Malone did a cover of it. For Pokémon.",
+        "turn": 29,
+        "words": [
+          [
+            "Only",
+            0
+          ],
+          [
+            "Wanna",
+            8
+          ],
+          [
+            "Be",
+            19
+          ],
+          [
+            "with",
+            22
+          ],
+          [
+            "You.",
+            29
+          ],
+          [
+            "Post",
+            50
+          ],
+          [
+            "Malone",
+            56
+          ],
+          [
+            "did",
+            68
+          ],
+          [
+            "a",
+            73
+          ],
+          [
+            "cover",
+            76
+          ],
+          [
+            "of",
+            83
+          ],
+          [
+            "it.",
+            89
+          ],
+          [
+            "For",
+            105
+          ],
+          [
+            "Pokémon.",
+            109
+          ]
+        ]
+      },
+      "answer:51": {
+        "src": "ep/voice/7130dd71d1a82c31.wav",
+        "frames": 138,
+        "text": "No Rain. If you're thinking of the Bee Girl, yes, that's the video.",
+        "turn": 35,
+        "words": [
+          [
+            "No",
+            0
+          ],
+          [
+            "Rain.",
+            7
+          ],
+          [
+            "If",
+            35
+          ],
+          [
+            "you're",
+            40
+          ],
+          [
+            "thinking",
+            44
+          ],
+          [
+            "of",
+            50
+          ],
+          [
+            "the",
+            56
+          ],
+          [
+            "Bee",
+            60
+          ],
+          [
+            "Girl,",
+            68
+          ],
+          [
+            "yes,",
+            88
+          ],
+          [
+            "that's",
+            109
+          ],
+          [
+            "the",
+            118
+          ],
+          [
+            "video.",
+            121
+          ]
+        ]
+      },
+      "answer:52": {
+        "src": "ep/voice/4975444d29d54da6.wav",
+        "frames": 125,
+        "text": "{Tha|The} Crossroads. They made that for Eazy-E, who'd been their mentor.",
+        "turn": 37,
+        "words": [
+          [
+            "Tha",
+            0
+          ],
+          [
+            "Crossroads.",
+            4
+          ],
+          [
+            "They",
+            37
+          ],
+          [
+            "made",
+            46
+          ],
+          [
+            "that",
+            52
+          ],
+          [
+            "for",
+            56
+          ],
+          [
+            "Eazy-E,",
+            63
+          ],
+          [
+            "who'd",
+            91
+          ],
+          [
+            "been",
+            97
+          ],
+          [
+            "their",
+            101
+          ],
+          [
+            "mentor.",
+            106
+          ]
+        ]
+      },
+      "answer:53": {
+        "src": "ep/voice/4e890f5002a48d60.wav",
+        "frames": 83,
+        "text": "I'll Stand by You. That's the Pretenders.",
+        "turn": 46,
+        "words": [
+          [
+            "I'll",
+            0
+          ],
+          [
+            "Stand",
+            6
+          ],
+          [
+            "by",
+            14
+          ],
+          [
+            "You.",
+            24
+          ],
+          [
+            "That's",
+            46
+          ],
+          [
+            "the",
+            55
+          ],
+          [
+            "Pretenders.",
+            58
+          ]
+        ]
+      },
+      "answer:54": {
+        "src": "ep/voice/8661d0fff640edd2.wav",
+        "frames": 171,
+        "text": "If You Had My Love. She was an actress with a first single. Five weeks at number one.",
+        "turn": 52,
+        "words": [
+          [
+            "If",
+            0
+          ],
+          [
+            "You",
+            6
+          ],
+          [
+            "Had",
+            12
+          ],
+          [
+            "My",
+            20
+          ],
+          [
+            "Love.",
+            26
+          ],
+          [
+            "She",
+            52
+          ],
+          [
+            "was",
+            62
+          ],
+          [
+            "an",
+            67
+          ],
+          [
+            "actress",
+            70
+          ],
+          [
+            "with",
+            80
+          ],
+          [
+            "a",
+            89
+          ],
+          [
+            "first",
+            91
+          ],
+          [
+            "single.",
+            100
+          ],
+          [
+            "Five",
+            127
+          ],
+          [
+            "weeks",
+            134
+          ],
+          [
+            "at",
+            142
+          ],
+          [
+            "number",
+            149
+          ],
+          [
+            "one.",
+            156
+          ]
+        ]
+      },
+      "answer:55": {
+        "src": "ep/voice/c52ae0eb603617ee.wav",
+        "frames": 134,
+        "text": "Men in Black. He starred in the movie, and then he rapped over the credits.",
+        "turn": 37,
+        "words": [
+          [
+            "Men",
+            0
+          ],
+          [
+            "in",
+            7
+          ],
+          [
+            "Black.",
+            11
+          ],
+          [
+            "He",
+            37
+          ],
+          [
+            "starred",
+            44
+          ],
+          [
+            "in",
+            52
+          ],
+          [
+            "the",
+            56
+          ],
+          [
+            "movie,",
+            59
+          ],
+          [
+            "and",
+            68
+          ],
+          [
+            "then",
+            83
+          ],
+          [
+            "he",
+            89
+          ],
+          [
+            "rapped",
+            95
+          ],
+          [
+            "over",
+            103
+          ],
+          [
+            "the",
+            110
+          ],
+          [
+            "credits.",
+            114
+          ]
+        ]
+      },
+      "answer:56": {
+        "src": "ep/voice/b86eeb767ef9d063.wav",
+        "frames": 143,
+        "text": "It Ain't Over 'til It's Over. Which is a Yogi Berra line. He just sang it.",
+        "turn": 38,
+        "words": [
+          [
+            "It",
+            0
+          ],
+          [
+            "Ain't",
+            4
+          ],
+          [
+            "Over",
+            13
+          ],
+          [
+            "'til",
+            19
+          ],
+          [
+            "It's",
+            30
+          ],
+          [
+            "Over.",
+            38
+          ],
+          [
+            "Which",
+            62
+          ],
+          [
+            "is",
+            68
+          ],
+          [
+            "a",
+            72
+          ],
+          [
+            "Yogi",
+            75
+          ],
+          [
+            "Berra",
+            86
+          ],
+          [
+            "line.",
+            97
+          ],
+          [
+            "He",
+            118
+          ],
+          [
+            "just",
+            122
+          ],
+          [
+            "sang",
+            127
+          ],
+          [
+            "it.",
+            134
+          ]
+        ]
+      },
+      "answer:57": {
+        "src": "ep/voice/6dea0d55c6533d22.wav",
+        "frames": 119,
+        "text": "Back for Good. Number one in 31 countries.",
+        "turn": 40,
+        "words": [
+          [
+            "Back",
+            0
+          ],
+          [
+            "for",
+            9
+          ],
+          [
+            "Good.",
+            16
+          ],
+          [
+            "Number",
+            40
+          ],
+          [
+            "one",
+            52
+          ],
+          [
+            "in",
+            64
+          ],
+          [
+            "31",
+            71
+          ],
+          [
+            "countries.",
+            89
+          ]
+        ]
+      },
+      "answer:58": {
+        "src": "ep/voice/e4ae8c1481bdabb5.wav",
+        "frames": 33,
+        "text": "Ray of Light.",
+        "words": [
+          [
+            "Ray",
+            0
+          ],
+          [
+            "of",
+            8
+          ],
+          [
+            "Light.",
+            15
+          ]
+        ]
+      },
+      "aside:59": {
+        "src": "ep/voice/749077b8ae467633.wav",
+        "frames": 37,
+        "text": "You've met this band.",
+        "words": [
+          [
+            "You've",
+            0
+          ],
+          [
+            "met",
+            8
+          ],
+          [
+            "this",
+            14
+          ],
+          [
+            "band.",
+            20
+          ]
+        ]
+      },
+      "answer:59": {
+        "src": "ep/voice/5668dfc19e9dd18b.wav",
+        "frames": 84,
+        "text": "Slide. The Goo Goo Dolls, again.",
+        "turn": 12,
+        "words": [
+          [
+            "Slide.",
+            0
+          ],
+          [
+            "The",
+            12
+          ],
+          [
+            "Goo",
+            36
+          ],
+          [
+            "Goo",
+            41
+          ],
+          [
+            "Dolls,",
+            47
+          ],
+          [
+            "again.",
+            62
+          ]
+        ]
+      },
+      "answer:60": {
+        "src": "ep/voice/9a1c0c44acdaa1ec.wav",
+        "frames": 152,
+        "text": "C'est la Vie. No girl group that young had ever had a number one in the UK.",
+        "turn": 37,
+        "words": [
+          [
+            "C'est",
+            0
+          ],
+          [
+            "la",
+            9
+          ],
+          [
+            "Vie.",
+            13
+          ],
+          [
+            "No",
+            37
+          ],
+          [
+            "girl",
+            46
+          ],
+          [
+            "group",
+            53
+          ],
+          [
+            "that",
+            62
+          ],
+          [
+            "young",
+            70
+          ],
+          [
+            "had",
+            80
+          ],
+          [
+            "ever",
+            88
+          ],
+          [
+            "had",
+            101
+          ],
+          [
+            "a",
+            107
+          ],
+          [
+            "number",
+            110
+          ],
+          [
+            "one",
+            116
+          ],
+          [
+            "in",
+            124
+          ],
+          [
+            "the",
+            128
+          ],
+          [
+            "UK.",
+            130
+          ]
+        ]
+      },
+      "answer:61": {
+        "src": "ep/voice/f017a943adf8a584.wav",
+        "frames": 202,
+        "text": "Always Be My Baby. By that point, it was her eleventh number one. She'd stopped counting, probably.",
+        "turn": 52,
+        "words": [
+          [
+            "Always",
+            0
+          ],
+          [
+            "Be",
+            11
+          ],
+          [
+            "My",
+            20
+          ],
+          [
+            "Baby.",
+            26
+          ],
+          [
+            "By",
+            52
+          ],
+          [
+            "that",
+            59
+          ],
+          [
+            "point,",
+            64
+          ],
+          [
+            "it",
+            79
+          ],
+          [
+            "was",
+            83
+          ],
+          [
+            "her",
+            88
+          ],
+          [
+            "eleventh",
+            92
+          ],
+          [
+            "number",
+            111
+          ],
+          [
+            "one.",
+            119
+          ],
+          [
+            "She'd",
+            143
+          ],
+          [
+            "stopped",
+            151
+          ],
+          [
+            "counting,",
+            157
+          ],
+          [
+            "probably.",
+            178
+          ]
+        ]
+      },
+      "answer:62": {
+        "src": "ep/voice/957a0a5839271560.wav",
+        "frames": 174,
+        "text": "Come Out and Play. If you said Keep 'Em Separated, take the points. That's the subtitle.",
+        "turn": 46,
+        "words": [
+          [
+            "Come",
+            0
+          ],
+          [
+            "Out",
+            5
+          ],
+          [
+            "and",
+            12
+          ],
+          [
+            "Play.",
+            18
+          ],
+          [
+            "If",
+            46
+          ],
+          [
+            "you",
+            51
+          ],
+          [
+            "said",
+            55
+          ],
+          [
+            "Keep",
+            64
+          ],
+          [
+            "'Em",
+            76
+          ],
+          [
+            "Separated,",
+            79
+          ],
+          [
+            "take",
+            107
+          ],
+          [
+            "the",
+            112
+          ],
+          [
+            "points.",
+            116
+          ],
+          [
+            "That's",
+            138
+          ],
+          [
+            "the",
+            147
+          ],
+          [
+            "subtitle.",
+            150
+          ]
+        ]
+      },
+      "answer:63": {
+        "src": "ep/voice/141e563cec137d03.wav",
+        "frames": 141,
+        "text": "Learn to Fly. No hidden meaning. Dave Grohl wanted to be a pilot.",
+        "turn": 47,
+        "words": [
+          [
+            "Learn",
+            0
+          ],
+          [
+            "to",
+            7
+          ],
+          [
+            "Fly.",
+            14
+          ],
+          [
+            "No",
+            47
+          ],
+          [
+            "hidden",
+            54
+          ],
+          [
+            "meaning.",
+            61
+          ],
+          [
+            "Dave",
+            89
+          ],
+          [
+            "Grohl",
+            94
+          ],
+          [
+            "wanted",
+            105
+          ],
+          [
+            "to",
+            112
+          ],
+          [
+            "be",
+            118
+          ],
+          [
+            "a",
+            122
+          ],
+          [
+            "pilot.",
+            124
+          ]
+        ]
+      },
+      "answer:64": {
+        "src": "ep/voice/fcd9db255fc555a5.wav",
+        "frames": 73,
+        "text": "Save Tonight. Eagle-Eye Cherry.",
+        "turn": 38,
+        "words": [
+          [
+            "Save",
+            0
+          ],
+          [
+            "Tonight.",
+            9
+          ],
+          [
+            "Eagle-Eye",
+            38
+          ],
+          [
+            "Cherry.",
+            53
+          ]
+        ]
+      },
+      "answer:65": {
+        "src": "ep/voice/f424e50379761636.wav",
+        "frames": 178,
+        "text": "Steal My Sunshine. That's a brother and sister. And when they wrote it, they weren't speaking to each other.",
+        "turn": 48,
+        "words": [
+          [
+            "Steal",
+            0
+          ],
+          [
+            "My",
+            9
+          ],
+          [
+            "Sunshine.",
+            16
+          ],
+          [
+            "That's",
+            48
+          ],
+          [
+            "a",
+            58
+          ],
+          [
+            "brother",
+            60
+          ],
+          [
+            "and",
+            65
+          ],
+          [
+            "sister.",
+            71
+          ],
+          [
+            "And",
+            96
+          ],
+          [
+            "when",
+            101
+          ],
+          [
+            "they",
+            105
+          ],
+          [
+            "wrote",
+            109
+          ],
+          [
+            "it,",
+            116
+          ],
+          [
+            "they",
+            128
+          ],
+          [
+            "weren't",
+            134
+          ],
+          [
+            "speaking",
+            142
+          ],
+          [
+            "to",
+            151
+          ],
+          [
+            "each",
+            158
+          ],
+          [
+            "other.",
+            163
+          ]
+        ]
+      },
+      "answer:66": {
+        "src": "ep/voice/817ddda5a954ec3d.wav",
+        "frames": 205,
+        "text": "You Are Not Alone. It was the first song ever to start at number one in America, instead of climbing up there.",
+        "turn": 54,
+        "words": [
+          [
+            "You",
+            0
+          ],
+          [
+            "Are",
+            8
+          ],
+          [
+            "Not",
+            15
+          ],
+          [
+            "Alone.",
+            25
+          ],
+          [
+            "It",
+            54
+          ],
+          [
+            "was",
+            59
+          ],
+          [
+            "the",
+            63
+          ],
+          [
+            "first",
+            67
+          ],
+          [
+            "song",
+            76
+          ],
+          [
+            "ever",
+            86
+          ],
+          [
+            "to",
+            100
+          ],
+          [
+            "start",
+            106
+          ],
+          [
+            "at",
+            113
+          ],
+          [
+            "number",
+            117
+          ],
+          [
+            "one",
+            126
+          ],
+          [
+            "in",
+            137
+          ],
+          [
+            "America,",
+            140
+          ],
+          [
+            "instead",
+            163
+          ],
+          [
+            "of",
+            170
+          ],
+          [
+            "climbing",
+            175
+          ],
+          [
+            "up",
+            184
+          ],
+          [
+            "there.",
+            193
+          ]
+        ]
+      },
+      "answer:67": {
+        "src": "ep/voice/685c7a9a8167f76d.wav",
+        "frames": 222,
+        "text": "Truly Madly Deeply. The first version was called Magical Kisses. I think we can all agree on that change.",
+        "turn": 71,
+        "words": [
+          [
+            "Truly",
+            0
+          ],
+          [
+            "Madly",
+            13
+          ],
+          [
+            "Deeply.",
+            36
+          ],
+          [
+            "The",
+            71
+          ],
+          [
+            "first",
+            74
+          ],
+          [
+            "version",
+            83
+          ],
+          [
+            "was",
+            94
+          ],
+          [
+            "called",
+            98
+          ],
+          [
+            "Magical",
+            107
+          ],
+          [
+            "Kisses.",
+            125
+          ],
+          [
+            "I",
+            157
+          ],
+          [
+            "think",
+            162
+          ],
+          [
+            "we",
+            167
+          ],
+          [
+            "can",
+            172
+          ],
+          [
+            "all",
+            176
+          ],
+          [
+            "agree",
+            185
+          ],
+          [
+            "on",
+            193
+          ],
+          [
+            "that",
+            199
+          ],
+          [
+            "change.",
+            205
+          ]
+        ]
+      },
+      "answer:68": {
+        "src": "ep/voice/eb0625610a936353.wav",
+        "frames": 159,
+        "text": "To Be with You. It was the very last song on the album. And it went to number one.",
+        "turn": 39,
+        "words": [
+          [
+            "To",
+            0
+          ],
+          [
+            "Be",
+            5
+          ],
+          [
+            "with",
+            11
+          ],
+          [
+            "You.",
+            19
+          ],
+          [
+            "It",
+            39
+          ],
+          [
+            "was",
+            44
+          ],
+          [
+            "the",
+            49
+          ],
+          [
+            "very",
+            53
+          ],
+          [
+            "last",
+            65
+          ],
+          [
+            "song",
+            77
+          ],
+          [
+            "on",
+            89
+          ],
+          [
+            "the",
+            94
+          ],
+          [
+            "album.",
+            98
+          ],
+          [
+            "And",
+            115
+          ],
+          [
+            "it",
+            122
+          ],
+          [
+            "went",
+            125
+          ],
+          [
+            "to",
+            128
+          ],
+          [
+            "number",
+            133
+          ],
+          [
+            "one.",
+            139
+          ]
+        ]
+      },
+      "answer:69": {
+        "src": "ep/voice/f3e09c3d1fac6eb3.wav",
+        "frames": 68,
+        "text": "Don't Let Go. En Vogue.",
+        "turn": 39,
+        "words": [
+          [
+            "Don't",
+            0
+          ],
+          [
+            "Let",
+            11
+          ],
+          [
+            "Go.",
+            15
+          ],
+          [
+            "En",
+            32
+          ],
+          [
+            "Vogue.",
+            49
+          ]
+        ]
+      },
+      "answer:70": {
+        "src": "ep/voice/51f72e9e535b3aaf.wav",
+        "frames": 158,
+        "text": "And I Want You Back. Germany got that one more than a year before America did.",
+        "turn": 60,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "I",
+            11
+          ],
+          [
+            "Want",
+            22
+          ],
+          [
+            "You",
+            28
+          ],
+          [
+            "Back.",
+            34
+          ],
+          [
+            "Germany",
+            60
+          ],
+          [
+            "got",
+            71
+          ],
+          [
+            "that",
+            79
+          ],
+          [
+            "one",
+            86
+          ],
+          [
+            "more",
+            91
+          ],
+          [
+            "than",
+            101
+          ],
+          [
+            "a",
+            106
+          ],
+          [
+            "year",
+            110
+          ],
+          [
+            "before",
+            121
+          ],
+          [
+            "America",
+            130
+          ],
+          [
+            "did.",
+            143
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/efc2d04d230716a2.wav",
+        "frames": 348,
+        "text": "And stop the tape. That was the 90s. A perfect score was 152. So, what'd you get? Tell me in the comments. And tell me which one you knew every word to.",
+        "turn": 55,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "stop",
+            11
+          ],
+          [
+            "the",
+            23
+          ],
+          [
+            "tape.",
+            29
+          ],
+          [
+            "That",
+            55
+          ],
+          [
+            "was",
+            63
+          ],
+          [
+            "the",
+            70
+          ],
+          [
+            "90s.",
+            73
+          ],
+          [
+            "A",
+            101
+          ],
+          [
+            "perfect",
+            105
+          ],
+          [
+            "score",
+            114
+          ],
+          [
+            "was",
+            125
+          ],
+          [
+            "152.",
+            134
+          ],
+          [
+            "So,",
+            186
+          ],
+          [
+            "what'd",
+            196
+          ],
+          [
+            "you",
+            212
+          ],
+          [
+            "get?",
+            213
+          ],
+          [
+            "Tell",
+            236
+          ],
+          [
+            "me",
+            239
+          ],
+          [
+            "in",
+            243
+          ],
+          [
+            "the",
+            245
+          ],
+          [
+            "comments.",
+            248
+          ],
+          [
+            "And",
+            277
+          ],
+          [
+            "tell",
+            280
+          ],
+          [
+            "me",
+            285
+          ],
+          [
+            "which",
+            289
+          ],
+          [
+            "one",
+            295
+          ],
+          [
+            "you",
+            301
+          ],
+          [
+            "knew",
+            305
+          ],
+          [
+            "every",
+            310
+          ],
+          [
+            "word",
+            325
+          ],
+          [
+            "to.",
+            334
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/bd7f26ec1b7fe364.wav",
+        "frames": 174,
+        "text": "If you made it through all 71, you're my kind of people. Subscribe, and I'll see you in the next one.",
+        "turn": 81,
+        "words": [
+          [
+            "If",
+            0
+          ],
+          [
+            "you",
+            5
+          ],
+          [
+            "made",
+            8
+          ],
+          [
+            "it",
+            13
+          ],
+          [
+            "through",
+            16
+          ],
+          [
+            "all",
+            22
+          ],
+          [
+            "71,",
+            31
+          ],
+          [
+            "you're",
+            61
+          ],
+          [
+            "my",
+            68
+          ],
+          [
+            "kind",
+            74
+          ],
+          [
+            "of",
+            81
+          ],
+          [
+            "people.",
+            85
+          ],
+          [
+            "Subscribe,",
+            106
+          ],
+          [
+            "and",
+            131
+          ],
+          [
+            "I'll",
+            136
+          ],
+          [
+            "see",
+            140
+          ],
+          [
+            "you",
+            145
+          ],
+          [
+            "in",
+            149
+          ],
+          [
+            "the",
+            152
+          ],
+          [
+            "next",
+            154
+          ],
+          [
+            "one.",
+            160
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/6355a4c385324925.wav",
+        "frames": 94,
+        "text": "Guess the 90s song. You've got six seconds.",
+        "turn": 50,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "90s",
+            15
+          ],
+          [
+            "song.",
+            30
+          ],
+          [
+            "You've",
+            50
+          ],
+          [
+            "got",
+            57
+          ],
+          [
+            "six",
+            61
+          ],
+          [
+            "seconds.",
+            71
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/3ef8062e23727bfd.wav",
+        "frames": 68,
+        "text": "Man! I Feel Like a Woman!",
+        "turn": 26,
+        "words": [
+          [
+            "Man!",
+            0
+          ],
+          [
+            "I",
+            26
+          ],
+          [
+            "Feel",
+            30
+          ],
+          [
+            "Like",
+            37
+          ],
+          [
+            "a",
+            43
+          ],
+          [
+            "Woman!",
+            47
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/d8073e5f51adddbe.wav",
+        "frames": 38,
+        "text": "I Want It That Way.",
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Want",
+            5
+          ],
+          [
+            "It",
+            11
+          ],
+          [
+            "That",
+            16
+          ],
+          [
+            "Way.",
+            23
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/ab496c0545a3710c.wav",
+        "frames": 26,
+        "text": "All Star.",
+        "words": [
+          [
+            "All",
+            0
+          ],
+          [
+            "Star.",
+            7
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/58f330f5ef614714.wav",
+        "frames": 37,
+        "text": "That's Barbie Girl.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Barbie",
+            10
+          ],
+          [
+            "Girl.",
+            19
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/035107b5ffe322fe.wav",
+        "frames": 93,
+        "text": "And I'll Be There for You. Did you get all five?",
+        "turn": 39,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "I'll",
+            11
+          ],
+          [
+            "Be",
+            23
+          ],
+          [
+            "There",
+            26
+          ],
+          [
+            "for",
+            33
+          ],
+          [
+            "You.",
+            39
+          ],
+          [
+            "Did",
+            58
+          ],
+          [
+            "you",
+            66
+          ],
+          [
+            "get",
+            70
+          ],
+          [
+            "all",
+            74
+          ],
+          [
+            "five?",
+            78
+          ]
+        ]
+      },
+      "choices:hook": {
+        "src": "ep/voice/eab2ffd3441ae71b.wav",
+        "frames": 123,
+        "text": "Guess the 90s song. A, B, C, or D?",
+        "turn": 34,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            7
+          ],
+          [
+            "90s",
+            13
+          ],
+          [
+            "song.",
+            27
+          ],
+          [
+            "A,",
+            34
+          ],
+          [
+            "B,",
+            65
+          ],
+          [
+            "C,",
+            84
+          ],
+          [
+            "or",
+            106
+          ],
+          [
+            "D?",
+            108
+          ]
+        ]
+      },
+      "choices:answer:0": {
+        "src": "ep/voice/5a483213596cbe64.wav",
+        "frames": 51,
+        "text": "B. Don't Speak.",
+        "turn": 23,
+        "words": [
+          [
+            "B.",
+            0
+          ],
+          [
+            "Don't",
+            23
+          ],
+          [
+            "Speak.",
+            34
+          ]
+        ]
+      },
+      "choices:answer:1": {
+        "src": "ep/voice/07385b8dae8ae695.wav",
+        "frames": 66,
+        "text": "That's D, Semi-Charmed Life.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "D,",
+            10
+          ],
+          [
+            "Semi-Charmed",
+            26
+          ],
+          [
+            "Life.",
+            53
+          ]
+        ]
+      },
+      "choices:answer:2": {
+        "src": "ep/voice/63f4748b0271158b.wav",
+        "frames": 61,
+        "text": "A. Kiss from a Rose.",
+        "turn": 23,
+        "words": [
+          [
+            "A.",
+            0
+          ],
+          [
+            "Kiss",
+            23
+          ],
+          [
+            "from",
+            31
+          ],
+          [
+            "a",
+            38
+          ],
+          [
+            "Rose.",
+            43
+          ]
+        ]
+      },
+      "choices:answer:3": {
+        "src": "ep/voice/bd8bb42e821676e7.wav",
+        "frames": 71,
+        "text": "It's C, Rhythm Is a Dancer.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "C,",
+            9
+          ],
+          [
+            "Rhythm",
+            26
+          ],
+          [
+            "Is",
+            40
+          ],
+          [
+            "a",
+            48
+          ],
+          [
+            "Dancer.",
+            51
+          ]
+        ]
+      },
+      "choices:answer:4": {
+        "src": "ep/voice/1e12e8fa72bdb9a0.wav",
+        "frames": 115,
+        "text": "And B, Enjoy the Silence. How many did you get?",
+        "turn": 80,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "B,",
+            5
+          ],
+          [
+            "Enjoy",
+            43
+          ],
+          [
+            "the",
+            43
+          ],
+          [
+            "Silence.",
+            49
+          ],
+          [
+            "How",
+            80
+          ],
+          [
+            "many",
+            89
+          ],
+          [
+            "did",
+            94
+          ],
+          [
+            "you",
+            100
+          ],
+          [
+            "get?",
+            103
+          ]
+        ]
+      },
+      "missing-letters:hook": {
+        "src": "ep/voice/394db015532ff858.wav",
+        "frames": 89,
+        "text": "Guess the song. Most of the letters are missing.",
+        "turn": 40,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "song.",
+            16
+          ],
+          [
+            "Most",
+            40
+          ],
+          [
+            "of",
+            49
+          ],
+          [
+            "the",
+            54
+          ],
+          [
+            "letters",
+            58
+          ],
+          [
+            "are",
+            64
+          ],
+          [
+            "missing.",
+            73
+          ]
+        ]
+      },
+      "missing-letters:answer:0": {
+        "src": "ep/voice/fa1dcd54c2309615.wav",
+        "frames": 35,
+        "text": "Basket Case.",
+        "words": [
+          [
+            "Basket",
+            0
+          ],
+          [
+            "Case.",
+            12
+          ]
+        ]
+      },
+      "missing-letters:answer:1": {
+        "src": "ep/voice/a89270abd562c691.wav",
+        "frames": 33,
+        "text": "That's Ironic.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Ironic.",
+            10
+          ]
+        ]
+      },
+      "missing-letters:answer:2": {
+        "src": "ep/voice/304cda2c73c69f72.wav",
+        "frames": 24,
+        "text": "Wannabe.",
+        "words": [
+          [
+            "Wannabe.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:3": {
+        "src": "ep/voice/eac42864a1a7f301.wav",
+        "frames": 35,
+        "text": "November Rain.",
+        "words": [
+          [
+            "November",
+            0
+          ],
+          [
+            "Rain.",
+            12
+          ]
+        ]
+      },
+      "missing-letters:answer:4": {
+        "src": "ep/voice/4fb9d07be54147a8.wav",
+        "frames": 26,
+        "text": "Macarena.",
+        "words": [
+          [
+            "Macarena.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:5": {
+        "src": "ep/voice/c9d306f88f06e192.wav",
+        "frames": 91,
+        "text": "And Closing Time. Did you get all six?",
+        "turn": 53,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Closing",
+            11
+          ],
+          [
+            "Time.",
+            26
+          ],
+          [
+            "Did",
+            53
+          ],
+          [
+            "you",
+            61
+          ],
+          [
+            "get",
+            65
+          ],
+          [
+            "all",
+            70
+          ],
+          [
+            "six?",
+            73
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 0,
+  "score": [
+    "long",
+    "short-mini",
+    "short-choices",
+    "short-missing-letters"
+  ],
+  "scoreBy": "eleven-music"
+}

@@ -1,0 +1,54 @@
+{
+  "long": {
+    "id": "eI221IDvML8",
+    "url": "https://youtu.be/eI221IDvML8",
+    "uploadedAt": "2026-12-21T16:56:07.100Z",
+    "privacy": "private",
+    "publishAt": "2026-12-23T16:00:00.000Z",
+    "processed": true,
+    "thumbnail": "out/thumb.png",
+    "playlists": [
+      "Blurred Picture Quizzes",
+      "Movie and TV Quizzes"
+    ],
+    "comment": "Ugzy2Uay5d2piELrVbV4AaABAg"
+  },
+  "shorts": {
+    "mini": {
+      "id": "Y1w9Hnf8WMs",
+      "url": "https://youtube.com/shorts/Y1w9Hnf8WMs",
+      "uploadedAt": "2026-12-21T16:56:14.941Z",
+      "privacy": "private",
+      "publishAt": "2026-12-23T16:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-mini.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "choices": {
+      "id": "Daugai_M2ic",
+      "url": "https://youtube.com/shorts/Daugai_M2ic",
+      "uploadedAt": "2026-12-21T16:56:22.119Z",
+      "privacy": "private",
+      "publishAt": "2026-12-23T20:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-choices.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "missing-letters": {
+      "id": "rj9poyNxWKE",
+      "url": "https://youtube.com/shorts/rj9poyNxWKE",
+      "uploadedAt": "2026-12-21T16:56:28.359Z",
+      "privacy": "private",
+      "publishAt": "2026-12-24T00:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-missing-letters.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    }
+  }
+}

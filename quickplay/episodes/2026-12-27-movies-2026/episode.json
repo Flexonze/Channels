@@ -1,0 +1,5071 @@
+{
+  "id": "2026-12-27-movies-2026",
+  "date": "2026-12-27",
+  "format": "movies-2026",
+  "mode": "higher-lower",
+  "style": "neon",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the 2026",
+    "highlight": "movie"
+  },
+  "noun": "movies of 2026",
+  "prompt": [
+    "which",
+    "movie*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 14,
+      "seconds": 6
+    },
+    {
+      "key": "medium",
+      "count": 14,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 8,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 4,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "disclosure-day",
+      "answer": "Disclosure Day",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/disclosure-day-6.jpg",
+          "ep/frames/disclosure-day-4.jpg",
+          "ep/frames/disclosure-day-2.jpg"
+        ],
+        "ref": "disclosure-day"
+      },
+      "year": 2026,
+      "value": 579275,
+      "fact": "Steven Spielberg directed it, and it's about proving that aliens exist.",
+      "factSource": "https://en.wikipedia.org/wiki/Disclosure_Day",
+      "line": "Disclosure Day. It's Spielberg, and it's aliens. Of course people looked it up.",
+      "aside": "It's all Wikipedia visits.",
+      "rival": {
+        "id": "minions-monsters",
+        "answer": "Minions & Monsters",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/minions-monsters-2.jpg",
+            "ep/frames/minions-monsters-1.jpg",
+            "ep/frames/minions-monsters-0.jpg"
+          ],
+          "ref": "minions-monsters"
+        },
+        "value": 179094
+      }
+    },
+    {
+      "id": "obsession",
+      "answer": "Obsession",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/obsession-2.jpg",
+          "ep/frames/obsession-0.jpg",
+          "ep/frames/obsession-1.jpg"
+        ],
+        "ref": "obsession"
+      },
+      "year": 2026,
+      "value": 1570546,
+      "fact": "It was shot on a budget of 750,000 dollars.",
+      "factSource": "https://en.wikipedia.org/wiki/Obsession_(2025_film)",
+      "line": "Obsession. They made that for 750,000 dollars. And it's not even close.",
+      "rival": {
+        "id": "the-drama",
+        "answer": "The Drama",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/the-drama-5.jpg",
+            "ep/frames/the-drama-3.jpg",
+            "ep/frames/the-drama-0.jpg"
+          ],
+          "ref": "the-drama"
+        },
+        "value": 434148
+      }
+    },
+    {
+      "id": "the-cat-in-the-hat",
+      "answer": "The Cat in the Hat",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/the-cat-in-the-hat-1.jpg",
+          "ep/frames/the-cat-in-the-hat-0.jpg",
+          "ep/frames/the-cat-in-the-hat-0.jpg"
+        ],
+        "ref": "the-cat-in-the-hat"
+      },
+      "year": 2026,
+      "value": 577042,
+      "fact": "Bill Hader is the voice of the Cat.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Cat_in_the_Hat_(2026_film)",
+      "line": "The Cat in the Hat. That's Bill Hader doing the voice, by the way.",
+      "rival": {
+        "id": "mutiny",
+        "answer": "Mutiny",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/mutiny-2.jpg",
+            "ep/frames/mutiny-0.jpg",
+            "ep/frames/mutiny-1.jpg"
+          ],
+          "ref": "mutiny"
+        },
+        "value": 153243
+      }
+    },
+    {
+      "id": "primetime",
+      "answer": "Primetime",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/primetime-2.jpg",
+          "ep/frames/primetime-1.jpg",
+          "ep/frames/primetime-0.jpg"
+        ],
+        "ref": "primetime"
+      },
+      "year": 2026,
+      "value": 1190649,
+      "fact": "Robert Pattinson plays the TV host Chris Hansen in it.",
+      "factSource": "https://en.wikipedia.org/wiki/Primetime_(film)",
+      "line": "Primetime. That's the one with Robert Pattinson as a TV host. More than a million visits.",
+      "rival": {
+        "id": "michael",
+        "answer": "Michael",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/michael-0.jpg",
+            "ep/frames/michael-3.jpg",
+            "ep/frames/michael-5.jpg"
+          ],
+          "ref": "michael"
+        },
+        "value": 371307
+      }
+    },
+    {
+      "id": "wildwood",
+      "answer": "Wildwood",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/wildwood-6.jpg",
+          "ep/frames/wildwood-4.jpg",
+          "ep/frames/wildwood-2.jpg"
+        ],
+        "ref": "wildwood"
+      },
+      "year": 2026,
+      "value": 2164246,
+      "fact": "It's a stop-motion film, made by the studio Laika.",
+      "factSource": "https://en.wikipedia.org/wiki/Wildwood_(film)",
+      "line": "Wildwood. The whole thing is stop-motion. And it just flattened Supergirl.",
+      "rival": {
+        "id": "supergirl",
+        "answer": "Supergirl",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/supergirl-5.jpg",
+            "ep/frames/supergirl-3.jpg",
+            "ep/frames/supergirl-0.jpg"
+          ],
+          "ref": "supergirl"
+        },
+        "value": 270908
+      }
+    },
+    {
+      "id": "street-fighter",
+      "answer": "Street Fighter",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/street-fighter-0.jpg",
+          "ep/frames/street-fighter-3.jpg",
+          "ep/frames/street-fighter-5.jpg"
+        ],
+        "ref": "street-fighter"
+      },
+      "year": 2026,
+      "value": 1203721,
+      "fact": "50 Cent and Jason Momoa are both in the cast.",
+      "factSource": "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)",
+      "line": "Street Fighter. 50 Cent's in it, Jason Momoa's in it. The sheep had no chance.",
+      "rival": {
+        "id": "the-sheep-detectives",
+        "answer": "The Sheep Detectives",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/the-sheep-detectives-2.jpg",
+            "ep/frames/the-sheep-detectives-1.jpg",
+            "ep/frames/the-sheep-detectives-0.jpg"
+          ],
+          "ref": "the-sheep-detectives"
+        },
+        "value": 264366
+      }
+    },
+    {
+      "id": "the-hunger-games-sunrise-on-the-reaping",
+      "answer": "The Hunger Games: Sunrise on the Reaping",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/the-hunger-games-sunrise-on-the-reaping-2.jpg",
+          "ep/frames/the-hunger-games-sunrise-on-the-reaping-1.jpg",
+          "ep/frames/the-hunger-games-sunrise-on-the-reaping-0.jpg"
+        ],
+        "ref": "the-hunger-games-sunrise-on-the-reaping"
+      },
+      "year": 2026,
+      "value": 3246584,
+      "line": "The Hunger Games. This one's all about Haymitch, and it got three million visits.",
+      "rival": {
+        "id": "forgotten-island",
+        "answer": "Forgotten Island",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/forgotten-island-2.jpg",
+            "ep/frames/forgotten-island-1.jpg",
+            "ep/frames/forgotten-island-0.jpg"
+          ],
+          "ref": "forgotten-island"
+        },
+        "value": 395829
+      }
+    },
+    {
+      "id": "i-play-rocky",
+      "answer": "I Play Rocky",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/i-play-rocky-2.jpg",
+          "ep/frames/i-play-rocky-1.jpg",
+          "ep/frames/i-play-rocky-1.jpg"
+        ],
+        "ref": "i-play-rocky"
+      },
+      "year": 2026,
+      "value": 1184082,
+      "fact": "It's about Sylvester Stallone's battle to star in his own script, Rocky.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Play_Rocky",
+      "line": "I Play Rocky. It's a movie about how Stallone got to make a movie. And it wins.",
+      "rival": {
+        "id": "the-death-of-robin-hood",
+        "answer": "The Death of Robin Hood",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/the-death-of-robin-hood-2.jpg",
+            "ep/frames/the-death-of-robin-hood-1.jpg",
+            "ep/frames/the-death-of-robin-hood-0.jpg"
+          ],
+          "ref": "the-death-of-robin-hood"
+        },
+        "value": 285749
+      }
+    },
+    {
+      "id": "the-end-of-oak-street",
+      "answer": "The End of Oak Street",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/the-end-of-oak-street-0.jpg",
+          "ep/frames/the-end-of-oak-street-1.jpg",
+          "ep/frames/the-end-of-oak-street-2.jpg"
+        ],
+        "ref": "the-end-of-oak-street"
+      },
+      "year": 2026,
+      "value": 864874,
+      "fact": "A neighborhood gets moved from 1982 into the age of dinosaurs.",
+      "factSource": "https://en.wikipedia.org/wiki/The_End_of_Oak_Street",
+      "line": "The End of Oak Street. A neighborhood from 1982 wakes up with dinosaurs.",
+      "rival": {
+        "id": "28-years-later-the-bone-temple",
+        "answer": "28 Years Later: The Bone Temple",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/28-years-later-the-bone-temple-5.jpg",
+            "ep/frames/28-years-later-the-bone-temple-3.jpg",
+            "ep/frames/28-years-later-the-bone-temple-0.jpg"
+          ],
+          "ref": "28-years-later-the-bone-temple"
+        },
+        "value": 227711
+      }
+    },
+    {
+      "id": "dune-part-three",
+      "answer": "Dune: Part Three",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/dune-part-three-5.jpg",
+          "ep/frames/dune-part-three-3.jpg",
+          "ep/frames/dune-part-three-0.jpg"
+        ],
+        "ref": "dune-part-three"
+      },
+      "year": 2026,
+      "value": 2979088,
+      "line": "Dune: Part Three. Sorry, Sense and Sensibility. It was never going to be you.",
+      "rival": {
+        "id": "sense-and-sensibility",
+        "answer": "Sense and Sensibility",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/sense-and-sensibility-2.jpg",
+            "ep/frames/sense-and-sensibility-1.jpg",
+            "ep/frames/sense-and-sensibility-0.jpg"
+          ],
+          "ref": "sense-and-sensibility"
+        },
+        "value": 449987
+      }
+    },
+    {
+      "id": "avengers-doomsday",
+      "answer": "Avengers: Doomsday",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/avengers-doomsday-6.jpg",
+          "ep/frames/avengers-doomsday-2.jpg",
+          "ep/frames/avengers-doomsday-4.jpg"
+        ],
+        "ref": "avengers-doomsday"
+      },
+      "year": 2026,
+      "value": 11045166,
+      "line": "Avengers: Doomsday. Eleven million visits. That's the biggest number in this whole quiz.",
+      "aside": "Ooh. That's a real fight.",
+      "rival": {
+        "id": "spider-man-brand-new-day",
+        "answer": "Spider-Man: Brand New Day",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/spider-man-brand-new-day-6.jpg",
+            "ep/frames/spider-man-brand-new-day-2.jpg",
+            "ep/frames/spider-man-brand-new-day-4.jpg"
+          ],
+          "ref": "spider-man-brand-new-day"
+        },
+        "value": 1795935
+      }
+    },
+    {
+      "id": "the-invite",
+      "answer": "The Invite",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/the-invite-5.jpg",
+          "ep/frames/the-invite-3.jpg",
+          "ep/frames/the-invite-0.jpg"
+        ],
+        "ref": "the-invite"
+      },
+      "year": 2026,
+      "value": 766061,
+      "fact": "Olivia Wilde directed it, and she stars in it too.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Invite",
+      "line": "The Invite. Olivia Wilde directed it, she's in it, and she just beat Mario.",
+      "rival": {
+        "id": "the-super-mario-galaxy-movie",
+        "answer": "The Super Mario Galaxy Movie",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/the-super-mario-galaxy-movie-5.jpg",
+            "ep/frames/the-super-mario-galaxy-movie-3.jpg",
+            "ep/frames/the-super-mario-galaxy-movie-0.jpg"
+          ],
+          "ref": "the-super-mario-galaxy-movie"
+        },
+        "value": 223503
+      }
+    },
+    {
+      "id": "hexed",
+      "answer": "Hexed",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/hexed-2.jpg",
+          "ep/frames/hexed-1.jpg",
+          "ep/frames/hexed-0.jpg"
+        ],
+        "ref": "hexed"
+      },
+      "year": 2026,
+      "value": 959116,
+      "line": "Hexed. That's a teenage girl with magic powers, beating Woody and Buzz.",
+      "rival": {
+        "id": "toy-story-5",
+        "answer": "Toy Story 5",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/toy-story-5-6.jpg",
+            "ep/frames/toy-story-5-2.jpg",
+            "ep/frames/toy-story-5-4.jpg"
+          ],
+          "ref": "toy-story-5"
+        },
+        "value": 288295
+      }
+    },
+    {
+      "id": "clayface",
+      "answer": "Clayface",
+      "level": "easy",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/clayface-2.jpg",
+          "ep/frames/clayface-1.jpg",
+          "ep/frames/clayface-0.jpg"
+        ],
+        "ref": "clayface"
+      },
+      "year": 2026,
+      "value": 2795740,
+      "fact": "It's a body horror film set in the DC Universe.",
+      "factSource": "https://en.wikipedia.org/wiki/Clayface_(film)",
+      "line": "Clayface. It's a DC movie, but it's also body horror. Good luck, birds.",
+      "rival": {
+        "id": "the-angry-birds-movie-3",
+        "answer": "The Angry Birds Movie 3",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/the-angry-birds-movie-3-2.jpg",
+            "ep/frames/the-angry-birds-movie-3-1.jpg",
+            "ep/frames/the-angry-birds-movie-3-0.jpg"
+          ],
+          "ref": "the-angry-birds-movie-3"
+        },
+        "value": 273792
+      }
+    },
+    {
+      "id": "practical-magic-2",
+      "answer": "Practical Magic 2",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/practical-magic-2-2.jpg",
+          "ep/frames/practical-magic-2-1.jpg",
+          "ep/frames/practical-magic-2-0.jpg"
+        ],
+        "ref": "practical-magic-2"
+      },
+      "year": 2026,
+      "value": 325475,
+      "fact": "Sandra Bullock and Nicole Kidman both came back, 28 years after the first.",
+      "factSource": "https://en.wikipedia.org/wiki/Practical_Magic_2",
+      "line": "Practical Magic 2. Sandra Bullock and Nicole Kidman, back again after 28 years.",
+      "rival": {
+        "id": "scary-movie",
+        "answer": "Scary Movie",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/scary-movie-2.jpg",
+            "ep/frames/scary-movie-1.jpg",
+            "ep/frames/scary-movie-0.jpg"
+          ],
+          "ref": "scary-movie"
+        },
+        "value": 149887
+      }
+    },
+    {
+      "id": "madden",
+      "answer": "Madden",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/madden-5.jpg",
+          "ep/frames/madden-3.jpg",
+          "ep/frames/madden-0.jpg"
+        ],
+        "ref": "madden"
+      },
+      "year": 2026,
+      "value": 498244,
+      "fact": "Nicolas Cage plays the football coach John Madden.",
+      "factSource": "https://en.wikipedia.org/wiki/Madden_(film)",
+      "line": "Madden. Nicolas Cage plays John Madden. I'm not making that up.",
+      "rival": {
+        "id": "moana",
+        "answer": "Moana",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/moana-6.jpg",
+            "ep/frames/moana-4.jpg",
+            "ep/frames/moana-2.jpg"
+          ],
+          "ref": "moana"
+        },
+        "value": 226969
+      }
+    },
+    {
+      "id": "the-dog-stars",
+      "answer": "The Dog Stars",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/the-dog-stars-2.jpg",
+          "ep/frames/the-dog-stars-1.jpg",
+          "ep/frames/the-dog-stars-0.jpg"
+        ],
+        "ref": "the-dog-stars"
+      },
+      "year": 2026,
+      "value": 546014,
+      "line": "The Dog Stars. And by a lot, actually.",
+      "rival": {
+        "id": "the-devil-wears-prada-2",
+        "answer": "The Devil Wears Prada 2",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/the-devil-wears-prada-2-5.jpg",
+            "ep/frames/the-devil-wears-prada-2-3.jpg",
+            "ep/frames/the-devil-wears-prada-2-0.jpg"
+          ],
+          "ref": "the-devil-wears-prada-2"
+        },
+        "value": 211627
+      }
+    },
+    {
+      "id": "klara-and-the-sun",
+      "answer": "Klara and the Sun",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/klara-and-the-sun-2.jpg",
+          "ep/frames/klara-and-the-sun-1.jpg",
+          "ep/frames/klara-and-the-sun-0.jpg"
+        ],
+        "ref": "klara-and-the-sun"
+      },
+      "year": 2026,
+      "value": 451195,
+      "fact": "Taika Waititi directed it, and Jenna Ortega stars in it.",
+      "factSource": "https://en.wikipedia.org/wiki/Klara_and_the_Sun_(film)",
+      "line": "Klara and the Sun. So Jenna Ortega beats Grogu. I didn't see that coming.",
+      "aside": "This one surprised me.",
+      "rival": {
+        "id": "the-mandalorian-and-grogu",
+        "answer": "The Mandalorian and Grogu",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/the-mandalorian-and-grogu-2.jpg",
+            "ep/frames/the-mandalorian-and-grogu-1.jpg",
+            "ep/frames/the-mandalorian-and-grogu-0.jpg"
+          ],
+          "ref": "the-mandalorian-and-grogu"
+        },
+        "value": 200709
+      }
+    },
+    {
+      "id": "mother-mary",
+      "answer": "Mother Mary",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/mother-mary-2.jpg",
+          "ep/frames/mother-mary-1.jpg",
+          "ep/frames/mother-mary-0.jpg"
+        ],
+        "ref": "mother-mary"
+      },
+      "year": 2026,
+      "value": 110460,
+      "line": "Mother Mary. That's Anne Hathaway, playing a pop star.",
+      "rival": {
+        "id": "balls-up",
+        "answer": "Balls Up",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/balls-up-2.jpg",
+            "ep/frames/balls-up-1.jpg",
+            "ep/frames/balls-up-0.jpg"
+          ],
+          "ref": "balls-up"
+        },
+        "value": 50863
+      }
+    },
+    {
+      "id": "ray-gunn",
+      "answer": "Ray Gunn",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/ray-gunn-2.jpg",
+          "ep/frames/ray-gunn-1.jpg",
+          "ep/frames/ray-gunn-0.jpg"
+        ],
+        "ref": "ray-gunn"
+      },
+      "year": 2026,
+      "value": 681982,
+      "fact": "Ray Gunn is the last human private detective.",
+      "factSource": "https://en.wikipedia.org/wiki/Ray_Gunn",
+      "line": "Ray Gunn. He's the last human private detective. Great name, too.",
+      "rival": {
+        "id": "evil-dead-burn",
+        "answer": "Evil Dead Burn",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/evil-dead-burn-2.jpg",
+            "ep/frames/evil-dead-burn-1.jpg",
+            "ep/frames/evil-dead-burn-0.jpg"
+          ],
+          "ref": "evil-dead-burn"
+        },
+        "value": 253327
+      }
+    },
+    {
+      "id": "backrooms",
+      "answer": "Backrooms",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/backrooms-5.jpg",
+          "ep/frames/backrooms-3.jpg",
+          "ep/frames/backrooms-0.jpg"
+        ],
+        "ref": "backrooms"
+      },
+      "year": 2026,
+      "value": 962288,
+      "fact": "It's based on the director's own web series.",
+      "factSource": "https://en.wikipedia.org/wiki/Backrooms_(film)",
+      "line": "Backrooms. It started out as a web series, and the same guy got to direct the movie.",
+      "rival": {
+        "id": "the-social-reckoning",
+        "answer": "The Social Reckoning",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/the-social-reckoning-2.jpg",
+            "ep/frames/the-social-reckoning-1.jpg",
+            "ep/frames/the-social-reckoning-0.jpg"
+          ],
+          "ref": "the-social-reckoning"
+        },
+        "value": 369669
+      }
+    },
+    {
+      "id": "digger",
+      "answer": "Digger",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/digger-2.jpg",
+          "ep/frames/digger-1.jpg",
+          "ep/frames/digger-0.jpg"
+        ],
+        "ref": "digger"
+      },
+      "year": 2026,
+      "value": 652429,
+      "fact": "Tom Cruise plays an aging oil magnate in it.",
+      "factSource": "https://en.wikipedia.org/wiki/Digger_(2026_film)",
+      "line": "Digger. And yes, that's a Tom Cruise movie. He plays an old oil tycoon.",
+      "rival": {
+        "id": "insidious-out-of-the-further",
+        "answer": "Insidious: Out of the Further",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/insidious-out-of-the-further-2.jpg",
+            "ep/frames/insidious-out-of-the-further-1.jpg",
+            "ep/frames/insidious-out-of-the-further-0.jpg"
+          ],
+          "ref": "insidious-out-of-the-further"
+        },
+        "value": 275999
+      }
+    },
+    {
+      "id": "werwulf",
+      "answer": "Werwulf",
+      "say": "Werewolf",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/werwulf-2.jpg",
+          "ep/frames/werwulf-1.jpg",
+          "ep/frames/werwulf-0.jpg"
+        ],
+        "ref": "werwulf"
+      },
+      "year": 2026,
+      "value": 750417,
+      "line": "{Werwulf|Werewolf}. With a U. It's the fourteenth century, they did what they could.",
+      "aside": "One of these can't spell.",
+      "rival": {
+        "id": "masters-of-the-universe",
+        "answer": "Masters of the Universe",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/masters-of-the-universe-5.jpg",
+            "ep/frames/masters-of-the-universe-0.jpg",
+            "ep/frames/masters-of-the-universe-3.jpg"
+          ],
+          "ref": "masters-of-the-universe"
+        },
+        "value": 265633
+      }
+    },
+    {
+      "id": "the-odyssey",
+      "answer": "The Odyssey",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/the-odyssey-2.jpg",
+          "ep/frames/the-odyssey-1.jpg",
+          "ep/frames/the-odyssey-0.jpg"
+        ],
+        "ref": "the-odyssey"
+      },
+      "year": 2026,
+      "value": 2196953,
+      "fact": "Christopher Nolan adapted it from Homer's ancient Greek poem.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)",
+      "line": "The Odyssey. Christopher Nolan took a poem from ancient Greece, and got two million visits out of it.",
+      "rival": {
+        "id": "verity",
+        "answer": "Verity",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/verity-5.jpg",
+            "ep/frames/verity-3.jpg",
+            "ep/frames/verity-0.jpg"
+          ],
+          "ref": "verity"
+        },
+        "value": 922329
+      }
+    },
+    {
+      "id": "focker-in-law",
+      "answer": "Focker In-Law",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/focker-in-law-6.jpg",
+          "ep/frames/focker-in-law-4.jpg",
+          "ep/frames/focker-in-law-2.jpg"
+        ],
+        "ref": "focker-in-law"
+      },
+      "year": 2026,
+      "value": 373132,
+      "fact": "Ariana Grande joined the cast for this one.",
+      "factSource": "https://en.wikipedia.org/wiki/Focker_In-Law",
+      "line": "Focker In-Law. De Niro's back, Ben Stiller's back, and now they've got Ariana Grande.",
+      "rival": {
+        "id": "hoppers",
+        "answer": "Hoppers",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/hoppers-5.jpg",
+            "ep/frames/hoppers-3.jpg",
+            "ep/frames/hoppers-0.jpg"
+          ],
+          "ref": "hoppers"
+        },
+        "value": 143921
+      }
+    },
+    {
+      "id": "the-rip",
+      "answer": "The Rip",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/the-rip-2.jpg",
+          "ep/frames/the-rip-1.jpg",
+          "ep/frames/the-rip-0.jpg"
+        ],
+        "ref": "the-rip"
+      },
+      "year": 2026,
+      "value": 113552,
+      "line": "The Rip. Matt Damon and Ben Affleck, as Miami cops.",
+      "rival": {
+        "id": "ladies-first",
+        "answer": "Ladies First",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/ladies-first-2.jpg",
+            "ep/frames/ladies-first-1.jpg",
+            "ep/frames/ladies-first-0.jpg"
+          ],
+          "ref": "ladies-first"
+        },
+        "value": 47457
+      }
+    },
+    {
+      "id": "cold-storage",
+      "answer": "Cold Storage",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/cold-storage-2.jpg",
+          "ep/frames/cold-storage-1.jpg",
+          "ep/frames/cold-storage-0.jpg"
+        ],
+        "ref": "cold-storage"
+      },
+      "year": 2026,
+      "value": 97542,
+      "fact": "It's about a parasitic fungus that leaks out of an old military base.",
+      "factSource": "https://en.wikipedia.org/wiki/Cold_Storage_(film)",
+      "line": "Cold Storage. A fungus gets out of an old military base. So, good luck sleeping.",
+      "rival": {
+        "id": "the-christophers",
+        "answer": "The Christophers",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/the-christophers-2.jpg",
+            "ep/frames/the-christophers-1.jpg",
+            "ep/frames/the-christophers-0.jpg"
+          ],
+          "ref": "the-christophers"
+        },
+        "value": 48139
+      }
+    },
+    {
+      "id": "crime-101",
+      "answer": "Crime 101",
+      "say": "Crime One Oh One",
+      "level": "medium",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/crime-101-2.jpg",
+          "ep/frames/crime-101-1.jpg",
+          "ep/frames/crime-101-0.jpg"
+        ],
+        "ref": "crime-101"
+      },
+      "year": 2026,
+      "value": 114617,
+      "line": "{Crime 101|Crime One Oh One}. Crime beats romance.",
+      "rival": {
+        "id": "office-romance",
+        "answer": "Office Romance",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/office-romance-2.jpg",
+            "ep/frames/office-romance-1.jpg",
+            "ep/frames/office-romance-0.jpg"
+          ],
+          "ref": "office-romance"
+        },
+        "value": 55650
+      }
+    },
+    {
+      "id": "violent-night-2",
+      "answer": "Violent Night 2",
+      "level": "hard",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/violent-night-2-2.jpg",
+          "ep/frames/violent-night-2-1.jpg",
+          "ep/frames/violent-night-2-0.jpg"
+        ],
+        "ref": "violent-night-2"
+      },
+      "year": 2026,
+      "value": 378369,
+      "fact": "In this one, Santa ends up on his own Naughty List.",
+      "factSource": "https://en.wikipedia.org/wiki/Violent_Night_2",
+      "line": "Violent Night 2. This time, Santa's the one on the naughty list.",
+      "rival": {
+        "id": "send-help",
+        "answer": "Send Help",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/send-help-2.jpg",
+            "ep/frames/send-help-1.jpg",
+            "ep/frames/send-help-0.jpg"
+          ],
+          "ref": "send-help"
+        },
+        "value": 194451
+      }
+    },
+    {
+      "id": "war-machine",
+      "answer": "War Machine",
+      "level": "hard",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/war-machine-2.jpg",
+          "ep/frames/war-machine-1.jpg",
+          "ep/frames/war-machine-0.jpg"
+        ],
+        "ref": "war-machine"
+      },
+      "year": 2026,
+      "value": 157488,
+      "fact": "It's the ninth most watched Netflix film of all time.",
+      "factSource": "https://en.wikipedia.org/wiki/War_Machine_(2026_film)",
+      "line": "War Machine. The ninth most watched Netflix movie of all time, apparently.",
+      "rival": {
+        "id": "animal-farm",
+        "answer": "Animal Farm",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/animal-farm-2.jpg",
+            "ep/frames/animal-farm-1.jpg",
+            "ep/frames/animal-farm-0.jpg"
+          ],
+          "ref": "animal-farm"
+        },
+        "value": 80736
+      }
+    },
+    {
+      "id": "heart-of-the-beast",
+      "answer": "Heart of the Beast",
+      "level": "hard",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/heart-of-the-beast-2.jpg",
+          "ep/frames/heart-of-the-beast-1.jpg",
+          "ep/frames/heart-of-the-beast-0.jpg"
+        ],
+        "ref": "heart-of-the-beast"
+      },
+      "year": 2026,
+      "value": 836565,
+      "fact": "Brad Pitt plays a veteran crossing the Alaskan wilderness with his dog.",
+      "factSource": "https://en.wikipedia.org/wiki/Heart_of_the_Beast",
+      "line": "Heart of the Beast. It's Brad Pitt and a German Shepherd, stuck in Alaska. That's all I need.",
+      "aside": "This could go either way.",
+      "rival": {
+        "id": "jumanji-open-world",
+        "answer": "Jumanji: Open World",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/jumanji-open-world-5.jpg",
+            "ep/frames/jumanji-open-world-3.jpg",
+            "ep/frames/jumanji-open-world-0.jpg"
+          ],
+          "ref": "jumanji-open-world"
+        },
+        "value": 461095
+      }
+    },
+    {
+      "id": "one-night-only",
+      "answer": "One Night Only",
+      "level": "hard",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/one-night-only-2.jpg",
+          "ep/frames/one-night-only-1.jpg",
+          "ep/frames/one-night-only-0.jpg"
+        ],
+        "ref": "one-night-only"
+      },
+      "year": 2026,
+      "value": 168067,
+      "line": "One Night Only.",
+      "rival": {
+        "id": "return-to-silent-hill",
+        "answer": "Return to Silent Hill",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/return-to-silent-hill-0.jpg",
+            "ep/frames/return-to-silent-hill-3.jpg",
+            "ep/frames/return-to-silent-hill-5.jpg"
+          ],
+          "ref": "return-to-silent-hill"
+        },
+        "value": 84727
+      }
+    },
+    {
+      "id": "ready-or-not-2-here-i-come",
+      "answer": "Ready or Not 2: Here I Come",
+      "level": "hard",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/ready-or-not-2-here-i-come-2.jpg",
+          "ep/frames/ready-or-not-2-here-i-come-1.jpg",
+          "ep/frames/ready-or-not-2-here-i-come-0.jpg"
+        ],
+        "ref": "ready-or-not-2-here-i-come"
+      },
+      "year": 2026,
+      "value": 134833,
+      "line": "Ready or Not 2. Did you get that one?",
+      "rival": {
+        "id": "jack-ryan-ghost-war",
+        "answer": "Jack Ryan: Ghost War",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/jack-ryan-ghost-war-5.jpg",
+            "ep/frames/jack-ryan-ghost-war-3.jpg",
+            "ep/frames/jack-ryan-ghost-war-0.jpg"
+          ],
+          "ref": "jack-ryan-ghost-war"
+        },
+        "value": 71203
+      }
+    },
+    {
+      "id": "forbidden-fruits",
+      "answer": "Forbidden Fruits",
+      "level": "hard",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/forbidden-fruits-5.jpg",
+          "ep/frames/forbidden-fruits-3.jpg",
+          "ep/frames/forbidden-fruits-0.jpg"
+        ],
+        "ref": "forbidden-fruits"
+      },
+      "year": 2026,
+      "value": 59515,
+      "line": "Forbidden Fruits. Emma Chamberlain's in that one.",
+      "rival": {
+        "id": "the-bluff",
+        "answer": "The Bluff",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/the-bluff-2.jpg",
+            "ep/frames/the-bluff-1.jpg",
+            "ep/frames/the-bluff-0.jpg"
+          ],
+          "ref": "the-bluff"
+        },
+        "value": 30253
+      }
+    },
+    {
+      "id": "in-the-grey",
+      "answer": "In the Grey",
+      "level": "hard",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/in-the-grey-5.jpg",
+          "ep/frames/in-the-grey-3.jpg",
+          "ep/frames/in-the-grey-0.jpg"
+        ],
+        "ref": "in-the-grey"
+      },
+      "year": 2026,
+      "value": 190141,
+      "line": "In the Grey. Guy Ritchie takes it.",
+      "rival": {
+        "id": "i-love-boosters",
+        "answer": "I Love Boosters",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/i-love-boosters-2.jpg",
+            "ep/frames/i-love-boosters-1.jpg",
+            "ep/frames/i-love-boosters-0.jpg"
+          ],
+          "ref": "i-love-boosters"
+        },
+        "value": 104229
+      }
+    },
+    {
+      "id": "swapped",
+      "answer": "Swapped",
+      "level": "hard",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/swapped-0.jpg",
+          "ep/frames/swapped-2.jpg",
+          "ep/frames/swapped-1.jpg"
+        ],
+        "ref": "swapped"
+      },
+      "year": 2026,
+      "value": 132294,
+      "fact": "Michael B. Jordan voices a small creature called a Pookoo.",
+      "factSource": "https://en.wikipedia.org/wiki/Swapped",
+      "line": "Swapped. Michael B. Jordan plays a Pookoo. I don't know what that is, either.",
+      "rival": {
+        "id": "passenger",
+        "answer": "Passenger",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/passenger-2.jpg",
+            "ep/frames/passenger-1.jpg",
+            "ep/frames/passenger-0.jpg"
+          ],
+          "ref": "passenger"
+        },
+        "value": 74835
+      }
+    },
+    {
+      "id": "reminders-of-him",
+      "answer": "Reminders of Him",
+      "level": "impossible",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/reminders-of-him-0.jpg",
+          "ep/frames/reminders-of-him-2.jpg",
+          "ep/frames/reminders-of-him-1.jpg"
+        ],
+        "ref": "reminders-of-him"
+      },
+      "year": 2026,
+      "value": 166376,
+      "line": "Reminders of Him. Never bet against Colleen Hoover.",
+      "rival": {
+        "id": "apex",
+        "answer": "Apex",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/apex-2.jpg",
+            "ep/frames/apex-1.jpg",
+            "ep/frames/apex-0.jpg"
+          ],
+          "ref": "apex"
+        },
+        "value": 113888
+      }
+    },
+    {
+      "id": "outcome",
+      "answer": "Outcome",
+      "level": "impossible",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/outcome-2.jpg",
+          "ep/frames/outcome-1.jpg",
+          "ep/frames/outcome-0.jpg"
+        ],
+        "ref": "outcome"
+      },
+      "year": 2026,
+      "value": 54147,
+      "fact": "Keanu Reeves plays an actor who goes on an apology tour.",
+      "factSource": "https://en.wikipedia.org/wiki/Outcome_(film)",
+      "line": "Outcome. Keanu Reeves plays an actor on an apology tour. What would he even apologize for?",
+      "rival": {
+        "id": "thrash",
+        "answer": "Thrash",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/thrash-2.jpg",
+            "ep/frames/thrash-1.jpg",
+            "ep/frames/thrash-0.jpg"
+          ],
+          "ref": "thrash"
+        },
+        "value": 35307
+      }
+    },
+    {
+      "id": "the-wrecking-crew",
+      "answer": "The Wrecking Crew",
+      "level": "impossible",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/the-wrecking-crew-2.jpg",
+          "ep/frames/the-wrecking-crew-1.jpg",
+          "ep/frames/the-wrecking-crew-0.jpg"
+        ],
+        "ref": "the-wrecking-crew"
+      },
+      "year": 2026,
+      "value": 60212,
+      "line": "The Wrecking Crew. That's Jason Momoa and Dave Bautista.",
+      "aside": "Honestly, just guess.",
+      "rival": {
+        "id": "mike-nick-nick-alice",
+        "answer": "Mike & Nick & Nick & Alice",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/mike-nick-nick-alice-5.jpg",
+            "ep/frames/mike-nick-nick-alice-3.jpg",
+            "ep/frames/mike-nick-nick-alice-0.jpg"
+          ],
+          "ref": "mike-nick-nick-alice"
+        },
+        "value": 39538
+      }
+    },
+    {
+      "id": "you-me-tuscany",
+      "answer": "You, Me & Tuscany",
+      "level": "impossible",
+      "media": {
+        "kind": "screens",
+        "srcs": [
+          "ep/frames/you-me-tuscany-2.jpg",
+          "ep/frames/you-me-tuscany-1.jpg",
+          "ep/frames/you-me-tuscany-0.jpg"
+        ],
+        "ref": "you-me-tuscany"
+      },
+      "year": 2026,
+      "value": 53976,
+      "line": "And the last one is You, Me and Tuscany. Which sounds like a good plan for next year.",
+      "rival": {
+        "id": "the-dink",
+        "answer": "The Dink",
+        "media": {
+          "kind": "screens",
+          "srcs": [
+            "ep/frames/the-dink-2.jpg",
+            "ep/frames/the-dink-1.jpg",
+            "ep/frames/the-dink-0.jpg"
+          ],
+          "ref": "the-dink"
+        },
+        "value": 34851
+      }
+    }
+  ],
+  "teaser": [
+    12,
+    10,
+    2
+  ],
+  "host": {
+    "intro": "Two movies from 2026. Which one got looked up more?",
+    "level:2": "Closer races now. Two points each.",
+    "level:3": "Level three. Three points each, and I'd get most of these wrong.",
+    "level:4": "Four to go. Five points each, and they're pretty much coin flips.",
+    "outro": "And that's the movies of 2026. A perfect score was 86. So, what'd you get? Tell me in the comments. And tell me the best thing you watched this year.",
+    "subscribe": "There's a new quiz tomorrow, and I won't be giving you two choices. Subscribe, and I'll see you then.",
+    "real-or-fake:answer:0": "Yep, that's Dune: Part Three.",
+    "real-or-fake:answer:1": "Nope. That's Street Fighter.",
+    "real-or-fake:answer:2": "Real. It's The Odyssey.",
+    "real-or-fake:answer:3": "Fake. That's Practical Magic 2.",
+    "real-or-fake:answer:4": "And yes, Avengers: Doomsday. Did you catch both fakes?",
+    "choices:answer:0": "B. The Cat in the Hat.",
+    "choices:answer:1": "It's C, The End of Oak Street.",
+    "choices:answer:2": "That's D. I Play Rocky.",
+    "choices:answer:3": "A, Ray Gunn.",
+    "choices:answer:4": "And that's Wildwood. How many did you get?",
+    "missing-letters:answer:0": "Clayface.",
+    "missing-letters:answer:1": "That's Obsession.",
+    "missing-letters:answer:2": "Backrooms.",
+    "missing-letters:answer:3": "Disclosure Day. The Spielberg one.",
+    "missing-letters:answer:4": "That one's Hexed.",
+    "missing-letters:answer:5": "And Primetime. Did you get all six?"
+  },
+  "copy": {
+    "titles": [
+      "Higher or Lower: 40 Movie Duels From 2026",
+      "Which 2026 Movie Got Looked Up More? | Higher or Lower",
+      "2026 Movie Quiz | Two Movies, One Got More Searches"
+    ],
+    "title": "Higher or Lower: 40 Movie Duels From 2026",
+    "description": "Two movies from 2026, side by side. Which one did more people look up on Wikipedia in the last two months? Pick one before the timer runs out.\n\nThere are 40 duels, from Avengers: Doomsday against Spider-Man to a few that are basically coin flips. The gaps get smaller as you go, and the closer ones are worth more points.",
+    "tags": [
+      "higher or lower",
+      "higher or lower movies",
+      "2026 movies",
+      "movies of 2026",
+      "movie quiz",
+      "movie quiz 2026",
+      "this or that movies",
+      "best movies of 2026",
+      "year in review",
+      "movie trivia",
+      "film quiz",
+      "quiz",
+      "trivia"
+    ],
+    "shorts": {
+      "real-or-fake": {
+        "title": "Real or fake? 5 movies from 2026, 5 titles #shorts",
+        "description": "I'll show you a scene and name a movie. Am I telling the truth?\n#moviequiz #realorfake #movies2026"
+      },
+      "choices": {
+        "title": "Guess the 2026 movie: A, B, C or D? #shorts",
+        "description": "Five movies from this year, four choices each.\n#moviequiz #movies2026 #quiz"
+      },
+      "missing-letters": {
+        "title": "Guess the 2026 movie with most letters missing #shorts",
+        "description": "Six movies from this year, and most of the letters are gone.\n#moviequiz #movies2026 #quiz"
+      }
+    },
+    "pinnedComment": "What did you score out of 86? And what's the best movie you saw this year?"
+  },
+  "status": "uploaded",
+  "spares": {},
+  "log": [
+    "2026-12-22T17:21:25.848Z created with 40 questions",
+    "2026-12-22T17:22:13.054Z swap Q34: Mother Mary and Deep Water -> Forbidden Fruits and The Bluff",
+    "2026-12-22T17:22:18.548Z swap Q19: Resident Evil and Coyote vs. Acme -> Mother Mary and Balls Up",
+    "2026-12-22T17:22:24.456Z swap Q3: The Cat in the Hat and Wuthering Heights -> Project Hail Mary and Mayday",
+    "2026-12-22T17:23:23.447Z swap Q3: Project Hail Mary and Mayday -> Mutiny and Spa Weekend",
+    "2026-12-22T17:23:31.401Z swap Q3: Mutiny and Spa Weekend -> The Love Hypothesis and Girls Like Girls",
+    "2026-12-22T17:23:41.481Z swap Q3: The Love Hypothesis and Girls Like Girls -> Other Mommy and Mutiny",
+    "2026-12-22T17:28:15.933Z voice: long 9:00",
+    "Q3 paired by hand: The Cat in the Hat over Mutiny, with their pageviews from the pool",
+    "2026-12-22T17:32:12.120Z voice: long 9:42",
+    "2026-12-22T17:33:13.722Z voice: long 9:40",
+    "2026-12-22T17:46:18.521Z rendered",
+    "2026-12-22T17:49:10.981Z voice: long 9:40",
+    "2026-12-22T17:50:28.305Z rendered",
+    "2026-12-22T18:00:19.448Z rendered",
+    "2026-12-22T18:00:46.806Z packaged",
+    "2026-12-22T18:01:57.699Z uploaded long: https://youtu.be/qJYn-GIkxCI",
+    "2026-12-22T18:02:02.329Z uploaded short real-or-fake: https://youtube.com/shorts/PCDrdLz50V8",
+    "2026-12-22T18:02:07.782Z uploaded short choices: https://youtube.com/shorts/k1PPz6eulck",
+    "2026-12-22T18:02:12.912Z uploaded short missing-letters: https://youtube.com/shorts/1cM__u-O5T4",
+    "2026-12-22T18:02:53.785Z uploaded",
+    "2026-12-23T20:04:30.789Z rendered",
+    "2026-12-23T20:04:53.754Z new thumbnails on YouTube"
+  ],
+  "shorts": [
+    {
+      "kind": "real-or-fake",
+      "seconds": 4,
+      "items": [
+        {
+          "q": 9,
+          "claim": "Dune: Part Three"
+        },
+        {
+          "q": 5,
+          "claim": "Mortal Kombat II"
+        },
+        {
+          "q": 23,
+          "claim": "The Odyssey"
+        },
+        {
+          "q": 14,
+          "claim": "The Devil Wears Prada 2"
+        },
+        {
+          "q": 10,
+          "claim": "Avengers: Doomsday"
+        }
+      ]
+    },
+    {
+      "kind": "choices",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 2,
+          "options": [
+            "Minions & Monsters",
+            "The Cat in the Hat",
+            "Hoppers",
+            "Toy Story 5"
+          ]
+        },
+        {
+          "q": 8,
+          "options": [
+            "Disclosure Day",
+            "Scary Movie",
+            "The End of Oak Street",
+            "The Invite"
+          ]
+        },
+        {
+          "q": 7,
+          "options": [
+            "Madden",
+            "Michael",
+            "Primetime",
+            "I Play Rocky"
+          ]
+        },
+        {
+          "q": 19,
+          "options": [
+            "Ray Gunn",
+            "Hexed",
+            "Swapped",
+            "Forgotten Island"
+          ]
+        },
+        {
+          "q": 4,
+          "options": [
+            "Coyote vs. Acme",
+            "Wildwood",
+            "Hexed",
+            "Forgotten Island"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "missing-letters",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 13
+        },
+        {
+          "q": 1
+        },
+        {
+          "q": 20
+        },
+        {
+          "q": 0
+        },
+        {
+          "q": 12
+        },
+        {
+          "q": 3
+        }
+      ]
+    }
+  ],
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/1b08c4e2115f7ba7.wav",
+        "frames": 115,
+        "text": "Two movies from 2026. Which one got looked up more?",
+        "turn": 68,
+        "words": [
+          [
+            "Two",
+            0
+          ],
+          [
+            "movies",
+            5
+          ],
+          [
+            "from",
+            16
+          ],
+          [
+            "2026.",
+            24
+          ],
+          [
+            "Which",
+            68
+          ],
+          [
+            "one",
+            77
+          ],
+          [
+            "got",
+            83
+          ],
+          [
+            "looked",
+            89
+          ],
+          [
+            "up",
+            94
+          ],
+          [
+            "more?",
+            100
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/b6dfc3529cf282bd.wav",
+        "frames": 76,
+        "text": "Closer races now. Two points each.",
+        "turn": 45,
+        "words": [
+          [
+            "Closer",
+            0
+          ],
+          [
+            "races",
+            11
+          ],
+          [
+            "now.",
+            20
+          ],
+          [
+            "Two",
+            45
+          ],
+          [
+            "points",
+            49
+          ],
+          [
+            "each.",
+            58
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/1e398e6b6b337268.wav",
+        "frames": 132,
+        "text": "Level three. Three points each, and I'd get most of these wrong.",
+        "turn": 38,
+        "words": [
+          [
+            "Level",
+            0
+          ],
+          [
+            "three.",
+            8
+          ],
+          [
+            "Three",
+            38
+          ],
+          [
+            "points",
+            45
+          ],
+          [
+            "each,",
+            52
+          ],
+          [
+            "and",
+            73
+          ],
+          [
+            "I'd",
+            82
+          ],
+          [
+            "get",
+            89
+          ],
+          [
+            "most",
+            95
+          ],
+          [
+            "of",
+            104
+          ],
+          [
+            "these",
+            109
+          ],
+          [
+            "wrong.",
+            113
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/1ddc3b0bb46f11da.wav",
+        "frames": 122,
+        "text": "Four to go. Five points each, and they're pretty much coin flips.",
+        "turn": 28,
+        "words": [
+          [
+            "Four",
+            0
+          ],
+          [
+            "to",
+            5
+          ],
+          [
+            "go.",
+            8
+          ],
+          [
+            "Five",
+            28
+          ],
+          [
+            "points",
+            35
+          ],
+          [
+            "each,",
+            43
+          ],
+          [
+            "and",
+            63
+          ],
+          [
+            "they're",
+            70
+          ],
+          [
+            "pretty",
+            76
+          ],
+          [
+            "much",
+            87
+          ],
+          [
+            "coin",
+            94
+          ],
+          [
+            "flips.",
+            102
+          ]
+        ]
+      },
+      "aside:0": {
+        "src": "ep/voice/afc2af68f42af8d3.wav",
+        "frames": 60,
+        "text": "It's all Wikipedia visits.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "all",
+            8
+          ],
+          [
+            "Wikipedia",
+            17
+          ],
+          [
+            "visits.",
+            33
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/0478e3dfcc1c4550.wav",
+        "frames": 155,
+        "text": "Disclosure Day. It's Spielberg, and it's aliens. Of course people looked it up.",
+        "turn": 40,
+        "words": [
+          [
+            "Disclosure",
+            0
+          ],
+          [
+            "Day.",
+            16
+          ],
+          [
+            "It's",
+            40
+          ],
+          [
+            "Spielberg,",
+            46
+          ],
+          [
+            "and",
+            68
+          ],
+          [
+            "it's",
+            77
+          ],
+          [
+            "aliens.",
+            85
+          ],
+          [
+            "Of",
+            114
+          ],
+          [
+            "course",
+            117
+          ],
+          [
+            "people",
+            126
+          ],
+          [
+            "looked",
+            134
+          ],
+          [
+            "it",
+            142
+          ],
+          [
+            "up.",
+            147
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/9c2bffbb03f89007.wav",
+        "frames": 185,
+        "text": "Obsession. They made that for 750,000 dollars. And it's not even close.",
+        "turn": 35,
+        "words": [
+          [
+            "Obsession.",
+            0
+          ],
+          [
+            "They",
+            35
+          ],
+          [
+            "made",
+            41
+          ],
+          [
+            "that",
+            49
+          ],
+          [
+            "for",
+            52
+          ],
+          [
+            "750,000",
+            58
+          ],
+          [
+            "dollars.",
+            143
+          ],
+          [
+            "And",
+            148
+          ],
+          [
+            "it's",
+            148
+          ],
+          [
+            "not",
+            150
+          ],
+          [
+            "even",
+            155
+          ],
+          [
+            "close.",
+            159
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/a1e3804481a44172.wav",
+        "frames": 108,
+        "text": "The Cat in the Hat. That's Bill Hader doing the voice, by the way.",
+        "turn": 44,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Cat",
+            4
+          ],
+          [
+            "in",
+            13
+          ],
+          [
+            "the",
+            19
+          ],
+          [
+            "Hat.",
+            23
+          ],
+          [
+            "That's",
+            44
+          ],
+          [
+            "Bill",
+            53
+          ],
+          [
+            "Hader",
+            58
+          ],
+          [
+            "doing",
+            69
+          ],
+          [
+            "the",
+            74
+          ],
+          [
+            "voice,",
+            79
+          ],
+          [
+            "by",
+            89
+          ],
+          [
+            "the",
+            93
+          ],
+          [
+            "way.",
+            96
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/99ca3b4aa1a296ac.wav",
+        "frames": 170,
+        "text": "Primetime. That's the one with Robert Pattinson as a TV host. More than a million visits.",
+        "turn": 31,
+        "words": [
+          [
+            "Primetime.",
+            0
+          ],
+          [
+            "That's",
+            31
+          ],
+          [
+            "the",
+            40
+          ],
+          [
+            "one",
+            43
+          ],
+          [
+            "with",
+            47
+          ],
+          [
+            "Robert",
+            51
+          ],
+          [
+            "Pattinson",
+            60
+          ],
+          [
+            "as",
+            76
+          ],
+          [
+            "a",
+            82
+          ],
+          [
+            "TV",
+            85
+          ],
+          [
+            "host.",
+            92
+          ],
+          [
+            "More",
+            118
+          ],
+          [
+            "than",
+            123
+          ],
+          [
+            "a",
+            128
+          ],
+          [
+            "million",
+            131
+          ],
+          [
+            "visits.",
+            143
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/859cd4e0b125de79.wav",
+        "frames": 155,
+        "text": "Wildwood. The whole thing is stop-motion. And it just flattened Supergirl.",
+        "turn": 31,
+        "words": [
+          [
+            "Wildwood.",
+            0
+          ],
+          [
+            "The",
+            31
+          ],
+          [
+            "whole",
+            37
+          ],
+          [
+            "thing",
+            46
+          ],
+          [
+            "is",
+            56
+          ],
+          [
+            "stop-motion.",
+            63
+          ],
+          [
+            "And",
+            95
+          ],
+          [
+            "it",
+            102
+          ],
+          [
+            "just",
+            105
+          ],
+          [
+            "flattened",
+            109
+          ],
+          [
+            "Supergirl.",
+            132
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/c70028b4647e092e.wav",
+        "frames": 170,
+        "text": "Street Fighter. 50 Cent's in it, Jason Momoa's in it. The sheep had no chance.",
+        "turn": 34,
+        "words": [
+          [
+            "Street",
+            0
+          ],
+          [
+            "Fighter.",
+            8
+          ],
+          [
+            "50",
+            34
+          ],
+          [
+            "Cent's",
+            43
+          ],
+          [
+            "in",
+            52
+          ],
+          [
+            "it,",
+            60
+          ],
+          [
+            "Jason",
+            73
+          ],
+          [
+            "Momoa's",
+            79
+          ],
+          [
+            "in",
+            99
+          ],
+          [
+            "it.",
+            102
+          ],
+          [
+            "The",
+            122
+          ],
+          [
+            "sheep",
+            125
+          ],
+          [
+            "had",
+            130
+          ],
+          [
+            "no",
+            137
+          ],
+          [
+            "chance.",
+            147
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/588938c6ce787cbb.wav",
+        "frames": 158,
+        "text": "The Hunger Games. This one's all about Haymitch, and it got three million visits.",
+        "turn": 43,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Hunger",
+            5
+          ],
+          [
+            "Games.",
+            14
+          ],
+          [
+            "This",
+            43
+          ],
+          [
+            "one's",
+            50
+          ],
+          [
+            "all",
+            58
+          ],
+          [
+            "about",
+            67
+          ],
+          [
+            "Haymitch,",
+            73
+          ],
+          [
+            "and",
+            97
+          ],
+          [
+            "it",
+            100
+          ],
+          [
+            "got",
+            102
+          ],
+          [
+            "three",
+            106
+          ],
+          [
+            "million",
+            119
+          ],
+          [
+            "visits.",
+            133
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/f2e7e8067060cc05.wav",
+        "frames": 174,
+        "text": "I Play Rocky. It's a movie about how Stallone got to make a movie. And it wins.",
+        "turn": 41,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "Play",
+            5
+          ],
+          [
+            "Rocky.",
+            11
+          ],
+          [
+            "It's",
+            41
+          ],
+          [
+            "a",
+            46
+          ],
+          [
+            "movie",
+            49
+          ],
+          [
+            "about",
+            55
+          ],
+          [
+            "how",
+            62
+          ],
+          [
+            "Stallone",
+            70
+          ],
+          [
+            "got",
+            88
+          ],
+          [
+            "to",
+            95
+          ],
+          [
+            "make",
+            100
+          ],
+          [
+            "a",
+            104
+          ],
+          [
+            "movie.",
+            108
+          ],
+          [
+            "And",
+            129
+          ],
+          [
+            "it",
+            139
+          ],
+          [
+            "wins.",
+            149
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/5bb2d76035a068ef.wav",
+        "frames": 168,
+        "text": "The End of Oak Street. A neighborhood from 1982 wakes up with dinosaurs.",
+        "turn": 53,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "End",
+            5
+          ],
+          [
+            "of",
+            16
+          ],
+          [
+            "Oak",
+            22
+          ],
+          [
+            "Street.",
+            28
+          ],
+          [
+            "A",
+            53
+          ],
+          [
+            "neighborhood",
+            61
+          ],
+          [
+            "from",
+            70
+          ],
+          [
+            "1982",
+            80
+          ],
+          [
+            "wakes",
+            107
+          ],
+          [
+            "up",
+            125
+          ],
+          [
+            "with",
+            133
+          ],
+          [
+            "dinosaurs.",
+            138
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/ce8f6d30f543950e.wav",
+        "frames": 174,
+        "text": "Dune: Part Three. Sorry, Sense and Sensibility. It was never going to be you.",
+        "turn": 19,
+        "words": [
+          [
+            "Dune:",
+            0
+          ],
+          [
+            "Part",
+            19
+          ],
+          [
+            "Three.",
+            27
+          ],
+          [
+            "Sorry,",
+            54
+          ],
+          [
+            "Sense",
+            79
+          ],
+          [
+            "and",
+            91
+          ],
+          [
+            "Sensibility.",
+            95
+          ],
+          [
+            "It",
+            128
+          ],
+          [
+            "was",
+            131
+          ],
+          [
+            "never",
+            135
+          ],
+          [
+            "going",
+            144
+          ],
+          [
+            "to",
+            151
+          ],
+          [
+            "be",
+            155
+          ],
+          [
+            "you.",
+            158
+          ]
+        ]
+      },
+      "aside:10": {
+        "src": "ep/voice/cbe3f8899440edc5.wav",
+        "frames": 70,
+        "text": "Ooh. That's a real fight.",
+        "turn": 26,
+        "words": [
+          [
+            "Ooh.",
+            0
+          ],
+          [
+            "That's",
+            26
+          ],
+          [
+            "a",
+            36
+          ],
+          [
+            "real",
+            40
+          ],
+          [
+            "fight.",
+            50
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/aadabad3458be768.wav",
+        "frames": 199,
+        "text": "Avengers: Doomsday. Eleven million visits. That's the biggest number in this whole quiz.",
+        "turn": 28,
+        "words": [
+          [
+            "Avengers:",
+            0
+          ],
+          [
+            "Doomsday.",
+            28
+          ],
+          [
+            "Eleven",
+            61
+          ],
+          [
+            "million",
+            77
+          ],
+          [
+            "visits.",
+            94
+          ],
+          [
+            "That's",
+            124
+          ],
+          [
+            "the",
+            132
+          ],
+          [
+            "biggest",
+            136
+          ],
+          [
+            "number",
+            146
+          ],
+          [
+            "in",
+            158
+          ],
+          [
+            "this",
+            164
+          ],
+          [
+            "whole",
+            168
+          ],
+          [
+            "quiz.",
+            177
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/14410139b82a11b6.wav",
+        "frames": 167,
+        "text": "The Invite. Olivia Wilde directed it, she's in it, and she just beat Mario.",
+        "turn": 31,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Invite.",
+            5
+          ],
+          [
+            "Olivia",
+            31
+          ],
+          [
+            "Wilde",
+            42
+          ],
+          [
+            "directed",
+            56
+          ],
+          [
+            "it,",
+            67
+          ],
+          [
+            "she's",
+            82
+          ],
+          [
+            "in",
+            90
+          ],
+          [
+            "it,",
+            97
+          ],
+          [
+            "and",
+            107
+          ],
+          [
+            "she",
+            117
+          ],
+          [
+            "just",
+            124
+          ],
+          [
+            "beat",
+            135
+          ],
+          [
+            "Mario.",
+            142
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/db4a121fe7a7cc69.wav",
+        "frames": 150,
+        "text": "Hexed. That's a teenage girl with magic powers, beating Woody and Buzz.",
+        "turn": 27,
+        "words": [
+          [
+            "Hexed.",
+            2
+          ],
+          [
+            "That's",
+            27
+          ],
+          [
+            "a",
+            38
+          ],
+          [
+            "teenage",
+            40
+          ],
+          [
+            "girl",
+            50
+          ],
+          [
+            "with",
+            60
+          ],
+          [
+            "magic",
+            65
+          ],
+          [
+            "powers,",
+            79
+          ],
+          [
+            "beating",
+            105
+          ],
+          [
+            "Woody",
+            112
+          ],
+          [
+            "and",
+            125
+          ],
+          [
+            "Buzz.",
+            130
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/bd7d2d650d665714.wav",
+        "frames": 167,
+        "text": "Clayface. It's a DC movie, but it's also body horror. Good luck, birds.",
+        "turn": 29,
+        "words": [
+          [
+            "Clayface.",
+            0
+          ],
+          [
+            "It's",
+            29
+          ],
+          [
+            "a",
+            39
+          ],
+          [
+            "DC",
+            41
+          ],
+          [
+            "movie,",
+            49
+          ],
+          [
+            "but",
+            72
+          ],
+          [
+            "it's",
+            77
+          ],
+          [
+            "also",
+            88
+          ],
+          [
+            "body",
+            99
+          ],
+          [
+            "horror.",
+            112
+          ],
+          [
+            "Good",
+            135
+          ],
+          [
+            "luck,",
+            142
+          ],
+          [
+            "birds.",
+            151
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/0125f1b427e00c63.wav",
+        "frames": 187,
+        "text": "Practical Magic 2. Sandra Bullock and Nicole Kidman, back again after 28 years.",
+        "turn": 23,
+        "words": [
+          [
+            "Practical",
+            0
+          ],
+          [
+            "Magic",
+            13
+          ],
+          [
+            "2.",
+            23
+          ],
+          [
+            "Sandra",
+            53
+          ],
+          [
+            "Bullock",
+            62
+          ],
+          [
+            "and",
+            76
+          ],
+          [
+            "Nicole",
+            80
+          ],
+          [
+            "Kidman,",
+            89
+          ],
+          [
+            "back",
+            114
+          ],
+          [
+            "again",
+            119
+          ],
+          [
+            "after",
+            130
+          ],
+          [
+            "28",
+            140
+          ],
+          [
+            "years.",
+            159
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/ca889b33f8840d78.wav",
+        "frames": 136,
+        "text": "Madden. Nicolas Cage plays John Madden. I'm not making that up.",
+        "turn": 25,
+        "words": [
+          [
+            "Madden.",
+            0
+          ],
+          [
+            "Nicolas",
+            25
+          ],
+          [
+            "Cage",
+            38
+          ],
+          [
+            "plays",
+            51
+          ],
+          [
+            "John",
+            61
+          ],
+          [
+            "Madden.",
+            73
+          ],
+          [
+            "I'm",
+            99
+          ],
+          [
+            "not",
+            107
+          ],
+          [
+            "making",
+            112
+          ],
+          [
+            "that",
+            119
+          ],
+          [
+            "up.",
+            126
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/b885065231882b3d.wav",
+        "frames": 97,
+        "text": "The Dog Stars. And by a lot, actually.",
+        "turn": 38,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Dog",
+            5
+          ],
+          [
+            "Stars.",
+            13
+          ],
+          [
+            "And",
+            38
+          ],
+          [
+            "by",
+            50
+          ],
+          [
+            "a",
+            58
+          ],
+          [
+            "lot,",
+            62
+          ],
+          [
+            "actually.",
+            76
+          ]
+        ]
+      },
+      "aside:17": {
+        "src": "ep/voice/b04d2bd112af6a66.wav",
+        "frames": 45,
+        "text": "This one surprised me.",
+        "words": [
+          [
+            "This",
+            0
+          ],
+          [
+            "one",
+            7
+          ],
+          [
+            "surprised",
+            13
+          ],
+          [
+            "me.",
+            23
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/471869f3a4921d6b.wav",
+        "frames": 179,
+        "text": "Klara and the Sun. So Jenna Ortega beats Grogu. I didn't see that coming.",
+        "turn": 49,
+        "words": [
+          [
+            "Klara",
+            2
+          ],
+          [
+            "and",
+            11
+          ],
+          [
+            "the",
+            21
+          ],
+          [
+            "Sun.",
+            24
+          ],
+          [
+            "So",
+            49
+          ],
+          [
+            "Jenna",
+            71
+          ],
+          [
+            "Ortega",
+            78
+          ],
+          [
+            "beats",
+            96
+          ],
+          [
+            "Grogu.",
+            106
+          ],
+          [
+            "I",
+            133
+          ],
+          [
+            "didn't",
+            142
+          ],
+          [
+            "see",
+            151
+          ],
+          [
+            "that",
+            154
+          ],
+          [
+            "coming.",
+            161
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/842257dbc9d8aaa5.wav",
+        "frames": 117,
+        "text": "Mother Mary. That's Anne Hathaway, playing a pop star.",
+        "turn": 39,
+        "words": [
+          [
+            "Mother",
+            0
+          ],
+          [
+            "Mary.",
+            10
+          ],
+          [
+            "That's",
+            39
+          ],
+          [
+            "Anne",
+            55
+          ],
+          [
+            "Hathaway,",
+            59
+          ],
+          [
+            "playing",
+            82
+          ],
+          [
+            "a",
+            91
+          ],
+          [
+            "pop",
+            95
+          ],
+          [
+            "star.",
+            101
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/6ad4089374542c2f.wav",
+        "frames": 155,
+        "text": "Ray Gunn. He's the last human private detective. Great name, too.",
+        "turn": 35,
+        "words": [
+          [
+            "Ray",
+            0
+          ],
+          [
+            "Gunn.",
+            8
+          ],
+          [
+            "He's",
+            35
+          ],
+          [
+            "the",
+            43
+          ],
+          [
+            "last",
+            46
+          ],
+          [
+            "human",
+            56
+          ],
+          [
+            "private",
+            70
+          ],
+          [
+            "detective.",
+            82
+          ],
+          [
+            "Great",
+            110
+          ],
+          [
+            "name,",
+            125
+          ],
+          [
+            "too.",
+            135
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/eda6199ecb2d6de7.wav",
+        "frames": 150,
+        "text": "Backrooms. It started out as a web series, and the same guy got to direct the movie.",
+        "turn": 30,
+        "words": [
+          [
+            "Backrooms.",
+            0
+          ],
+          [
+            "It",
+            30
+          ],
+          [
+            "started",
+            38
+          ],
+          [
+            "out",
+            46
+          ],
+          [
+            "as",
+            52
+          ],
+          [
+            "a",
+            57
+          ],
+          [
+            "web",
+            59
+          ],
+          [
+            "series,",
+            65
+          ],
+          [
+            "and",
+            88
+          ],
+          [
+            "the",
+            92
+          ],
+          [
+            "same",
+            98
+          ],
+          [
+            "guy",
+            106
+          ],
+          [
+            "got",
+            115
+          ],
+          [
+            "to",
+            120
+          ],
+          [
+            "direct",
+            124
+          ],
+          [
+            "the",
+            131
+          ],
+          [
+            "movie.",
+            136
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/dfdd538183fdfb72.wav",
+        "frames": 158,
+        "text": "Digger. And yes, that's a Tom Cruise movie. He plays an old oil tycoon.",
+        "turn": 28,
+        "words": [
+          [
+            "Digger.",
+            0
+          ],
+          [
+            "And",
+            28
+          ],
+          [
+            "yes,",
+            35
+          ],
+          [
+            "that's",
+            54
+          ],
+          [
+            "a",
+            62
+          ],
+          [
+            "Tom",
+            64
+          ],
+          [
+            "Cruise",
+            70
+          ],
+          [
+            "movie.",
+            78
+          ],
+          [
+            "He",
+            102
+          ],
+          [
+            "plays",
+            106
+          ],
+          [
+            "an",
+            112
+          ],
+          [
+            "old",
+            117
+          ],
+          [
+            "oil",
+            125
+          ],
+          [
+            "tycoon.",
+            134
+          ]
+        ]
+      },
+      "aside:22": {
+        "src": "ep/voice/ee4189e1608b9417.wav",
+        "frames": 49,
+        "text": "One of these can't spell.",
+        "words": [
+          [
+            "One",
+            0
+          ],
+          [
+            "of",
+            7
+          ],
+          [
+            "these",
+            11
+          ],
+          [
+            "can't",
+            17
+          ],
+          [
+            "spell.",
+            31
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/36542a18a80e9839.wav",
+        "frames": 156,
+        "text": "{Werwulf|Werewolf}. With a U. It's the fourteenth century, they did what they could.",
+        "turn": 35,
+        "words": [
+          [
+            "Werwulf.",
+            0
+          ],
+          [
+            "With",
+            35
+          ],
+          [
+            "a",
+            42
+          ],
+          [
+            "U.",
+            46
+          ],
+          [
+            "It's",
+            71
+          ],
+          [
+            "the",
+            77
+          ],
+          [
+            "fourteenth",
+            80
+          ],
+          [
+            "century,",
+            97
+          ],
+          [
+            "they",
+            121
+          ],
+          [
+            "did",
+            127
+          ],
+          [
+            "what",
+            131
+          ],
+          [
+            "they",
+            136
+          ],
+          [
+            "could.",
+            140
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/13fabccc7c615cad.wav",
+        "frames": 194,
+        "text": "The Odyssey. Christopher Nolan took a poem from ancient Greece, and got two million visits out of it.",
+        "turn": 39,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Odyssey.",
+            5
+          ],
+          [
+            "Christopher",
+            39
+          ],
+          [
+            "Nolan",
+            50
+          ],
+          [
+            "took",
+            62
+          ],
+          [
+            "a",
+            70
+          ],
+          [
+            "poem",
+            74
+          ],
+          [
+            "from",
+            85
+          ],
+          [
+            "ancient",
+            92
+          ],
+          [
+            "Greece,",
+            104
+          ],
+          [
+            "and",
+            116
+          ],
+          [
+            "got",
+            130
+          ],
+          [
+            "two",
+            136
+          ],
+          [
+            "million",
+            146
+          ],
+          [
+            "visits",
+            162
+          ],
+          [
+            "out",
+            175
+          ],
+          [
+            "of",
+            183
+          ],
+          [
+            "it.",
+            187
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/2c2f9a99f5a3a6e0.wav",
+        "frames": 164,
+        "text": "Focker In-Law. De Niro's back, Ben Stiller's back, and now they've got Ariana Grande.",
+        "turn": 35,
+        "words": [
+          [
+            "Focker",
+            0
+          ],
+          [
+            "In-Law.",
+            10
+          ],
+          [
+            "De",
+            35
+          ],
+          [
+            "Niro's",
+            40
+          ],
+          [
+            "back,",
+            52
+          ],
+          [
+            "Ben",
+            70
+          ],
+          [
+            "Stiller's",
+            73
+          ],
+          [
+            "back,",
+            89
+          ],
+          [
+            "and",
+            109
+          ],
+          [
+            "now",
+            110
+          ],
+          [
+            "they've",
+            118
+          ],
+          [
+            "got",
+            124
+          ],
+          [
+            "Ariana",
+            128
+          ],
+          [
+            "Grande.",
+            139
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/15abbe67f111a60c.wav",
+        "frames": 123,
+        "text": "The Rip. Matt Damon and Ben Affleck, as Miami cops.",
+        "turn": 15,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Rip.",
+            6
+          ],
+          [
+            "Matt",
+            15
+          ],
+          [
+            "Damon",
+            41
+          ],
+          [
+            "and",
+            51
+          ],
+          [
+            "Ben",
+            59
+          ],
+          [
+            "Affleck,",
+            65
+          ],
+          [
+            "as",
+            83
+          ],
+          [
+            "Miami",
+            92
+          ],
+          [
+            "cops.",
+            101
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/3d22dc80eaef44f0.wav",
+        "frames": 178,
+        "text": "Cold Storage. A fungus gets out of an old military base. So, good luck sleeping.",
+        "turn": 41,
+        "words": [
+          [
+            "Cold",
+            0
+          ],
+          [
+            "Storage.",
+            7
+          ],
+          [
+            "A",
+            41
+          ],
+          [
+            "fungus",
+            45
+          ],
+          [
+            "gets",
+            56
+          ],
+          [
+            "out",
+            65
+          ],
+          [
+            "of",
+            71
+          ],
+          [
+            "an",
+            74
+          ],
+          [
+            "old",
+            77
+          ],
+          [
+            "military",
+            85
+          ],
+          [
+            "base.",
+            100
+          ],
+          [
+            "So,",
+            128
+          ],
+          [
+            "good",
+            146
+          ],
+          [
+            "luck",
+            152
+          ],
+          [
+            "sleeping.",
+            157
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/260847541846bb00.wav",
+        "frames": 103,
+        "text": "{Crime 101|Crime One Oh One}. Crime beats romance.",
+        "turn": 52,
+        "words": [
+          [
+            "Crime",
+            0
+          ],
+          [
+            "101.",
+            10
+          ],
+          [
+            "Crime",
+            52
+          ],
+          [
+            "beats",
+            66
+          ],
+          [
+            "romance.",
+            76
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/b907118d24837123.wav",
+        "frames": 133,
+        "text": "Violent Night 2. This time, Santa's the one on the naughty list.",
+        "turn": 20,
+        "words": [
+          [
+            "Violent",
+            0
+          ],
+          [
+            "Night",
+            14
+          ],
+          [
+            "2.",
+            20
+          ],
+          [
+            "This",
+            51
+          ],
+          [
+            "time,",
+            56
+          ],
+          [
+            "Santa's",
+            75
+          ],
+          [
+            "the",
+            92
+          ],
+          [
+            "one",
+            96
+          ],
+          [
+            "on",
+            101
+          ],
+          [
+            "the",
+            105
+          ],
+          [
+            "naughty",
+            108
+          ],
+          [
+            "list.",
+            116
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/c6789e88f830ffd3.wav",
+        "frames": 161,
+        "text": "War Machine. The ninth most watched Netflix movie of all time, apparently.",
+        "turn": 34,
+        "words": [
+          [
+            "War",
+            0
+          ],
+          [
+            "Machine.",
+            8
+          ],
+          [
+            "The",
+            34
+          ],
+          [
+            "ninth",
+            41
+          ],
+          [
+            "most",
+            52
+          ],
+          [
+            "watched",
+            63
+          ],
+          [
+            "Netflix",
+            76
+          ],
+          [
+            "movie",
+            89
+          ],
+          [
+            "of",
+            101
+          ],
+          [
+            "all",
+            108
+          ],
+          [
+            "time,",
+            118
+          ],
+          [
+            "apparently.",
+            137
+          ]
+        ]
+      },
+      "aside:30": {
+        "src": "ep/voice/e025e91325594d11.wav",
+        "frames": 49,
+        "text": "This could go either way.",
+        "words": [
+          [
+            "This",
+            0
+          ],
+          [
+            "could",
+            7
+          ],
+          [
+            "go",
+            12
+          ],
+          [
+            "either",
+            19
+          ],
+          [
+            "way.",
+            30
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/110c8fbdf86f9258.wav",
+        "frames": 187,
+        "text": "Heart of the Beast. It's Brad Pitt and a German Shepherd, stuck in Alaska. That's all I need.",
+        "turn": 46,
+        "words": [
+          [
+            "Heart",
+            0
+          ],
+          [
+            "of",
+            7
+          ],
+          [
+            "the",
+            13
+          ],
+          [
+            "Beast.",
+            17
+          ],
+          [
+            "It's",
+            46
+          ],
+          [
+            "Brad",
+            52
+          ],
+          [
+            "Pitt",
+            59
+          ],
+          [
+            "and",
+            68
+          ],
+          [
+            "a",
+            77
+          ],
+          [
+            "German",
+            80
+          ],
+          [
+            "Shepherd,",
+            87
+          ],
+          [
+            "stuck",
+            112
+          ],
+          [
+            "in",
+            121
+          ],
+          [
+            "Alaska.",
+            126
+          ],
+          [
+            "That's",
+            155
+          ],
+          [
+            "all",
+            165
+          ],
+          [
+            "I",
+            168
+          ],
+          [
+            "need.",
+            173
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/b322c044dca97f04.wav",
+        "frames": 33,
+        "text": "One Night Only.",
+        "words": [
+          [
+            "One",
+            0
+          ],
+          [
+            "Night",
+            8
+          ],
+          [
+            "Only.",
+            14
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/63a17ede6e7baf55.wav",
+        "frames": 80,
+        "text": "Ready or Not 2. Did you get that one?",
+        "turn": 49,
+        "words": [
+          [
+            "Ready",
+            0
+          ],
+          [
+            "or",
+            8
+          ],
+          [
+            "Not",
+            13
+          ],
+          [
+            "2.",
+            26
+          ],
+          [
+            "Did",
+            49
+          ],
+          [
+            "you",
+            55
+          ],
+          [
+            "get",
+            58
+          ],
+          [
+            "that",
+            62
+          ],
+          [
+            "one?",
+            68
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/d8edf813e3e31890.wav",
+        "frames": 92,
+        "text": "Forbidden Fruits. Emma Chamberlain's in that one.",
+        "turn": 43,
+        "words": [
+          [
+            "Forbidden",
+            0
+          ],
+          [
+            "Fruits.",
+            11
+          ],
+          [
+            "Emma",
+            43
+          ],
+          [
+            "Chamberlain's",
+            51
+          ],
+          [
+            "in",
+            71
+          ],
+          [
+            "that",
+            74
+          ],
+          [
+            "one.",
+            79
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/4bb89f3bd12ed9ed.wav",
+        "frames": 74,
+        "text": "In the Grey. Guy Ritchie takes it.",
+        "turn": 33,
+        "words": [
+          [
+            "In",
+            0
+          ],
+          [
+            "the",
+            5
+          ],
+          [
+            "Grey.",
+            9
+          ],
+          [
+            "Guy",
+            33
+          ],
+          [
+            "Ritchie",
+            43
+          ],
+          [
+            "takes",
+            55
+          ],
+          [
+            "it.",
+            63
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/09a5ebb2b19ad2e4.wav",
+        "frames": 144,
+        "text": "Swapped. Michael B. Jordan plays a Pookoo. I don't know what that is, either.",
+        "turn": 28,
+        "words": [
+          [
+            "Swapped.",
+            0
+          ],
+          [
+            "Michael",
+            28
+          ],
+          [
+            "B.",
+            38
+          ],
+          [
+            "Jordan",
+            48
+          ],
+          [
+            "plays",
+            55
+          ],
+          [
+            "a",
+            65
+          ],
+          [
+            "Pookoo.",
+            71
+          ],
+          [
+            "I",
+            99
+          ],
+          [
+            "don't",
+            107
+          ],
+          [
+            "know",
+            112
+          ],
+          [
+            "what",
+            113
+          ],
+          [
+            "that",
+            118
+          ],
+          [
+            "is,",
+            122
+          ],
+          [
+            "either.",
+            128
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/94fe39e72ba283cf.wav",
+        "frames": 111,
+        "text": "Reminders of Him. Never bet against Colleen Hoover.",
+        "turn": 45,
+        "words": [
+          [
+            "Reminders",
+            0
+          ],
+          [
+            "of",
+            19
+          ],
+          [
+            "Him.",
+            23
+          ],
+          [
+            "Never",
+            45
+          ],
+          [
+            "bet",
+            62
+          ],
+          [
+            "against",
+            70
+          ],
+          [
+            "Colleen",
+            78
+          ],
+          [
+            "Hoover.",
+            92
+          ]
+        ]
+      },
+      "answer:37": {
+        "src": "ep/voice/7e4d3ca7bf4091ba.wav",
+        "frames": 185,
+        "text": "Outcome. Keanu Reeves plays an actor on an apology tour. What would he even apologize for?",
+        "turn": 28,
+        "words": [
+          [
+            "Outcome.",
+            0
+          ],
+          [
+            "Keanu",
+            28
+          ],
+          [
+            "Reeves",
+            41
+          ],
+          [
+            "plays",
+            55
+          ],
+          [
+            "an",
+            61
+          ],
+          [
+            "actor",
+            65
+          ],
+          [
+            "on",
+            77
+          ],
+          [
+            "an",
+            85
+          ],
+          [
+            "apology",
+            88
+          ],
+          [
+            "tour.",
+            100
+          ],
+          [
+            "What",
+            126
+          ],
+          [
+            "would",
+            134
+          ],
+          [
+            "he",
+            139
+          ],
+          [
+            "even",
+            142
+          ],
+          [
+            "apologize",
+            149
+          ],
+          [
+            "for?",
+            162
+          ]
+        ]
+      },
+      "aside:38": {
+        "src": "ep/voice/6dc7aaa39c6f0adf.wav",
+        "frames": 56,
+        "text": "Honestly, just guess.",
+        "words": [
+          [
+            "Honestly,",
+            0
+          ],
+          [
+            "just",
+            25
+          ],
+          [
+            "guess.",
+            33
+          ]
+        ]
+      },
+      "answer:38": {
+        "src": "ep/voice/90c06266a689a70d.wav",
+        "frames": 108,
+        "text": "The Wrecking Crew. That's Jason Momoa and Dave Bautista.",
+        "turn": 38,
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Wrecking",
+            5
+          ],
+          [
+            "Crew.",
+            18
+          ],
+          [
+            "That's",
+            38
+          ],
+          [
+            "Jason",
+            47
+          ],
+          [
+            "Momoa",
+            55
+          ],
+          [
+            "and",
+            71
+          ],
+          [
+            "Dave",
+            79
+          ],
+          [
+            "Bautista.",
+            86
+          ]
+        ]
+      },
+      "answer:39": {
+        "src": "ep/voice/b53e40bf1087fa03.wav",
+        "frames": 174,
+        "text": "And the last one is You, Me and Tuscany. Which sounds like a good plan for next year.",
+        "turn": 106,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "the",
+            4
+          ],
+          [
+            "last",
+            7
+          ],
+          [
+            "one",
+            15
+          ],
+          [
+            "is",
+            21
+          ],
+          [
+            "You,",
+            32
+          ],
+          [
+            "Me",
+            65
+          ],
+          [
+            "and",
+            69
+          ],
+          [
+            "Tuscany.",
+            79
+          ],
+          [
+            "Which",
+            106
+          ],
+          [
+            "sounds",
+            115
+          ],
+          [
+            "like",
+            122
+          ],
+          [
+            "a",
+            128
+          ],
+          [
+            "good",
+            131
+          ],
+          [
+            "plan",
+            139
+          ],
+          [
+            "for",
+            148
+          ],
+          [
+            "next",
+            154
+          ],
+          [
+            "year.",
+            159
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/c7aea46dbd5c7288.wav",
+        "frames": 308,
+        "text": "And that's the movies of 2026. A perfect score was 86. So, what'd you get? Tell me in the comments. And tell me the best thing you watched this year.",
+        "turn": 77,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            6
+          ],
+          [
+            "the",
+            16
+          ],
+          [
+            "movies",
+            20
+          ],
+          [
+            "of",
+            28
+          ],
+          [
+            "2026.",
+            35
+          ],
+          [
+            "A",
+            77
+          ],
+          [
+            "perfect",
+            80
+          ],
+          [
+            "score",
+            91
+          ],
+          [
+            "was",
+            103
+          ],
+          [
+            "86.",
+            112
+          ],
+          [
+            "So,",
+            152
+          ],
+          [
+            "what'd",
+            159
+          ],
+          [
+            "you",
+            176
+          ],
+          [
+            "get?",
+            178
+          ],
+          [
+            "Tell",
+            199
+          ],
+          [
+            "me",
+            202
+          ],
+          [
+            "in",
+            205
+          ],
+          [
+            "the",
+            208
+          ],
+          [
+            "comments.",
+            210
+          ],
+          [
+            "And",
+            235
+          ],
+          [
+            "tell",
+            243
+          ],
+          [
+            "me",
+            253
+          ],
+          [
+            "the",
+            256
+          ],
+          [
+            "best",
+            259
+          ],
+          [
+            "thing",
+            269
+          ],
+          [
+            "you",
+            276
+          ],
+          [
+            "watched",
+            279
+          ],
+          [
+            "this",
+            286
+          ],
+          [
+            "year.",
+            293
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/5c51b2de680e2f61.wav",
+        "frames": 167,
+        "text": "There's a new quiz tomorrow, and I won't be giving you two choices. Subscribe, and I'll see you then.",
+        "turn": 77,
+        "words": [
+          [
+            "There's",
+            0
+          ],
+          [
+            "a",
+            7
+          ],
+          [
+            "new",
+            9
+          ],
+          [
+            "quiz",
+            13
+          ],
+          [
+            "tomorrow,",
+            21
+          ],
+          [
+            "and",
+            44
+          ],
+          [
+            "I",
+            46
+          ],
+          [
+            "won't",
+            50
+          ],
+          [
+            "be",
+            62
+          ],
+          [
+            "giving",
+            65
+          ],
+          [
+            "you",
+            71
+          ],
+          [
+            "two",
+            77
+          ],
+          [
+            "choices.",
+            84
+          ],
+          [
+            "Subscribe,",
+            113
+          ],
+          [
+            "and",
+            139
+          ],
+          [
+            "I'll",
+            143
+          ],
+          [
+            "see",
+            146
+          ],
+          [
+            "you",
+            151
+          ],
+          [
+            "then.",
+            155
+          ]
+        ]
+      },
+      "real-or-fake:hook": {
+        "src": "ep/voice/1ccbe5e98939d5bd.wav",
+        "frames": 42,
+        "text": "Real, or fake?",
+        "words": [
+          [
+            "Real,",
+            0
+          ],
+          [
+            "or",
+            11
+          ],
+          [
+            "fake?",
+            25
+          ]
+        ]
+      },
+      "real-or-fake:claim:0": {
+        "src": "ep/voice/6bd4dfc42a614ef2.wav",
+        "frames": 56,
+        "text": "Is this Dune: Part Three?",
+        "turn": 29,
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Dune:",
+            11
+          ],
+          [
+            "Part",
+            29
+          ],
+          [
+            "Three?",
+            37
+          ]
+        ]
+      },
+      "real-or-fake:answer:0": {
+        "src": "ep/voice/851fbf7fd8481eda.wav",
+        "frames": 63,
+        "text": "Yep, that's Dune: Part Three.",
+        "turn": 38,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "that's",
+            19
+          ],
+          [
+            "Dune:",
+            29
+          ],
+          [
+            "Part",
+            38
+          ],
+          [
+            "Three.",
+            44
+          ]
+        ]
+      },
+      "real-or-fake:claim:1": {
+        "src": "ep/voice/18827ee256a10bb4.wav",
+        "frames": 49,
+        "text": "Is this Mortal Kombat II?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Mortal",
+            10
+          ],
+          [
+            "Kombat",
+            19
+          ],
+          [
+            "II?",
+            35
+          ]
+        ]
+      },
+      "real-or-fake:answer:1": {
+        "src": "ep/voice/6c7c6497a6e7d8c3.wav",
+        "frames": 57,
+        "text": "Nope. That's Street Fighter.",
+        "turn": 21,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            21
+          ],
+          [
+            "Street",
+            29
+          ],
+          [
+            "Fighter.",
+            38
+          ]
+        ]
+      },
+      "real-or-fake:claim:2": {
+        "src": "ep/voice/5859e7a42adac0d6.wav",
+        "frames": 39,
+        "text": "Is this The Odyssey?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Odyssey?",
+            18
+          ]
+        ]
+      },
+      "real-or-fake:answer:2": {
+        "src": "ep/voice/f3d2a14e6e78eae2.wav",
+        "frames": 56,
+        "text": "Real. It's The Odyssey.",
+        "turn": 24,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "It's",
+            24
+          ],
+          [
+            "The",
+            31
+          ],
+          [
+            "Odyssey.",
+            35
+          ]
+        ]
+      },
+      "real-or-fake:claim:3": {
+        "src": "ep/voice/d03af933cd29630a.wav",
+        "frames": 65,
+        "text": "Is this The Devil Wears Prada 2?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            6
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Devil",
+            19
+          ],
+          [
+            "Wears",
+            26
+          ],
+          [
+            "Prada",
+            35
+          ],
+          [
+            "2?",
+            44
+          ]
+        ]
+      },
+      "real-or-fake:answer:3": {
+        "src": "ep/voice/8303691bd83e8aac.wav",
+        "frames": 73,
+        "text": "Fake. That's Practical Magic 2.",
+        "turn": 20,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            20
+          ],
+          [
+            "Practical",
+            32
+          ],
+          [
+            "Magic",
+            43
+          ],
+          [
+            "2.",
+            53
+          ]
+        ]
+      },
+      "real-or-fake:claim:4": {
+        "src": "ep/voice/d3bedb49c3e8fc5c.wav",
+        "frames": 58,
+        "text": "Is this Avengers: Doomsday?",
+        "turn": 29,
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Avengers:",
+            13
+          ],
+          [
+            "Doomsday?",
+            29
+          ]
+        ]
+      },
+      "real-or-fake:answer:4": {
+        "src": "ep/voice/bb304128ea01935b.wav",
+        "frames": 125,
+        "text": "And yes, Avengers: Doomsday. Did you catch both fakes?",
+        "turn": 39,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "yes,",
+            6
+          ],
+          [
+            "Avengers:",
+            26
+          ],
+          [
+            "Doomsday.",
+            39
+          ],
+          [
+            "Did",
+            77
+          ],
+          [
+            "you",
+            84
+          ],
+          [
+            "catch",
+            88
+          ],
+          [
+            "both",
+            95
+          ],
+          [
+            "fakes?",
+            104
+          ]
+        ]
+      },
+      "choices:hook": {
+        "src": "ep/voice/32ca6e1480e12ab8.wav",
+        "frames": 152,
+        "text": "Guess the 2026 movie. A, B, C, or D?",
+        "turn": 37,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "2026",
+            14
+          ],
+          [
+            "movie.",
+            37
+          ],
+          [
+            "A,",
+            50
+          ],
+          [
+            "B,",
+            88
+          ],
+          [
+            "C,",
+            110
+          ],
+          [
+            "or",
+            134
+          ],
+          [
+            "D?",
+            136
+          ]
+        ]
+      },
+      "choices:answer:0": {
+        "src": "ep/voice/f9856017694137ec.wav",
+        "frames": 57,
+        "text": "B. The Cat in the Hat.",
+        "turn": 25,
+        "words": [
+          [
+            "B.",
+            0
+          ],
+          [
+            "The",
+            25
+          ],
+          [
+            "Cat",
+            29
+          ],
+          [
+            "in",
+            37
+          ],
+          [
+            "the",
+            42
+          ],
+          [
+            "Hat.",
+            46
+          ]
+        ]
+      },
+      "choices:answer:1": {
+        "src": "ep/voice/e5b141d33331a067.wav",
+        "frames": 73,
+        "text": "It's C, The End of Oak Street.",
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "C,",
+            10
+          ],
+          [
+            "The",
+            31
+          ],
+          [
+            "End",
+            37
+          ],
+          [
+            "of",
+            46
+          ],
+          [
+            "Oak",
+            50
+          ],
+          [
+            "Street.",
+            56
+          ]
+        ]
+      },
+      "choices:answer:2": {
+        "src": "ep/voice/171f3dfdb4a40254.wav",
+        "frames": 66,
+        "text": "That's D. I Play Rocky.",
+        "turn": 10,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "D.",
+            10
+          ],
+          [
+            "I",
+            31
+          ],
+          [
+            "Play",
+            39
+          ],
+          [
+            "Rocky.",
+            45
+          ]
+        ]
+      },
+      "choices:answer:3": {
+        "src": "ep/voice/a05e36e8b9fef3da.wav",
+        "frames": 51,
+        "text": "A, Ray Gunn.",
+        "words": [
+          [
+            "A,",
+            0
+          ],
+          [
+            "Ray",
+            20
+          ],
+          [
+            "Gunn.",
+            32
+          ]
+        ]
+      },
+      "choices:answer:4": {
+        "src": "ep/voice/3b9495b970df52c1.wav",
+        "frames": 80,
+        "text": "And that's Wildwood. How many did you get?",
+        "turn": 46,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            7
+          ],
+          [
+            "Wildwood.",
+            17
+          ],
+          [
+            "How",
+            46
+          ],
+          [
+            "many",
+            53
+          ],
+          [
+            "did",
+            58
+          ],
+          [
+            "you",
+            64
+          ],
+          [
+            "get?",
+            68
+          ]
+        ]
+      },
+      "missing-letters:hook": {
+        "src": "ep/voice/daf2e42e0460f65f.wav",
+        "frames": 86,
+        "text": "Guess the movie. Most of the letters are missing.",
+        "turn": 38,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "movie.",
+            14
+          ],
+          [
+            "Most",
+            38
+          ],
+          [
+            "of",
+            46
+          ],
+          [
+            "the",
+            52
+          ],
+          [
+            "letters",
+            55
+          ],
+          [
+            "are",
+            62
+          ],
+          [
+            "missing.",
+            70
+          ]
+        ]
+      },
+      "missing-letters:answer:0": {
+        "src": "ep/voice/3d71a76497e0efbb.wav",
+        "frames": 30,
+        "text": "Clayface.",
+        "words": [
+          [
+            "Clayface.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:1": {
+        "src": "ep/voice/39e62d63763de7d9.wav",
+        "frames": 41,
+        "text": "That's Obsession.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Obsession.",
+            11
+          ]
+        ]
+      },
+      "missing-letters:answer:2": {
+        "src": "ep/voice/a60871b6bbc0f0d8.wav",
+        "frames": 29,
+        "text": "Backrooms.",
+        "words": [
+          [
+            "Backrooms.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:3": {
+        "src": "ep/voice/78045ef8f5a303dc.wav",
+        "frames": 74,
+        "text": "Disclosure Day. The Spielberg one.",
+        "turn": 41,
+        "words": [
+          [
+            "Disclosure",
+            0
+          ],
+          [
+            "Day.",
+            17
+          ],
+          [
+            "The",
+            41
+          ],
+          [
+            "Spielberg",
+            44
+          ],
+          [
+            "one.",
+            59
+          ]
+        ]
+      },
+      "missing-letters:answer:4": {
+        "src": "ep/voice/56c18eb87ca7f510.wav",
+        "frames": 41,
+        "text": "That one's Hexed.",
+        "words": [
+          [
+            "That",
+            0
+          ],
+          [
+            "one's",
+            6
+          ],
+          [
+            "Hexed.",
+            17
+          ]
+        ]
+      },
+      "missing-letters:answer:5": {
+        "src": "ep/voice/d75da808e9674298.wav",
+        "frames": 84,
+        "text": "And Primetime. Did you get all six?",
+        "turn": 46,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Primetime.",
+            10
+          ],
+          [
+            "Did",
+            46
+          ],
+          [
+            "you",
+            55
+          ],
+          [
+            "get",
+            58
+          ],
+          [
+            "all",
+            62
+          ],
+          [
+            "six?",
+            66
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 0,
+  "score": [
+    "long",
+    "short-real-or-fake",
+    "short-choices",
+    "short-missing-letters"
+  ],
+  "scoreBy": "eleven-music"
+}

@@ -1,0 +1,79 @@
+{
+  "note": "The channel's music: a few tracks made once with Eleven Music and reused in every video and Short. qp music lists them, qp music make records any that's missing and never one that exists. Music and the host share the plan's credits (about 750 a minute of music), and Starter allows 17 generated minutes a month. All at 120 beats a minute in C major or A minor, like the timeline and the sound effects. ElevenLabs' terms: no artist, song, album or label names in a prompt, no film, TV or radio, and never offer the tracks to others.",
+  "model": "music_v2_5",
+  "seconds": 68,
+  "tracks": [
+    {
+      "name": "groove",
+      "prompt": "Instrumental funk-pop groove for a playful quiz show, exactly 120 BPM, A minor. Tight dry live drums, round fingered electric bass, muted clean guitar scratches, warm electric piano chords. Confident, cheeky, a little mischievous, modern clean mix. Starts on the first beat with the full band and keeps the same steady energy to the last second. An eight-bar chord loop that repeats. No intro, no build, no breakdown, no ending, no fade, no lead melody, no solo, no vocals, leave room for a host talking over it.",
+      "made": {
+        "bpm": 120,
+        "bars": 28,
+        "seconds": 56,
+        "from": 7.98,
+        "join": 0.938,
+        "levels": [
+          -18.5,
+          -18.3,
+          -18.2,
+          -18.7,
+          -18.8,
+          -18.4,
+          -18.3
+        ],
+        "key": "A# major",
+        "moved": 2,
+        "now": "A minor",
+        "at": "2026-12-16T16:29:17.372Z",
+        "credits": 850
+      }
+    },
+    {
+      "name": "suspense",
+      "prompt": "Instrumental funky spy-caper groove for the hard round of a quiz show, exactly 120 BPM, A minor. Bright crisp hi-hats in sixteenth notes, snappy snare, shaker and finger snaps, plucky staccato synth bass, twangy clean electric guitar riff, bright vibraphone chords. Sneaky, tense and fun, never scary. Crisp, bright, modern full-range mix with plenty of treble sparkle. Starts on the first beat with the full band and keeps the same steady energy to the last second. An eight-bar chord loop that repeats. No intro, no build, no drop, no breakdown, no ending, no fade, no solo, no vocals, no sub bass drone, leave room for a host talking over it.",
+      "made": {
+        "bpm": 120,
+        "bars": 24,
+        "seconds": 48,
+        "from": 11.98,
+        "join": 0.952,
+        "levels": [
+          -18.7,
+          -18.4,
+          -18.2,
+          -18.4,
+          -18.3,
+          -18.4
+        ],
+        "key": "D minor",
+        "moved": 0,
+        "now": "D minor",
+        "at": "2026-12-16T16:30:41.148Z",
+        "credits": 850
+      }
+    },
+    {
+      "name": "bright",
+      "prompt": "Instrumental upbeat indie-disco groove for a fast quiz round, exactly 120 BPM, C major. Four-on-the-floor kick, crisp claps, open hi-hats, bouncing octave bass, bright piano stabs, light tambourine. Happy, quick on its feet, modern clean mix. Starts on the first beat with the full band and keeps the same steady energy to the last second. An eight-bar chord loop that repeats. No intro, no build, no breakdown, no ending, no fade, no lead melody, no solo, no vocals, leave room for a host talking over it.",
+      "made": {
+        "bpm": 120,
+        "bars": 20,
+        "seconds": 40,
+        "from": 18.24,
+        "join": 0.996,
+        "levels": [
+          -18.2,
+          -18.2,
+          -18.3,
+          -18.5,
+          -18.2
+        ],
+        "key": "A minor",
+        "moved": 0,
+        "now": "A minor",
+        "at": "2026-12-16T16:30:42.299Z",
+        "credits": 850
+      }
+    }
+  ]
+}

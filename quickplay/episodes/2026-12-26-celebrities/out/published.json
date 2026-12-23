@@ -1,0 +1,53 @@
+{
+  "long": {
+    "id": "n3vFOErhMnI",
+    "url": "https://youtu.be/n3vFOErhMnI",
+    "uploadedAt": "2026-12-22T16:52:31.550Z",
+    "privacy": "private",
+    "publishAt": "2026-12-26T16:00:00.000Z",
+    "processed": true,
+    "thumbnail": "out/thumb.png",
+    "playlists": [
+      "Zoomed In Quizzes",
+      "Famous People Quizzes"
+    ]
+  },
+  "shorts": {
+    "mini": {
+      "id": "2sKRrUSw1PI",
+      "url": "https://youtube.com/shorts/2sKRrUSw1PI",
+      "uploadedAt": "2026-12-22T16:52:39.144Z",
+      "privacy": "private",
+      "publishAt": "2026-12-26T16:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-mini.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "real-or-fake": {
+      "id": "khhG5cH4B9s",
+      "url": "https://youtube.com/shorts/khhG5cH4B9s",
+      "uploadedAt": "2026-12-22T16:52:46.367Z",
+      "privacy": "private",
+      "publishAt": "2026-12-26T20:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-real-or-fake.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "choices": {
+      "id": "pR4WqnnW4Eg",
+      "url": "https://youtube.com/shorts/pR4WqnnW4Eg",
+      "uploadedAt": "2026-12-22T16:52:54.603Z",
+      "privacy": "private",
+      "publishAt": "2026-12-27T00:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-choices.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    }
+  }
+}

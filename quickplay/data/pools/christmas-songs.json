@@ -1,0 +1,1471 @@
+{
+  "source": "deezer",
+  "from": [
+    "List of Christmas hit singles in the United States",
+    "List of best-selling Christmas singles in the United States"
+  ],
+  "built": "2026-12-18",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Fix a tier that is clearly off with qp pool-edit.",
+  "items": [
+    {
+      "id": "dance-of-the-sugar-plum-fairy",
+      "answer": "Dance of the Sugar Plum Fairy",
+      "tier": 2,
+      "wiki": "The Nutcracker",
+      "views": 268333,
+      "key": "780043522",
+      "year": 2014,
+      "artist": "Pentatonix"
+    },
+    {
+      "id": "the-twelve-days-of-christmas",
+      "answer": "The Twelve Days of Christmas",
+      "tier": 1,
+      "wiki": "The Twelve Days of Christmas (song)",
+      "views": 259320,
+      "key": "9906638",
+      "year": 1949,
+      "artist": "Bing Crosby & The Andrews Sisters"
+    },
+    {
+      "id": "all-i-want-for-christmas-is-you",
+      "answer": "All I Want for Christmas Is You",
+      "tier": 1,
+      "wiki": "All I Want for Christmas Is You",
+      "views": 136192,
+      "key": "62710442",
+      "year": 1994,
+      "artist": "Mariah Carey"
+    },
+    {
+      "id": "last-christmas",
+      "answer": "Last Christmas",
+      "tier": 1,
+      "wiki": "Last Christmas",
+      "views": 135650,
+      "key": "1036586",
+      "year": 1984,
+      "artist": "Wham!"
+    },
+    {
+      "id": "fairytale-of-new-york",
+      "answer": "Fairytale of New York",
+      "tier": 1,
+      "wiki": "Fairytale of New York",
+      "views": 118688,
+      "key": "674162",
+      "year": 1987,
+      "artist": "The Pogues"
+    },
+    {
+      "id": "do-they-know-it-s-christmas",
+      "answer": "Do They Know It's Christmas?",
+      "tier": 1,
+      "wiki": "Do They Know It's Christmas?",
+      "views": 115518,
+      "key": "2261797",
+      "year": 1984,
+      "artist": "Band Aid"
+    },
+    {
+      "id": "carol-of-the-bells",
+      "answer": "Carol of the Bells",
+      "tier": 1,
+      "wiki": "Carol of the Bells",
+      "views": 104932,
+      "key": "780043492",
+      "year": 2012,
+      "artist": "Pentatonix"
+    },
+    {
+      "id": "jingle-bells",
+      "answer": "Jingle Bells",
+      "tier": 1,
+      "wiki": "Jingle Bells",
+      "views": 85146,
+      "key": "110148086",
+      "year": 1957,
+      "artist": "Frank Sinatra"
+    },
+    {
+      "id": "o-holy-night",
+      "answer": "O Holy Night",
+      "tier": 1,
+      "wiki": "O Holy Night",
+      "views": 68807,
+      "key": "62710443",
+      "year": 1994,
+      "artist": "Mariah Carey"
+    },
+    {
+      "id": "white-christmas",
+      "answer": "White Christmas",
+      "tier": 1,
+      "wiki": "White Christmas (song)",
+      "views": 67727,
+      "key": "788295",
+      "year": 1942,
+      "artist": "Bing Crosby"
+    },
+    {
+      "id": "rockin-around-the-christmas-tree",
+      "answer": "Rockin' Around the Christmas Tree",
+      "tier": 1,
+      "wiki": "Rockin' Around the Christmas Tree",
+      "views": 66414,
+      "key": "24136731",
+      "year": 1958,
+      "artist": "Brenda Lee"
+    },
+    {
+      "id": "silent-night",
+      "answer": "Silent Night",
+      "tier": 1,
+      "wiki": "Silent Night",
+      "views": 63134,
+      "key": "14177310",
+      "year": 1935,
+      "artist": "Frank Sinatra"
+    },
+    {
+      "id": "happy-xmas-war-is-over",
+      "answer": "Happy Xmas (War Is Over)",
+      "tier": 1,
+      "wiki": "Happy Xmas (War Is Over)",
+      "views": 59068,
+      "key": "7163389",
+      "year": 1971,
+      "artist": "John Lennon"
+    },
+    {
+      "id": "feliz-navidad",
+      "answer": "Feliz Navidad",
+      "tier": 1,
+      "wiki": "Feliz Navidad (song)",
+      "views": 54004,
+      "key": "991049",
+      "year": 1970,
+      "artist": "José Feliciano"
+    },
+    {
+      "id": "little-drummer-boy",
+      "answer": "Little Drummer Boy",
+      "tier": 1,
+      "wiki": "The Little Drummer Boy",
+      "views": 53585,
+      "key": "78383477",
+      "year": 2013,
+      "artist": "Pentatonix"
+    },
+    {
+      "id": "have-yourself-a-merry-little-christmas",
+      "answer": "Have Yourself a Merry Little Christmas",
+      "tier": 1,
+      "wiki": "Have Yourself a Merry Little Christmas",
+      "views": 50616,
+      "key": "3465341",
+      "year": 1957,
+      "artist": "Frank Sinatra"
+    },
+    {
+      "id": "baby-it-s-cold-outside",
+      "answer": "Baby, It's Cold Outside",
+      "tier": 1,
+      "wiki": "Baby, It's Cold Outside",
+      "views": 46500,
+      "key": "4304517",
+      "year": 1959,
+      "artist": "Dean Martin"
+    },
+    {
+      "id": "joy-to-the-world",
+      "answer": "Joy to the World",
+      "tier": 1,
+      "wiki": "Joy to the World",
+      "views": 44888,
+      "key": "62710446",
+      "year": 1994,
+      "artist": "Mariah Carey"
+    },
+    {
+      "id": "wonderful-christmastime",
+      "answer": "Wonderful Christmastime",
+      "tier": 1,
+      "wiki": "Wonderful Christmastime",
+      "views": 44687,
+      "key": "640963102",
+      "year": 1979,
+      "artist": "Paul McCartney"
+    },
+    {
+      "id": "santa-claus-is-comin-to-town",
+      "answer": "Santa Claus Is Comin' to Town",
+      "tier": 1,
+      "wiki": "Santa Claus Is Comin' to Town",
+      "views": 41643,
+      "key": "571386662",
+      "year": 1985,
+      "artist": "Bruce Springsteen"
+    },
+    {
+      "id": "christmas-wrapping",
+      "answer": "Christmas Wrapping",
+      "tier": 2,
+      "wiki": "Christmas Wrapping",
+      "views": 39558,
+      "key": "540501982",
+      "year": 1981,
+      "artist": "The Waitresses"
+    },
+    {
+      "id": "frosty-the-snowman",
+      "answer": "Frosty the Snowman",
+      "tier": 1,
+      "wiki": "Frosty the Snowman",
+      "views": 39019,
+      "key": "13072993",
+      "year": 1963,
+      "artist": "The Ronettes"
+    },
+    {
+      "id": "o-tannenbaum",
+      "answer": "O Tannenbaum",
+      "tier": 3,
+      "wiki": "O Tannenbaum",
+      "views": 37843,
+      "key": "134403688",
+      "year": 1965,
+      "artist": "Vince Guaraldi Trio"
+    },
+    {
+      "id": "god-rest-ye-merry-gentlemen",
+      "answer": "God Rest Ye Merry Gentlemen",
+      "tier": 2,
+      "wiki": "God Rest Ye Merry, Gentlemen",
+      "views": 36268,
+      "key": "417766062",
+      "year": 2018,
+      "artist": "Pentatonix"
+    },
+    {
+      "id": "santa-baby",
+      "answer": "Santa Baby",
+      "tier": 1,
+      "wiki": "Santa Baby",
+      "views": 35279,
+      "key": "960351",
+      "year": 1953,
+      "artist": "Eartha Kitt"
+    },
+    {
+      "id": "jingle-bell-rock",
+      "answer": "Jingle Bell Rock",
+      "tier": 1,
+      "wiki": "Jingle Bell Rock",
+      "views": 33914,
+      "key": "7810995",
+      "year": 1957,
+      "artist": "Bobby Helms"
+    },
+    {
+      "id": "you-re-a-mean-one-mr-grinch",
+      "answer": "You're a Mean One, Mr. Grinch",
+      "tier": 1,
+      "wiki": "You're a Mean One, Mr. Grinch",
+      "views": 33662,
+      "key": "1761197537",
+      "year": 1966,
+      "artist": "Thurl Ravenscroft"
+    },
+    {
+      "id": "mele-kalikimaka",
+      "answer": "Mele Kalikimaka",
+      "tier": 1,
+      "wiki": "Mele Kalikimaka",
+      "views": 30997,
+      "key": "610864102",
+      "year": 1950,
+      "artist": "Bing Crosby"
+    },
+    {
+      "id": "it-s-beginning-to-look-a-lot-like-christmas",
+      "answer": "It's Beginning to Look a Lot Like Christmas",
+      "tier": 1,
+      "wiki": "It's Beginning to Look a Lot Like Christmas",
+      "views": 30988,
+      "key": "1934770197",
+      "year": 2011,
+      "artist": "Michael Bublé"
+    },
+    {
+      "id": "sleigh-ride",
+      "answer": "Sleigh Ride",
+      "tier": 1,
+      "wiki": "Sleigh Ride",
+      "views": 30501,
+      "key": "13072996",
+      "year": 1963,
+      "artist": "The Ronettes"
+    },
+    {
+      "id": "grandma-got-run-over-by-a-reindeer",
+      "answer": "Grandma Got Run Over by a Reindeer",
+      "tier": 1,
+      "wiki": "Grandma Got Run Over by a Reindeer",
+      "views": 30067,
+      "key": "13243104",
+      "year": 1979,
+      "artist": "Elmo & Patsy"
+    },
+    {
+      "id": "winter-wonderland",
+      "answer": "Winter Wonderland",
+      "tier": 1,
+      "wiki": "Winter Wonderland",
+      "views": 29458,
+      "key": "13073000",
+      "year": 1963,
+      "artist": "Darlene Love"
+    },
+    {
+      "id": "driving-home-for-christmas",
+      "answer": "Driving Home for Christmas",
+      "tier": 2,
+      "wiki": "Driving Home for Christmas",
+      "views": 29215,
+      "key": "425956912",
+      "year": 1986,
+      "artist": "Chris Rea"
+    },
+    {
+      "id": "christmas-baby-please-come-home",
+      "answer": "Christmas (Baby Please Come Home)",
+      "tier": 1,
+      "wiki": "Christmas (Baby Please Come Home)",
+      "views": 28979,
+      "key": "13073002",
+      "year": 1963,
+      "artist": "Darlene Love"
+    },
+    {
+      "id": "rudolph-the-red-nosed-reindeer",
+      "answer": "Rudolph the Red-Nosed Reindeer",
+      "tier": 1,
+      "wiki": "Rudolph, the Red-Nosed Reindeer (song)",
+      "views": 27435,
+      "key": "609537",
+      "year": 1949,
+      "artist": "Gene Autry"
+    },
+    {
+      "id": "silver-and-gold",
+      "answer": "Silver and Gold",
+      "tier": 3,
+      "wiki": "Pokémon Gold and Silver",
+      "views": 27111,
+      "key": "60725171",
+      "year": 1964,
+      "artist": "Burl Ives"
+    },
+    {
+      "id": "let-it-snow-let-it-snow-let-it-snow",
+      "answer": "Let It Snow! Let It Snow! Let It Snow!",
+      "tier": 1,
+      "wiki": "Let It Snow! Let It Snow! Let It Snow!",
+      "views": 24607,
+      "key": "11757389",
+      "year": 1959,
+      "artist": "Dean Martin"
+    },
+    {
+      "id": "walking-in-the-air",
+      "answer": "Walking in the Air",
+      "tier": 2,
+      "wiki": "Walking in the Air",
+      "views": 24415,
+      "key": "1087657862",
+      "year": 1985,
+      "artist": "Aled Jones"
+    },
+    {
+      "id": "underneath-the-tree",
+      "answer": "Underneath the Tree",
+      "tier": 1,
+      "wiki": "Underneath the Tree",
+      "views": 24081,
+      "key": "71675345",
+      "year": 2013,
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "id": "the-first-noel",
+      "answer": "The First Noel",
+      "tier": 1,
+      "wiki": "The First Noel",
+      "views": 23473,
+      "key": "825233692",
+      "year": 2008,
+      "artist": "Carrie Underwood"
+    },
+    {
+      "id": "merry-xmas-everybody",
+      "answer": "Merry Xmas Everybody",
+      "tier": 2,
+      "wiki": "Merry Xmas Everybody",
+      "views": 22451,
+      "key": "4093543081",
+      "year": 1973,
+      "artist": "Slade"
+    },
+    {
+      "id": "i-believe-in-father-christmas",
+      "answer": "I Believe in Father Christmas",
+      "tier": 3,
+      "wiki": "I Believe in Father Christmas",
+      "views": 21603,
+      "key": "3782846202",
+      "year": 1975,
+      "artist": "Greg Lake"
+    },
+    {
+      "id": "i-saw-mommy-kissing-santa-claus",
+      "answer": "I Saw Mommy Kissing Santa Claus",
+      "tier": 1,
+      "wiki": "I Saw Mommy Kissing Santa Claus",
+      "views": 20902,
+      "key": "540195752",
+      "year": 1970,
+      "artist": "Jackson 5"
+    },
+    {
+      "id": "blue-christmas",
+      "answer": "Blue Christmas",
+      "tier": 1,
+      "wiki": "Blue Christmas (song)",
+      "views": 20899,
+      "key": "2506202691",
+      "year": 1957,
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "mary-did-you-know",
+      "answer": "Mary, Did You Know?",
+      "tier": 1,
+      "wiki": "Mary, Did You Know?",
+      "views": 20578,
+      "key": "110956884",
+      "year": 2014,
+      "artist": "Pentatonix"
+    },
+    {
+      "id": "i-ll-be-home-for-christmas",
+      "answer": "I'll Be Home for Christmas",
+      "tier": 2,
+      "wiki": "I'll Be Home for Christmas",
+      "views": 20508,
+      "key": "10563083",
+      "year": 1943,
+      "artist": "Bing Crosby"
+    },
+    {
+      "id": "gaudete",
+      "answer": "Gaudete",
+      "tier": 4,
+      "wiki": "Gaudete",
+      "views": 19907,
+      "key": "1787553337",
+      "year": 1973,
+      "artist": "Steeleye Span"
+    },
+    {
+      "id": "run-rudolph-run",
+      "answer": "Run Rudolph Run",
+      "tier": 2,
+      "wiki": "Run Rudolph Run",
+      "views": 19903,
+      "key": "7372854",
+      "year": 1958,
+      "artist": "Chuck Berry"
+    },
+    {
+      "id": "it-s-the-most-wonderful-time-of-the-year",
+      "answer": "It's the Most Wonderful Time of the Year",
+      "tier": 1,
+      "wiki": "It's the Most Wonderful Time of the Year",
+      "views": 19665,
+      "key": "585967",
+      "year": 1963,
+      "artist": "Andy Williams"
+    },
+    {
+      "id": "please-come-home-for-christmas",
+      "answer": "Please Come Home for Christmas",
+      "tier": 2,
+      "wiki": "Please Come Home for Christmas",
+      "views": 19488,
+      "key": "68099545",
+      "year": 1978,
+      "artist": "Eagles"
+    },
+    {
+      "id": "stop-the-cavalry",
+      "answer": "Stop the Cavalry",
+      "tier": 3,
+      "wiki": "Stop the Cavalry",
+      "views": 18638,
+      "key": "479305352",
+      "year": 1980,
+      "artist": "Jona Lewie"
+    },
+    {
+      "id": "cold-december-night",
+      "answer": "Cold December Night",
+      "tier": 3,
+      "wiki": "Christmas (Michael Bublé album)",
+      "views": 18582,
+      "key": "3498124311",
+      "year": 2011,
+      "artist": "Michael Bublé"
+    },
+    {
+      "id": "stay-another-day",
+      "answer": "Stay Another Day",
+      "tier": 3,
+      "wiki": "Stay Another Day",
+      "views": 18060,
+      "key": "428735552",
+      "year": 1994,
+      "artist": "East 17"
+    },
+    {
+      "id": "santa-tell-me",
+      "answer": "Santa Tell Me",
+      "tier": 1,
+      "wiki": "Santa Tell Me",
+      "views": 17989,
+      "key": "90728983",
+      "year": 2014,
+      "artist": "Ariana Grande"
+    },
+    {
+      "id": "do-you-hear-what-i-hear",
+      "answer": "Do You Hear What I Hear?",
+      "tier": 2,
+      "wiki": "Do You Hear What I Hear?",
+      "views": 17899,
+      "key": "780043552",
+      "year": 1987,
+      "artist": "Pentatonix"
+    },
+    {
+      "id": "i-wish-it-could-be-christmas-everyday",
+      "answer": "I Wish It Could Be Christmas Everyday",
+      "tier": 2,
+      "wiki": "I Wish It Could Be Christmas Everyday",
+      "views": 17586,
+      "key": "3167852",
+      "year": 1973,
+      "artist": "Wizzard"
+    },
+    {
+      "id": "my-favorite-things",
+      "answer": "My Favorite Things",
+      "tier": 2,
+      "wiki": "My Favorite Things (song)",
+      "views": 17505,
+      "key": "1217345822",
+      "year": 1965,
+      "artist": "Julie Andrews"
+    },
+    {
+      "id": "merry-christmas-everyone",
+      "answer": "Merry Christmas Everyone",
+      "tier": 2,
+      "wiki": "Merry Christmas Everyone",
+      "views": 16887,
+      "key": "1132604282",
+      "year": 1985,
+      "artist": "Shakin' Stevens"
+    },
+    {
+      "id": "linus-and-lucy",
+      "answer": "Linus and Lucy",
+      "tier": 2,
+      "wiki": "Linus and Lucy",
+      "views": 16582,
+      "key": "134403694",
+      "year": 1964,
+      "artist": "Vince Guaraldi Trio"
+    },
+    {
+      "id": "this-christmas",
+      "answer": "This Christmas",
+      "tier": 2,
+      "wiki": "This Christmas (Donny Hathaway song)",
+      "views": 15636,
+      "key": "675107",
+      "year": 1970,
+      "artist": "Donny Hathaway"
+    },
+    {
+      "id": "angels-we-have-heard-on-high",
+      "answer": "Angels We Have Heard on High",
+      "tier": 2,
+      "wiki": "Angels We Have Heard on High",
+      "views": 15422,
+      "key": "420324462",
+      "year": 2007,
+      "artist": "Josh Groban"
+    },
+    {
+      "id": "a-holly-jolly-christmas",
+      "answer": "A Holly Jolly Christmas",
+      "tier": 1,
+      "wiki": "A Holly Jolly Christmas",
+      "views": 14750,
+      "key": "584448352",
+      "year": 1964,
+      "artist": "Burl Ives"
+    },
+    {
+      "id": "o-little-town-of-bethlehem",
+      "answer": "O Little Town of Bethlehem",
+      "tier": 3,
+      "wiki": "O Little Town of Bethlehem",
+      "views": 13899,
+      "key": "60868777",
+      "year": 1957,
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "step-into-christmas",
+      "answer": "Step into Christmas",
+      "tier": 2,
+      "wiki": "Step into Christmas",
+      "views": 13381,
+      "key": "1124124",
+      "year": 1973,
+      "artist": "Elton John"
+    },
+    {
+      "id": "thank-god-it-s-christmas",
+      "answer": "Thank God It's Christmas",
+      "tier": 3,
+      "wiki": "Thank God It's Christmas",
+      "views": 12992,
+      "key": "4092348411",
+      "year": 1984,
+      "artist": "Queen"
+    },
+    {
+      "id": "merry-christmas",
+      "answer": "Merry Christmas",
+      "tier": 3,
+      "wiki": "Merry Christmas (song)",
+      "views": 12860,
+      "key": "1568002692",
+      "year": 2021,
+      "artist": "Ed Sheeran"
+    },
+    {
+      "id": "candy-cane-lane",
+      "answer": "Candy Cane Lane",
+      "tier": 3,
+      "wiki": "Everyday Is Christmas (album)",
+      "views": 12728,
+      "key": "576178922",
+      "year": 2017,
+      "artist": "Sia"
+    },
+    {
+      "id": "hard-candy-christmas",
+      "answer": "Hard Candy Christmas",
+      "tier": 3,
+      "wiki": "Hard Candy Christmas",
+      "views": 12333,
+      "key": "1076105",
+      "year": 1982,
+      "artist": "Dolly Parton"
+    },
+    {
+      "id": "little-saint-nick",
+      "answer": "Little Saint Nick",
+      "tier": 2,
+      "wiki": "Little Saint Nick",
+      "views": 11820,
+      "key": "3253473",
+      "year": 1963,
+      "artist": "The Beach Boys"
+    },
+    {
+      "id": "christmas-time-is-here",
+      "answer": "Christmas Time Is Here",
+      "tier": 2,
+      "wiki": "Christmas Time Is Here",
+      "views": 11798,
+      "key": "134403698",
+      "year": 1965,
+      "artist": "Vince Guaraldi Trio"
+    },
+    {
+      "id": "christmas-eve-sarajevo-12-24",
+      "answer": "Christmas Eve / Sarajevo 12/24",
+      "tier": 2,
+      "wiki": "Christmas Eve/Sarajevo 12/24",
+      "views": 11454,
+      "key": "14615458",
+      "year": 1996,
+      "artist": "Trans-Siberian Orchestra"
+    },
+    {
+      "id": "silver-bells",
+      "answer": "Silver Bells",
+      "tier": 2,
+      "wiki": "Silver Bells",
+      "views": 11444,
+      "key": "2952815",
+      "year": 1950,
+      "artist": "Bing Crosby"
+    },
+    {
+      "id": "a-spaceman-came-travelling",
+      "answer": "A Spaceman Came Travelling",
+      "tier": 4,
+      "wiki": "A Spaceman Came Travelling",
+      "views": 11352,
+      "key": "522700172",
+      "year": 1975,
+      "artist": "Chris de Burgh"
+    },
+    {
+      "id": "all-alone-on-christmas",
+      "answer": "All Alone on Christmas",
+      "tier": 3,
+      "wiki": "All Alone on Christmas",
+      "views": 10826,
+      "key": "131743408",
+      "year": 1992,
+      "artist": "Darlene Love"
+    },
+    {
+      "id": "2000-miles",
+      "answer": "2000 Miles",
+      "tier": 4,
+      "wiki": "2000 Miles",
+      "views": 10720,
+      "key": "661225",
+      "year": 1983,
+      "artist": "Pretenders"
+    },
+    {
+      "id": "river",
+      "answer": "River",
+      "tier": 3,
+      "wiki": "River (Joni Mitchell song)",
+      "views": 10602,
+      "key": "2607674",
+      "year": 1971,
+      "artist": "Joni Mitchell"
+    },
+    {
+      "id": "where-are-you-christmas",
+      "answer": "Where Are You Christmas?",
+      "tier": 2,
+      "wiki": "Where Are You Christmas?",
+      "views": 10355,
+      "key": "1763078747",
+      "year": 2000,
+      "artist": "Faith Hill"
+    },
+    {
+      "id": "lonely-this-christmas",
+      "answer": "Lonely This Christmas",
+      "tier": 4,
+      "wiki": "Lonely This Christmas",
+      "views": 9864,
+      "key": "3123854",
+      "year": 1974,
+      "artist": "Mud"
+    },
+    {
+      "id": "christmas-all-over-again",
+      "answer": "Christmas All Over Again",
+      "tier": 3,
+      "wiki": "A Very Special Christmas 2",
+      "views": 9778,
+      "key": "537895612",
+      "year": 1992,
+      "artist": "Tom Petty And The Heartbreakers"
+    },
+    {
+      "id": "we-need-a-little-christmas",
+      "answer": "We Need a Little Christmas",
+      "tier": 3,
+      "wiki": "We Need a Little Christmas",
+      "views": 8953,
+      "key": "7390016",
+      "year": 1966,
+      "artist": "Percy Faith & His Orchestra and Chorus"
+    },
+    {
+      "id": "mary-s-boy-child-oh-my-lord",
+      "answer": "Mary's Boy Child / Oh My Lord",
+      "tier": 3,
+      "wiki": "Mary's Boy Child – Oh My Lord",
+      "views": 8625,
+      "key": "571386682",
+      "year": 1978,
+      "artist": "Boney M."
+    },
+    {
+      "id": "someday-at-christmas",
+      "answer": "Someday at Christmas",
+      "tier": 3,
+      "wiki": "Someday at Christmas",
+      "views": 8283,
+      "key": "608694892",
+      "year": 1967,
+      "artist": "Stevie Wonder"
+    },
+    {
+      "id": "must-be-santa",
+      "answer": "Must Be Santa",
+      "tier": 3,
+      "wiki": "Must Be Santa (song)",
+      "views": 8128,
+      "key": "571386782",
+      "year": 2009,
+      "artist": "Bob Dylan"
+    },
+    {
+      "id": "don-t-save-it-all-for-christmas-day",
+      "answer": "Don't Save It All for Christmas Day",
+      "tier": 4,
+      "wiki": "These Are Special Times",
+      "views": 8018,
+      "key": "1126565302",
+      "year": 1998,
+      "artist": "Céline Dion"
+    },
+    {
+      "id": "xmas",
+      "answer": "XMAS",
+      "tier": 4,
+      "wiki": "XMAS (song)",
+      "views": 7988,
+      "key": "4185325122",
+      "year": 2025,
+      "artist": "Kylie Minogue"
+    },
+    {
+      "id": "mistletoe",
+      "answer": "Mistletoe",
+      "tier": 1,
+      "wiki": "Mistletoe (Justin Bieber song)",
+      "views": 7439,
+      "key": "14309710",
+      "year": 2011,
+      "artist": "Justin Bieber"
+    },
+    {
+      "id": "christmas-tree-farm",
+      "answer": "Christmas Tree Farm",
+      "tier": 2,
+      "wiki": "Christmas Tree Farm",
+      "views": 7288,
+      "key": "825783572",
+      "year": 2019,
+      "artist": "Taylor Swift"
+    },
+    {
+      "id": "my-only-wish-this-year",
+      "answer": "My Only Wish (This Year)",
+      "tier": 2,
+      "wiki": "My Only Wish (This Year)",
+      "views": 6882,
+      "key": "1122164292",
+      "year": 2000,
+      "artist": "Britney Spears"
+    },
+    {
+      "id": "father-christmas",
+      "answer": "Father Christmas",
+      "tier": 3,
+      "wiki": "Father Christmas (song)",
+      "views": 6837,
+      "key": "3803614622",
+      "year": 1977,
+      "artist": "The Kinks"
+    },
+    {
+      "id": "one-more-sleep",
+      "answer": "One More Sleep",
+      "tier": 3,
+      "wiki": "One More Sleep",
+      "views": 6776,
+      "key": "72435416",
+      "year": 2013,
+      "artist": "Leona Lewis"
+    },
+    {
+      "id": "the-man-with-the-bag",
+      "answer": "The Man with the Bag",
+      "tier": 3,
+      "wiki": "(Everybody's Waitin' for) The Man with the Bag",
+      "views": 6644,
+      "key": "1557049542",
+      "year": 1950,
+      "artist": "Kay Starr"
+    },
+    {
+      "id": "when-a-child-is-born",
+      "answer": "When a Child Is Born",
+      "tier": 3,
+      "wiki": "When a Child Is Born",
+      "views": 6608,
+      "key": "571386772",
+      "year": 1976,
+      "artist": "Johnny Mathis"
+    },
+    {
+      "id": "merry-christmas-darling",
+      "answer": "Merry Christmas Darling",
+      "tier": 3,
+      "wiki": "Merry Christmas Darling",
+      "views": 6594,
+      "key": "542463992",
+      "year": 1970,
+      "artist": "Carpenters"
+    },
+    {
+      "id": "all-i-want-for-christmas-is-my-two-front-teeth",
+      "answer": "All I Want for Christmas Is My Two Front Teeth",
+      "tier": 2,
+      "wiki": "All I Want for Christmas Is My Two Front Teeth",
+      "views": 6414,
+      "key": "3196305",
+      "year": 1948,
+      "artist": "Nat King Cole Trio"
+    },
+    {
+      "id": "mistletoe-and-wine",
+      "answer": "Mistletoe and Wine",
+      "tier": 3,
+      "wiki": "Mistletoe and Wine",
+      "views": 5912,
+      "key": "3420982",
+      "year": 1988,
+      "artist": "Cliff Richard"
+    },
+    {
+      "id": "snoopy-s-christmas",
+      "answer": "Snoopy's Christmas",
+      "tier": 3,
+      "wiki": "Snoopy's Christmas",
+      "views": 5866,
+      "key": "15722590",
+      "year": 1967,
+      "artist": "The Royal Guardsmen"
+    },
+    {
+      "id": "dj-play-a-christmas-song",
+      "answer": "DJ Play a Christmas Song",
+      "tier": 3,
+      "wiki": "DJ Play a Christmas Song",
+      "views": 5809,
+      "key": "2456430565",
+      "year": 2023,
+      "artist": "Cher"
+    },
+    {
+      "id": "merry-christmas-baby",
+      "answer": "Merry Christmas Baby",
+      "tier": 3,
+      "wiki": "Merry Christmas Baby",
+      "views": 5480,
+      "key": "74663420",
+      "year": 1968,
+      "artist": "Otis Redding"
+    },
+    {
+      "id": "pretty-paper",
+      "answer": "Pretty Paper",
+      "tier": 3,
+      "wiki": "Pretty Paper (song)",
+      "views": 5332,
+      "key": "7675285",
+      "year": 1963,
+      "artist": "Roy Orbison"
+    },
+    {
+      "id": "christmas-time-don-t-let-the-bells-end",
+      "answer": "Christmas Time (Don't Let the Bells End)",
+      "tier": 3,
+      "wiki": "Christmas Time (Don't Let the Bells End)",
+      "views": 5215,
+      "key": "720300",
+      "year": 2003,
+      "artist": "The Darkness"
+    },
+    {
+      "id": "santa-can-t-you-hear-me",
+      "answer": "Santa, Can't You Hear Me",
+      "tier": 3,
+      "wiki": "Santa, Can't You Hear Me",
+      "views": 5091,
+      "key": "1519413812",
+      "year": 2021,
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "id": "merry-christmas-happy-holidays",
+      "answer": "Merry Christmas, Happy Holidays",
+      "tier": 2,
+      "wiki": "Merry Christmas, Happy Holidays",
+      "views": 5072,
+      "key": "995572",
+      "year": 1998,
+      "artist": "*NSYNC"
+    },
+    {
+      "id": "believe",
+      "answer": "Believe",
+      "tier": 3,
+      "wiki": "Believe (Josh Groban song)",
+      "views": 4966,
+      "key": "788266",
+      "year": 2004,
+      "artist": "Josh Groban"
+    },
+    {
+      "id": "oh-santa",
+      "answer": "Oh Santa!",
+      "tier": 3,
+      "wiki": "Oh Santa!",
+      "views": 4870,
+      "key": "1166772522",
+      "year": 2010,
+      "artist": "Mariah Carey"
+    },
+    {
+      "id": "christmas-lights",
+      "answer": "Christmas Lights",
+      "tier": 3,
+      "wiki": "Christmas Lights (song)",
+      "views": 4867,
+      "key": "7857354",
+      "year": 2010,
+      "artist": "Coldplay"
+    },
+    {
+      "id": "what-christmas-means-to-me",
+      "answer": "What Christmas Means to Me",
+      "tier": 3,
+      "wiki": "What Christmas Means to Me",
+      "views": 4798,
+      "key": "540195712",
+      "year": 1967,
+      "artist": "Stevie Wonder"
+    },
+    {
+      "id": "the-christmas-waltz",
+      "answer": "The Christmas Waltz",
+      "tier": 3,
+      "wiki": "The Christmas Waltz",
+      "views": 4792,
+      "key": "110148082",
+      "year": 1957,
+      "artist": "Frank Sinatra"
+    },
+    {
+      "id": "christmas-time",
+      "answer": "Christmas Time",
+      "tier": 3,
+      "wiki": "Christmas Time (Bryan Adams song)",
+      "views": 4680,
+      "key": "1173645732",
+      "year": 1985,
+      "artist": "Bryan Adams"
+    },
+    {
+      "id": "in-dulci-jubilo",
+      "answer": "In Dulci Jubilo",
+      "tier": 4,
+      "wiki": "In Dulci Jubilo / On Horseback",
+      "views": 4231,
+      "key": "3978847",
+      "year": 1975,
+      "artist": "Mike Oldfield"
+    },
+    {
+      "id": "that-s-christmas-to-me",
+      "answer": "That's Christmas to Me",
+      "tier": 3,
+      "wiki": "That's Christmas to Me",
+      "views": 3874,
+      "key": "110956882",
+      "year": 2014,
+      "artist": "Pentatonix"
+    },
+    {
+      "id": "i-ve-got-my-love-to-keep-me-warm",
+      "answer": "I've Got My Love to Keep Me Warm",
+      "tier": 3,
+      "wiki": "I've Got My Love to Keep Me Warm",
+      "views": 3746,
+      "key": "4304512",
+      "year": 1959,
+      "artist": "Dean Martin"
+    },
+    {
+      "id": "cozy-little-christmas",
+      "answer": "Cozy Little Christmas",
+      "tier": 3,
+      "wiki": "Cozy Little Christmas",
+      "views": 3715,
+      "key": "788650882",
+      "year": 2018,
+      "artist": "Katy Perry"
+    },
+    {
+      "id": "saviour-s-day",
+      "answer": "Saviour's Day",
+      "tier": 3,
+      "wiki": "Saviour's Day (song)",
+      "views": 3348,
+      "key": "3420985",
+      "year": 1990,
+      "artist": "Cliff Richard"
+    },
+    {
+      "id": "santa-claus-is-back-in-town",
+      "answer": "Santa Claus Is Back in Town",
+      "tier": 3,
+      "wiki": "Santa Claus Is Back in Town",
+      "views": 3273,
+      "key": "404522112",
+      "year": 1957,
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "a-winter-s-tale",
+      "answer": "A Winter's Tale",
+      "tier": 3,
+      "wiki": "A Winter's Tale (Queen song)",
+      "views": 3092,
+      "key": "4404025931",
+      "year": 1995,
+      "artist": "Queen"
+    },
+    {
+      "id": "ding-dong-ding-dong",
+      "answer": "Ding Dong, Ding Dong",
+      "tier": 3,
+      "wiki": "Ding Dong, Ding Dong",
+      "views": 3010,
+      "key": "84792541",
+      "year": 1974,
+      "artist": "George Harrison"
+    },
+    {
+      "id": "what-are-you-doing-new-year-s-eve",
+      "answer": "What Are You Doing New Year's Eve?",
+      "tier": 3,
+      "wiki": "What Are You Doing New Year's Eve?",
+      "views": 2914,
+      "key": "548795442",
+      "year": 1960,
+      "artist": "Ella Fitzgerald"
+    },
+    {
+      "id": "i-won-t-be-home-for-christmas",
+      "answer": "I Won't Be Home for Christmas",
+      "tier": 3,
+      "wiki": "I Won't Be Home for Christmas",
+      "views": 2902,
+      "key": "1760963077",
+      "year": 2001,
+      "artist": "blink-182"
+    },
+    {
+      "id": "do-you-want-to-build-a-snowman",
+      "answer": "Do You Want to Build a Snowman?",
+      "tier": 2,
+      "wiki": "Do You Want to Build a Snowman?",
+      "views": 2739,
+      "key": "72371923",
+      "year": 2013,
+      "artist": "Kristen Bell"
+    },
+    {
+      "id": "santa-s-coming-for-us",
+      "answer": "Santa's Coming for Us",
+      "tier": 3,
+      "wiki": "Santa's Coming for Us",
+      "views": 2615,
+      "key": "420827872",
+      "year": 2017,
+      "artist": "Sia"
+    },
+    {
+      "id": "you-make-it-feel-like-christmas",
+      "answer": "You Make It Feel Like Christmas",
+      "tier": 3,
+      "wiki": "You Make It Feel Like Christmas (song)",
+      "views": 2535,
+      "key": "412545452",
+      "year": 2017,
+      "artist": "Gwen Stefani"
+    },
+    {
+      "id": "like-it-s-christmas",
+      "answer": "Like It's Christmas",
+      "tier": 3,
+      "wiki": "Like It's Christmas",
+      "views": 2234,
+      "key": "796276052",
+      "year": 2019,
+      "artist": "Jonas Brothers"
+    },
+    {
+      "id": "don-t-shoot-me-santa",
+      "answer": "Don't Shoot Me Santa",
+      "tier": 4,
+      "wiki": "Don't Shoot Me Santa",
+      "views": 2184,
+      "key": "1149023292",
+      "year": 2007,
+      "artist": "The Killers"
+    },
+    {
+      "id": "wombling-merry-christmas",
+      "answer": "Wombling Merry Christmas",
+      "tier": 4,
+      "wiki": "Wombling Merry Christmas",
+      "views": 2174,
+      "key": "16540795",
+      "year": 1974,
+      "artist": "The Wombles"
+    },
+    {
+      "id": "tennessee-christmas",
+      "answer": "Tennessee Christmas",
+      "tier": 4,
+      "wiki": "Tennessee Christmas (album)",
+      "views": 2147,
+      "key": "3377215",
+      "year": 1983,
+      "artist": "Amy Grant"
+    },
+    {
+      "id": "the-man-with-all-the-toys",
+      "answer": "The Man with All the Toys",
+      "tier": 4,
+      "wiki": "The Man with All the Toys",
+      "views": 2024,
+      "key": "3253474",
+      "year": 1964,
+      "artist": "The Beach Boys"
+    },
+    {
+      "id": "shake-up-christmas",
+      "answer": "Shake Up Christmas",
+      "tier": 4,
+      "wiki": "Shake Up Christmas",
+      "views": 2011,
+      "key": "571386842",
+      "year": 2010,
+      "artist": "Train"
+    },
+    {
+      "id": "give-love-on-christmas-day",
+      "answer": "Give Love on Christmas Day",
+      "tier": 4,
+      "wiki": "Give Love on Christmas Day",
+      "views": 1869,
+      "key": "540195902",
+      "year": 1970,
+      "artist": "Jackson 5"
+    },
+    {
+      "id": "8-days-of-christmas",
+      "answer": "8 Days of Christmas",
+      "tier": 4,
+      "wiki": "8 Days of Christmas (song)",
+      "views": 1858,
+      "key": "15176710",
+      "year": 2001,
+      "artist": "Destiny's Child"
+    },
+    {
+      "id": "let-it-snow",
+      "answer": "Let It Snow",
+      "tier": 4,
+      "wiki": "Let It Snow (song)",
+      "views": 1809,
+      "key": "3035103851",
+      "year": 1993,
+      "artist": "Boyz II Men"
+    },
+    {
+      "id": "christmas-through-your-eyes",
+      "answer": "Christmas Through Your Eyes",
+      "tier": 4,
+      "wiki": "Christmas Through Your Eyes",
+      "views": 1767,
+      "key": "13708399",
+      "year": 1992,
+      "artist": "Gloria Estefan"
+    },
+    {
+      "id": "shake-the-snow-globe",
+      "answer": "Shake the Snow Globe",
+      "tier": 4,
+      "wiki": "Shake the Snow Globe (song)",
+      "views": 1492,
+      "key": "4366094861",
+      "year": 2025,
+      "artist": "Gwen Stefani"
+    },
+    {
+      "id": "if-every-day-was-like-christmas",
+      "answer": "If Every Day Was Like Christmas",
+      "tier": 4,
+      "wiki": "If Every Day Was Like Christmas",
+      "views": 1457,
+      "key": "1163244872",
+      "year": 1966,
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "mistletoe-and-holly",
+      "answer": "Mistletoe and Holly",
+      "tier": 4,
+      "wiki": "Mistletoe and Holly",
+      "views": 1420,
+      "key": "3465338",
+      "year": 1957,
+      "artist": "Frank Sinatra"
+    },
+    {
+      "id": "under-the-mistletoe",
+      "answer": "Under the Mistletoe",
+      "tier": 4,
+      "wiki": "Under the Mistletoe (song)",
+      "views": 1019,
+      "key": "1123477732",
+      "year": 2020,
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "id": "this-one-s-for-the-children",
+      "answer": "This One's for the Children",
+      "tier": 4,
+      "wiki": "This One's for the Children",
+      "views": 982,
+      "key": "2466205",
+      "year": 1989,
+      "artist": "New Kids On The Block"
+    },
+    {
+      "id": "the-little-boy-that-santa-claus-forgot",
+      "answer": "The Little Boy That Santa Claus Forgot",
+      "tier": 4,
+      "wiki": "The Little Boy that Santa Claus Forgot",
+      "views": 970,
+      "key": "14601332",
+      "year": 1953,
+      "artist": "Nat King Cole"
+    },
+    {
+      "id": "christmas-isn-t-canceled-just-you",
+      "answer": "Christmas Isn't Canceled (Just You)",
+      "tier": 4,
+      "wiki": "Christmas Isn't Canceled (Just You)",
+      "views": 933,
+      "key": "1496260512",
+      "year": 2021,
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "id": "wrapped-in-red",
+      "answer": "Wrapped in Red",
+      "tier": 4,
+      "wiki": "Wrapped in Red (song)",
+      "views": 925,
+      "key": "71675344",
+      "year": 2013,
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "id": "christmas-saves-the-year",
+      "answer": "Christmas Saves the Year",
+      "tier": 4,
+      "wiki": "Christmas Saves the Year",
+      "views": 807,
+      "key": "1170945202",
+      "year": 2020,
+      "artist": "Twenty One Pilots"
+    },
+    {
+      "id": "a-great-big-sled",
+      "answer": "A Great Big Sled",
+      "tier": 4,
+      "wiki": "A Great Big Sled",
+      "views": 794,
+      "key": "1149023282",
+      "year": 2006,
+      "artist": "The Killers"
+    },
+    {
+      "id": "santa-bring-my-baby-back-to-me",
+      "answer": "Santa Bring My Baby Back (To Me)",
+      "tier": 4,
+      "wiki": "Santa Bring My Baby Back (to Me)",
+      "views": 684,
+      "key": "404522182",
+      "year": 1957,
+      "artist": "Elvis Presley"
+    },
+    {
+      "id": "one-i-ve-been-missing",
+      "answer": "One I've Been Missing",
+      "tier": 4,
+      "wiki": "One I've Been Missing",
+      "views": 550,
+      "key": "1172899222",
+      "year": 2019,
+      "artist": "Little Mix"
+    },
+    {
+      "id": "naughty-list",
+      "answer": "Naughty List",
+      "tier": 4,
+      "wiki": "Naughty List",
+      "views": 513,
+      "key": "1118408102",
+      "year": 2020,
+      "artist": "Liam Payne"
+    },
+    {
+      "id": "not-another-christmas-song",
+      "answer": "Not Another Christmas Song",
+      "tier": 4,
+      "wiki": "Not Another Christmas Song",
+      "views": 494,
+      "key": "823378812",
+      "year": 2019,
+      "artist": "blink-182"
+    },
+    {
+      "id": "the-lighthouse-keeper",
+      "answer": "The Lighthouse Keeper",
+      "tier": 4,
+      "wiki": "The Lighthouse Keeper",
+      "views": 403,
+      "key": "1140935602",
+      "year": 2020,
+      "artist": "Sam Smith"
+    }
+  ]
+}

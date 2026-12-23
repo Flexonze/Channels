@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-16-movie-frames-90s",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "8:55",
+    "title": "Guess the 90s Movie from a Frame | 36 Movies, Easy to Impossible",
+    "titleOptions": [
+      "Guess the 90s Movie from a Frame | 36 Movies, Easy to Impossible",
+      "90s Movie Quiz: Name 36 Films from Their Scenes",
+      "How Many of These 36 90s Movies Can You Name from a Still?"
+    ],
+    "description": "36 movies from 1990 to 1999, guessed from still frames. Each one opens on its hardest scene, then two more frames come in as hints before the answer.\n\nEasy covers the hits, like the films everyone rented twice. Impossible is for people who spent the decade in the video store. Keep score and see how far you get.\n\nChapters\n0:00 Level 1: Easy\n2:11 Level 2: Medium\n4:17 Level 3: Hard\n6:53 Level 4: Impossible\n8:27 How did you do?\n\nCredits\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Wallpaper\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+    "tags": [
+      "guess the 90s movie",
+      "90s movie quiz",
+      "90s movies",
+      "guess the movie",
+      "movie quiz",
+      "guess the movie from the scene",
+      "1990s movies quiz",
+      "movie trivia",
+      "film quiz",
+      "90s nostalgia",
+      "quiz",
+      "trivia",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 36 did you get? Post your score and the movie you knew from the first frame."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:57",
+    "title": "5 movies from the 90s. Can you name them all? #shorts",
+    "description": "5 movies from the 90s, a new frame every few seconds. All 36 are in the full quiz.\n#90smovies #moviequiz #shorts\n\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+    "tags": [
+      "guess the 90s movie",
+      "90s movie quiz",
+      "90s movies",
+      "guess the movie",
+      "movie quiz",
+      "guess the movie from the scene",
+      "1990s movies quiz",
+      "movie trivia",
+      "film quiz",
+      "90s nostalgia",
+      "quiz",
+      "trivia",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

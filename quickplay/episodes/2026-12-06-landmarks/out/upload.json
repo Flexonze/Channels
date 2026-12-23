@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-06-landmarks",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "8:45",
+    "title": "Guess the Landmark | 50 Famous Places from Easy to Impossible",
+    "titleOptions": [
+      "Guess the Landmark | 50 Famous Places from Easy to Impossible",
+      "Landmark Quiz: Can You Name These 50 Places Around the World?",
+      "Guess 50 World Landmarks from One Photo | Easy to Impossible"
+    ],
+    "description": "Fifty famous landmarks, one photo each. It starts with the wonders everyone knows and works up to castles, cathedrals and towers that only seasoned travelers will name. Keep score and see how far you get before the impossible round.\n\nChapters\n0:00 Level 1: Easy\n2:11 Level 2: Medium\n4:36 Level 3: Hard\n6:43 Level 4: Impossible\n8:17 How did you do?\n\nCredits\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: [Duncan] from Nottingham, UK (CC BY 2.0)\nQ2, Q14: Arne Müseler (CC BY-SA 3.0 de)\nQ3: KennyOMG (CC BY-SA 4.0)\nQ4: FeaturedPics (CC BY-SA 4.0)\nQ5: Canaan (CC BY-SA 4.0)\nQ6: Alvesgaspar (CC BY-SA 4.0)\nQ7: Frank Schulenburg (CC BY-SA 4.0)\nQ8: BAVhah (CC BY-SA 4.0)\nQ10: ZeusUpsistos (CC BY-SA 4.0)\nQ11: ToucanWings (CC BY-SA 3.0)\nQ12: Yann; edited by Jim Carter (CC BY-SA 4.0)\nQ13: garethwiscombe (CC BY 2.0)\nQ15: AuHaidhausen (CC BY 4.0)\nQ16: Tim Adams (CC BY-SA 4.0)\nQ17: flowcomm (CC BY 2.0)\nQ18: Diego Delso (CC BY-SA 4.0)\nQ19: Gary Campbell-Hall (CC BY 2.0)\nQ20: Nikos Kitsakis (CC BY-SA 4.0)\nQ21: C.Stadler/Bwag (CC BY-SA 4.0)\nQ22, Q36: This Photo was taken by Supanut Arunoprayote. Feel free to u (CC BY 4.0)\nQ23: Rich Childs (CC BY 2.0)\nQ24: Pavel Kazachkov from Moscow, Russia (CC BY 2.0)\nQ25: Daniel Kraft (CC BY-SA 3.0)\nQ26: King Eliot (CC BY-SA 4.0)\nQ27: Saudipics.com (CC BY-SA 4.0)\nQ28: Muhammad Mahdi Karim (GFDL 1.2)\nQ29: Ondřej Žváček (CC BY 2.5)\nQ30: Jordy Meow (CC BY-SA 3.0)\nQ31: Herbert Ortner (CC BY 4.0)\nQ32: Antony McCallum: Who is the uploader, photographer, full cop (CC BY-SA 4.0)\nQ33: Bechology (CC BY 4.0)\nQ34: Jean-Pol GRANDMONT (CC BY 3.0)\nQ35: 663highland (CC BY-SA 4.0)\nQ37: Benh LIEU SONG (Flickr) (CC BY-SA 3.0)\nQ38: Арманов (CC-BY-SA-4.0)\nQ39: Fakhri Mahmood (CC BY-SA 4.0)\nQ40: Jonas de Carvalho (CC BY-SA 2.0)\nQ41: Lê Minh Phát (CC BY 2.0)\nQ42: Monika Towiańska (CC BY-SA 4.0)\nQ43: Камен Ханджиев (CC BY-SA 4.0)\nQ44: Ermell (CC BY-SA 4.0)\nQ45: Brian Hamfeldt (CC BY-SA 4.0)\nQ46: Fendes (CC BY-SA 4.0)\nQ47: Derek Robertson (CC BY-SA 2.0)\nQ48: kcakduman (CC BY 2.0)\nQ49: Chensiyuan (CC BY-SA 4.0)\nQ50: musnahterinjak (CC-BY-SA-3.0)",
+    "tags": [
+      "guess the landmark",
+      "landmark quiz",
+      "famous landmarks",
+      "world landmarks quiz",
+      "geography quiz",
+      "travel quiz",
+      "guess the place",
+      "wonders of the world",
+      "famous buildings",
+      "trivia quiz",
+      "picture quiz",
+      "easy to impossible quiz",
+      "quiz game"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 50 landmarks did you name? Drop your score, and the one that stumped you."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:60",
+    "title": "Name all 8 landmarks from one photo #shorts",
+    "description": "Eight famous places, five seconds each. How many did you get? #landmarks #geography #quiz\n\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Canaan (CC BY-SA 4.0)\nQ2: BAVhah (CC BY-SA 4.0)\nQ3: C.Stadler/Bwag (CC BY-SA 4.0)\nQ4: Saudipics.com (CC BY-SA 4.0)\nQ5: Muhammad Mahdi Karim (GFDL 1.2)\nQ6: 663highland (CC BY-SA 4.0)\nQ7: Benh LIEU SONG (Flickr) (CC BY-SA 3.0)\nQ8: Chensiyuan (CC BY-SA 4.0)",
+    "tags": [
+      "guess the landmark",
+      "landmark quiz",
+      "famous landmarks",
+      "world landmarks quiz",
+      "geography quiz",
+      "travel quiz",
+      "guess the place",
+      "wonders of the world",
+      "famous buildings",
+      "trivia quiz",
+      "picture quiz",
+      "easy to impossible quiz",
+      "quiz game"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

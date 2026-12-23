@@ -1,0 +1,40 @@
+{
+  "note": "Written by qp report every week. 1 is average; higher did better. Every video is judged on its first 7 days. Topics: mostly the minutes watched on their long videos, with their Shorts' views as a hint, against the typical video of its type; qp new picks the best topic that can run. Kinds: the same for a kind of question, which is where a topic with no numbers starts. Games: by the share of the video people watch. Kinds of Short: by their own views.",
+  "from": "2026-12-22",
+  "judgeDays": 7,
+  "topics": {
+    "flags": 2.99,
+    "logos": 4.49,
+    "movies": 0.57,
+    "games": 1.38,
+    "youtubers": 0.28,
+    "tv-emoji": 0.19,
+    "celebrities": 1.1,
+    "movie-frames": 1.75,
+    "footballers": 0.44,
+    "hits-2010s": 10.05,
+    "world-leaders": 0.23,
+    "finish-the-lyric": 0.67,
+    "landmarks": 0.23,
+    "disney-emoji": 0.56,
+    "actors": 0.69,
+    "tv-frames": 2.6,
+    "singers": 1.4,
+    "hits-2000s": 5.77,
+    "dog-breeds": 0.87,
+    "nba-players": 0.69,
+    "song-emoji": 0.39
+  },
+  "kinds": {
+    "image": 0.66,
+    "logo": 2.62,
+    "emoji": 0.44,
+    "screens": 1.68,
+    "audio": 4.88,
+    "text": 0.77
+  },
+  "shorts": {
+    "mini": 1
+  },
+  "games": {}
+}

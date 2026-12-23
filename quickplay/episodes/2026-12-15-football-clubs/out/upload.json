@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-15-football-clubs",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "8:44",
+    "title": "Guess the Football Club by Its Crest | 50 Clubs, Easy to Impossible",
+    "titleOptions": [
+      "Guess the Football Club by Its Crest | 50 Clubs, Easy to Impossible",
+      "Football Crest Quiz: Name 50 Clubs from Their Badge",
+      "Can You Name These 50 Football Clubs from the Badge Alone?"
+    ],
+    "description": "50 football club crests from Europe, South America, North America and Africa. A few initials are the only help you get, so you have to know the badge. Each crest stays on screen for a few seconds before the answer appears.\n\nEasy starts with clubs every fan knows. Impossible ends with badges from Argentina, Peru, Ecuador and the German second division. Keep score and see how far you get.\n\nChapters\n0:00 Level 1: Easy\n2:10 Level 2: Medium\n4:34 Level 3: Hard\n6:42 Level 4: Impossible\n8:15 How did you do?\n\nCredits\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Wallpaper\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Funkorama\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.",
+    "tags": [
+      "guess the football club",
+      "football quiz",
+      "football crest quiz",
+      "football badge quiz",
+      "guess the club logo",
+      "football logo quiz",
+      "soccer quiz",
+      "guess the soccer team",
+      "football trivia",
+      "club badges",
+      "quiz",
+      "trivia",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 50 clubs did you get? Post your score and the crest that caught you out."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:60",
+    "title": "8 football badges. How many clubs can you name? #shorts",
+    "description": "8 club crests, a few seconds each. All 50 are in the full quiz.\n#football #soccer #shorts\n\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.",
+    "tags": [
+      "guess the football club",
+      "football quiz",
+      "football crest quiz",
+      "football badge quiz",
+      "guess the club logo",
+      "football logo quiz",
+      "soccer quiz",
+      "guess the soccer team",
+      "football trivia",
+      "club badges",
+      "quiz",
+      "trivia",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

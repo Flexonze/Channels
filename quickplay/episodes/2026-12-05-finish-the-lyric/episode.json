@@ -1,0 +1,943 @@
+{
+  "id": "2026-12-05-finish-the-lyric",
+  "date": "2026-12-05",
+  "format": "finish-the-lyric",
+  "title": {
+    "lead": "finish the",
+    "highlight": "lyric"
+  },
+  "noun": "lyrics",
+  "prompt": [
+    "finish",
+    "the",
+    "|",
+    "lyric*"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 8
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 9
+    }
+  ],
+  "questions": [
+    {
+      "id": "take-on-me",
+      "answer": "in a day or two",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Take me on (take on me)",
+          "I'll be gone ___"
+        ],
+        "sub": "Take On Me · a-ha"
+      },
+      "year": 1984,
+      "byline": "Take On Me · a-ha"
+    },
+    {
+      "id": "ordinary",
+      "answer": "dead and buried",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I want you layin' me down",
+          "'til we're ___"
+        ],
+        "sub": "Ordinary · Alex Warren"
+      },
+      "year": 2025,
+      "byline": "Ordinary · Alex Warren"
+    },
+    {
+      "id": "thriller",
+      "answer": "lurkin' in the dark",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "It's close to midnight",
+          "Something evil's ___"
+        ],
+        "sub": "Thriller · Michael Jackson"
+      },
+      "year": 1983,
+      "byline": "Thriller · Michael Jackson",
+      "fact": "The spoken-word poem in Thriller is performed by the horror actor Vincent Price.",
+      "factSource": "https://en.wikipedia.org/wiki/Thriller_(song)"
+    },
+    {
+      "id": "blinding-lights",
+      "answer": "I feel your touch",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I said, ooh, I'm blinded by the lights",
+          "No, I can't sleep until ___"
+        ],
+        "sub": "Blinding Lights · The Weeknd"
+      },
+      "year": 2019,
+      "byline": "Blinding Lights · The Weeknd"
+    },
+    {
+      "id": "we-are-the-world",
+      "answer": "make a brighter day",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "We are the world, we are the children",
+          "We are the ones who ___"
+        ],
+        "sub": "We Are the World · USA for Africa"
+      },
+      "year": 1985,
+      "byline": "We Are the World · USA for Africa",
+      "fact": "Michael Jackson and Lionel Richie finished writing it the night before the first session.",
+      "factSource": "https://en.wikipedia.org/wiki/We_Are_the_World"
+    },
+    {
+      "id": "somebody-that-i-used-to-know",
+      "answer": "cut me off",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "But you didn't have to ___",
+          "Make out like it never happened"
+        ],
+        "sub": "Somebody That I Used to Know · Gotye"
+      },
+      "year": 2011,
+      "byline": "Somebody That I Used to Know · Gotye"
+    },
+    {
+      "id": "don-t-stop-believin",
+      "answer": "lonely world",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Just a small town girl",
+          "Livin' in a ___"
+        ],
+        "sub": "Don't Stop Believin' · Journey"
+      },
+      "year": 1981,
+      "byline": "Don't Stop Believin' · Journey",
+      "fact": "Its chorus doesn't arrive until the song is nearly finished.",
+      "factSource": "https://en.wikipedia.org/wiki/Don%27t_Stop_Believin%27"
+    },
+    {
+      "id": "the-fate-of-ophelia",
+      "answer": "tower",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "All that time,",
+          "I sat alone in my ___"
+        ],
+        "sub": "The Fate of Ophelia · Taylor Swift"
+      },
+      "year": 2025,
+      "byline": "The Fate of Ophelia · Taylor Swift"
+    },
+    {
+      "id": "tik-tok",
+      "answer": "don't stop",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Tick-tock on the clock,",
+          "but the party ___"
+        ],
+        "sub": "Tik Tok · Kesha"
+      },
+      "year": 2009,
+      "byline": "Tik Tok · Kesha"
+    },
+    {
+      "id": "last-christmas",
+      "answer": "you gave it away",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Last Christmas, I gave you my heart",
+          "But the very next day, ___"
+        ],
+        "sub": "Last Christmas · Wham!"
+      },
+      "year": 1984,
+      "byline": "Last Christmas · Wham!",
+      "fact": "Last Christmas didn't hit number one in the UK until New Year's Day 2021.",
+      "factSource": "https://en.wikipedia.org/wiki/Last_Christmas"
+    },
+    {
+      "id": "yellow",
+      "answer": "shine for you",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Look at the stars",
+          "Look how they ___"
+        ],
+        "sub": "Yellow · Coldplay"
+      },
+      "year": 2000,
+      "byline": "Yellow · Coldplay"
+    },
+    {
+      "id": "call-me-maybe",
+      "answer": "and this is crazy",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Hey, I just met you, ___",
+          "But here's my number, so call me, maybe"
+        ],
+        "sub": "Call Me Maybe · Carly Rae Jepsen"
+      },
+      "year": 2012,
+      "byline": "Call Me Maybe · Carly Rae Jepsen"
+    },
+    {
+      "id": "apt",
+      "answer": "go crazy",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Don't you need me like I need you now?",
+          "Sleep tomorrow, but tonight ___"
+        ],
+        "sub": "APT. · ROSÉ"
+      },
+      "year": 2024,
+      "byline": "APT. · ROSÉ",
+      "fact": "The chorus is built on the chant of a South Korean drinking game.",
+      "factSource": "https://en.wikipedia.org/wiki/APT._(song)"
+    },
+    {
+      "id": "i-will-always-love-you",
+      "answer": "in your way",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "If I should stay",
+          "I would only be ___"
+        ],
+        "sub": "I Will Always Love You · Whitney Houston"
+      },
+      "year": 1992,
+      "byline": "I Will Always Love You · Whitney Houston"
+    },
+    {
+      "id": "easy-on-me",
+      "answer": "a child",
+      "level": "easy",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Go easy on me, baby",
+          "I was still ___"
+        ],
+        "sub": "Easy on Me · Adele"
+      },
+      "year": 2021,
+      "byline": "Easy on Me · Adele"
+    },
+    {
+      "id": "cruel-summer",
+      "answer": "angels roll their eyes",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Devils roll the dice, ___",
+          "What doesn't kill me makes me want you more"
+        ],
+        "sub": "Cruel Summer · Taylor Swift"
+      },
+      "year": 2019,
+      "byline": "Cruel Summer · Taylor Swift"
+    },
+    {
+      "id": "dance-monkey",
+      "answer": "like your style",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Ooh, I see you, see you, see you every time",
+          "And oh my, I, I, I ___"
+        ],
+        "sub": "Dance Monkey · Tones and I"
+      },
+      "year": 2019,
+      "byline": "Dance Monkey · Tones and I",
+      "fact": "Dance Monkey spent a record 24 weeks at number one in Australia.",
+      "factSource": "https://en.wikipedia.org/wiki/Dance_Monkey"
+    },
+    {
+      "id": "vogue",
+      "answer": "nothing to it",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Don't just stand there, let's get to it",
+          "Strike a pose, there's ___"
+        ],
+        "sub": "Vogue · Madonna"
+      },
+      "year": 1990,
+      "byline": "Vogue · Madonna"
+    },
+    {
+      "id": "shape-of-you",
+      "answer": "like a magnet do",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I'm in love with the shape of you",
+          "We push and pull ___"
+        ],
+        "sub": "Shape of You · Ed Sheeran"
+      },
+      "year": 2017,
+      "byline": "Shape of You · Ed Sheeran"
+    },
+    {
+      "id": "i-gotta-feeling",
+      "answer": "let's live it up",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Tonight's the night, ___",
+          "I got my money, let's spend it up"
+        ],
+        "sub": "I Gotta Feeling · Black Eyed Peas"
+      },
+      "year": 2009,
+      "byline": "I Gotta Feeling · Black Eyed Peas",
+      "fact": "It was the first song to sell over seven million digital copies in the US.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Gotta_Feeling"
+    },
+    {
+      "id": "vampire",
+      "answer": "come out at night",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I should've known it was strange",
+          "You only ___"
+        ],
+        "sub": "Vampire · Olivia Rodrigo"
+      },
+      "year": 2023,
+      "byline": "Vampire · Olivia Rodrigo"
+    },
+    {
+      "id": "halo",
+      "answer": "tumbling down",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Remember those walls I built?",
+          "Well, baby, they're ___"
+        ],
+        "sub": "Halo · Beyoncé"
+      },
+      "year": 2008,
+      "byline": "Halo · Beyoncé"
+    },
+    {
+      "id": "dark-horse",
+      "answer": "what you fallin' for",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "So, you wanna play with magic?",
+          "Boy, you should know ___"
+        ],
+        "sub": "Dark Horse · Katy Perry"
+      },
+      "year": 2013,
+      "byline": "Dark Horse · Katy Perry",
+      "fact": "Katy Perry wrote it from the view of a witch warning a man not to fall for her.",
+      "factSource": "https://en.wikipedia.org/wiki/Dark_Horse_(Katy_Perry_song)"
+    },
+    {
+      "id": "as-it-was",
+      "answer": "no good alone",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Answer the phone,",
+          "Harry, you're ___"
+        ],
+        "sub": "As It Was · Harry Styles"
+      },
+      "year": 2022,
+      "byline": "As It Was · Harry Styles"
+    },
+    {
+      "id": "can-t-hold-us",
+      "answer": "we'll fight till it's over",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Can we go back? This is the moment",
+          "Tonight is the night, ___"
+        ],
+        "sub": "Can't Hold Us · Macklemore & Ryan Lewis"
+      },
+      "year": 2011,
+      "byline": "Can't Hold Us · Macklemore & Ryan Lewis"
+    },
+    {
+      "id": "please-please-please",
+      "answer": "stand-up guy",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I heard that you're an actor",
+          "So act like a ___"
+        ],
+        "sub": "Please Please Please · Sabrina Carpenter"
+      },
+      "year": 2024,
+      "byline": "Please Please Please · Sabrina Carpenter"
+    },
+    {
+      "id": "end-of-beginning",
+      "answer": "Chicago",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "And when I'm back in ___,",
+          "I feel it"
+        ],
+        "sub": "End of Beginning · Djo"
+      },
+      "year": 2022,
+      "byline": "End of Beginning · Djo",
+      "fact": "Djo is the stage name of Joe Keery, who plays Steve Harrington in Stranger Things.",
+      "factSource": "https://en.wikipedia.org/wiki/End_of_Beginning"
+    },
+    {
+      "id": "believer",
+      "answer": "inside my head",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "First things first,",
+          "I'ma say all the words ___"
+        ],
+        "sub": "Believer · Imagine Dragons"
+      },
+      "year": 2017,
+      "byline": "Believer · Imagine Dragons"
+    },
+    {
+      "id": "girlfriend",
+      "answer": "a new one",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Hey, hey, you, you, I don't like your girlfriend",
+          "No way, no way, I think you need ___"
+        ],
+        "sub": "Girlfriend · Avril Lavigne"
+      },
+      "year": 2007,
+      "byline": "Girlfriend · Avril Lavigne"
+    },
+    {
+      "id": "save-your-tears",
+      "answer": "should never say",
+      "level": "medium",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I made you think that I would always stay",
+          "I said some things that I ___"
+        ],
+        "sub": "Save Your Tears · The Weeknd"
+      },
+      "year": 2020,
+      "byline": "Save Your Tears · The Weeknd"
+    },
+    {
+      "id": "7-rings",
+      "answer": "bottles of bubbles",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Yeah, breakfast at Tiffany's",
+          "and ___"
+        ],
+        "sub": "7 Rings · Ariana Grande"
+      },
+      "year": 2019,
+      "byline": "7 Rings · Ariana Grande",
+      "fact": "7 Rings borrows from My Favorite Things, the showtune from The Sound of Music.",
+      "factSource": "https://en.wikipedia.org/wiki/7_Rings"
+    },
+    {
+      "id": "rain-on-me",
+      "answer": "at least I'm alive",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I'd rather be dry,",
+          "but ___"
+        ],
+        "sub": "Rain on Me · Lady Gaga"
+      },
+      "year": 2020,
+      "byline": "Rain on Me · Lady Gaga"
+    },
+    {
+      "id": "greedy",
+      "answer": "just to know me",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I would want myself, baby, please believe me",
+          "I'll put you through hell ___"
+        ],
+        "sub": "Greedy · Tate McRae"
+      },
+      "year": 2023,
+      "byline": "Greedy · Tate McRae"
+    },
+    {
+      "id": "counting-stars",
+      "answer": "makes me feel alive",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I couldn't lie, couldn't lie, couldn't lie",
+          "Everything that kills me ___"
+        ],
+        "sub": "Counting Stars · OneRepublic"
+      },
+      "year": 2013,
+      "byline": "Counting Stars · OneRepublic"
+    },
+    {
+      "id": "let-her-go",
+      "answer": "burning low",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Well, you only need the light when it's ___",
+          "Only miss the sun when it starts to snow"
+        ],
+        "sub": "Let Her Go · Passenger"
+      },
+      "year": 2012,
+      "byline": "Let Her Go · Passenger"
+    },
+    {
+      "id": "another-love",
+      "answer": "used up",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "But all my tears",
+          "have been ___"
+        ],
+        "sub": "Another Love · Tom Odell"
+      },
+      "year": 2012,
+      "byline": "Another Love · Tom Odell"
+    },
+    {
+      "id": "watermelon-sugar",
+      "answer": "summer evenin'",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Tastes like strawberries",
+          "on a ___"
+        ],
+        "sub": "Watermelon Sugar · Harry Styles"
+      },
+      "year": 2019,
+      "byline": "Watermelon Sugar · Harry Styles",
+      "fact": "It was inspired by Richard Brautigan's 1968 novel In Watermelon Sugar.",
+      "factSource": "https://en.wikipedia.org/wiki/Watermelon_Sugar"
+    },
+    {
+      "id": "senorita",
+      "answer": "I didn't need ya",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I love it when you call me señorita",
+          "I wish I could pretend ___"
+        ],
+        "sub": "Señorita · Shawn Mendes"
+      },
+      "year": 2019,
+      "byline": "Señorita · Shawn Mendes"
+    },
+    {
+      "id": "kill-bill",
+      "answer": "therapist",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I'm so mature,",
+          "I got me a ___"
+        ],
+        "sub": "Kill Bill · SZA"
+      },
+      "year": 2022,
+      "byline": "Kill Bill · SZA",
+      "fact": "The song is named after the Kill Bill films, and its lyrics mirror their plot.",
+      "factSource": "https://en.wikipedia.org/wiki/Kill_Bill_(song)"
+    },
+    {
+      "id": "fortnight",
+      "answer": "February",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "All my mornings are Monday",
+          "stuck in an endless ___"
+        ],
+        "sub": "Fortnight · Taylor Swift"
+      },
+      "year": 2024,
+      "byline": "Fortnight · Taylor Swift"
+    },
+    {
+      "id": "santa-tell-me",
+      "answer": "fall in love again",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Santa, tell me if you're really there",
+          "Don't make me ___"
+        ],
+        "sub": "Santa Tell Me · Ariana Grande"
+      },
+      "year": 2014,
+      "byline": "Santa Tell Me · Ariana Grande",
+      "fact": "In 2024 it became the first 21st-century holiday song to reach the US top five.",
+      "factSource": "https://en.wikipedia.org/wiki/Santa_Tell_Me"
+    },
+    {
+      "id": "thunder",
+      "answer": "with a quick fuse",
+      "level": "hard",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Just a young gun ___",
+          "I was uptight, wanna let loose"
+        ],
+        "sub": "Thunder · Imagine Dragons"
+      },
+      "year": 2017,
+      "byline": "Thunder · Imagine Dragons"
+    },
+    {
+      "id": "lovely",
+      "answer": "my mind of stone",
+      "level": "impossible",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Isn't it lovely? All alone",
+          "Heart made of glass, ___"
+        ],
+        "sub": "Lovely · Billie Eilish"
+      },
+      "year": 2018,
+      "byline": "Lovely · Billie Eilish"
+    },
+    {
+      "id": "i-like-the-way-you-kiss-me",
+      "answer": "you miss me",
+      "level": "impossible",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I like the way you kiss me,",
+          "I can tell ___"
+        ],
+        "sub": "I Like the Way You Kiss Me · Artemas"
+      },
+      "year": 2024,
+      "byline": "I Like the Way You Kiss Me · Artemas"
+    },
+    {
+      "id": "positions",
+      "answer": "jumpin' through hoops",
+      "level": "impossible",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "I'm in the Olympics,",
+          "way I'm ___"
+        ],
+        "sub": "Positions · Ariana Grande"
+      },
+      "year": 2020,
+      "byline": "Positions · Ariana Grande",
+      "fact": "In the music video, Ariana Grande plays the President of the United States.",
+      "factSource": "https://en.wikipedia.org/wiki/Positions_(song)"
+    },
+    {
+      "id": "say-you-won-t-let-go",
+      "answer": "grey and old",
+      "level": "impossible",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "But I wanna stay with you",
+          "until we're ___"
+        ],
+        "sub": "Say You Won't Let Go · James Arthur"
+      },
+      "year": 2016,
+      "byline": "Say You Won't Let Go · James Arthur"
+    },
+    {
+      "id": "that-s-what-i-like",
+      "answer": "strawberry champagne",
+      "level": "impossible",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "Gold jewelry shining so bright",
+          "___ on ice"
+        ],
+        "sub": "That's What I Like · Bruno Mars"
+      },
+      "year": 2017,
+      "byline": "That's What I Like · Bruno Mars"
+    },
+    {
+      "id": "too-good-at-goodbyes",
+      "answer": "a fool",
+      "level": "impossible",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "You must think that I'm stupid",
+          "You must think that I'm ___"
+        ],
+        "sub": "Too Good at Goodbyes · Sam Smith"
+      },
+      "year": 2017,
+      "byline": "Too Good at Goodbyes · Sam Smith"
+    },
+    {
+      "id": "photograph",
+      "answer": "ripped jeans",
+      "level": "impossible",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "So you can keep me",
+          "Inside the pocket of your ___"
+        ],
+        "sub": "Photograph · Ed Sheeran"
+      },
+      "year": 2014,
+      "byline": "Photograph · Ed Sheeran",
+      "fact": "The music video is a montage of real home footage of Ed Sheeran growing up.",
+      "factSource": "https://en.wikipedia.org/wiki/Photograph_(Ed_Sheeran_song)"
+    },
+    {
+      "id": "in-my-feelings",
+      "answer": "Kiki",
+      "level": "impossible",
+      "media": {
+        "kind": "text",
+        "lines": [
+          "___, do you love me?",
+          "Are you riding?"
+        ],
+        "sub": "In My Feelings · Drake"
+      },
+      "year": 2018,
+      "byline": "In My Feelings · Drake"
+    }
+  ],
+  "short": {
+    "seconds": 6,
+    "picks": [
+      3,
+      4,
+      16,
+      27,
+      30,
+      41,
+      44
+    ],
+    "loop": true
+  },
+  "teaser": [
+    18,
+    23,
+    15
+  ],
+  "copy": {
+    "titles": [
+      "Finish the Lyric | 50 Songs from Easy to Impossible",
+      "Can You Finish the Lyric? 50 Hit Songs, Easy to Impossible",
+      "Finish the Lyrics Challenge: 50 Songs from Thriller to Taylor Swift"
+    ],
+    "title": "Finish the Lyric | 50 Songs from Easy to Impossible",
+    "description": "Fifty song lyrics with a few words missing, from 80s classics like Take On Me to recent hits from Taylor Swift and Sabrina Carpenter. Read the line, finish it before the timer runs out, and keep score as the songs go from easy to impossible.",
+    "tags": [
+      "finish the lyric",
+      "finish the lyrics",
+      "finish the lyrics challenge",
+      "lyrics quiz",
+      "song quiz",
+      "music quiz",
+      "guess the song",
+      "music trivia",
+      "pop music quiz",
+      "song lyrics",
+      "80s songs",
+      "2020s songs",
+      "quiz",
+      "trivia"
+    ],
+    "short": {
+      "title": "Can you finish all 7 lyrics? #shorts",
+      "description": "Finish each lyric before the timer runs out. #lyrics #musicquiz #finishthelyric"
+    },
+    "pinnedComment": "How many of the 50 lyrics did you finish? Drop your score below."
+  },
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "mr-brightside",
+      "every-breath-you-take",
+      "wonderwall",
+      "golden",
+      "rockin-around-the-christmas-tree",
+      "sugar-sugar",
+      "smells-like-teen-spirit",
+      "my-heart-will-go-on"
+    ],
+    "medium": [
+      "bad-guy",
+      "manchild",
+      "someone-you-loved",
+      "closer",
+      "rock-around-the-clock",
+      "espresso",
+      "jingle-bell-rock",
+      "birds-of-a-feather"
+    ],
+    "hard": [
+      "anti-hero",
+      "the-night-we-met",
+      "don-t-start-now",
+      "heat-waves",
+      "one-dance",
+      "stay"
+    ],
+    "impossible": [
+      "one-kiss",
+      "when-i-was-your-man",
+      "better-now",
+      "there-s-nothing-holdin-me-back"
+    ]
+  },
+  "log": [
+    "2026-12-02T16:04:53.667Z created with 50 questions",
+    "2026-12-02T16:14:31.877Z rendered",
+    "2026-12-02T16:14:57.951Z packaged",
+    "2026-12-03T16:43:06.692Z uploaded long: https://youtu.be/AfGYJyfYtFM",
+    "2026-12-03T16:43:18.887Z uploaded short: https://youtube.com/shorts/xaQBchmpO9A",
+    "2026-12-03T16:44:43.943Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    }
+  ]
+}

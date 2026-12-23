@@ -1,0 +1,2222 @@
+{
+  "source": "trivia",
+  "from": [
+    "Wikipedia:Vital articles"
+  ],
+  "built": "2026-12-22",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Fix a tier that is clearly off with qp pool-edit.",
+  "items": [
+    {
+      "id": "mercury",
+      "answer": "Mercury",
+      "tier": 1,
+      "wiki": "Mercury (planet)",
+      "clue": [
+        "Which planet is closest to the Sun?"
+      ],
+      "wrong": [
+        "Venus",
+        "Mars",
+        "Earth"
+      ]
+    },
+    {
+      "id": "jupiter",
+      "answer": "Jupiter",
+      "tier": 1,
+      "wiki": "Jupiter",
+      "clue": [
+        "What's the largest planet in our solar system?"
+      ],
+      "wrong": [
+        "Saturn",
+        "Neptune",
+        "Uranus"
+      ]
+    },
+    {
+      "id": "pacific",
+      "answer": "Pacific",
+      "tier": 1,
+      "wiki": "Pacific Ocean",
+      "clue": [
+        "What's the largest ocean on Earth?"
+      ],
+      "wrong": [
+        "Atlantic",
+        "Indian",
+        "Arctic"
+      ]
+    },
+    {
+      "id": "blue-whale",
+      "answer": "Blue whale",
+      "tier": 1,
+      "wiki": "Blue whale",
+      "clue": [
+        "What's the largest animal ever known to have lived?"
+      ],
+      "wrong": [
+        "Megalodon",
+        "Sperm whale",
+        "Argentinosaurus"
+      ]
+    },
+    {
+      "id": "skin",
+      "answer": "Skin",
+      "tier": 1,
+      "wiki": "Skin",
+      "clue": [
+        "What's the largest organ of the human body?"
+      ],
+      "wrong": [
+        "Liver",
+        "Lungs",
+        "Brain"
+      ]
+    },
+    {
+      "id": "honey",
+      "answer": "Honey",
+      "tier": 1,
+      "wiki": "Honey",
+      "clue": [
+        "What sweet food do bees make from nectar?"
+      ],
+      "wrong": [
+        "Syrup",
+        "Molasses",
+        "Royal jelly"
+      ]
+    },
+    {
+      "id": "leonardo-da-vinci",
+      "answer": "Leonardo da Vinci",
+      "tier": 1,
+      "wiki": "Mona Lisa",
+      "clue": [
+        "Who painted the Mona Lisa?"
+      ],
+      "wrong": [
+        "Michelangelo",
+        "Raphael",
+        "Vincent van Gogh"
+      ]
+    },
+    {
+      "id": "william-shakespeare",
+      "answer": "William Shakespeare",
+      "tier": 1,
+      "wiki": "Romeo and Juliet",
+      "clue": [
+        "Who wrote Romeo and Juliet?"
+      ],
+      "wrong": [
+        "Charles Dickens",
+        "Jane Austen",
+        "Oscar Wilde"
+      ]
+    },
+    {
+      "id": "neil-armstrong",
+      "answer": "Neil Armstrong",
+      "tier": 1,
+      "wiki": "Apollo 11",
+      "clue": [
+        "Who was the first person to walk on the Moon?"
+      ],
+      "wrong": [
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "John Glenn"
+      ]
+    },
+    {
+      "id": "paris",
+      "answer": "Paris",
+      "tier": 1,
+      "wiki": "Eiffel Tower",
+      "clue": [
+        "Which city has the Eiffel Tower?"
+      ],
+      "wrong": [
+        "London",
+        "Rome",
+        "Brussels"
+      ]
+    },
+    {
+      "id": "giraffe",
+      "answer": "Giraffe",
+      "tier": 1,
+      "wiki": "Giraffe",
+      "clue": [
+        "What's the tallest living animal on land?"
+      ],
+      "wrong": [
+        "Elephant",
+        "Ostrich",
+        "Camel"
+      ]
+    },
+    {
+      "id": "cheetah",
+      "answer": "Cheetah",
+      "tier": 1,
+      "wiki": "Cheetah",
+      "clue": [
+        "What's the fastest animal on land?"
+      ],
+      "wrong": [
+        "Lion",
+        "Greyhound",
+        "Horse"
+      ]
+    },
+    {
+      "id": "new-york-harbor",
+      "answer": "New York Harbor",
+      "tier": 1,
+      "wiki": "Statue of Liberty",
+      "clue": [
+        "Where does the Statue of Liberty stand?"
+      ],
+      "wrong": [
+        "Boston Harbor",
+        "Chesapeake Bay",
+        "San Francisco Bay"
+      ]
+    },
+    {
+      "id": "avocado",
+      "answer": "Avocado",
+      "tier": 1,
+      "wiki": "Guacamole",
+      "clue": [
+        "What fruit is guacamole made from?"
+      ],
+      "wrong": [
+        "Lime",
+        "Cucumber",
+        "Green tomato"
+      ]
+    },
+    {
+      "id": "italy",
+      "answer": "Italy",
+      "tier": 1,
+      "wiki": "Pizza",
+      "clue": [
+        "Which country gave us pizza?"
+      ],
+      "wrong": [
+        "Greece",
+        "Spain",
+        "France"
+      ]
+    },
+    {
+      "id": "eight",
+      "answer": "Eight",
+      "tier": 1,
+      "wiki": "Octopus",
+      "clue": [
+        "How many limbs does an octopus have?"
+      ],
+      "wrong": [
+        "Six",
+        "Ten",
+        "Twelve"
+      ]
+    },
+    {
+      "id": "oxygen",
+      "answer": "Oxygen",
+      "tier": 1,
+      "wiki": "Photosynthesis",
+      "clue": [
+        "What gas do plants give off in photosynthesis?"
+      ],
+      "wrong": [
+        "Nitrogen",
+        "Helium",
+        "Methane"
+      ]
+    },
+    {
+      "id": "hydrogen",
+      "answer": "Hydrogen",
+      "tier": 2,
+      "wiki": "Hydrogen",
+      "clue": [
+        "What's the lightest element?"
+      ],
+      "wrong": [
+        "Helium",
+        "Lithium",
+        "Carbon"
+      ]
+    },
+    {
+      "id": "russia",
+      "answer": "Russia",
+      "tier": 1,
+      "wiki": "Russia",
+      "clue": [
+        "What's the largest country in the world by area?"
+      ],
+      "wrong": [
+        "Canada",
+        "China",
+        "United States"
+      ]
+    },
+    {
+      "id": "sahara",
+      "answer": "Sahara",
+      "tier": 1,
+      "wiki": "Sahara",
+      "clue": [
+        "What's the largest hot desert in the world?"
+      ],
+      "wrong": [
+        "Gobi",
+        "Kalahari",
+        "Mojave"
+      ]
+    },
+    {
+      "id": "mount-everest",
+      "answer": "Mount Everest",
+      "tier": 1,
+      "wiki": "Mount Everest",
+      "clue": [
+        "What's the highest mountain above sea level?"
+      ],
+      "wrong": [
+        "K2",
+        "Kilimanjaro",
+        "Denali"
+      ]
+    },
+    {
+      "id": "vatican-city",
+      "answer": "Vatican City",
+      "tier": 1,
+      "wiki": "Vatican City",
+      "clue": [
+        "What's the smallest country in the world?"
+      ],
+      "wrong": [
+        "Monaco",
+        "San Marino",
+        "Malta"
+      ]
+    },
+    {
+      "id": "thomas-jefferson",
+      "answer": "Thomas Jefferson",
+      "tier": 2,
+      "wiki": "United States Declaration of Independence",
+      "clue": [
+        "Who mostly wrote the US Declaration of Independence?"
+      ],
+      "wrong": [
+        "George Washington",
+        "Benjamin Franklin",
+        "John Hancock"
+      ]
+    },
+    {
+      "id": "george-washington",
+      "answer": "George Washington",
+      "tier": 1,
+      "wiki": "George Washington",
+      "clue": [
+        "Who was the first president of the United States?"
+      ],
+      "wrong": [
+        "John Adams",
+        "Abraham Lincoln",
+        "James Madison"
+      ]
+    },
+    {
+      "id": "berlin-wall",
+      "answer": "Berlin Wall",
+      "tier": 1,
+      "wiki": "Berlin Wall",
+      "clue": [
+        "Which barrier fell in November 1989?"
+      ],
+      "wrong": [
+        "Hadrian's Wall",
+        "Maginot Line",
+        "Iron Gate"
+      ]
+    },
+    {
+      "id": "titanic",
+      "answer": "Titanic",
+      "tier": 1,
+      "wiki": "Titanic",
+      "clue": [
+        "Which ship sank on its first voyage in April 1912?"
+      ],
+      "wrong": [
+        "Lusitania",
+        "Britannic",
+        "Bismarck"
+      ]
+    },
+    {
+      "id": "egypt",
+      "answer": "Egypt",
+      "tier": 1,
+      "wiki": "Great Pyramid of Giza",
+      "clue": [
+        "Which country has the Great Pyramid of Giza?"
+      ],
+      "wrong": [
+        "Sudan",
+        "Mexico",
+        "Iraq"
+      ]
+    },
+    {
+      "id": "alexander-graham-bell",
+      "answer": "Alexander Graham Bell",
+      "tier": 1,
+      "wiki": "Alexander Graham Bell",
+      "clue": [
+        "Who patented the first practical telephone?"
+      ],
+      "wrong": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Guglielmo Marconi"
+      ]
+    },
+    {
+      "id": "diamond",
+      "answer": "Diamond",
+      "tier": 1,
+      "wiki": "Diamond",
+      "clue": [
+        "What's the hardest natural material?"
+      ],
+      "wrong": [
+        "Quartz",
+        "Steel",
+        "Topaz"
+      ]
+    },
+    {
+      "id": "penicillin",
+      "answer": "Penicillin",
+      "tier": 2,
+      "wiki": "Penicillin",
+      "clue": [
+        "Which medicine comes from Penicillium moulds?"
+      ],
+      "wrong": [
+        "Aspirin",
+        "Insulin",
+        "Ibuprofen"
+      ]
+    },
+    {
+      "id": "kangaroo",
+      "answer": "Kangaroo",
+      "tier": 1,
+      "wiki": "Kangaroo",
+      "clue": [
+        "Which hopping Australian animal carries its joey in a pouch?"
+      ],
+      "wrong": [
+        "Koala",
+        "Wombat",
+        "Emu"
+      ]
+    },
+    {
+      "id": "bamboo",
+      "answer": "Bamboo",
+      "tier": 1,
+      "wiki": "Giant panda",
+      "clue": [
+        "What does a giant panda eat almost all the time?"
+      ],
+      "wrong": [
+        "Eucalyptus",
+        "Grass",
+        "Fish"
+      ]
+    },
+    {
+      "id": "amazon",
+      "answer": "Amazon",
+      "tier": 1,
+      "wiki": "Amazon rainforest",
+      "clue": [
+        "What's the world's largest tropical rainforest?"
+      ],
+      "wrong": [
+        "Congo",
+        "Daintree",
+        "Borneo"
+      ]
+    },
+    {
+      "id": "great-barrier-reef",
+      "answer": "Great Barrier Reef",
+      "tier": 1,
+      "wiki": "Great Barrier Reef",
+      "clue": [
+        "What's the world's largest coral reef system?"
+      ],
+      "wrong": [
+        "Red Sea Reef",
+        "Belize Barrier Reef",
+        "Florida Reef"
+      ]
+    },
+    {
+      "id": "tokyo",
+      "answer": "Tokyo",
+      "tier": 1,
+      "wiki": "Tokyo",
+      "clue": [
+        "What's the capital of Japan?"
+      ],
+      "wrong": [
+        "Kyoto",
+        "Osaka",
+        "Seoul"
+      ]
+    },
+    {
+      "id": "rice",
+      "answer": "Rice",
+      "tier": 2,
+      "wiki": "Sake",
+      "clue": [
+        "What grain is sake made from?"
+      ],
+      "wrong": [
+        "Barley",
+        "Wheat",
+        "Corn"
+      ]
+    },
+    {
+      "id": "chickpeas",
+      "answer": "Chickpeas",
+      "tier": 1,
+      "wiki": "Hummus",
+      "clue": [
+        "What's the main ingredient in hummus?"
+      ],
+      "wrong": [
+        "Lentils",
+        "White beans",
+        "Peas"
+      ]
+    },
+    {
+      "id": "juniper",
+      "answer": "Juniper",
+      "tier": 2,
+      "wiki": "Gin",
+      "clue": [
+        "Which berries give gin its flavor?"
+      ],
+      "wrong": [
+        "Elderberries",
+        "Cranberries",
+        "Blueberries"
+      ]
+    },
+    {
+      "id": "agave",
+      "answer": "Agave",
+      "tier": 2,
+      "wiki": "Tequila",
+      "clue": [
+        "What plant is tequila made from?"
+      ],
+      "wrong": [
+        "Sugarcane",
+        "Aloe",
+        "Corn"
+      ]
+    },
+    {
+      "id": "grapes",
+      "answer": "Grapes",
+      "tier": 1,
+      "wiki": "Wine",
+      "clue": [
+        "What fruit is wine usually made from?"
+      ],
+      "wrong": [
+        "Apples",
+        "Plums",
+        "Cherries"
+      ]
+    },
+    {
+      "id": "cucumber",
+      "answer": "Cucumber",
+      "tier": 1,
+      "wiki": "Pickled cucumber",
+      "clue": [
+        "What vegetable becomes a pickle?"
+      ],
+      "wrong": [
+        "Zucchini",
+        "Celery",
+        "Green pepper"
+      ]
+    },
+    {
+      "id": "soybeans",
+      "answer": "Soybeans",
+      "tier": 1,
+      "wiki": "Tofu",
+      "clue": [
+        "What is tofu made from?"
+      ],
+      "wrong": [
+        "Rice",
+        "Chickpeas",
+        "Coconut"
+      ]
+    },
+    {
+      "id": "durian",
+      "answer": "Durian",
+      "tier": 2,
+      "wiki": "Durian",
+      "clue": [
+        "Which fruit is famous for its strong smell and spiky shell?"
+      ],
+      "wrong": [
+        "Jackfruit",
+        "Papaya",
+        "Lychee"
+      ]
+    },
+    {
+      "id": "vanilla",
+      "answer": "Vanilla",
+      "tier": 2,
+      "wiki": "Vanilla",
+      "clue": [
+        "Which spice comes from an orchid?"
+      ],
+      "wrong": [
+        "Cinnamon",
+        "Nutmeg",
+        "Saffron"
+      ]
+    },
+    {
+      "id": "saffron",
+      "answer": "Saffron",
+      "tier": 2,
+      "wiki": "Saffron",
+      "clue": [
+        "Which spice has long been the world's costliest by weight?"
+      ],
+      "wrong": [
+        "Cardamom",
+        "Black pepper",
+        "Turmeric"
+      ]
+    },
+    {
+      "id": "stapes",
+      "answer": "Stapes",
+      "tier": 3,
+      "wiki": "Stapes",
+      "clue": [
+        "What's the smallest bone in the human body?"
+      ],
+      "wrong": [
+        "Kneecap",
+        "Little toe",
+        "Tailbone"
+      ]
+    },
+    {
+      "id": "femur",
+      "answer": "Femur",
+      "tier": 2,
+      "wiki": "Femur",
+      "clue": [
+        "What's the proper name of the thigh bone?"
+      ],
+      "wrong": [
+        "Tibia",
+        "Humerus",
+        "Fibula"
+      ]
+    },
+    {
+      "id": "iron",
+      "answer": "Iron",
+      "tier": 2,
+      "wiki": "Hemoglobin",
+      "clue": [
+        "Which metal is in the hemoglobin in your blood?"
+      ],
+      "wrong": [
+        "Copper",
+        "Zinc",
+        "Magnesium"
+      ]
+    },
+    {
+      "id": "bats",
+      "answer": "Bats",
+      "tier": 1,
+      "wiki": "Bat",
+      "clue": [
+        "What are the only mammals that can truly fly?"
+      ],
+      "wrong": [
+        "Flying squirrels",
+        "Sugar gliders",
+        "Flying lemurs"
+      ]
+    },
+    {
+      "id": "hummingbird",
+      "answer": "Hummingbird",
+      "tier": 2,
+      "wiki": "Hummingbird",
+      "clue": [
+        "Which family of birds has the smallest bird of all?"
+      ],
+      "wrong": [
+        "Wren",
+        "Finch",
+        "Swallow"
+      ]
+    },
+    {
+      "id": "ostrich",
+      "answer": "Ostrich",
+      "tier": 1,
+      "wiki": "Common ostrich",
+      "clue": [
+        "What's the largest living bird?"
+      ],
+      "wrong": [
+        "Emu",
+        "Albatross",
+        "Condor"
+      ]
+    },
+    {
+      "id": "peregrine-falcon",
+      "answer": "Peregrine falcon",
+      "tier": 2,
+      "wiki": "Peregrine falcon",
+      "clue": [
+        "What's the fastest animal of all, in a dive?"
+      ],
+      "wrong": [
+        "Golden eagle",
+        "Gannet",
+        "Swift"
+      ]
+    },
+    {
+      "id": "platypus",
+      "answer": "Platypus",
+      "tier": 1,
+      "wiki": "Platypus",
+      "clue": [
+        "Which mammal lays eggs and has a duck's bill?"
+      ],
+      "wrong": [
+        "Beaver",
+        "Otter",
+        "Armadillo"
+      ]
+    },
+    {
+      "id": "komodo-dragon",
+      "answer": "Komodo dragon",
+      "tier": 2,
+      "wiki": "Komodo dragon",
+      "clue": [
+        "What's the largest living lizard?"
+      ],
+      "wrong": [
+        "Iguana",
+        "Gila monster",
+        "Perentie"
+      ]
+    },
+    {
+      "id": "pride",
+      "answer": "Pride",
+      "tier": 1,
+      "wiki": "Lion",
+      "clue": [
+        "What do you call a group of lions?"
+      ],
+      "wrong": [
+        "Pack",
+        "Herd",
+        "Colony"
+      ]
+    },
+    {
+      "id": "chlorophyll",
+      "answer": "Chlorophyll",
+      "tier": 2,
+      "wiki": "Chlorophyll",
+      "clue": [
+        "What makes plants green?"
+      ],
+      "wrong": [
+        "Keratin",
+        "Melanin",
+        "Carotene"
+      ]
+    },
+    {
+      "id": "mars",
+      "answer": "Mars",
+      "tier": 2,
+      "wiki": "Olympus Mons",
+      "clue": [
+        "Which planet has Olympus Mons, a giant volcano?"
+      ],
+      "wrong": [
+        "Venus",
+        "Mercury",
+        "Jupiter"
+      ]
+    },
+    {
+      "id": "titan",
+      "answer": "Titan",
+      "tier": 3,
+      "wiki": "Titan (moon)",
+      "clue": [
+        "What's the largest moon of Saturn?"
+      ],
+      "wrong": [
+        "Europa",
+        "Ganymede",
+        "Io"
+      ]
+    },
+    {
+      "id": "halley",
+      "answer": "Halley",
+      "tier": 2,
+      "wiki": "Halley's Comet",
+      "clue": [
+        "Which comet comes back about every 76 years?"
+      ],
+      "wrong": [
+        "Hale-Bopp",
+        "Encke",
+        "Hyakutake"
+      ]
+    },
+    {
+      "id": "yuri-gagarin",
+      "answer": "Yuri Gagarin",
+      "tier": 2,
+      "wiki": "Yuri Gagarin",
+      "clue": [
+        "Who was the first human in outer space?"
+      ],
+      "wrong": [
+        "Alan Shepard",
+        "Neil Armstrong",
+        "John Glenn"
+      ]
+    },
+    {
+      "id": "laika",
+      "answer": "Laika",
+      "tier": 2,
+      "wiki": "Laika",
+      "clue": [
+        "What was the name of the first dog to orbit the Earth?"
+      ],
+      "wrong": [
+        "Belka",
+        "Rex",
+        "Lassie"
+      ]
+    },
+    {
+      "id": "marie-curie",
+      "answer": "Marie Curie",
+      "tier": 2,
+      "wiki": "Marie Curie",
+      "clue": [
+        "Who was the first woman to win a Nobel Prize?"
+      ],
+      "wrong": [
+        "Rosalind Franklin",
+        "Ada Lovelace",
+        "Mother Teresa"
+      ]
+    },
+    {
+      "id": "isaac-newton",
+      "answer": "Isaac Newton",
+      "tier": 1,
+      "wiki": "Isaac Newton",
+      "clue": [
+        "Who worked out the law of universal gravitation?"
+      ],
+      "wrong": [
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Stephen Hawking"
+      ]
+    },
+    {
+      "id": "charles-darwin",
+      "answer": "Charles Darwin",
+      "tier": 2,
+      "wiki": "On the Origin of Species",
+      "clue": [
+        "Who wrote On the Origin of Species?"
+      ],
+      "wrong": [
+        "Gregor Mendel",
+        "Louis Pasteur",
+        "Carl Linnaeus"
+      ]
+    },
+    {
+      "id": "wright-brothers",
+      "answer": "Wright brothers",
+      "tier": 1,
+      "wiki": "Wright brothers",
+      "clue": [
+        "Who flew the first successful airplane?"
+      ],
+      "wrong": [
+        "Montgolfier brothers",
+        "Charles Lindbergh",
+        "Howard Hughes"
+      ]
+    },
+    {
+      "id": "karl-benz",
+      "answer": "Karl Benz",
+      "tier": 2,
+      "wiki": "Carl Benz",
+      "clue": [
+        "Who's credited with the first practical modern car, in 1885?"
+      ],
+      "wrong": [
+        "Henry Ford",
+        "Gottlieb Daimler",
+        "Enzo Ferrari"
+      ]
+    },
+    {
+      "id": "tim-berners-lee",
+      "answer": "Tim Berners-Lee",
+      "tier": 2,
+      "wiki": "Tim Berners-Lee",
+      "clue": [
+        "Who invented the World Wide Web?"
+      ],
+      "wrong": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Vint Cerf"
+      ]
+    },
+    {
+      "id": "napoleon",
+      "answer": "Napoleon",
+      "tier": 1,
+      "wiki": "Battle of Waterloo",
+      "clue": [
+        "Who lost the Battle of Waterloo in 1815?"
+      ],
+      "wrong": [
+        "Wellington",
+        "Julius Caesar",
+        "Louis XIV"
+      ]
+    },
+    {
+      "id": "pompeii",
+      "answer": "Pompeii",
+      "tier": 1,
+      "wiki": "Pompeii",
+      "clue": [
+        "Which Roman city was buried by Mount Vesuvius?"
+      ],
+      "wrong": [
+        "Carthage",
+        "Ostia",
+        "Troy"
+      ]
+    },
+    {
+      "id": "machu-picchu",
+      "answer": "Machu Picchu",
+      "tier": 1,
+      "wiki": "Machu Picchu",
+      "clue": [
+        "Which Inca citadel sits high in the mountains of Peru?"
+      ],
+      "wrong": [
+        "Chichen Itza",
+        "Tikal",
+        "Petra"
+      ]
+    },
+    {
+      "id": "petra",
+      "answer": "Petra",
+      "tier": 2,
+      "wiki": "Petra",
+      "clue": [
+        "Which ancient city in Jordan is carved into rock?"
+      ],
+      "wrong": [
+        "Palmyra",
+        "Babylon",
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "julius-caesar",
+      "answer": "Julius Caesar",
+      "tier": 1,
+      "wiki": "Assassination of Julius Caesar",
+      "clue": [
+        "Which Roman was assassinated on the Ides of March?"
+      ],
+      "wrong": [
+        "Augustus",
+        "Nero",
+        "Mark Antony"
+      ]
+    },
+    {
+      "id": "cleopatra",
+      "answer": "Cleopatra",
+      "tier": 2,
+      "wiki": "Cleopatra",
+      "clue": [
+        "Who was the last active ruler of Egypt's Ptolemaic Kingdom?"
+      ],
+      "wrong": [
+        "Nefertiti",
+        "Hatshepsut",
+        "Tutankhamun"
+      ]
+    },
+    {
+      "id": "victoria",
+      "answer": "Victoria",
+      "tier": 1,
+      "wiki": "Queen Victoria",
+      "clue": [
+        "Which British queen gave her name to an era from 1837 to 1901?"
+      ],
+      "wrong": [
+        "Elizabeth",
+        "Anne",
+        "Mary"
+      ]
+    },
+    {
+      "id": "alaska",
+      "answer": "Alaska",
+      "tier": 1,
+      "wiki": "Alaska Purchase",
+      "clue": [
+        "Which state did the US buy from Russia in 1867?"
+      ],
+      "wrong": [
+        "Hawaii",
+        "Louisiana",
+        "Oregon"
+      ]
+    },
+    {
+      "id": "hawaii",
+      "answer": "Hawaii",
+      "tier": 1,
+      "wiki": "Hawaii",
+      "clue": [
+        "Which US state is made up only of islands?"
+      ],
+      "wrong": [
+        "Alaska",
+        "Florida",
+        "Rhode Island"
+      ]
+    },
+    {
+      "id": "rhode-island",
+      "answer": "Rhode Island",
+      "tier": 2,
+      "wiki": "Rhode Island",
+      "clue": [
+        "What's the smallest US state by area?"
+      ],
+      "wrong": [
+        "Delaware",
+        "Connecticut",
+        "Vermont"
+      ]
+    },
+    {
+      "id": "california",
+      "answer": "California",
+      "tier": 1,
+      "wiki": "Hollywood Sign",
+      "clue": [
+        "Which state has the Hollywood Sign?"
+      ],
+      "wrong": [
+        "Nevada",
+        "Florida",
+        "New York"
+      ]
+    },
+    {
+      "id": "south-dakota",
+      "answer": "South Dakota",
+      "tier": 2,
+      "wiki": "Mount Rushmore",
+      "clue": [
+        "Which state is Mount Rushmore in?"
+      ],
+      "wrong": [
+        "Montana",
+        "Wyoming",
+        "Colorado"
+      ]
+    },
+    {
+      "id": "nile",
+      "answer": "Nile",
+      "tier": 1,
+      "wiki": "Nile",
+      "clue": [
+        "Which river runs through Cairo to the Mediterranean?"
+      ],
+      "wrong": [
+        "Congo",
+        "Niger",
+        "Tigris"
+      ]
+    },
+    {
+      "id": "greenland",
+      "answer": "Greenland",
+      "tier": 1,
+      "wiki": "Greenland",
+      "clue": [
+        "What's the world's largest island?"
+      ],
+      "wrong": [
+        "Madagascar",
+        "New Guinea",
+        "Borneo"
+      ]
+    },
+    {
+      "id": "iceland",
+      "answer": "Iceland",
+      "tier": 1,
+      "wiki": "Reykjavík",
+      "clue": [
+        "Which country's capital is Reykjavík?"
+      ],
+      "wrong": [
+        "Norway",
+        "Finland",
+        "Greenland"
+      ]
+    },
+    {
+      "id": "canberra",
+      "answer": "Canberra",
+      "tier": 2,
+      "wiki": "Canberra",
+      "clue": [
+        "What's the capital of Australia?"
+      ],
+      "wrong": [
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ]
+    },
+    {
+      "id": "ottawa",
+      "answer": "Ottawa",
+      "tier": 2,
+      "wiki": "Ottawa",
+      "clue": [
+        "What's the capital of Canada?"
+      ],
+      "wrong": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "id": "lake-superior",
+      "answer": "Lake Superior",
+      "tier": 2,
+      "wiki": "Lake Superior",
+      "clue": [
+        "Which of the Great Lakes is the largest?"
+      ],
+      "wrong": [
+        "Lake Michigan",
+        "Lake Huron",
+        "Lake Erie"
+      ]
+    },
+    {
+      "id": "mariana-trench",
+      "answer": "Mariana Trench",
+      "tier": 2,
+      "wiki": "Mariana Trench",
+      "clue": [
+        "What's the deepest oceanic trench on Earth?"
+      ],
+      "wrong": [
+        "Puerto Rico Trench",
+        "Java Trench",
+        "Tonga Trench"
+      ]
+    },
+    {
+      "id": "venice",
+      "answer": "Venice",
+      "tier": 1,
+      "wiki": "Grand Canal (Venice)",
+      "clue": [
+        "Which city's main street is the Grand Canal?"
+      ],
+      "wrong": [
+        "Amsterdam",
+        "Bruges",
+        "Florence"
+      ]
+    },
+    {
+      "id": "denmark",
+      "answer": "Denmark",
+      "tier": 1,
+      "wiki": "Lego",
+      "clue": [
+        "Which country does Lego come from?"
+      ],
+      "wrong": [
+        "Sweden",
+        "Germany",
+        "Netherlands"
+      ]
+    },
+    {
+      "id": "sweden",
+      "answer": "Sweden",
+      "tier": 1,
+      "wiki": "IKEA",
+      "clue": [
+        "In which country was IKEA founded?"
+      ],
+      "wrong": [
+        "Denmark",
+        "Norway",
+        "Finland"
+      ]
+    },
+    {
+      "id": "finland",
+      "answer": "Finland",
+      "tier": 2,
+      "wiki": "Nokia",
+      "clue": [
+        "Which country does Nokia come from?"
+      ],
+      "wrong": [
+        "Japan",
+        "Sweden",
+        "South Korea"
+      ]
+    },
+    {
+      "id": "south-korea",
+      "answer": "South Korea",
+      "tier": 1,
+      "wiki": "Samsung",
+      "clue": [
+        "Which country does Samsung come from?"
+      ],
+      "wrong": [
+        "Japan",
+        "China",
+        "Taiwan"
+      ]
+    },
+    {
+      "id": "kyoto",
+      "answer": "Kyoto",
+      "tier": 3,
+      "wiki": "Nintendo",
+      "clue": [
+        "In which Japanese city is Nintendo based?"
+      ],
+      "wrong": [
+        "Tokyo",
+        "Osaka",
+        "Nagoya"
+      ]
+    },
+    {
+      "id": "monopoly",
+      "answer": "Monopoly",
+      "tier": 1,
+      "wiki": "Monopoly (game)",
+      "clue": [
+        "Which board game has you buy streets and go to jail?"
+      ],
+      "wrong": [
+        "Risk",
+        "Clue",
+        "Life"
+      ]
+    },
+    {
+      "id": "chess",
+      "answer": "Chess",
+      "tier": 1,
+      "wiki": "Chess",
+      "clue": [
+        "Which game ends in checkmate?"
+      ],
+      "wrong": [
+        "Checkers",
+        "Backgammon",
+        "Go"
+      ]
+    },
+    {
+      "id": "rubik-s-cube",
+      "answer": "Rubik's Cube",
+      "tier": 1,
+      "wiki": "Rubik's Cube",
+      "clue": [
+        "Which puzzle did a Hungarian professor invent in 1974?"
+      ],
+      "wrong": [
+        "Tetris",
+        "Sudoku",
+        "Jenga"
+      ]
+    },
+    {
+      "id": "scrabble",
+      "answer": "Scrabble",
+      "tier": 1,
+      "wiki": "Scrabble",
+      "clue": [
+        "Which game puts lettered tiles on a 15 by 15 board?"
+      ],
+      "wrong": [
+        "Boggle",
+        "Bananagrams",
+        "Wordle"
+      ]
+    },
+    {
+      "id": "basketball",
+      "answer": "Basketball",
+      "tier": 2,
+      "wiki": "James Naismith",
+      "clue": [
+        "Which sport did James Naismith invent?"
+      ],
+      "wrong": [
+        "Baseball",
+        "Volleyball",
+        "Ice hockey"
+      ]
+    },
+    {
+      "id": "brazil",
+      "answer": "Brazil",
+      "tier": 1,
+      "wiki": "Brazil national football team",
+      "clue": [
+        "Which country has won the most men's World Cups in soccer?"
+      ],
+      "wrong": [
+        "Germany",
+        "Italy",
+        "Argentina"
+      ]
+    },
+    {
+      "id": "usain-bolt",
+      "answer": "Usain Bolt",
+      "tier": 1,
+      "wiki": "Usain Bolt",
+      "clue": [
+        "Who holds the men's 100 meters world record?"
+      ],
+      "wrong": [
+        "Carl Lewis",
+        "Tyson Gay",
+        "Jesse Owens"
+      ]
+    },
+    {
+      "id": "michael-phelps",
+      "answer": "Michael Phelps",
+      "tier": 1,
+      "wiki": "Michael Phelps",
+      "clue": [
+        "Who has won the most Olympic medals ever?"
+      ],
+      "wrong": [
+        "Mark Spitz",
+        "Usain Bolt",
+        "Carl Lewis"
+      ]
+    },
+    {
+      "id": "tennis",
+      "answer": "Tennis",
+      "tier": 1,
+      "wiki": "Wimbledon Championships",
+      "clue": [
+        "Which sport is played at Wimbledon?"
+      ],
+      "wrong": [
+        "Cricket",
+        "Golf",
+        "Polo"
+      ]
+    },
+    {
+      "id": "shuttlecock",
+      "answer": "Shuttlecock",
+      "tier": 1,
+      "wiki": "Badminton",
+      "clue": [
+        "What do you hit with a racket in badminton?"
+      ],
+      "wrong": [
+        "Puck",
+        "Birdcage",
+        "Pigskin"
+      ]
+    },
+    {
+      "id": "j-k-rowling",
+      "answer": "J. K. Rowling",
+      "tier": 1,
+      "wiki": "Harry Potter",
+      "clue": [
+        "Who wrote the Harry Potter books?"
+      ],
+      "wrong": [
+        "Suzanne Collins",
+        "Stephenie Meyer",
+        "C. S. Lewis"
+      ]
+    },
+    {
+      "id": "george-orwell",
+      "answer": "George Orwell",
+      "tier": 1,
+      "wiki": "Nineteen Eighty-Four",
+      "clue": [
+        "Who wrote Nineteen Eighty-Four?"
+      ],
+      "wrong": [
+        "Aldous Huxley",
+        "Ray Bradbury",
+        "H. G. Wells"
+      ]
+    },
+    {
+      "id": "mary-shelley",
+      "answer": "Mary Shelley",
+      "tier": 2,
+      "wiki": "Frankenstein",
+      "clue": [
+        "Who wrote Frankenstein?"
+      ],
+      "wrong": [
+        "Bram Stoker",
+        "Edgar Allan Poe",
+        "Emily Brontë"
+      ]
+    },
+    {
+      "id": "bram-stoker",
+      "answer": "Bram Stoker",
+      "tier": 2,
+      "wiki": "Dracula",
+      "clue": [
+        "Who wrote Dracula?"
+      ],
+      "wrong": [
+        "Mary Shelley",
+        "Stephen King",
+        "Robert Louis Stevenson"
+      ]
+    },
+    {
+      "id": "arthur-conan-doyle",
+      "answer": "Arthur Conan Doyle",
+      "tier": 1,
+      "wiki": "Sherlock Holmes",
+      "clue": [
+        "Who created Sherlock Holmes?"
+      ],
+      "wrong": [
+        "Agatha Christie",
+        "Ian Fleming",
+        "Raymond Chandler"
+      ]
+    },
+    {
+      "id": "vincent-van-gogh",
+      "answer": "Vincent van Gogh",
+      "tier": 1,
+      "wiki": "The Starry Night",
+      "clue": [
+        "Who painted The Starry Night?"
+      ],
+      "wrong": [
+        "Claude Monet",
+        "Pablo Picasso",
+        "Edvard Munch"
+      ]
+    },
+    {
+      "id": "michelangelo",
+      "answer": "Michelangelo",
+      "tier": 2,
+      "wiki": "David (Michelangelo)",
+      "clue": [
+        "Who carved the marble statue of David in Florence?"
+      ],
+      "wrong": [
+        "Donatello",
+        "Bernini",
+        "Rodin"
+      ]
+    },
+    {
+      "id": "beethoven",
+      "answer": "Beethoven",
+      "tier": 1,
+      "wiki": "Symphony No. 5 (Beethoven)",
+      "clue": [
+        "Whose fifth symphony opens with \"da-da-da-dum\"?"
+      ],
+      "wrong": [
+        "Mozart",
+        "Bach",
+        "Brahms"
+      ]
+    },
+    {
+      "id": "88",
+      "answer": "88",
+      "tier": 2,
+      "wiki": "Piano",
+      "clue": [
+        "How many keys does a standard piano have?"
+      ],
+      "wrong": [
+        "76",
+        "92",
+        "100"
+      ]
+    },
+    {
+      "id": "206",
+      "answer": "206",
+      "tier": 2,
+      "wiki": "Human skeleton",
+      "clue": [
+        "About how many bones does an adult have?"
+      ],
+      "wrong": [
+        "186",
+        "246",
+        "306"
+      ]
+    },
+    {
+      "id": "absolute-zero",
+      "answer": "Absolute zero",
+      "tier": 2,
+      "wiki": "Absolute zero",
+      "clue": [
+        "What's the lowest possible temperature called?"
+      ],
+      "wrong": [
+        "Freezing point",
+        "Ground state",
+        "Deep zero"
+      ]
+    },
+    {
+      "id": "sodium",
+      "answer": "Sodium",
+      "tier": 2,
+      "wiki": "Sodium chloride",
+      "clue": [
+        "Which element joins chlorine to make table salt?"
+      ],
+      "wrong": [
+        "Potassium",
+        "Calcium",
+        "Silicon"
+      ]
+    },
+    {
+      "id": "gold",
+      "answer": "Gold",
+      "tier": 1,
+      "wiki": "Gold",
+      "clue": [
+        "Which metal has the symbol Au?"
+      ],
+      "wrong": [
+        "Silver",
+        "Aluminium",
+        "Copper"
+      ]
+    },
+    {
+      "id": "bronze",
+      "answer": "Bronze",
+      "tier": 2,
+      "wiki": "Bronze",
+      "clue": [
+        "What do you get when you mix copper and tin?"
+      ],
+      "wrong": [
+        "Brass",
+        "Steel",
+        "Pewter"
+      ]
+    },
+    {
+      "id": "carbon",
+      "answer": "Carbon",
+      "tier": 2,
+      "wiki": "Graphite",
+      "clue": [
+        "Which element is pencil graphite made of?"
+      ],
+      "wrong": [
+        "Lead",
+        "Iron",
+        "Silicon"
+      ]
+    },
+    {
+      "id": "seismometer",
+      "answer": "Seismometer",
+      "tier": 2,
+      "wiki": "Seismometer",
+      "clue": [
+        "Which instrument records earthquakes?"
+      ],
+      "wrong": [
+        "Barometer",
+        "Altimeter",
+        "Hygrometer"
+      ]
+    },
+    {
+      "id": "barometer",
+      "answer": "Barometer",
+      "tier": 2,
+      "wiki": "Barometer",
+      "clue": [
+        "Which instrument measures air pressure?"
+      ],
+      "wrong": [
+        "Thermometer",
+        "Seismometer",
+        "Speedometer"
+      ]
+    },
+    {
+      "id": "aurora",
+      "answer": "Aurora",
+      "tier": 1,
+      "wiki": "Aurora",
+      "clue": [
+        "What are the northern lights also called?"
+      ],
+      "wrong": [
+        "Eclipse",
+        "Solstice",
+        "Mirage"
+      ]
+    },
+    {
+      "id": "tungsten",
+      "answer": "Tungsten",
+      "tier": 3,
+      "wiki": "Tungsten",
+      "clue": [
+        "Which metal has the highest melting point?"
+      ],
+      "wrong": [
+        "Titanium",
+        "Platinum",
+        "Iron"
+      ]
+    },
+    {
+      "id": "helium",
+      "answer": "Helium",
+      "tier": 3,
+      "wiki": "Helium",
+      "clue": [
+        "Which element was found in the Sun before it was found on Earth?"
+      ],
+      "wrong": [
+        "Neon",
+        "Argon",
+        "Krypton"
+      ]
+    },
+    {
+      "id": "nitrogen",
+      "answer": "Nitrogen",
+      "tier": 2,
+      "wiki": "Atmosphere of Earth",
+      "clue": [
+        "Which gas makes up most of the air we breathe?"
+      ],
+      "wrong": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon"
+      ]
+    },
+    {
+      "id": "cornea",
+      "answer": "Cornea",
+      "tier": 3,
+      "wiki": "Cornea",
+      "clue": [
+        "What's the clear front part of the eye called?"
+      ],
+      "wrong": [
+        "Retina",
+        "Iris",
+        "Pupil"
+      ]
+    },
+    {
+      "id": "keratin",
+      "answer": "Keratin",
+      "tier": 3,
+      "wiki": "Keratin",
+      "clue": [
+        "Which protein are hair and nails made of?"
+      ],
+      "wrong": [
+        "Collagen",
+        "Elastin",
+        "Myosin"
+      ]
+    },
+    {
+      "id": "tibia",
+      "answer": "Tibia",
+      "tier": 3,
+      "wiki": "Tibia",
+      "clue": [
+        "What's the proper name of the shinbone?"
+      ],
+      "wrong": [
+        "Fibula",
+        "Femur",
+        "Ulna"
+      ]
+    },
+    {
+      "id": "bhutan",
+      "answer": "Bhutan",
+      "tier": 3,
+      "wiki": "Bhutan",
+      "clue": [
+        "Thimphu is the capital of which country?"
+      ],
+      "wrong": [
+        "Nepal",
+        "Laos",
+        "Mongolia"
+      ]
+    },
+    {
+      "id": "astana",
+      "answer": "Astana",
+      "tier": 3,
+      "wiki": "Astana",
+      "clue": [
+        "What's the capital of Kazakhstan?"
+      ],
+      "wrong": [
+        "Almaty",
+        "Tashkent",
+        "Bishkek"
+      ]
+    },
+    {
+      "id": "wellington",
+      "answer": "Wellington",
+      "tier": 3,
+      "wiki": "Wellington",
+      "clue": [
+        "What's the capital of New Zealand?"
+      ],
+      "wrong": [
+        "Auckland",
+        "Christchurch",
+        "Hamilton"
+      ]
+    },
+    {
+      "id": "bern",
+      "answer": "Bern",
+      "tier": 3,
+      "wiki": "Bern",
+      "clue": [
+        "Which city is the de facto capital of Switzerland?"
+      ],
+      "wrong": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "id": "lake-baikal",
+      "answer": "Lake Baikal",
+      "tier": 3,
+      "wiki": "Lake Baikal",
+      "clue": [
+        "What's the deepest lake in the world?"
+      ],
+      "wrong": [
+        "Lake Tanganyika",
+        "Caspian Sea",
+        "Crater Lake"
+      ]
+    },
+    {
+      "id": "angel-falls",
+      "answer": "Angel Falls",
+      "tier": 3,
+      "wiki": "Angel Falls",
+      "clue": [
+        "What's the world's tallest uninterrupted waterfall?"
+      ],
+      "wrong": [
+        "Victoria Falls",
+        "Niagara Falls",
+        "Iguazu Falls"
+      ]
+    },
+    {
+      "id": "danube",
+      "answer": "Danube",
+      "tier": 3,
+      "wiki": "Danube",
+      "clue": [
+        "Which river flows through Vienna, Budapest and Belgrade?"
+      ],
+      "wrong": [
+        "Rhine",
+        "Elbe",
+        "Volga"
+      ]
+    },
+    {
+      "id": "istanbul",
+      "answer": "Istanbul",
+      "tier": 3,
+      "wiki": "Bosporus",
+      "clue": [
+        "The Bosporus strait runs through which city?"
+      ],
+      "wrong": [
+        "Athens",
+        "Cairo",
+        "Odesa"
+      ]
+    },
+    {
+      "id": "johannes-gutenberg",
+      "answer": "Johannes Gutenberg",
+      "tier": 3,
+      "wiki": "Johannes Gutenberg",
+      "clue": [
+        "Who brought the movable-type printing press to Europe?"
+      ],
+      "wrong": [
+        "Martin Luther",
+        "Leonardo da Vinci",
+        "William Caxton"
+      ]
+    },
+    {
+      "id": "alexander-fleming",
+      "answer": "Alexander Fleming",
+      "tier": 3,
+      "wiki": "Alexander Fleming",
+      "clue": [
+        "Who discovered penicillin?"
+      ],
+      "wrong": [
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Edward Jenner"
+      ]
+    },
+    {
+      "id": "edward-jenner",
+      "answer": "Edward Jenner",
+      "tier": 3,
+      "wiki": "Edward Jenner",
+      "clue": [
+        "Who pioneered the first vaccine, against smallpox?"
+      ],
+      "wrong": [
+        "Louis Pasteur",
+        "Jonas Salk",
+        "Robert Koch"
+      ]
+    },
+    {
+      "id": "franklin-d-roosevelt",
+      "answer": "Franklin D. Roosevelt",
+      "tier": 2,
+      "wiki": "Franklin D. Roosevelt",
+      "clue": [
+        "Who's the only US president to serve more than two terms?"
+      ],
+      "wrong": [
+        "Theodore Roosevelt",
+        "Ulysses S. Grant",
+        "Harry Truman"
+      ]
+    },
+    {
+      "id": "delaware",
+      "answer": "Delaware",
+      "tier": 3,
+      "wiki": "Delaware",
+      "clue": [
+        "Which was the first state to ratify the US Constitution?"
+      ],
+      "wrong": [
+        "Virginia",
+        "Pennsylvania",
+        "Massachusetts"
+      ]
+    },
+    {
+      "id": "magna-carta",
+      "answer": "Magna Carta",
+      "tier": 3,
+      "wiki": "Magna Carta",
+      "clue": [
+        "Which charter did King John of England agree to in 1215?"
+      ],
+      "wrong": [
+        "Bill of Rights",
+        "Domesday Book",
+        "Act of Union"
+      ]
+    },
+    {
+      "id": "valentina-tereshkova",
+      "answer": "Valentina Tereshkova",
+      "tier": 3,
+      "wiki": "Valentina Tereshkova",
+      "clue": [
+        "Who was the first woman in space?"
+      ],
+      "wrong": [
+        "Sally Ride",
+        "Mae Jemison",
+        "Svetlana Savitskaya"
+      ]
+    },
+    {
+      "id": "gustave-eiffel",
+      "answer": "Gustave Eiffel",
+      "tier": 2,
+      "wiki": "Gustave Eiffel",
+      "clue": [
+        "Whose company built the Eiffel Tower?"
+      ],
+      "wrong": [
+        "Antoni Gaudí",
+        "Le Corbusier",
+        "Baron Haussmann"
+      ]
+    },
+    {
+      "id": "barcelona",
+      "answer": "Barcelona",
+      "tier": 2,
+      "wiki": "Sagrada Família",
+      "clue": [
+        "Which city has the Sagrada Família?"
+      ],
+      "wrong": [
+        "Madrid",
+        "Lisbon",
+        "Seville"
+      ]
+    },
+    {
+      "id": "edvard-munch",
+      "answer": "Edvard Munch",
+      "tier": 3,
+      "wiki": "The Scream",
+      "clue": [
+        "Who painted The Scream?"
+      ],
+      "wrong": [
+        "Gustav Klimt",
+        "Paul Cézanne",
+        "Salvador Dalí"
+      ]
+    },
+    {
+      "id": "salvador-dali",
+      "answer": "Salvador Dalí",
+      "tier": 3,
+      "wiki": "The Persistence of Memory",
+      "clue": [
+        "Who painted the melting clocks?"
+      ],
+      "wrong": [
+        "René Magritte",
+        "Joan Miró",
+        "Pablo Picasso"
+      ]
+    },
+    {
+      "id": "pablo-picasso",
+      "answer": "Pablo Picasso",
+      "tier": 3,
+      "wiki": "Guernica (Picasso)",
+      "clue": [
+        "Who painted Guernica?"
+      ],
+      "wrong": [
+        "Salvador Dalí",
+        "Francisco Goya",
+        "Diego Rivera"
+      ]
+    },
+    {
+      "id": "herman-melville",
+      "answer": "Herman Melville",
+      "tier": 3,
+      "wiki": "Moby-Dick",
+      "clue": [
+        "Who wrote Moby-Dick?"
+      ],
+      "wrong": [
+        "Mark Twain",
+        "Jack London",
+        "Ernest Hemingway"
+      ]
+    },
+    {
+      "id": "miguel-de-cervantes",
+      "answer": "Miguel de Cervantes",
+      "tier": 3,
+      "wiki": "Don Quixote",
+      "clue": [
+        "Who wrote Don Quixote?"
+      ],
+      "wrong": [
+        "Gabriel García Márquez",
+        "Dante",
+        "Voltaire"
+      ]
+    },
+    {
+      "id": "tchaikovsky",
+      "answer": "Tchaikovsky",
+      "tier": 3,
+      "wiki": "The Nutcracker",
+      "clue": [
+        "Who wrote the music for The Nutcracker?"
+      ],
+      "wrong": [
+        "Stravinsky",
+        "Prokofiev",
+        "Chopin"
+      ]
+    },
+    {
+      "id": "vivaldi",
+      "answer": "Vivaldi",
+      "tier": 3,
+      "wiki": "The Four Seasons (Vivaldi)",
+      "clue": [
+        "Who composed The Four Seasons?"
+      ],
+      "wrong": [
+        "Bach",
+        "Handel",
+        "Haydn"
+      ]
+    },
+    {
+      "id": "curling",
+      "answer": "Curling",
+      "tier": 2,
+      "wiki": "Curling",
+      "clue": [
+        "Which sport slides granite stones toward a target?"
+      ],
+      "wrong": [
+        "Bowls",
+        "Shuffleboard",
+        "Bobsleigh"
+      ]
+    },
+    {
+      "id": "marathon",
+      "answer": "Marathon",
+      "tier": 1,
+      "wiki": "Marathon",
+      "clue": [
+        "Which race is 42 kilometers, or about 26 miles?"
+      ],
+      "wrong": [
+        "Triathlon",
+        "Decathlon",
+        "Ironman"
+      ]
+    },
+    {
+      "id": "axolotl",
+      "answer": "Axolotl",
+      "tier": 3,
+      "wiki": "Axolotl",
+      "clue": [
+        "Which Mexican salamander stays in the water and regrows limbs?"
+      ],
+      "wrong": [
+        "Newt",
+        "Hellbender",
+        "Olm"
+      ]
+    },
+    {
+      "id": "pangolin",
+      "answer": "Pangolin",
+      "tier": 3,
+      "wiki": "Pangolin",
+      "clue": [
+        "Which mammal is covered in scales?"
+      ],
+      "wrong": [
+        "Armadillo",
+        "Echidna",
+        "Porcupine"
+      ]
+    },
+    {
+      "id": "narwhal",
+      "answer": "Narwhal",
+      "tier": 2,
+      "wiki": "Narwhal",
+      "clue": [
+        "Which Arctic whale has a long spiral tusk?"
+      ],
+      "wrong": [
+        "Beluga",
+        "Orca",
+        "Bowhead"
+      ]
+    },
+    {
+      "id": "capybara",
+      "answer": "Capybara",
+      "tier": 2,
+      "wiki": "Capybara",
+      "clue": [
+        "What's the largest living rodent?"
+      ],
+      "wrong": [
+        "Beaver",
+        "Porcupine",
+        "Marmot"
+      ]
+    },
+    {
+      "id": "cashew",
+      "answer": "Cashew",
+      "tier": 3,
+      "wiki": "Cashew",
+      "clue": [
+        "Which nut hangs off the bottom of a fruit called an apple?"
+      ],
+      "wrong": [
+        "Almond",
+        "Pecan",
+        "Macadamia"
+      ]
+    },
+    {
+      "id": "cocoa-beans",
+      "answer": "Cocoa beans",
+      "tier": 1,
+      "wiki": "Chocolate",
+      "clue": [
+        "What's chocolate made from?"
+      ],
+      "wrong": [
+        "Coffee beans",
+        "Carob",
+        "Hazelnuts"
+      ]
+    }
+  ]
+}

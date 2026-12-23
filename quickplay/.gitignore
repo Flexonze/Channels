@@ -1,0 +1,20 @@
+node_modules/
+__pycache__/
+/out/
+.DS_Store
+# per-episode build products; episode.json, sources.json and the small files in
+# out/ stay tracked (published.json is what stops a second upload)
+episodes/*/.stage/
+episodes/*/.parts/
+episodes/*/assets/
+episodes/*/review/
+episodes/*/out/*.mp4
+episodes/*/out/*.png
+episodes/*/out/*.mov
+episodes/*/out/*.wav
+episodes/*/out/*.jpg
+data/cache/fluent/
+data/cache/photos/
+data/cache/voice/
+explorations/renders/
+.venv/

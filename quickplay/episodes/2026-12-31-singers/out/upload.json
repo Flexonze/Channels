@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-31-singers",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:18",
+    "title": "Famous Singers Quiz: Real or Fake? | 48 Faces",
+    "titleOptions": [
+      "Famous Singers Quiz: Real or Fake? | 48 Faces",
+      "Singer Quiz: Is That Really Them? 48 Stars, Real or Fake",
+      "Guess the Singer: Right Name or Wrong Name? | 48 Stars"
+    ],
+    "description": "48 famous singers, and a name for each one. Some of the names are right, and some belong to somebody else. Say real or fake before the timer runs out.\n\nIt starts with faces like Frank Sinatra and Britney Spears and gets harder through four levels. Later levels are worth more points, and a perfect score is 103.\n\nA new quiz every day on @quickplay-daily\n\nChapters\n0:00 Level 1: Easy\n3:02 Level 2: Medium\n6:02 Level 3: Hard\n7:52 Level 4: Impossible\n8:56 How did you do?\n\nCredits\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ2, Q5, Q12, Q16, Q19, Q23, Q30, Q35, Q40: Raph_PH (CC BY 2.0)\nQ3: Raph_PH (CC BY-SA 4.0)\nQ4: Frank Sun (CC BY-SA 4.0)\nQ6: Glenn Francis (CC BY-SA 4.0)\nQ8: Harald Krichel (CC BY-SA 4.0)\nQ9: Will Ireland, Courtesy of Concord (CC BY-SA 4.0)\nQ11: Raphael Pour-Hashemi (CC BY 2.0)\nQ14: slgckgc (CC BY 4.0)\nQ17, Q18, Q39: Raph_PH (CC BY 4.0)\nQ20: Georges Biard (CC BY-SA 3.0)\nQ21: Eva Rinaldi (CC BY-SA 2.0)\nQ25: Brian Ziff (CC BY-SA 4.0)\nQ26: Ирина Лепнёва (CC BY-SA 3.0)\nQ27: iHeartRadioCA (CC BY 3.0)\nQ28: nagi usano from Tokyo, Japan (CC BY-SA 2.0)\nQ29: Rich Esteban (CC BY-SA 4.0)\nQ32: Steve Kwak (CC BY 2.0)\nQ34: Michael Cohn Photo (CC BY-SA 4.0)\nQ36: Number 10 (CC BY 2.0)\nQ38: John Mathew Smith & www.celebrity-photos.com from Laurel Mar (CC BY-SA 2.0)\nQ42: Adam Freese - Mitchell, SD (CC BY 2.0)\nQ43: Sia performing at The Parish (a music venue) during SxSW in  (CC BY-SA 2.0)\nQ44: Marc E. (CC BY 2.0)\nQ48: Junta de Andalucía (CC BY-SA 2.0)",
+    "tags": [
+      "singer quiz",
+      "guess the singer",
+      "real or fake",
+      "music quiz",
+      "famous singers",
+      "guess the celebrity",
+      "pop star quiz",
+      "80s singers",
+      "90s singers",
+      "country singers",
+      "music trivia",
+      "celebrity quiz",
+      "quiz",
+      "trivia"
+    ],
+    "thumbnail": "out/thumb.png",
+    "ai": true,
+    "comment": "What did you score out of 103? And which fake name fooled you?"
+  },
+  "shorts": [
+    {
+      "kind": "mini",
+      "file": "out/short-mini.mp4",
+      "duration": "0:48",
+      "title": "Real or fake? 6 singers, 6 names #shorts",
+      "description": "Six famous singers, and some of the names are wrong. Can you tell which? #singers #musicquiz #quiz\n\nFull quiz: \"Famous Singers Quiz: Real or Fake? | 48 Faces\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Raph_PH (CC BY-SA 4.0)\nQ2: Raph_PH (CC BY 2.0)\nQ3: Frank Sun (CC BY-SA 4.0)\nQ5: iHeartRadioCA (CC BY 3.0)\nQ6: nagi usano from Tokyo, Japan (CC BY-SA 2.0)",
+      "tags": [
+        "singer quiz",
+        "guess the singer",
+        "real or fake",
+        "music quiz",
+        "famous singers",
+        "guess the celebrity",
+        "pop star quiz",
+        "80s singers",
+        "90s singers",
+        "country singers",
+        "music trivia",
+        "celebrity quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-mini.png",
+      "ai": true
+    },
+    {
+      "kind": "choices",
+      "file": "out/short-choices.mp4",
+      "duration": "0:44",
+      "title": "Guess the singer: A, B, C or D? #shorts",
+      "description": "Five music legends, four choices each. #singers #musicquiz #quiz\n\nFull quiz: \"Famous Singers Quiz: Real or Fake? | 48 Faces\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ4: Raph_PH (CC BY 2.0)",
+      "tags": [
+        "singer quiz",
+        "guess the singer",
+        "real or fake",
+        "music quiz",
+        "famous singers",
+        "guess the celebrity",
+        "pop star quiz",
+        "80s singers",
+        "90s singers",
+        "country singers",
+        "music trivia",
+        "celebrity quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-choices.png",
+      "ai": true
+    },
+    {
+      "kind": "missing-letters",
+      "file": "out/short-missing-letters.mp4",
+      "duration": "0:48",
+      "title": "Guess the singer with most letters missing #shorts",
+      "description": "Six singers, and most of the letters are gone. Can you fill them in? #singers #musicquiz #quiz\n\nFull quiz: \"Famous Singers Quiz: Real or Fake? | 48 Faces\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Raph_PH (CC BY 2.0)\nQ2: Glenn Francis (CC BY-SA 4.0)\nQ3: Harald Krichel (CC BY-SA 4.0)\nQ6: Rich Esteban (CC BY-SA 4.0)",
+      "tags": [
+        "singer quiz",
+        "guess the singer",
+        "real or fake",
+        "music quiz",
+        "famous singers",
+        "guess the celebrity",
+        "pop star quiz",
+        "80s singers",
+        "90s singers",
+        "country singers",
+        "music trivia",
+        "celebrity quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-missing-letters.png",
+      "ai": true
+    }
+  ]
+}

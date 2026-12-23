@@ -1,0 +1,986 @@
+{
+  "id": "2026-12-03-hits-2010s",
+  "date": "2026-12-03",
+  "format": "hits-2010s",
+  "title": {
+    "lead": "guess the 2010s",
+    "highlight": "song"
+  },
+  "noun": "songs",
+  "prompt": [
+    "what",
+    "song*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 8
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 6
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "just-the-way-you-are",
+      "answer": "Just the Way You Are",
+      "level": "easy",
+      "fact": "It's the highest certified single in the history of the RIAA.",
+      "factSource": "https://en.wikipedia.org/wiki/Just_the_Way_You_Are_(Bruno_Mars_song)",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/just-the-way-you-are.mp3",
+        "start": 8,
+        "seconds": 6,
+        "artist": "Bruno Mars",
+        "art": "ep/audio/just-the-way-you-are.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Bruno Mars"
+    },
+    {
+      "id": "let-it-go",
+      "answer": "Let It Go",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/let-it-go.mp3",
+        "start": 18,
+        "seconds": 6,
+        "artist": "Idina Menzel",
+        "art": "ep/audio/let-it-go.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "Idina Menzel"
+    },
+    {
+      "id": "happy",
+      "answer": "Happy",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/happy.mp3",
+        "start": 8.5,
+        "seconds": 6,
+        "artist": "Pharrell Williams",
+        "art": "ep/audio/happy.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "Pharrell Williams"
+    },
+    {
+      "id": "see-you-again",
+      "answer": "See You Again",
+      "level": "easy",
+      "fact": "It was written as a tribute to Paul Walker for the film Furious 7.",
+      "factSource": "https://en.wikipedia.org/wiki/See_You_Again",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/see-you-again.mp3",
+        "start": 20,
+        "seconds": 6,
+        "artist": "Wiz Khalifa",
+        "art": "ep/audio/see-you-again.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Wiz Khalifa"
+    },
+    {
+      "id": "blurred-lines",
+      "answer": "Blurred Lines",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/blurred-lines.mp3",
+        "start": 4.5,
+        "seconds": 6,
+        "artist": "Robin Thicke",
+        "art": "ep/audio/blurred-lines.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Robin Thicke"
+    },
+    {
+      "id": "radioactive",
+      "answer": "Radioactive",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/radioactive.mp3",
+        "start": 14.5,
+        "seconds": 6,
+        "artist": "Imagine Dragons",
+        "art": "ep/audio/radioactive.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Imagine Dragons"
+    },
+    {
+      "id": "wake-me-up",
+      "answer": "Wake Me Up",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/wake-me-up.mp3",
+        "start": 10.5,
+        "seconds": 6,
+        "artist": "Avicii",
+        "art": "ep/audio/wake-me-up.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Avicii"
+    },
+    {
+      "id": "can-t-stop-the-feeling",
+      "answer": "Can't Stop the Feeling!",
+      "level": "easy",
+      "fact": "It was made for the movie Trolls, in which Justin Timberlake voiced Branch.",
+      "factSource": "https://en.wikipedia.org/wiki/Can%27t_Stop_the_Feeling!",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/can-t-stop-the-feeling.mp3",
+        "start": 12,
+        "seconds": 6,
+        "artist": "Justin Timberlake",
+        "art": "ep/audio/can-t-stop-the-feeling.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "Justin Timberlake"
+    },
+    {
+      "id": "sexy-and-i-know-it",
+      "answer": "Sexy and I Know It",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/sexy-and-i-know-it.mp3",
+        "start": 1.5,
+        "seconds": 6,
+        "artist": "LMFAO",
+        "art": "ep/audio/sexy-and-i-know-it.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "LMFAO"
+    },
+    {
+      "id": "we-are-young",
+      "answer": "We Are Young",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/we-are-young.mp3",
+        "start": 12.5,
+        "seconds": 6,
+        "artist": "fun.",
+        "art": "ep/audio/we-are-young.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "fun."
+    },
+    {
+      "id": "perfect",
+      "answer": "Perfect",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/perfect.mp3",
+        "start": 3,
+        "seconds": 6,
+        "artist": "Ed Sheeran",
+        "art": "ep/audio/perfect.jpg",
+        "checked": true
+      },
+      "year": 2018,
+      "byline": "Ed Sheeran"
+    },
+    {
+      "id": "last-friday-night-t-g-i-f",
+      "answer": "Last Friday Night (T.G.I.F.)",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/last-friday-night-t-g-i-f.mp3",
+        "start": 5.5,
+        "seconds": 6,
+        "artist": "Katy Perry",
+        "art": "ep/audio/last-friday-night-t-g-i-f.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Katy Perry"
+    },
+    {
+      "id": "born-this-way",
+      "answer": "Born This Way",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/born-this-way.mp3",
+        "start": 16.5,
+        "seconds": 6,
+        "artist": "Lady Gaga",
+        "art": "ep/audio/born-this-way.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Lady Gaga"
+    },
+    {
+      "id": "sorry",
+      "answer": "Sorry",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/sorry.mp3",
+        "start": 6,
+        "seconds": 6,
+        "artist": "Justin Bieber",
+        "art": "ep/audio/sorry.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "Justin Bieber"
+    },
+    {
+      "id": "cake-by-the-ocean",
+      "answer": "Cake by the Ocean",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/cake-by-the-ocean.mp3",
+        "start": 11.5,
+        "seconds": 6,
+        "artist": "DNCE",
+        "art": "ep/audio/cake-by-the-ocean.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "DNCE"
+    },
+    {
+      "id": "all-of-me",
+      "answer": "All of Me",
+      "level": "medium",
+      "fact": "It knocked Pharrell's Happy off No. 1 after ten weeks at the top.",
+      "factSource": "https://en.wikipedia.org/wiki/All_of_Me_(John_Legend_song)",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/all-of-me.mp3",
+        "start": 10,
+        "seconds": 5,
+        "artist": "John Legend",
+        "art": "ep/audio/all-of-me.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "John Legend"
+    },
+    {
+      "id": "turn-down-for-what",
+      "answer": "Turn Down for What",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/turn-down-for-what.mp3",
+        "start": 7.5,
+        "seconds": 5,
+        "artist": "DJ Snake",
+        "art": "ep/audio/turn-down-for-what.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "DJ Snake"
+    },
+    {
+      "id": "set-fire-to-the-rain",
+      "answer": "Set Fire to the Rain",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/set-fire-to-the-rain.mp3",
+        "start": 4.5,
+        "seconds": 5,
+        "artist": "Adele",
+        "art": "ep/audio/set-fire-to-the-rain.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "Adele"
+    },
+    {
+      "id": "bang-bang",
+      "answer": "Bang Bang",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/bang-bang.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "Jessie J",
+        "art": "ep/audio/bang-bang.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "Jessie J"
+    },
+    {
+      "id": "love-yourself",
+      "answer": "Love Yourself",
+      "level": "medium",
+      "fact": "Ed Sheeran co-wrote it with Benny Blanco.",
+      "factSource": "https://en.wikipedia.org/wiki/Love_Yourself",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/love-yourself.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Justin Bieber",
+        "art": "ep/audio/love-yourself.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "Justin Bieber"
+    },
+    {
+      "id": "teenage-dream",
+      "answer": "Teenage Dream",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/teenage-dream.mp3",
+        "start": 10.5,
+        "seconds": 5,
+        "artist": "Katy Perry",
+        "art": "ep/audio/teenage-dream.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Katy Perry"
+    },
+    {
+      "id": "sugar",
+      "answer": "Sugar",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/sugar.mp3",
+        "start": 7.5,
+        "seconds": 5,
+        "artist": "Maroon 5",
+        "art": "ep/audio/sugar.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Maroon 5"
+    },
+    {
+      "id": "sunflower",
+      "answer": "Sunflower",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/sunflower.mp3",
+        "start": 13.5,
+        "seconds": 5,
+        "artist": "Post Malone",
+        "art": "ep/audio/sunflower.jpg",
+        "checked": true
+      },
+      "year": 2019,
+      "byline": "Post Malone"
+    },
+    {
+      "id": "problem",
+      "answer": "Problem",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/problem.mp3",
+        "start": 16.5,
+        "seconds": 5,
+        "artist": "Ariana Grande",
+        "art": "ep/audio/problem.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "Ariana Grande"
+    },
+    {
+      "id": "dj-got-us-fallin-in-love",
+      "answer": "DJ Got Us Fallin' in Love",
+      "level": "medium",
+      "fact": "It was first meant for Rihanna, but her team turned it down.",
+      "factSource": "https://en.wikipedia.org/wiki/DJ_Got_Us_Fallin%27_in_Love",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/dj-got-us-fallin-in-love.mp3",
+        "start": 18,
+        "seconds": 5,
+        "artist": "USHER",
+        "art": "ep/audio/dj-got-us-fallin-in-love.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "USHER"
+    },
+    {
+      "id": "e-t",
+      "answer": "E.T.",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/e-t.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Katy Perry",
+        "art": "ep/audio/e-t.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Katy Perry"
+    },
+    {
+      "id": "locked-out-of-heaven",
+      "answer": "Locked Out of Heaven",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/locked-out-of-heaven.mp3",
+        "start": 5.5,
+        "seconds": 5,
+        "artist": "Bruno Mars",
+        "art": "ep/audio/locked-out-of-heaven.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Bruno Mars"
+    },
+    {
+      "id": "what-s-my-name",
+      "answer": "What's My Name?",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/what-s-my-name.mp3",
+        "start": 4,
+        "seconds": 5,
+        "artist": "Rihanna",
+        "art": "ep/audio/what-s-my-name.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Rihanna"
+    },
+    {
+      "id": "safe-and-sound",
+      "answer": "Safe and Sound",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/safe-and-sound.mp3",
+        "start": 2.5,
+        "seconds": 5,
+        "artist": "Capital Cities",
+        "art": "ep/audio/safe-and-sound.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Capital Cities"
+    },
+    {
+      "id": "7-years",
+      "answer": "7 Years",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/7-years.mp3",
+        "start": 6.5,
+        "seconds": 5,
+        "artist": "Lukas Graham",
+        "art": "ep/audio/7-years.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "Lukas Graham"
+    },
+    {
+      "id": "not-afraid",
+      "answer": "Not Afraid",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/not-afraid.mp3",
+        "start": 14,
+        "seconds": 4,
+        "artist": "Eminem",
+        "art": "ep/audio/not-afraid.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Eminem"
+    },
+    {
+      "id": "talking-body",
+      "answer": "Talking Body",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/talking-body.mp3",
+        "start": 11.5,
+        "seconds": 4,
+        "artist": "Tove Lo",
+        "art": "ep/audio/talking-body.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Tove Lo"
+    },
+    {
+      "id": "grenade",
+      "answer": "Grenade",
+      "level": "hard",
+      "fact": "It was rearranged and re-recorded two days before the album was due.",
+      "factSource": "https://en.wikipedia.org/wiki/Grenade_(song)",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/grenade.mp3",
+        "start": 3.5,
+        "seconds": 4,
+        "artist": "Bruno Mars",
+        "art": "ep/audio/grenade.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Bruno Mars"
+    },
+    {
+      "id": "lucid-dreams",
+      "answer": "Lucid Dreams",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/lucid-dreams.mp3",
+        "start": 4,
+        "seconds": 4,
+        "artist": "Juice WRLD",
+        "art": "ep/audio/lucid-dreams.jpg",
+        "checked": true
+      },
+      "year": 2018,
+      "byline": "Juice WRLD"
+    },
+    {
+      "id": "wide-awake",
+      "answer": "Wide Awake",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/wide-awake.mp3",
+        "start": 24,
+        "seconds": 4,
+        "artist": "Katy Perry",
+        "art": "ep/audio/wide-awake.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "Katy Perry"
+    },
+    {
+      "id": "good-feeling",
+      "answer": "Good Feeling",
+      "level": "hard",
+      "fact": "It samples Avicii's Levels, which itself samples a 1962 Etta James song.",
+      "factSource": "https://en.wikipedia.org/wiki/Good_Feeling_(song)",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/good-feeling.mp3",
+        "start": 1.5,
+        "seconds": 4,
+        "artist": "Flo Rida",
+        "art": "ep/audio/good-feeling.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "Flo Rida"
+    },
+    {
+      "id": "animals",
+      "answer": "Animals",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/animals.mp3",
+        "start": 1,
+        "seconds": 4,
+        "artist": "Maroon 5",
+        "art": "ep/audio/animals.jpg",
+        "checked": true
+      },
+      "year": 2015,
+      "byline": "Maroon 5"
+    },
+    {
+      "id": "don-t-you-worry-child",
+      "answer": "Don't You Worry Child",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/don-t-you-worry-child.mp3",
+        "start": 9,
+        "seconds": 4,
+        "artist": "Swedish House Mafia",
+        "art": "ep/audio/don-t-you-worry-child.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "Swedish House Mafia"
+    },
+    {
+      "id": "scars-to-your-beautiful",
+      "answer": "Scars to Your Beautiful",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/scars-to-your-beautiful.mp3",
+        "start": 18,
+        "seconds": 4,
+        "artist": "Alessia Cara",
+        "art": "ep/audio/scars-to-your-beautiful.jpg",
+        "checked": true
+      },
+      "year": 2017,
+      "byline": "Alessia Cara"
+    },
+    {
+      "id": "till-the-world-ends",
+      "answer": "Till the World Ends",
+      "level": "hard",
+      "fact": "Kesha co-wrote this Britney Spears hit.",
+      "factSource": "https://en.wikipedia.org/wiki/Till_the_World_Ends",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/till-the-world-ends.mp3",
+        "start": 1,
+        "seconds": 4,
+        "artist": "Britney Spears",
+        "art": "ep/audio/till-the-world-ends.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Britney Spears"
+    },
+    {
+      "id": "glad-you-came",
+      "answer": "Glad You Came",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/glad-you-came.mp3",
+        "start": 6.5,
+        "seconds": 4,
+        "artist": "The Wanted",
+        "art": "ep/audio/glad-you-came.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "The Wanted"
+    },
+    {
+      "id": "wild-ones",
+      "answer": "Wild Ones",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/wild-ones.mp3",
+        "start": 2.5,
+        "seconds": 4,
+        "artist": "Flo Rida",
+        "art": "ep/audio/wild-ones.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "Flo Rida"
+    },
+    {
+      "id": "story-of-my-life",
+      "answer": "Story of My Life",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/story-of-my-life.mp3",
+        "start": 2.5,
+        "seconds": 3,
+        "artist": "One Direction",
+        "art": "ep/audio/story-of-my-life.jpg",
+        "checked": true
+      },
+      "year": 2014,
+      "byline": "One Direction"
+    },
+    {
+      "id": "take-care",
+      "answer": "Take Care",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/take-care.mp3",
+        "start": 23,
+        "seconds": 3,
+        "artist": "Drake",
+        "art": "ep/audio/take-care.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "Drake"
+    },
+    {
+      "id": "holy-grail",
+      "answer": "Holy Grail",
+      "level": "impossible",
+      "fact": "It contains elements of Nirvana's Smells Like Teen Spirit.",
+      "factSource": "https://en.wikipedia.org/wiki/Holy_Grail_(Jay-Z_song)",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/holy-grail.mp3",
+        "start": 7.5,
+        "seconds": 3,
+        "artist": "JAŸ-Z",
+        "art": "ep/audio/holy-grail.jpg",
+        "checked": true
+      },
+      "year": 2013,
+      "byline": "JAŸ-Z"
+    },
+    {
+      "id": "treat-you-better",
+      "answer": "Treat You Better",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/treat-you-better.mp3",
+        "start": 21.5,
+        "seconds": 3,
+        "artist": "Shawn Mendes",
+        "art": "ep/audio/treat-you-better.jpg",
+        "checked": true
+      },
+      "year": 2016,
+      "byline": "Shawn Mendes"
+    },
+    {
+      "id": "boyfriend",
+      "answer": "Boyfriend",
+      "level": "impossible",
+      "fact": "He first previewed it on The Ellen DeGeneres Show on his 18th birthday.",
+      "factSource": "https://en.wikipedia.org/wiki/Boyfriend_(Justin_Bieber_song)",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/boyfriend.mp3",
+        "start": 22,
+        "seconds": 3,
+        "artist": "Justin Bieber",
+        "art": "ep/audio/boyfriend.jpg",
+        "checked": true
+      },
+      "year": 2012,
+      "byline": "Justin Bieber"
+    },
+    {
+      "id": "your-love-is-my-drug",
+      "answer": "Your Love Is My Drug",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/your-love-is-my-drug.mp3",
+        "start": 20.5,
+        "seconds": 3,
+        "artist": "Ke$ha",
+        "art": "ep/audio/your-love-is-my-drug.jpg",
+        "checked": true
+      },
+      "year": 2010,
+      "byline": "Ke$ha"
+    },
+    {
+      "id": "we-r-who-we-r",
+      "answer": "We R Who We R",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/we-r-who-we-r.mp3",
+        "start": 25,
+        "seconds": 3,
+        "artist": "Ke$ha",
+        "art": "ep/audio/we-r-who-we-r.jpg",
+        "checked": true
+      },
+      "year": 2011,
+      "byline": "Ke$ha"
+    },
+    {
+      "id": "i-don-t-care",
+      "answer": "I Don't Care",
+      "level": "impossible",
+      "fact": "In the US, Old Town Road kept it from reaching No. 1.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Don%27t_Care_(Ed_Sheeran_and_Justin_Bieber_song)",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-don-t-care.mp3",
+        "start": 10.5,
+        "seconds": 3,
+        "artist": "Ed Sheeran",
+        "art": "ep/audio/i-don-t-care.jpg",
+        "checked": true
+      },
+      "year": 2019,
+      "byline": "Ed Sheeran"
+    }
+  ],
+  "short": {
+    "seconds": 7,
+    "picks": [
+      2,
+      15,
+      27,
+      32,
+      41,
+      42
+    ],
+    "loop": true
+  },
+  "teaser": [
+    24,
+    38,
+    22
+  ],
+  "status": "uploaded",
+  "copy": {
+    "titles": [
+      "Guess the 2010s Song | 50 Hits from Easy to Impossible",
+      "2010s Music Quiz: Name 50 Hit Songs from a Few Seconds",
+      "Can You Name These 50 Songs from the 2010s? Music Quiz"
+    ],
+    "title": "Guess the 2010s Song | 50 Hits from Easy to Impossible",
+    "description": "50 hit songs from the 2010s, each played for just a few seconds. The clips get shorter as the levels go up, from six seconds on easy to three on impossible. Keep score and see how far you get.\n\nEasy starts with songs that were everywhere. Impossible ends with deeper cuts from the charts. Some answers come with a quick fact about the song.",
+    "tags": [
+      "guess the song",
+      "2010s songs",
+      "music quiz",
+      "guess the 2010s song",
+      "song quiz",
+      "2010s music",
+      "name that tune",
+      "music trivia",
+      "2010s hits",
+      "pop music quiz",
+      "quiz",
+      "trivia",
+      "quiz game",
+      "quickplay"
+    ],
+    "short": {
+      "title": "Can you name all 6 of these 2010s hits? #shorts",
+      "description": "6 songs from the 2010s, a few seconds each. All 50 are in the full quiz.\n#music #2010s #shorts"
+    },
+    "pinnedComment": "How many of the 50 songs did you get? Which one did you name from the first note?"
+  },
+  "spares": {
+    "easy": [
+      "just-give-me-a-reason",
+      "mirrors",
+      "bad-romance",
+      "tik-tok",
+      "blank-space",
+      "old-town-road",
+      "uptown-funk"
+    ],
+    "medium": [
+      "fancy",
+      "counting-stars",
+      "lean-on",
+      "we-can-t-stop",
+      "redbone",
+      "24k-magic",
+      "centuries"
+    ],
+    "hard": [
+      "harlem-shake",
+      "that-s-what-i-like",
+      "without-me"
+    ],
+    "impossible": [
+      "attention",
+      "there-s-nothing-holdin-me-back",
+      "talk-dirty"
+    ]
+  },
+  "log": [
+    "2026-11-30T18:20:32.449Z created with 50 questions",
+    "2026-11-30T18:21:14.315Z swap Q35: XO Tour Llif3 -> Wide Awake",
+    "2026-11-30T18:21:17.229Z swap Q40: Mask Off -> Till the World Ends",
+    "2026-11-30T18:21:20.743Z swap Q49: Mercy -> We R Who We R",
+    "2026-11-30T18:25:11.398Z rendered",
+    "2026-11-30T18:26:05.413Z rendered",
+    "2026-11-30T18:26:11.317Z rendered",
+    "2026-11-30T18:26:25.615Z packaged",
+    "2026-11-30T18:27:03.104Z uploaded long: https://youtu.be/Fch1UJ-Ouw4",
+    "2026-11-30T18:27:13.502Z uploaded short: https://youtube.com/shorts/K-Gw92sGOwI",
+    "2026-11-30T18:27:56.751Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    }
+  ]
+}

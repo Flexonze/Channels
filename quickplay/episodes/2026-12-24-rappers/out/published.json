@@ -1,0 +1,53 @@
+{
+  "long": {
+    "id": "adruY7TmEQM",
+    "url": "https://youtu.be/adruY7TmEQM",
+    "uploadedAt": "2026-12-21T17:29:30.164Z",
+    "privacy": "private",
+    "publishAt": "2026-12-24T16:00:00.000Z",
+    "processed": true,
+    "thumbnail": "out/thumb.png",
+    "playlists": [
+      "Real or Fake Quizzes",
+      "Music Quizzes"
+    ]
+  },
+  "shorts": {
+    "mini": {
+      "id": "Cbgyj5YBlW0",
+      "url": "https://youtube.com/shorts/Cbgyj5YBlW0",
+      "uploadedAt": "2026-12-21T17:29:35.275Z",
+      "privacy": "private",
+      "publishAt": "2026-12-24T16:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-mini.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "choices": {
+      "id": "i_D7JZ2nkkA",
+      "url": "https://youtube.com/shorts/i_D7JZ2nkkA",
+      "uploadedAt": "2026-12-21T17:29:40.940Z",
+      "privacy": "private",
+      "publishAt": "2026-12-24T20:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-choices.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "missing-letters": {
+      "id": "S2X5RRISSfI",
+      "url": "https://youtube.com/shorts/S2X5RRISSfI",
+      "uploadedAt": "2026-12-21T17:29:45.753Z",
+      "privacy": "private",
+      "publishAt": "2026-12-25T00:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-missing-letters.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    }
+  }
+}

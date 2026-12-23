@@ -1,0 +1,6109 @@
+{
+  "id": "2026-12-17-paintings-2",
+  "date": "2026-12-17",
+  "format": "paintings",
+  "mode": "real-or-fake",
+  "style": "neon",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the",
+    "highlight": "painting"
+  },
+  "noun": "paintings",
+  "prompt": [
+    "which",
+    "painting*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 17,
+      "seconds": 4
+    },
+    {
+      "key": "medium",
+      "count": 17,
+      "seconds": 4
+    },
+    {
+      "key": "hard",
+      "count": 9,
+      "seconds": 5
+    },
+    {
+      "key": "impossible",
+      "count": 5,
+      "seconds": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "mona-lisa",
+      "answer": "Mona Lisa",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mona-lisa.jpg",
+        "aspect": 0.671
+      },
+      "claim": "Mona Lisa",
+      "line": "Yep, that's her. She's been called the most parodied work of art in the world.",
+      "fact": "It's been called the most parodied work of art in the world.",
+      "factSource": "https://en.wikipedia.org/wiki/Mona_Lisa"
+    },
+    {
+      "id": "the-starry-night",
+      "answer": "The Starry Night",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-starry-night.jpg",
+        "aspect": 1.253
+      },
+      "claim": "Café Terrace at Night",
+      "line": "Nope, that's The Starry Night. It's the view from his window, at the asylum he checked himself into.",
+      "fact": "It's the view from Van Gogh's window at the asylum in Saint-Rémy.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Starry_Night"
+    },
+    {
+      "id": "the-scream",
+      "answer": "The Scream",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-scream.jpg",
+        "aspect": 0.806
+      },
+      "claim": "The Scream",
+      "line": "That's real. He was out for a walk, and the sunset turned the clouds blood red. So he painted that.",
+      "fact": "It came to Munch on a walk, when the sunset turned the clouds blood red.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Scream"
+    },
+    {
+      "id": "girl-with-a-pearl-earring",
+      "answer": "Girl with a Pearl Earring",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/girl-with-a-pearl-earring.jpg",
+        "aspect": 0.844
+      },
+      "claim": "The Milkmaid",
+      "line": "Fake. It's Girl with a Pearl Earring. And she only got that name late in the twentieth century.",
+      "fact": "It only got its current name late in the 20th century.",
+      "factSource": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+    },
+    {
+      "id": "the-last-supper",
+      "answer": "The Last Supper",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-last-supper.jpg",
+        "aspect": 2
+      },
+      "claim": "The Last Supper",
+      "line": "It is! And it's painted right on the wall of a convent in Milan.",
+      "fact": "It's painted on the wall of a convent in Milan.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)"
+    },
+    {
+      "id": "american-gothic",
+      "answer": "American Gothic",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/american-gothic.jpg",
+        "aspect": 0.827
+      },
+      "claim": "Whistler's Mother",
+      "line": "No, I made that up. It's American Gothic. And the farmer? That was the painter's dentist.",
+      "fact": "The farmer was modeled by the painter's family dentist.",
+      "factSource": "https://en.wikipedia.org/wiki/American_Gothic"
+    },
+    {
+      "id": "the-birth-of-venus",
+      "answer": "The Birth of Venus",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-birth-of-venus.jpg",
+        "aspect": 1.592
+      },
+      "claim": "The Birth of Venus",
+      "line": "Real. That's The Birth of Venus."
+    },
+    {
+      "id": "sunflowers",
+      "answer": "Sunflowers",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sunflowers.jpg",
+        "aspect": 0.793
+      },
+      "claim": "Sunflowers",
+      "line": "Yep. He hung those in his guest room, to impress a friend who was coming to stay.",
+      "fact": "Van Gogh put them in his guest room to impress his friend Gauguin.",
+      "factSource": "https://en.wikipedia.org/wiki/Sunflowers_(Van_Gogh_series)"
+    },
+    {
+      "id": "the-kiss",
+      "answer": "The Kiss",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-kiss.jpg",
+        "aspect": 0.997
+      },
+      "claim": "Portrait of Adele Bloch-Bauer I",
+      "line": "Close, but no. It's The Kiss. And that's real gold leaf on there.",
+      "fact": "The gold on it is real gold leaf.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)"
+    },
+    {
+      "id": "water-lilies",
+      "answer": "Water Lilies",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/water-lilies.jpg",
+        "aspect": 1.752
+      },
+      "claim": "Impression, Sunrise",
+      "line": "Fake! Those are Water Lilies. He did about two hundred and fifty of them, all in his own garden.",
+      "fact": "Monet painted about 250 of them, in his own garden.",
+      "factSource": "https://en.wikipedia.org/wiki/Water_Lilies_(Monet_series)"
+    },
+    {
+      "id": "washington-crossing-the-delaware",
+      "answer": "Washington Crossing the Delaware",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/washington-crossing-the-delaware.jpg",
+        "aspect": 1.56
+      },
+      "claim": "Washington Crossing the Delaware",
+      "line": "That's real. There are three of these, and one of them sold for forty-five million dollars.",
+      "fact": "One of the three versions sold for 45 million dollars.",
+      "factSource": "https://en.wikipedia.org/wiki/Washington_Crossing_the_Delaware_(1851_paintings)"
+    },
+    {
+      "id": "nighthawks",
+      "answer": "Nighthawks",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/nighthawks.jpg",
+        "aspect": 1.832
+      },
+      "claim": "Chop Suey",
+      "line": "Nope, that's Nighthawks. A museum got it for three thousand dollars. I know.",
+      "fact": "It was sold to the Art Institute of Chicago for 3,000 dollars.",
+      "factSource": "https://en.wikipedia.org/wiki/Nighthawks_(Hopper)"
+    },
+    {
+      "id": "the-night-watch",
+      "answer": "The Night Watch",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-night-watch.jpg",
+        "aspect": 1.23
+      },
+      "claim": "The Night Watch",
+      "line": "It is. Except it isn't night. The name's just wrong.",
+      "fact": "Despite the name, it isn't a night scene.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Night_Watch"
+    },
+    {
+      "id": "whistler-s-mother",
+      "answer": "Whistler's Mother",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/whistler-s-mother.jpg",
+        "aspect": 1.124
+      },
+      "claim": "Whistler's Mother",
+      "line": "Real. And that's actually his mom. The official title is Arrangement in Grey and Black, which is a little cold.",
+      "fact": "Its official title is Arrangement in Grey and Black No. 1.",
+      "factSource": "https://en.wikipedia.org/wiki/Whistler%27s_Mother"
+    },
+    {
+      "id": "liberty-leading-the-people",
+      "answer": "Liberty Leading the People",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/liberty-leading-the-people.jpg",
+        "aspect": 1.25
+      },
+      "claim": "The Third of May 1808",
+      "line": "No, that's Liberty Leading the People. And it's not the French Revolution you're thinking of. This one was in 1830.",
+      "fact": "It's about the July Revolution of 1830, not the one of 1789.",
+      "factSource": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People"
+    },
+    {
+      "id": "a-sunday-on-la-grande-jatte",
+      "answer": "A Sunday on La Grande Jatte",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/a-sunday-on-la-grande-jatte.jpg",
+        "aspect": 1.502
+      },
+      "claim": "A Sunday on La Grande Jatte",
+      "line": "Yep. And if you get close enough, it's all dots.",
+      "fact": "It's a leading example of pointillism, painting in dots.",
+      "factSource": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte"
+    },
+    {
+      "id": "salvator-mundi",
+      "answer": "Salvator Mundi",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/salvator-mundi.jpg",
+        "aspect": 0.68
+      },
+      "claim": "The Light of the World",
+      "line": "Nope. It's Salvator Mundi. And people still argue about whether Leonardo really painted it.",
+      "fact": "Experts still disagree on whether Leonardo painted all of it.",
+      "factSource": "https://en.wikipedia.org/wiki/Salvator_Mundi_(painting)"
+    },
+    {
+      "id": "bedroom-in-arles",
+      "answer": "Bedroom in Arles",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bedroom-in-arles.jpg",
+        "aspect": 1.261
+      },
+      "claim": "The Yellow House",
+      "line": "Sneaky one. It's Bedroom in Arles. The room was in the Yellow House, though.",
+      "fact": "The room was in the house Van Gogh called the Yellow House.",
+      "factSource": "https://en.wikipedia.org/wiki/Bedroom_in_Arles"
+    },
+    {
+      "id": "las-meninas",
+      "answer": "Las Meninas",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/las-meninas.jpg",
+        "aspect": 0.869
+      },
+      "claim": "Las Meninas",
+      "line": "It is! And the guy at the big canvas? That's the painter.",
+      "fact": "The man at the canvas is the painter, Velázquez, himself.",
+      "factSource": "https://en.wikipedia.org/wiki/Las_Meninas"
+    },
+    {
+      "id": "the-school-of-athens",
+      "answer": "The School of Athens",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-school-of-athens.jpg",
+        "aspect": 1.289
+      },
+      "claim": "The School of Athens",
+      "line": "Real. And that's Plato and Aristotle, right in the middle.",
+      "fact": "Plato and Aristotle are in the middle.",
+      "factSource": "https://en.wikipedia.org/wiki/The_School_of_Athens"
+    },
+    {
+      "id": "lady-with-an-ermine",
+      "answer": "Lady with an Ermine",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lady-with-an-ermine.jpg",
+        "aspect": 0.743
+      },
+      "claim": "Ginevra de' Benci",
+      "line": "No, that's Lady with an Ermine. Leonardo only left us four portraits of women, and this is one of them.",
+      "fact": "It's one of only four surviving portraits of women by Leonardo.",
+      "factSource": "https://en.wikipedia.org/wiki/Lady_with_an_Ermine"
+    },
+    {
+      "id": "cafe-terrace-at-night",
+      "answer": "Café Terrace at Night",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cafe-terrace-at-night.jpg",
+        "aspect": 0.802
+      },
+      "claim": "The Night Café",
+      "line": "So close. It's Café Terrace at Night. They even redid the real place to look like the painting.",
+      "fact": "The real café was redone around 1990 to look like the painting.",
+      "factSource": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night"
+    },
+    {
+      "id": "impression-sunrise",
+      "answer": "Impression, Sunrise",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/impression-sunrise.jpg",
+        "aspect": 1.289
+      },
+      "claim": "Impression, Sunrise",
+      "line": "Yep. This is the one that gave Impressionism its name.",
+      "fact": "It's credited with giving the Impressionists their name.",
+      "factSource": "https://en.wikipedia.org/wiki/Impression,_Sunrise"
+    },
+    {
+      "id": "the-swing",
+      "answer": "The Swing",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-swing.jpg",
+        "aspect": 0.775
+      },
+      "claim": "The Swing",
+      "line": "That's real. The Swing."
+    },
+    {
+      "id": "saturn-devouring-his-son",
+      "answer": "Saturn Devouring His Son",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/saturn-devouring-his-son.jpg",
+        "aspect": 0.544
+      },
+      "claim": "The Colossus",
+      "line": "Fake. That's Saturn Devouring His Son. And Goya painted it on the wall of his own house.",
+      "fact": "Goya painted it straight onto a wall of his own house.",
+      "factSource": "https://en.wikipedia.org/wiki/Saturn_Devouring_His_Son"
+    },
+    {
+      "id": "irises",
+      "answer": "Irises",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/irises.jpg",
+        "aspect": 1.309
+      },
+      "claim": "Irises",
+      "line": "It is. Just Irises."
+    },
+    {
+      "id": "the-blue-boy",
+      "answer": "The Blue Boy",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-blue-boy.jpg",
+        "aspect": 0.676
+      },
+      "claim": "The Blue Boy",
+      "line": "Real. And nobody can agree on who the boy was.",
+      "fact": "Who the boy was is still disputed.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Blue_Boy"
+    },
+    {
+      "id": "almond-blossoms",
+      "answer": "Almond Blossoms",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/almond-blossoms.jpg",
+        "aspect": 1.266
+      },
+      "claim": "The Red Vineyard",
+      "line": "Nope, that's Almond Blossoms. He painted it when his nephew was born. They named the baby after him.",
+      "fact": "Van Gogh painted it for the birth of his nephew, who was named after him.",
+      "factSource": "https://en.wikipedia.org/wiki/Almond_Blossoms"
+    },
+    {
+      "id": "the-potato-eaters",
+      "answer": "The Potato Eaters",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-potato-eaters.jpg",
+        "aspect": 1.415
+      },
+      "claim": "The Potato Eaters",
+      "line": "Yep, The Potato Eaters. I mean, look at them."
+    },
+    {
+      "id": "ophelia",
+      "answer": "Ophelia",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ophelia.jpg",
+        "aspect": 1.471
+      },
+      "claim": "Isle of the Dead",
+      "line": "No, it's Ophelia. The one from Hamlet.",
+      "fact": "It shows Ophelia from Shakespeare's Hamlet.",
+      "factSource": "https://en.wikipedia.org/wiki/Ophelia_(Millais)"
+    },
+    {
+      "id": "skull-of-a-skeleton-with-burning-cigarette",
+      "answer": "Skull of a Skeleton with Burning Cigarette",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/skull-of-a-skeleton-with-burning-cigarette.jpg",
+        "aspect": 0.754
+      },
+      "claim": "Skull of a Skeleton with Burning Cigarette",
+      "line": "That is really what it's called. It's a Van Gogh. He was bored in art school.",
+      "fact": "Van Gogh likely painted it as a joke about his art classes.",
+      "factSource": "https://en.wikipedia.org/wiki/Skull_of_a_Skeleton_with_Burning_Cigarette"
+    },
+    {
+      "id": "the-goldfinch",
+      "answer": "The Goldfinch",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-goldfinch.jpg",
+        "aspect": 0.655
+      },
+      "claim": "The Goldfinch",
+      "line": "It is. And the bird's life-sized.",
+      "fact": "The bird is life-sized.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Goldfinch_(painting)"
+    },
+    {
+      "id": "laughing-cavalier",
+      "answer": "Laughing Cavalier",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/laughing-cavalier.jpg",
+        "aspect": 0.821
+      },
+      "claim": "Dürer's Self-Portrait",
+      "line": "Fake. It's the Laughing Cavalier. Who, if you look at him, isn't laughing.",
+      "fact": "He isn't actually laughing.",
+      "factSource": "https://en.wikipedia.org/wiki/Laughing_Cavalier"
+    },
+    {
+      "id": "the-fighting-temeraire",
+      "answer": "The Fighting Temeraire",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-fighting-temeraire.jpg",
+        "aspect": 1.345
+      },
+      "claim": "The Burning of the Houses of Parliament",
+      "line": "Nope, The Fighting Temeraire. It's on the British twenty pound note.",
+      "fact": "It's on the British 20 pound note.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire"
+    },
+    {
+      "id": "the-milkmaid",
+      "answer": "The Milkmaid",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-milkmaid.png",
+        "aspect": 0.89
+      },
+      "claim": "The Milkmaid",
+      "line": "Real. She's actually a kitchen maid, but nobody's changing it now.",
+      "fact": "She's actually a kitchen maid.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Milkmaid_(Vermeer)"
+    },
+    {
+      "id": "the-gleaners",
+      "answer": "The Gleaners",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-gleaners.jpg",
+        "aspect": 1.336
+      },
+      "claim": "The Harvesters",
+      "line": "That was a good lie. It's The Gleaners."
+    },
+    {
+      "id": "paris-street-rainy-day",
+      "answer": "Paris Street; Rainy Day",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/paris-street-rainy-day.jpg",
+        "aspect": 1.32
+      },
+      "claim": "Paris Street; Rainy Day",
+      "line": "Yep. Paris Street, Rainy Day. Somebody kept the title simple."
+    },
+    {
+      "id": "the-raft-of-the-medusa",
+      "answer": "The Raft of the Medusa",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-raft-of-the-medusa.jpg",
+        "aspect": 1.465
+      },
+      "claim": "The Raft of the Medusa",
+      "line": "That's real. And it happened. About a hundred and fifty people got on that raft, and fifteen were rescued.",
+      "fact": "About 150 people were on the real raft. Only 15 were rescued.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa"
+    },
+    {
+      "id": "wheatfield-with-crows",
+      "answer": "Wheatfield with Crows",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/wheatfield-with-crows.jpg",
+        "aspect": 2.087
+      },
+      "claim": "Wheat Field with Cypresses",
+      "line": "Ooh, close. Wheatfield with Crows. People say it was his last painting. It wasn't.",
+      "fact": "It's often called Van Gogh's last painting, but it wasn't.",
+      "factSource": "https://en.wikipedia.org/wiki/Wheatfield_with_Crows"
+    },
+    {
+      "id": "medusa",
+      "answer": "Medusa",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/medusa.jpg",
+        "aspect": 0.976
+      },
+      "claim": "Medusa",
+      "line": "It is. And the face is the painter's own.",
+      "fact": "It's also a self-portrait of Caravaggio.",
+      "factSource": "https://en.wikipedia.org/wiki/Medusa_(Caravaggio)"
+    },
+    {
+      "id": "the-hunters-in-the-snow",
+      "answer": "The Hunters in the Snow",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-hunters-in-the-snow.jpg",
+        "aspect": 1.405
+      },
+      "claim": "The Triumph of Death",
+      "line": "Nope. That's The Hunters in the Snow."
+    },
+    {
+      "id": "the-arnolfini-portrait",
+      "answer": "The Arnolfini Portrait",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-arnolfini-portrait.jpg",
+        "aspect": 0.731
+      },
+      "claim": "The Arnolfini Portrait",
+      "line": "Real. Now look at the mirror on the back wall."
+    },
+    {
+      "id": "luncheon-of-the-boating-party",
+      "answer": "Luncheon of the Boating Party",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/luncheon-of-the-boating-party.jpg",
+        "aspect": 1.35
+      },
+      "claim": "Dance at Le Moulin de la Galette",
+      "line": "Wrong party. This one's Luncheon of the Boating Party."
+    },
+    {
+      "id": "self-portrait-with-bandaged-ear",
+      "answer": "Self-Portrait with Bandaged Ear",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/self-portrait-with-bandaged-ear.jpg",
+        "aspect": 0.822
+      },
+      "claim": "Self-Portrait with Bandaged Ear",
+      "line": "Yep. And yes, that's the ear."
+    },
+    {
+      "id": "watson-and-the-shark",
+      "answer": "Watson and the Shark",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/watson-and-the-shark.jpg",
+        "aspect": 1.261
+      },
+      "claim": "Watson and the Shark",
+      "line": "That's real, and so is the story. He was fourteen, he lost a leg, and he lived.",
+      "fact": "It's a true story. Watson was 14 and survived the attack.",
+      "factSource": "https://en.wikipedia.org/wiki/Watson_and_the_Shark"
+    },
+    {
+      "id": "the-ballet-class",
+      "answer": "The Ballet Class",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-ballet-class.jpg",
+        "aspect": 0.871
+      },
+      "claim": "The Dance",
+      "line": "No, it's The Ballet Class. The lesson's almost over, if they look tired.",
+      "fact": "It shows the dancers at the end of a lesson.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Ballet_Class_(Degas,_Mus%C3%A9e_d%27Orsay)"
+    },
+    {
+      "id": "the-last-day-of-pompeii",
+      "answer": "The Last Day of Pompeii",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-last-day-of-pompeii.jpg",
+        "aspect": 1.425
+      },
+      "claim": "The Last Day of Pompeii",
+      "line": "It is. The Last Day of Pompeii."
+    },
+    {
+      "id": "napoleon-on-his-imperial-throne",
+      "answer": "Napoleon on His Imperial Throne",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/napoleon-on-his-imperial-throne.jpg",
+        "aspect": 0.609
+      },
+      "claim": "Portrait of Louis XIV",
+      "line": "And the last one was a lie. That's Napoleon, on his imperial throne."
+    }
+  ],
+  "teaser": [
+    0,
+    2,
+    21
+  ],
+  "status": "uploaded",
+  "spares": {},
+  "log": [
+    "2026-12-16T20:01:34.241Z created with 48 questions",
+    "2026-12-16T20:04:04.914Z composed by hand: 48 questions",
+    "2026-12-16T20:14:19.169Z voice: long 9:22",
+    "2026-12-16T20:31:37.923Z rendered",
+    "2026-12-16T20:45:02.342Z voice: long 9:22",
+    "2026-12-16T20:46:00.487Z rendered",
+    "2026-12-16T20:46:21.752Z packaged",
+    "2026-12-16T20:47:41.601Z uploaded long: https://youtu.be/uspnvbLGR2c",
+    "2026-12-16T20:47:48.184Z uploaded short mini: https://youtube.com/shorts/E-L449e5H_M",
+    "2026-12-16T20:47:54.506Z uploaded short choices: https://youtube.com/shorts/dEUb0VlE-1s",
+    "2026-12-16T20:48:01.319Z uploaded short missing-letters: https://youtube.com/shorts/gcPhvJ0-dM4",
+    "2026-12-16T20:48:56.037Z uploaded"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 4,
+      "items": [
+        {
+          "q": 2
+        },
+        {
+          "q": 5
+        },
+        {
+          "q": 12
+        },
+        {
+          "q": 8
+        },
+        {
+          "q": 18
+        },
+        {
+          "q": 21
+        }
+      ]
+    },
+    {
+      "kind": "choices",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 3,
+          "options": [
+            "The Milkmaid",
+            "Girl with a Pearl Earring",
+            "Mona Lisa",
+            "Whistler's Mother"
+          ]
+        },
+        {
+          "q": 1,
+          "options": [
+            "Water Lilies",
+            "The Scream",
+            "Café Terrace at Night",
+            "The Starry Night"
+          ]
+        },
+        {
+          "q": 6,
+          "options": [
+            "The Birth of Venus",
+            "Primavera",
+            "The Swing",
+            "Ophelia"
+          ]
+        },
+        {
+          "q": 11,
+          "options": [
+            "Chop Suey",
+            "The Night Café",
+            "Nighthawks",
+            "American Gothic"
+          ]
+        },
+        {
+          "q": 22,
+          "options": [
+            "Haystacks",
+            "Impression, Sunrise",
+            "The Fighting Temeraire",
+            "Water Lilies"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "missing-letters",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 0
+        },
+        {
+          "q": 7
+        },
+        {
+          "q": 9
+        },
+        {
+          "q": 29
+        },
+        {
+          "q": 25
+        },
+        {
+          "q": 31
+        }
+      ]
+    }
+  ],
+  "host": {
+    "intro": "Forty-eight paintings. And I'm going to lie about some of the names.",
+    "level:2": "Okay, two points each now. And the lies get better.",
+    "level:3": "Hard ones. Three points each.",
+    "level:4": "Last level. Five points each. Trust nobody. Especially me.",
+    "outro": "And that's it. A perfect score was 103. So, how many times did I get you? Tell me in the comments.",
+    "subscribe": "There's a new quiz every day, so subscribe, and I'll see you at the next one.",
+    "mini:answer:0": "Yep, that's The Scream.",
+    "mini:answer:1": "Nope. That's American Gothic.",
+    "mini:answer:2": "It is! The Night Watch.",
+    "mini:answer:3": "Fake. It's The Kiss.",
+    "mini:answer:4": "That one's real.",
+    "mini:answer:5": "Close! It's Café Terrace at Night. Did I get you?",
+    "choices:answer:0": "Girl with a Pearl Earring. Easy one.",
+    "choices:answer:1": "The Starry Night, of course.",
+    "choices:answer:2": "The Birth of Venus.",
+    "choices:answer:3": "That's Nighthawks.",
+    "choices:answer:4": "And that's Impression, Sunrise. Did you get all five?",
+    "missing-letters:answer:0": "Mona Lisa. Warming you up.",
+    "missing-letters:answer:1": "Sunflowers.",
+    "missing-letters:answer:2": "That's Water Lilies.",
+    "missing-letters:answer:3": "That's Ophelia.",
+    "missing-letters:answer:4": "Irises.",
+    "missing-letters:answer:5": "And that's The Goldfinch. How many did you get?"
+  },
+  "copy": {
+    "titles": [
+      "Real or Fake? 48 Famous Paintings, and Some of These Names Are Lies",
+      "Guess the Painting: Real Name or Fake? | 48 Famous Paintings",
+      "Can You Spot the Fake Painting Name? 48 Famous Paintings"
+    ],
+    "title": "Guess the Painting: Real Name or Fake? | 48 Famous Paintings",
+    "description": "48 famous paintings, and a name for each one. Some of the names are real and some are lies. You decide before the timer runs out.\n\nIt starts with the ones everybody knows, like the Mona Lisa and The Scream, and gets a little trickier over four levels. After most answers you hear something about the painting, like who posed for it or where it ended up.",
+    "tags": [
+      "guess the painting",
+      "art quiz",
+      "real or fake",
+      "famous paintings",
+      "painting quiz",
+      "art history quiz",
+      "van gogh",
+      "mona lisa",
+      "quiz",
+      "trivia",
+      "quiz game",
+      "art trivia"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Real or fake? 6 famous paintings #shorts",
+        "description": "Is that really what the painting is called? Six famous ones.\n#artquiz #realorfake #quiz"
+      },
+      "choices": {
+        "title": "Guess the painting: A, B, C or D? #shorts",
+        "description": "Five famous paintings, four names each. Pick the right one.\n#artquiz #quiz #paintings"
+      },
+      "missing-letters": {
+        "title": "Guess the painting with most letters missing #shorts",
+        "description": "Six famous paintings, and most of the letters are gone.\n#artquiz #wordgame #quiz"
+      }
+    },
+    "pinnedComment": "What did you score out of 103? And which fake name got you?"
+  },
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/f4aafb82de1b4d7f.wav",
+        "frames": 126,
+        "text": "Forty-eight paintings. And I'm going to lie about some of the names.",
+        "turn": 44,
+        "words": [
+          [
+            "Forty-eight",
+            0
+          ],
+          [
+            "paintings.",
+            13
+          ],
+          [
+            "And",
+            44
+          ],
+          [
+            "I'm",
+            59
+          ],
+          [
+            "going",
+            66
+          ],
+          [
+            "to",
+            71
+          ],
+          [
+            "lie",
+            76
+          ],
+          [
+            "about",
+            85
+          ],
+          [
+            "some",
+            92
+          ],
+          [
+            "of",
+            100
+          ],
+          [
+            "the",
+            104
+          ],
+          [
+            "names.",
+            107
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/e9f1dac21da5b2d1.wav",
+        "frames": 107,
+        "text": "Okay, two points each now. And the lies get better.",
+        "turn": 42,
+        "words": [
+          [
+            "Okay,",
+            0
+          ],
+          [
+            "two",
+            17
+          ],
+          [
+            "points",
+            25
+          ],
+          [
+            "each",
+            34
+          ],
+          [
+            "now.",
+            42
+          ],
+          [
+            "And",
+            64
+          ],
+          [
+            "the",
+            68
+          ],
+          [
+            "lies",
+            71
+          ],
+          [
+            "get",
+            78
+          ],
+          [
+            "better.",
+            86
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/0399724a0de9f34c.wav",
+        "frames": 68,
+        "text": "Hard ones. Three points each.",
+        "turn": 31,
+        "words": [
+          [
+            "Hard",
+            0
+          ],
+          [
+            "ones.",
+            7
+          ],
+          [
+            "Three",
+            31
+          ],
+          [
+            "points",
+            41
+          ],
+          [
+            "each.",
+            49
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/cacbeda3afcea269.wav",
+        "frames": 169,
+        "text": "Last level. Five points each. Trust nobody. Especially me.",
+        "turn": 35,
+        "words": [
+          [
+            "Last",
+            0
+          ],
+          [
+            "level.",
+            10
+          ],
+          [
+            "Five",
+            35
+          ],
+          [
+            "points",
+            43
+          ],
+          [
+            "each.",
+            53
+          ],
+          [
+            "Trust",
+            83
+          ],
+          [
+            "nobody.",
+            92
+          ],
+          [
+            "Especially",
+            131
+          ],
+          [
+            "me.",
+            147
+          ]
+        ]
+      },
+      "claim:0": {
+        "src": "ep/voice/603a21e5ffd3e6cd.wav",
+        "frames": 42,
+        "text": "Is this Mona Lisa?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Mona",
+            11
+          ],
+          [
+            "Lisa?",
+            22
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/c62586505f4ce6ff.wav",
+        "frames": 138,
+        "text": "Yep, that's her. She's been called the most parodied work of art in the world.",
+        "turn": 42,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "that's",
+            16
+          ],
+          [
+            "her.",
+            23
+          ],
+          [
+            "She's",
+            42
+          ],
+          [
+            "been",
+            52
+          ],
+          [
+            "called",
+            55
+          ],
+          [
+            "the",
+            61
+          ],
+          [
+            "most",
+            67
+          ],
+          [
+            "parodied",
+            71
+          ],
+          [
+            "work",
+            89
+          ],
+          [
+            "of",
+            95
+          ],
+          [
+            "art",
+            100
+          ],
+          [
+            "in",
+            107
+          ],
+          [
+            "the",
+            113
+          ],
+          [
+            "world.",
+            116
+          ]
+        ]
+      },
+      "claim:1": {
+        "src": "ep/voice/cc83d1cf0520733c.wav",
+        "frames": 54,
+        "text": "Is this Café Terrace at Night?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Café",
+            11
+          ],
+          [
+            "Terrace",
+            23
+          ],
+          [
+            "at",
+            38
+          ],
+          [
+            "Night?",
+            41
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/ce789f74abad5ca6.wav",
+        "frames": 182,
+        "text": "Nope, that's The Starry Night. It's the view from his window, at the asylum he checked himself into.",
+        "turn": 72,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "that's",
+            20
+          ],
+          [
+            "The",
+            29
+          ],
+          [
+            "Starry",
+            34
+          ],
+          [
+            "Night.",
+            47
+          ],
+          [
+            "It's",
+            72
+          ],
+          [
+            "the",
+            78
+          ],
+          [
+            "view",
+            81
+          ],
+          [
+            "from",
+            86
+          ],
+          [
+            "his",
+            92
+          ],
+          [
+            "window,",
+            97
+          ],
+          [
+            "at",
+            109
+          ],
+          [
+            "the",
+            122
+          ],
+          [
+            "asylum",
+            126
+          ],
+          [
+            "he",
+            138
+          ],
+          [
+            "checked",
+            145
+          ],
+          [
+            "himself",
+            153
+          ],
+          [
+            "into.",
+            163
+          ]
+        ]
+      },
+      "claim:2": {
+        "src": "ep/voice/d5a53c9aa2a39b74.wav",
+        "frames": 38,
+        "text": "Is this The Scream?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            11
+          ],
+          [
+            "Scream?",
+            16
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/290712301268a297.wav",
+        "frames": 198,
+        "text": "That's real. He was out for a walk, and the sunset turned the clouds blood red. So he painted that.",
+        "turn": 37,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "real.",
+            11
+          ],
+          [
+            "He",
+            37
+          ],
+          [
+            "was",
+            42
+          ],
+          [
+            "out",
+            46
+          ],
+          [
+            "for",
+            50
+          ],
+          [
+            "a",
+            56
+          ],
+          [
+            "walk,",
+            59
+          ],
+          [
+            "and",
+            77
+          ],
+          [
+            "the",
+            79
+          ],
+          [
+            "sunset",
+            82
+          ],
+          [
+            "turned",
+            95
+          ],
+          [
+            "the",
+            105
+          ],
+          [
+            "clouds",
+            110
+          ],
+          [
+            "blood",
+            120
+          ],
+          [
+            "red.",
+            134
+          ],
+          [
+            "So",
+            161
+          ],
+          [
+            "he",
+            169
+          ],
+          [
+            "painted",
+            178
+          ],
+          [
+            "that.",
+            186
+          ]
+        ]
+      },
+      "claim:3": {
+        "src": "ep/voice/e344c6302c646090.wav",
+        "frames": 39,
+        "text": "Is this The Milkmaid?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Milkmaid?",
+            19
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/3f025f78b472aea5.wav",
+        "frames": 167,
+        "text": "Fake. It's Girl with a Pearl Earring. And she only got that name late in the twentieth century.",
+        "turn": 22,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "It's",
+            22
+          ],
+          [
+            "Girl",
+            28
+          ],
+          [
+            "with",
+            38
+          ],
+          [
+            "a",
+            44
+          ],
+          [
+            "Pearl",
+            48
+          ],
+          [
+            "Earring.",
+            55
+          ],
+          [
+            "And",
+            84
+          ],
+          [
+            "she",
+            89
+          ],
+          [
+            "only",
+            93
+          ],
+          [
+            "got",
+            99
+          ],
+          [
+            "that",
+            107
+          ],
+          [
+            "name",
+            113
+          ],
+          [
+            "late",
+            121
+          ],
+          [
+            "in",
+            130
+          ],
+          [
+            "the",
+            134
+          ],
+          [
+            "twentieth",
+            137
+          ],
+          [
+            "century.",
+            149
+          ]
+        ]
+      },
+      "claim:4": {
+        "src": "ep/voice/0f2cdc368d14f6b5.wav",
+        "frames": 44,
+        "text": "Is this The Last Supper?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            7
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Last",
+            19
+          ],
+          [
+            "Supper?",
+            27
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/6c1b003c66af75cd.wav",
+        "frames": 116,
+        "text": "It is! And it's painted right on the wall of a convent in Milan.",
+        "turn": 26,
+        "words": [
+          [
+            "It",
+            0
+          ],
+          [
+            "is!",
+            5
+          ],
+          [
+            "And",
+            26
+          ],
+          [
+            "it's",
+            34
+          ],
+          [
+            "painted",
+            38
+          ],
+          [
+            "right",
+            46
+          ],
+          [
+            "on",
+            57
+          ],
+          [
+            "the",
+            62
+          ],
+          [
+            "wall",
+            65
+          ],
+          [
+            "of",
+            71
+          ],
+          [
+            "a",
+            76
+          ],
+          [
+            "convent",
+            77
+          ],
+          [
+            "in",
+            92
+          ],
+          [
+            "Milan.",
+            97
+          ]
+        ]
+      },
+      "claim:5": {
+        "src": "ep/voice/5aef5f7e8751736f.wav",
+        "frames": 48,
+        "text": "Is this Whistler's Mother?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Whistler's",
+            12
+          ],
+          [
+            "Mother?",
+            32
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/f0663733582693ca.wav",
+        "frames": 175,
+        "text": "No, I made that up. It's American Gothic. And the farmer? That was the painter's dentist.",
+        "turn": 32,
+        "words": [
+          [
+            "No,",
+            0
+          ],
+          [
+            "I",
+            18
+          ],
+          [
+            "made",
+            21
+          ],
+          [
+            "that",
+            27
+          ],
+          [
+            "up.",
+            32
+          ],
+          [
+            "It's",
+            52
+          ],
+          [
+            "American",
+            56
+          ],
+          [
+            "Gothic.",
+            66
+          ],
+          [
+            "And",
+            98
+          ],
+          [
+            "the",
+            103
+          ],
+          [
+            "farmer?",
+            107
+          ],
+          [
+            "That",
+            128
+          ],
+          [
+            "was",
+            134
+          ],
+          [
+            "the",
+            139
+          ],
+          [
+            "painter's",
+            142
+          ],
+          [
+            "dentist.",
+            155
+          ]
+        ]
+      },
+      "claim:6": {
+        "src": "ep/voice/32ba409d968ca78b.wav",
+        "frames": 56,
+        "text": "Is this The Birth of Venus?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Birth",
+            19
+          ],
+          [
+            "of",
+            28
+          ],
+          [
+            "Venus?",
+            35
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/b60b2d659877656b.wav",
+        "frames": 73,
+        "text": "Real. That's The Birth of Venus.",
+        "turn": 25,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "That's",
+            25
+          ],
+          [
+            "The",
+            37
+          ],
+          [
+            "Birth",
+            40
+          ],
+          [
+            "of",
+            46
+          ],
+          [
+            "Venus.",
+            52
+          ]
+        ]
+      },
+      "claim:7": {
+        "src": "ep/voice/51f2c11986bcd4cc.wav",
+        "frames": 44,
+        "text": "Is this Sunflowers?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Sunflowers?",
+            12
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/eecfe35a1623b43d.wav",
+        "frames": 133,
+        "text": "Yep. He hung those in his guest room, to impress a friend who was coming to stay.",
+        "turn": 20,
+        "words": [
+          [
+            "Yep.",
+            0
+          ],
+          [
+            "He",
+            20
+          ],
+          [
+            "hung",
+            23
+          ],
+          [
+            "those",
+            29
+          ],
+          [
+            "in",
+            35
+          ],
+          [
+            "his",
+            40
+          ],
+          [
+            "guest",
+            43
+          ],
+          [
+            "room,",
+            51
+          ],
+          [
+            "to",
+            61
+          ],
+          [
+            "impress",
+            73
+          ],
+          [
+            "a",
+            83
+          ],
+          [
+            "friend",
+            88
+          ],
+          [
+            "who",
+            96
+          ],
+          [
+            "was",
+            102
+          ],
+          [
+            "coming",
+            105
+          ],
+          [
+            "to",
+            111
+          ],
+          [
+            "stay.",
+            117
+          ]
+        ]
+      },
+      "claim:8": {
+        "src": "ep/voice/a7db615240ac29d5.wav",
+        "frames": 82,
+        "text": "Is this Portrait of Adele Bloch-Bauer I?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Portrait",
+            11
+          ],
+          [
+            "of",
+            25
+          ],
+          [
+            "Adele",
+            32
+          ],
+          [
+            "Bloch-Bauer",
+            44
+          ],
+          [
+            "I?",
+            64
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/76174898622d9163.wav",
+        "frames": 164,
+        "text": "Close, but no. It's The Kiss. And that's real gold leaf on there.",
+        "turn": 31,
+        "words": [
+          [
+            "Close,",
+            0
+          ],
+          [
+            "but",
+            22
+          ],
+          [
+            "no.",
+            31
+          ],
+          [
+            "It's",
+            57
+          ],
+          [
+            "The",
+            67
+          ],
+          [
+            "Kiss.",
+            73
+          ],
+          [
+            "And",
+            103
+          ],
+          [
+            "that's",
+            109
+          ],
+          [
+            "real",
+            116
+          ],
+          [
+            "gold",
+            126
+          ],
+          [
+            "leaf",
+            135
+          ],
+          [
+            "on",
+            145
+          ],
+          [
+            "there.",
+            151
+          ]
+        ]
+      },
+      "claim:9": {
+        "src": "ep/voice/d0eb7166c0a0b68f.wav",
+        "frames": 57,
+        "text": "Is this Impression, Sunrise?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Impression,",
+            8
+          ],
+          [
+            "Sunrise?",
+            24
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/dc52f4db5b6d6f2b.wav",
+        "frames": 186,
+        "text": "Fake! Those are Water Lilies. He did about two hundred and fifty of them, all in his own garden.",
+        "turn": 20,
+        "words": [
+          [
+            "Fake!",
+            0
+          ],
+          [
+            "Those",
+            20
+          ],
+          [
+            "are",
+            28
+          ],
+          [
+            "Water",
+            32
+          ],
+          [
+            "Lilies.",
+            44
+          ],
+          [
+            "He",
+            71
+          ],
+          [
+            "did",
+            76
+          ],
+          [
+            "about",
+            79
+          ],
+          [
+            "two",
+            86
+          ],
+          [
+            "hundred",
+            92
+          ],
+          [
+            "and",
+            106
+          ],
+          [
+            "fifty",
+            107
+          ],
+          [
+            "of",
+            118
+          ],
+          [
+            "them,",
+            128
+          ],
+          [
+            "all",
+            143
+          ],
+          [
+            "in",
+            150
+          ],
+          [
+            "his",
+            155
+          ],
+          [
+            "own",
+            160
+          ],
+          [
+            "garden.",
+            167
+          ]
+        ]
+      },
+      "claim:10": {
+        "src": "ep/voice/9699cea2cb28bf50.wav",
+        "frames": 68,
+        "text": "Is this Washington Crossing the Delaware?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Washington",
+            10
+          ],
+          [
+            "Crossing",
+            28
+          ],
+          [
+            "the",
+            42
+          ],
+          [
+            "Delaware?",
+            48
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/26f5fc11ac804c47.wav",
+        "frames": 172,
+        "text": "That's real. There are three of these, and one of them sold for forty-five million dollars.",
+        "turn": 34,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "real.",
+            10
+          ],
+          [
+            "There",
+            34
+          ],
+          [
+            "are",
+            40
+          ],
+          [
+            "three",
+            44
+          ],
+          [
+            "of",
+            53
+          ],
+          [
+            "these,",
+            58
+          ],
+          [
+            "and",
+            72
+          ],
+          [
+            "one",
+            77
+          ],
+          [
+            "of",
+            85
+          ],
+          [
+            "them",
+            88
+          ],
+          [
+            "sold",
+            92
+          ],
+          [
+            "for",
+            101
+          ],
+          [
+            "forty-five",
+            107
+          ],
+          [
+            "million",
+            127
+          ],
+          [
+            "dollars.",
+            146
+          ]
+        ]
+      },
+      "claim:11": {
+        "src": "ep/voice/d6deba3d378a8b80.wav",
+        "frames": 41,
+        "text": "Is this Chop Suey?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Chop",
+            11
+          ],
+          [
+            "Suey?",
+            21
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/7a54718e11135821.wav",
+        "frames": 172,
+        "text": "Nope, that's Nighthawks. A museum got it for three thousand dollars. I know.",
+        "turn": 62,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "that's",
+            21
+          ],
+          [
+            "Nighthawks.",
+            28
+          ],
+          [
+            "A",
+            62
+          ],
+          [
+            "museum",
+            67
+          ],
+          [
+            "got",
+            76
+          ],
+          [
+            "it",
+            85
+          ],
+          [
+            "for",
+            89
+          ],
+          [
+            "three",
+            93
+          ],
+          [
+            "thousand",
+            109
+          ],
+          [
+            "dollars.",
+            132
+          ],
+          [
+            "I",
+            147
+          ],
+          [
+            "know.",
+            155
+          ]
+        ]
+      },
+      "claim:12": {
+        "src": "ep/voice/1ca2274033762956.wav",
+        "frames": 42,
+        "text": "Is this The Night Watch?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Night",
+            19
+          ],
+          [
+            "Watch?",
+            25
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/158f71c5dd8a40ae.wav",
+        "frames": 123,
+        "text": "It is. Except it isn't night. The name's just wrong.",
+        "turn": 27,
+        "words": [
+          [
+            "It",
+            0
+          ],
+          [
+            "is.",
+            4
+          ],
+          [
+            "Except",
+            27
+          ],
+          [
+            "it",
+            38
+          ],
+          [
+            "isn't",
+            50
+          ],
+          [
+            "night.",
+            64
+          ],
+          [
+            "The",
+            87
+          ],
+          [
+            "name's",
+            90
+          ],
+          [
+            "just",
+            98
+          ],
+          [
+            "wrong.",
+            103
+          ]
+        ]
+      },
+      "claim:13": {
+        "src": "ep/voice/5aef5f7e8751736f.wav",
+        "frames": 48,
+        "text": "Is this Whistler's Mother?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Whistler's",
+            12
+          ],
+          [
+            "Mother?",
+            32
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/96f42207b9a0b684.wav",
+        "frames": 231,
+        "text": "Real. And that's actually his mom. The official title is Arrangement in Grey and Black, which is a little cold.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "And",
+            23
+          ],
+          [
+            "that's",
+            34
+          ],
+          [
+            "actually",
+            45
+          ],
+          [
+            "his",
+            56
+          ],
+          [
+            "mom.",
+            63
+          ],
+          [
+            "The",
+            88
+          ],
+          [
+            "official",
+            92
+          ],
+          [
+            "title",
+            102
+          ],
+          [
+            "is",
+            113
+          ],
+          [
+            "Arrangement",
+            123
+          ],
+          [
+            "in",
+            146
+          ],
+          [
+            "Grey",
+            152
+          ],
+          [
+            "and",
+            161
+          ],
+          [
+            "Black,",
+            167
+          ],
+          [
+            "which",
+            186
+          ],
+          [
+            "is",
+            194
+          ],
+          [
+            "a",
+            200
+          ],
+          [
+            "little",
+            204
+          ],
+          [
+            "cold.",
+            211
+          ]
+        ]
+      },
+      "claim:14": {
+        "src": "ep/voice/5b8b8c28a063bb5d.wav",
+        "frames": 69,
+        "text": "Is this The Third of May 1808?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            12
+          ],
+          [
+            "Third",
+            18
+          ],
+          [
+            "of",
+            28
+          ],
+          [
+            "May",
+            31
+          ],
+          [
+            "1808?",
+            40
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/217e57107b81666b.wav",
+        "frames": 223,
+        "text": "No, that's Liberty Leading the People. And it's not the French Revolution you're thinking of. This one was in 1830.",
+        "turn": 59,
+        "words": [
+          [
+            "No,",
+            0
+          ],
+          [
+            "that's",
+            21
+          ],
+          [
+            "Liberty",
+            28
+          ],
+          [
+            "Leading",
+            39
+          ],
+          [
+            "the",
+            53
+          ],
+          [
+            "People.",
+            59
+          ],
+          [
+            "And",
+            83
+          ],
+          [
+            "it's",
+            91
+          ],
+          [
+            "not",
+            96
+          ],
+          [
+            "the",
+            102
+          ],
+          [
+            "French",
+            108
+          ],
+          [
+            "Revolution",
+            115
+          ],
+          [
+            "you're",
+            132
+          ],
+          [
+            "thinking",
+            140
+          ],
+          [
+            "of.",
+            147
+          ],
+          [
+            "This",
+            167
+          ],
+          [
+            "one",
+            176
+          ],
+          [
+            "was",
+            181
+          ],
+          [
+            "in",
+            186
+          ],
+          [
+            "1830.",
+            190
+          ]
+        ]
+      },
+      "claim:15": {
+        "src": "ep/voice/648492ec525d4df6.wav",
+        "frames": 59,
+        "text": "Is this A Sunday on La Grande Jatte?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "A",
+            11
+          ],
+          [
+            "Sunday",
+            15
+          ],
+          [
+            "on",
+            25
+          ],
+          [
+            "La",
+            35
+          ],
+          [
+            "Grande",
+            39
+          ],
+          [
+            "Jatte?",
+            46
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/a060dd5802124a34.wav",
+        "frames": 113,
+        "text": "Yep. And if you get close enough, it's all dots.",
+        "turn": 19,
+        "words": [
+          [
+            "Yep.",
+            0
+          ],
+          [
+            "And",
+            19
+          ],
+          [
+            "if",
+            29
+          ],
+          [
+            "you",
+            38
+          ],
+          [
+            "get",
+            41
+          ],
+          [
+            "close",
+            44
+          ],
+          [
+            "enough,",
+            55
+          ],
+          [
+            "it's",
+            74
+          ],
+          [
+            "all",
+            83
+          ],
+          [
+            "dots.",
+            88
+          ]
+        ]
+      },
+      "claim:16": {
+        "src": "ep/voice/2468c9dd8b2ef9e2.wav",
+        "frames": 48,
+        "text": "Is this The Light of the World?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Light",
+            19
+          ],
+          [
+            "of",
+            26
+          ],
+          [
+            "the",
+            30
+          ],
+          [
+            "World?",
+            34
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/45947c5f69a66297.wav",
+        "frames": 188,
+        "text": "Nope. It's Salvator Mundi. And people still argue about whether Leonardo really painted it.",
+        "turn": 25,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "It's",
+            25
+          ],
+          [
+            "Salvator",
+            32
+          ],
+          [
+            "Mundi.",
+            49
+          ],
+          [
+            "And",
+            83
+          ],
+          [
+            "people",
+            87
+          ],
+          [
+            "still",
+            94
+          ],
+          [
+            "argue",
+            107
+          ],
+          [
+            "about",
+            122
+          ],
+          [
+            "whether",
+            130
+          ],
+          [
+            "Leonardo",
+            138
+          ],
+          [
+            "really",
+            152
+          ],
+          [
+            "painted",
+            166
+          ],
+          [
+            "it.",
+            178
+          ]
+        ]
+      },
+      "claim:17": {
+        "src": "ep/voice/a8de9e638dbaf357.wav",
+        "frames": 46,
+        "text": "Is this The Yellow House?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Yellow",
+            19
+          ],
+          [
+            "House?",
+            26
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/224f944907d9f20b.wav",
+        "frames": 157,
+        "text": "Sneaky one. It's Bedroom in Arles. The room was in the Yellow House, though.",
+        "turn": 44,
+        "words": [
+          [
+            "Sneaky",
+            0
+          ],
+          [
+            "one.",
+            19
+          ],
+          [
+            "It's",
+            44
+          ],
+          [
+            "Bedroom",
+            50
+          ],
+          [
+            "in",
+            63
+          ],
+          [
+            "Arles.",
+            72
+          ],
+          [
+            "The",
+            95
+          ],
+          [
+            "room",
+            106
+          ],
+          [
+            "was",
+            112
+          ],
+          [
+            "in",
+            118
+          ],
+          [
+            "the",
+            121
+          ],
+          [
+            "Yellow",
+            124
+          ],
+          [
+            "House,",
+            132
+          ],
+          [
+            "though.",
+            143
+          ]
+        ]
+      },
+      "claim:18": {
+        "src": "ep/voice/20642e0a6959209c.wav",
+        "frames": 50,
+        "text": "Is this Las Meninas?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Las",
+            13
+          ],
+          [
+            "Meninas?",
+            23
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/403bd68782e0f10f.wav",
+        "frames": 112,
+        "text": "It is! And the guy at the big canvas? That's the painter.",
+        "turn": 26,
+        "words": [
+          [
+            "It",
+            0
+          ],
+          [
+            "is!",
+            5
+          ],
+          [
+            "And",
+            26
+          ],
+          [
+            "the",
+            33
+          ],
+          [
+            "guy",
+            37
+          ],
+          [
+            "at",
+            42
+          ],
+          [
+            "the",
+            46
+          ],
+          [
+            "big",
+            49
+          ],
+          [
+            "canvas?",
+            53
+          ],
+          [
+            "That's",
+            76
+          ],
+          [
+            "the",
+            88
+          ],
+          [
+            "painter.",
+            92
+          ]
+        ]
+      },
+      "claim:19": {
+        "src": "ep/voice/b6832619bbab038c.wav",
+        "frames": 55,
+        "text": "Is this The School of Athens?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "School",
+            19
+          ],
+          [
+            "of",
+            26
+          ],
+          [
+            "Athens?",
+            31
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/9dd3baa78bcf7eca.wav",
+        "frames": 106,
+        "text": "Real. And that's Plato and Aristotle, right in the middle.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "And",
+            23
+          ],
+          [
+            "that's",
+            29
+          ],
+          [
+            "Plato",
+            37
+          ],
+          [
+            "and",
+            46
+          ],
+          [
+            "Aristotle,",
+            52
+          ],
+          [
+            "right",
+            77
+          ],
+          [
+            "in",
+            85
+          ],
+          [
+            "the",
+            89
+          ],
+          [
+            "middle.",
+            92
+          ]
+        ]
+      },
+      "claim:20": {
+        "src": "ep/voice/be6e4222352f8f9f.wav",
+        "frames": 57,
+        "text": "Is this Ginevra de' Benci?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Ginevra",
+            13
+          ],
+          [
+            "de'",
+            32
+          ],
+          [
+            "Benci?",
+            36
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/006e93edd5b19f7a.wav",
+        "frames": 192,
+        "text": "No, that's Lady with an Ermine. Leonardo only left us four portraits of women, and this is one of them.",
+        "turn": 72,
+        "words": [
+          [
+            "No,",
+            0
+          ],
+          [
+            "that's",
+            20
+          ],
+          [
+            "Lady",
+            28
+          ],
+          [
+            "with",
+            34
+          ],
+          [
+            "an",
+            40
+          ],
+          [
+            "Ermine.",
+            44
+          ],
+          [
+            "Leonardo",
+            72
+          ],
+          [
+            "only",
+            83
+          ],
+          [
+            "left",
+            97
+          ],
+          [
+            "us",
+            104
+          ],
+          [
+            "four",
+            109
+          ],
+          [
+            "portraits",
+            120
+          ],
+          [
+            "of",
+            132
+          ],
+          [
+            "women,",
+            139
+          ],
+          [
+            "and",
+            157
+          ],
+          [
+            "this",
+            163
+          ],
+          [
+            "is",
+            170
+          ],
+          [
+            "one",
+            173
+          ],
+          [
+            "of",
+            178
+          ],
+          [
+            "them.",
+            182
+          ]
+        ]
+      },
+      "claim:21": {
+        "src": "ep/voice/5c270fb2156d4e0c.wav",
+        "frames": 45,
+        "text": "Is this The Night Café?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            12
+          ],
+          [
+            "Night",
+            18
+          ],
+          [
+            "Café?",
+            25
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/9932603db9a0c7a1.wav",
+        "frames": 195,
+        "text": "So close. It's Café Terrace at Night. They even redid the real place to look like the painting.",
+        "turn": 44,
+        "words": [
+          [
+            "So",
+            0
+          ],
+          [
+            "close.",
+            11
+          ],
+          [
+            "It's",
+            44
+          ],
+          [
+            "Café",
+            50
+          ],
+          [
+            "Terrace",
+            63
+          ],
+          [
+            "at",
+            82
+          ],
+          [
+            "Night.",
+            86
+          ],
+          [
+            "They",
+            113
+          ],
+          [
+            "even",
+            118
+          ],
+          [
+            "redid",
+            125
+          ],
+          [
+            "the",
+            137
+          ],
+          [
+            "real",
+            140
+          ],
+          [
+            "place",
+            148
+          ],
+          [
+            "to",
+            157
+          ],
+          [
+            "look",
+            164
+          ],
+          [
+            "like",
+            169
+          ],
+          [
+            "the",
+            173
+          ],
+          [
+            "painting.",
+            177
+          ]
+        ]
+      },
+      "claim:22": {
+        "src": "ep/voice/d0eb7166c0a0b68f.wav",
+        "frames": 57,
+        "text": "Is this Impression, Sunrise?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Impression,",
+            8
+          ],
+          [
+            "Sunrise?",
+            24
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/dbabb358a9ae9024.wav",
+        "frames": 93,
+        "text": "Yep. This is the one that gave Impressionism its name.",
+        "turn": 18,
+        "words": [
+          [
+            "Yep.",
+            0
+          ],
+          [
+            "This",
+            18
+          ],
+          [
+            "is",
+            25
+          ],
+          [
+            "the",
+            29
+          ],
+          [
+            "one",
+            32
+          ],
+          [
+            "that",
+            37
+          ],
+          [
+            "gave",
+            42
+          ],
+          [
+            "Impressionism",
+            47
+          ],
+          [
+            "its",
+            71
+          ],
+          [
+            "name.",
+            77
+          ]
+        ]
+      },
+      "claim:23": {
+        "src": "ep/voice/ba3a5b7c93947fd6.wav",
+        "frames": 35,
+        "text": "Is this The Swing?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            11
+          ],
+          [
+            "Swing?",
+            16
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/58a6f9341b2706ee.wav",
+        "frames": 61,
+        "text": "That's real. The Swing.",
+        "turn": 35,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "real.",
+            10
+          ],
+          [
+            "The",
+            35
+          ],
+          [
+            "Swing.",
+            38
+          ]
+        ]
+      },
+      "claim:24": {
+        "src": "ep/voice/fdffa7e58a65e7e2.wav",
+        "frames": 42,
+        "text": "Is this The Colossus?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            11
+          ],
+          [
+            "Colossus?",
+            16
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/7501c4f8e6deb49d.wav",
+        "frames": 175,
+        "text": "Fake. That's Saturn Devouring His Son. And Goya painted it on the wall of his own house.",
+        "turn": 24,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            24
+          ],
+          [
+            "Saturn",
+            28
+          ],
+          [
+            "Devouring",
+            42
+          ],
+          [
+            "His",
+            59
+          ],
+          [
+            "Son.",
+            65
+          ],
+          [
+            "And",
+            94
+          ],
+          [
+            "Goya",
+            97
+          ],
+          [
+            "painted",
+            106
+          ],
+          [
+            "it",
+            115
+          ],
+          [
+            "on",
+            121
+          ],
+          [
+            "the",
+            126
+          ],
+          [
+            "wall",
+            130
+          ],
+          [
+            "of",
+            137
+          ],
+          [
+            "his",
+            142
+          ],
+          [
+            "own",
+            145
+          ],
+          [
+            "house.",
+            152
+          ]
+        ]
+      },
+      "claim:25": {
+        "src": "ep/voice/18fab1a9dd9c90b6.wav",
+        "frames": 42,
+        "text": "Is this Irises?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Irises?",
+            13
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/95fa19e7bbfe0a8a.wav",
+        "frames": 58,
+        "text": "It is. Just Irises.",
+        "turn": 22,
+        "words": [
+          [
+            "It",
+            0
+          ],
+          [
+            "is.",
+            4
+          ],
+          [
+            "Just",
+            22
+          ],
+          [
+            "Irises.",
+            32
+          ]
+        ]
+      },
+      "claim:26": {
+        "src": "ep/voice/a6606729ad3a5d33.wav",
+        "frames": 43,
+        "text": "Is this The Blue Boy?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Blue",
+            19
+          ],
+          [
+            "Boy?",
+            27
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/b06475f2e9152dd2.wav",
+        "frames": 105,
+        "text": "Real. And nobody can agree on who the boy was.",
+        "turn": 27,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "And",
+            27
+          ],
+          [
+            "nobody",
+            31
+          ],
+          [
+            "can",
+            44
+          ],
+          [
+            "agree",
+            52
+          ],
+          [
+            "on",
+            61
+          ],
+          [
+            "who",
+            67
+          ],
+          [
+            "the",
+            75
+          ],
+          [
+            "boy",
+            79
+          ],
+          [
+            "was.",
+            88
+          ]
+        ]
+      },
+      "claim:27": {
+        "src": "ep/voice/65ff59fea3860cb8.wav",
+        "frames": 43,
+        "text": "Is this The Red Vineyard?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Red",
+            18
+          ],
+          [
+            "Vineyard?",
+            25
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/2a57ac80fa5e2c09.wav",
+        "frames": 180,
+        "text": "Nope, that's Almond Blossoms. He painted it when his nephew was born. They named the baby after him.",
+        "turn": 73,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "that's",
+            20
+          ],
+          [
+            "Almond",
+            28
+          ],
+          [
+            "Blossoms.",
+            41
+          ],
+          [
+            "He",
+            73
+          ],
+          [
+            "painted",
+            76
+          ],
+          [
+            "it",
+            85
+          ],
+          [
+            "when",
+            90
+          ],
+          [
+            "his",
+            94
+          ],
+          [
+            "nephew",
+            98
+          ],
+          [
+            "was",
+            106
+          ],
+          [
+            "born.",
+            113
+          ],
+          [
+            "They",
+            137
+          ],
+          [
+            "named",
+            141
+          ],
+          [
+            "the",
+            147
+          ],
+          [
+            "baby",
+            151
+          ],
+          [
+            "after",
+            158
+          ],
+          [
+            "him.",
+            167
+          ]
+        ]
+      },
+      "claim:28": {
+        "src": "ep/voice/16c7140c7da9587b.wav",
+        "frames": 51,
+        "text": "Is this The Potato Eaters?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            12
+          ],
+          [
+            "Potato",
+            18
+          ],
+          [
+            "Eaters?",
+            30
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/1538cbeeb8b14914.wav",
+        "frames": 110,
+        "text": "Yep, The Potato Eaters. I mean, look at them.",
+        "turn": 63,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "The",
+            22
+          ],
+          [
+            "Potato",
+            24
+          ],
+          [
+            "Eaters.",
+            35
+          ],
+          [
+            "I",
+            63
+          ],
+          [
+            "mean,",
+            67
+          ],
+          [
+            "look",
+            82
+          ],
+          [
+            "at",
+            92
+          ],
+          [
+            "them.",
+            96
+          ]
+        ]
+      },
+      "claim:29": {
+        "src": "ep/voice/f8d3f8ec81a90b1f.wav",
+        "frames": 50,
+        "text": "Is this Isle of the Dead?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Isle",
+            13
+          ],
+          [
+            "of",
+            29
+          ],
+          [
+            "the",
+            32
+          ],
+          [
+            "Dead?",
+            35
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/c662c715a8093429.wav",
+        "frames": 90,
+        "text": "No, it's Ophelia. The one from Hamlet.",
+        "turn": 62,
+        "words": [
+          [
+            "No,",
+            0
+          ],
+          [
+            "it's",
+            20
+          ],
+          [
+            "Ophelia.",
+            27
+          ],
+          [
+            "The",
+            62
+          ],
+          [
+            "one",
+            65
+          ],
+          [
+            "from",
+            70
+          ],
+          [
+            "Hamlet.",
+            74
+          ]
+        ]
+      },
+      "claim:30": {
+        "src": "ep/voice/19cd9d1a55c2ff83.wav",
+        "frames": 83,
+        "text": "Is this Skull of a Skeleton with Burning Cigarette?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Skull",
+            13
+          ],
+          [
+            "of",
+            26
+          ],
+          [
+            "a",
+            29
+          ],
+          [
+            "Skeleton",
+            32
+          ],
+          [
+            "with",
+            46
+          ],
+          [
+            "Burning",
+            52
+          ],
+          [
+            "Cigarette?",
+            61
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/48ca6f8340bacdfc.wav",
+        "frames": 146,
+        "text": "That is really what it's called. It's a Van Gogh. He was bored in art school.",
+        "turn": 61,
+        "words": [
+          [
+            "That",
+            0
+          ],
+          [
+            "is",
+            7
+          ],
+          [
+            "really",
+            13
+          ],
+          [
+            "what",
+            25
+          ],
+          [
+            "it's",
+            32
+          ],
+          [
+            "called.",
+            38
+          ],
+          [
+            "It's",
+            61
+          ],
+          [
+            "a",
+            66
+          ],
+          [
+            "Van",
+            68
+          ],
+          [
+            "Gogh.",
+            74
+          ],
+          [
+            "He",
+            98
+          ],
+          [
+            "was",
+            104
+          ],
+          [
+            "bored",
+            109
+          ],
+          [
+            "in",
+            118
+          ],
+          [
+            "art",
+            123
+          ],
+          [
+            "school.",
+            129
+          ]
+        ]
+      },
+      "claim:31": {
+        "src": "ep/voice/31c01c41e40a4660.wav",
+        "frames": 40,
+        "text": "Is this The Goldfinch?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            11
+          ],
+          [
+            "Goldfinch?",
+            16
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/3dfa025a479cce00.wav",
+        "frames": 78,
+        "text": "It is. And the bird's life-sized.",
+        "turn": 23,
+        "words": [
+          [
+            "It",
+            0
+          ],
+          [
+            "is.",
+            4
+          ],
+          [
+            "And",
+            23
+          ],
+          [
+            "the",
+            32
+          ],
+          [
+            "bird's",
+            35
+          ],
+          [
+            "life-sized.",
+            42
+          ]
+        ]
+      },
+      "claim:32": {
+        "src": "ep/voice/1badccd0282a2b89.wav",
+        "frames": 59,
+        "text": "Is this Dürer's Self-Portrait?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Dürer's",
+            12
+          ],
+          [
+            "Self-Portrait?",
+            31
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/fb5384f0982a9d26.wav",
+        "frames": 155,
+        "text": "Fake. It's the Laughing Cavalier. Who, if you look at him, isn't laughing.",
+        "turn": 20,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "It's",
+            20
+          ],
+          [
+            "the",
+            27
+          ],
+          [
+            "Laughing",
+            31
+          ],
+          [
+            "Cavalier.",
+            40
+          ],
+          [
+            "Who,",
+            76
+          ],
+          [
+            "if",
+            90
+          ],
+          [
+            "you",
+            97
+          ],
+          [
+            "look",
+            100
+          ],
+          [
+            "at",
+            104
+          ],
+          [
+            "him,",
+            109
+          ],
+          [
+            "isn't",
+            125
+          ],
+          [
+            "laughing.",
+            135
+          ]
+        ]
+      },
+      "claim:33": {
+        "src": "ep/voice/e7730f04bc6f0885.wav",
+        "frames": 75,
+        "text": "Is this The Burning of the Houses of Parliament?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Burning",
+            20
+          ],
+          [
+            "of",
+            30
+          ],
+          [
+            "the",
+            37
+          ],
+          [
+            "Houses",
+            41
+          ],
+          [
+            "of",
+            49
+          ],
+          [
+            "Parliament?",
+            56
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/69e15818514b6648.wav",
+        "frames": 127,
+        "text": "Nope, The Fighting Temeraire. It's on the British twenty pound note.",
+        "turn": 76,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "The",
+            22
+          ],
+          [
+            "Fighting",
+            25
+          ],
+          [
+            "Temeraire.",
+            37
+          ],
+          [
+            "It's",
+            76
+          ],
+          [
+            "on",
+            83
+          ],
+          [
+            "the",
+            85
+          ],
+          [
+            "British",
+            88
+          ],
+          [
+            "twenty",
+            95
+          ],
+          [
+            "pound",
+            104
+          ],
+          [
+            "note.",
+            113
+          ]
+        ]
+      },
+      "claim:34": {
+        "src": "ep/voice/e344c6302c646090.wav",
+        "frames": 39,
+        "text": "Is this The Milkmaid?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Milkmaid?",
+            19
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/c2abedf33de890ba.wav",
+        "frames": 131,
+        "text": "Real. She's actually a kitchen maid, but nobody's changing it now.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "She's",
+            23
+          ],
+          [
+            "actually",
+            32
+          ],
+          [
+            "a",
+            41
+          ],
+          [
+            "kitchen",
+            47
+          ],
+          [
+            "maid,",
+            56
+          ],
+          [
+            "but",
+            76
+          ],
+          [
+            "nobody's",
+            82
+          ],
+          [
+            "changing",
+            101
+          ],
+          [
+            "it",
+            110
+          ],
+          [
+            "now.",
+            115
+          ]
+        ]
+      },
+      "claim:35": {
+        "src": "ep/voice/21a550c43c0b6973.wav",
+        "frames": 44,
+        "text": "Is this The Harvesters?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            11
+          ],
+          [
+            "Harvesters?",
+            17
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/c921250b0f6c2714.wav",
+        "frames": 84,
+        "text": "That was a good lie. It's The Gleaners.",
+        "turn": 24,
+        "words": [
+          [
+            "That",
+            0
+          ],
+          [
+            "was",
+            7
+          ],
+          [
+            "a",
+            12
+          ],
+          [
+            "good",
+            16
+          ],
+          [
+            "lie.",
+            24
+          ],
+          [
+            "It's",
+            52
+          ],
+          [
+            "The",
+            58
+          ],
+          [
+            "Gleaners.",
+            61
+          ]
+        ]
+      },
+      "claim:36": {
+        "src": "ep/voice/f35efd6598ae6479.wav",
+        "frames": 73,
+        "text": "Is this Paris Street; Rainy Day?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Paris",
+            11
+          ],
+          [
+            "Street;",
+            25
+          ],
+          [
+            "Rainy",
+            49
+          ],
+          [
+            "Day?",
+            61
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/8cf09b68298e8917.wav",
+        "frames": 137,
+        "text": "Yep. Paris Street, Rainy Day. Somebody kept the title simple.",
+        "turn": 23,
+        "words": [
+          [
+            "Yep.",
+            0
+          ],
+          [
+            "Paris",
+            23
+          ],
+          [
+            "Street,",
+            29
+          ],
+          [
+            "Rainy",
+            51
+          ],
+          [
+            "Day.",
+            59
+          ],
+          [
+            "Somebody",
+            83
+          ],
+          [
+            "kept",
+            97
+          ],
+          [
+            "the",
+            104
+          ],
+          [
+            "title",
+            110
+          ],
+          [
+            "simple.",
+            116
+          ]
+        ]
+      },
+      "claim:37": {
+        "src": "ep/voice/9465dcca4d14e8ee.wav",
+        "frames": 57,
+        "text": "Is this The Raft of the Medusa?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            11
+          ],
+          [
+            "Raft",
+            17
+          ],
+          [
+            "of",
+            27
+          ],
+          [
+            "the",
+            34
+          ],
+          [
+            "Medusa?",
+            36
+          ]
+        ]
+      },
+      "answer:37": {
+        "src": "ep/voice/a5c4a2997e773466.wav",
+        "frames": 212,
+        "text": "That's real. And it happened. About a hundred and fifty people got on that raft, and fifteen were rescued.",
+        "turn": 35,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "real.",
+            10
+          ],
+          [
+            "And",
+            35
+          ],
+          [
+            "it",
+            43
+          ],
+          [
+            "happened.",
+            47
+          ],
+          [
+            "About",
+            76
+          ],
+          [
+            "a",
+            84
+          ],
+          [
+            "hundred",
+            87
+          ],
+          [
+            "and",
+            97
+          ],
+          [
+            "fifty",
+            99
+          ],
+          [
+            "people",
+            108
+          ],
+          [
+            "got",
+            123
+          ],
+          [
+            "on",
+            131
+          ],
+          [
+            "that",
+            136
+          ],
+          [
+            "raft,",
+            140
+          ],
+          [
+            "and",
+            151
+          ],
+          [
+            "fifteen",
+            165
+          ],
+          [
+            "were",
+            180
+          ],
+          [
+            "rescued.",
+            193
+          ]
+        ]
+      },
+      "claim:38": {
+        "src": "ep/voice/1bd82876bcbc9cc0.wav",
+        "frames": 62,
+        "text": "Is this Wheat Field with Cypresses?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Wheat",
+            11
+          ],
+          [
+            "Field",
+            20
+          ],
+          [
+            "with",
+            29
+          ],
+          [
+            "Cypresses?",
+            35
+          ]
+        ]
+      },
+      "answer:38": {
+        "src": "ep/voice/a7e19ce5775198e7.wav",
+        "frames": 199,
+        "text": "Ooh, close. Wheatfield with Crows. People say it was his last painting. It wasn't.",
+        "turn": 50,
+        "words": [
+          [
+            "Ooh,",
+            0
+          ],
+          [
+            "close.",
+            19
+          ],
+          [
+            "Wheatfield",
+            50
+          ],
+          [
+            "with",
+            67
+          ],
+          [
+            "Crows.",
+            74
+          ],
+          [
+            "People",
+            107
+          ],
+          [
+            "say",
+            116
+          ],
+          [
+            "it",
+            125
+          ],
+          [
+            "was",
+            130
+          ],
+          [
+            "his",
+            134
+          ],
+          [
+            "last",
+            139
+          ],
+          [
+            "painting.",
+            148
+          ],
+          [
+            "It",
+            178
+          ],
+          [
+            "wasn't.",
+            182
+          ]
+        ]
+      },
+      "claim:39": {
+        "src": "ep/voice/9a4960f01b7807f8.wav",
+        "frames": 38,
+        "text": "Is this Medusa?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Medusa?",
+            13
+          ]
+        ]
+      },
+      "answer:39": {
+        "src": "ep/voice/1b26d1a573b4152b.wav",
+        "frames": 89,
+        "text": "It is. And the face is the painter's own.",
+        "turn": 22,
+        "words": [
+          [
+            "It",
+            0
+          ],
+          [
+            "is.",
+            4
+          ],
+          [
+            "And",
+            22
+          ],
+          [
+            "the",
+            32
+          ],
+          [
+            "face",
+            37
+          ],
+          [
+            "is",
+            46
+          ],
+          [
+            "the",
+            55
+          ],
+          [
+            "painter's",
+            59
+          ],
+          [
+            "own.",
+            73
+          ]
+        ]
+      },
+      "claim:40": {
+        "src": "ep/voice/23143b8f383bcbc4.wav",
+        "frames": 51,
+        "text": "Is this The Triumph of Death?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Triumph",
+            19
+          ],
+          [
+            "of",
+            31
+          ],
+          [
+            "Death?",
+            38
+          ]
+        ]
+      },
+      "answer:40": {
+        "src": "ep/voice/15b44872715dd72c.wav",
+        "frames": 76,
+        "text": "Nope. That's The Hunters in the Snow.",
+        "turn": 22,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            22
+          ],
+          [
+            "The",
+            34
+          ],
+          [
+            "Hunters",
+            39
+          ],
+          [
+            "in",
+            49
+          ],
+          [
+            "the",
+            55
+          ],
+          [
+            "Snow.",
+            58
+          ]
+        ]
+      },
+      "claim:41": {
+        "src": "ep/voice/77af6c4b323550b3.wav",
+        "frames": 56,
+        "text": "Is this The Arnolfini Portrait?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            12
+          ],
+          [
+            "Arnolfini",
+            19
+          ],
+          [
+            "Portrait?",
+            41
+          ]
+        ]
+      },
+      "answer:41": {
+        "src": "ep/voice/3e149923562e08d2.wav",
+        "frames": 90,
+        "text": "Real. Now look at the mirror on the back wall.",
+        "turn": 27,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Now",
+            27
+          ],
+          [
+            "look",
+            36
+          ],
+          [
+            "at",
+            42
+          ],
+          [
+            "the",
+            45
+          ],
+          [
+            "mirror",
+            48
+          ],
+          [
+            "on",
+            56
+          ],
+          [
+            "the",
+            64
+          ],
+          [
+            "back",
+            67
+          ],
+          [
+            "wall.",
+            73
+          ]
+        ]
+      },
+      "claim:42": {
+        "src": "ep/voice/e593cdb34c45764a.wav",
+        "frames": 65,
+        "text": "Is this Dance at Le Moulin de la Galette?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Dance",
+            11
+          ],
+          [
+            "at",
+            23
+          ],
+          [
+            "Le",
+            30
+          ],
+          [
+            "Moulin",
+            34
+          ],
+          [
+            "de",
+            44
+          ],
+          [
+            "la",
+            47
+          ],
+          [
+            "Galette?",
+            50
+          ]
+        ]
+      },
+      "answer:42": {
+        "src": "ep/voice/f5e112f89d4823ec.wav",
+        "frames": 107,
+        "text": "Wrong party. This one's Luncheon of the Boating Party.",
+        "turn": 34,
+        "words": [
+          [
+            "Wrong",
+            0
+          ],
+          [
+            "party.",
+            7
+          ],
+          [
+            "This",
+            34
+          ],
+          [
+            "one's",
+            42
+          ],
+          [
+            "Luncheon",
+            54
+          ],
+          [
+            "of",
+            70
+          ],
+          [
+            "the",
+            74
+          ],
+          [
+            "Boating",
+            77
+          ],
+          [
+            "Party.",
+            89
+          ]
+        ]
+      },
+      "claim:43": {
+        "src": "ep/voice/1f46ef0c8f3ebee5.wav",
+        "frames": 79,
+        "text": "Is this Self-Portrait with Bandaged Ear?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Self-Portrait",
+            13
+          ],
+          [
+            "with",
+            42
+          ],
+          [
+            "Bandaged",
+            48
+          ],
+          [
+            "Ear?",
+            63
+          ]
+        ]
+      },
+      "answer:43": {
+        "src": "ep/voice/bc98148edafa4f7c.wav",
+        "frames": 75,
+        "text": "Yep. And yes, that's the ear.",
+        "turn": 23,
+        "words": [
+          [
+            "Yep.",
+            0
+          ],
+          [
+            "And",
+            23
+          ],
+          [
+            "yes,",
+            29
+          ],
+          [
+            "that's",
+            49
+          ],
+          [
+            "the",
+            58
+          ],
+          [
+            "ear.",
+            62
+          ]
+        ]
+      },
+      "claim:44": {
+        "src": "ep/voice/3d7a1ae9f9e1480d.wav",
+        "frames": 53,
+        "text": "Is this Watson and the Shark?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Watson",
+            11
+          ],
+          [
+            "and",
+            29
+          ],
+          [
+            "the",
+            37
+          ],
+          [
+            "Shark?",
+            40
+          ]
+        ]
+      },
+      "answer:44": {
+        "src": "ep/voice/a1533310b077b55b.wav",
+        "frames": 184,
+        "text": "That's real, and so is the story. He was fourteen, he lost a leg, and he lived.",
+        "turn": 82,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "real,",
+            10
+          ],
+          [
+            "and",
+            29
+          ],
+          [
+            "so",
+            38
+          ],
+          [
+            "is",
+            47
+          ],
+          [
+            "the",
+            52
+          ],
+          [
+            "story.",
+            55
+          ],
+          [
+            "He",
+            82
+          ],
+          [
+            "was",
+            87
+          ],
+          [
+            "fourteen,",
+            91
+          ],
+          [
+            "he",
+            121
+          ],
+          [
+            "lost",
+            124
+          ],
+          [
+            "a",
+            132
+          ],
+          [
+            "leg,",
+            137
+          ],
+          [
+            "and",
+            155
+          ],
+          [
+            "he",
+            158
+          ],
+          [
+            "lived.",
+            163
+          ]
+        ]
+      },
+      "claim:45": {
+        "src": "ep/voice/2c8df166aabcc1a5.wav",
+        "frames": 41,
+        "text": "Is this The Dance?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            6
+          ],
+          [
+            "The",
+            14
+          ],
+          [
+            "Dance?",
+            21
+          ]
+        ]
+      },
+      "answer:45": {
+        "src": "ep/voice/4605351b76941778.wav",
+        "frames": 153,
+        "text": "No, it's The Ballet Class. The lesson's almost over, if they look tired.",
+        "turn": 76,
+        "words": [
+          [
+            "No,",
+            0
+          ],
+          [
+            "it's",
+            19
+          ],
+          [
+            "The",
+            29
+          ],
+          [
+            "Ballet",
+            37
+          ],
+          [
+            "Class.",
+            46
+          ],
+          [
+            "The",
+            76
+          ],
+          [
+            "lesson's",
+            82
+          ],
+          [
+            "almost",
+            88
+          ],
+          [
+            "over,",
+            98
+          ],
+          [
+            "if",
+            109
+          ],
+          [
+            "they",
+            124
+          ],
+          [
+            "look",
+            128
+          ],
+          [
+            "tired.",
+            132
+          ]
+        ]
+      },
+      "claim:46": {
+        "src": "ep/voice/e80df18cf4ed8427.wav",
+        "frames": 63,
+        "text": "Is this The Last Day of Pompeii?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            6
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Last",
+            20
+          ],
+          [
+            "Day",
+            28
+          ],
+          [
+            "of",
+            36
+          ],
+          [
+            "Pompeii?",
+            40
+          ]
+        ]
+      },
+      "answer:46": {
+        "src": "ep/voice/9425baef1b1f4e7b.wav",
+        "frames": 77,
+        "text": "It is. The Last Day of Pompeii.",
+        "turn": 13,
+        "words": [
+          [
+            "It",
+            0
+          ],
+          [
+            "is.",
+            4
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Last",
+            32
+          ],
+          [
+            "Day",
+            41
+          ],
+          [
+            "of",
+            50
+          ],
+          [
+            "Pompeii.",
+            54
+          ]
+        ]
+      },
+      "claim:47": {
+        "src": "ep/voice/38168eef89b04fe2.wav",
+        "frames": 60,
+        "text": "Is this Portrait of Louis XIV?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Portrait",
+            11
+          ],
+          [
+            "of",
+            23
+          ],
+          [
+            "Louis",
+            29
+          ],
+          [
+            "XIV?",
+            35
+          ]
+        ]
+      },
+      "answer:47": {
+        "src": "ep/voice/221852de4d9b81d1.wav",
+        "frames": 146,
+        "text": "And the last one was a lie. That's Napoleon, on his imperial throne.",
+        "turn": 35,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "the",
+            4
+          ],
+          [
+            "last",
+            8
+          ],
+          [
+            "one",
+            18
+          ],
+          [
+            "was",
+            26
+          ],
+          [
+            "a",
+            35
+          ],
+          [
+            "lie.",
+            39
+          ],
+          [
+            "That's",
+            66
+          ],
+          [
+            "Napoleon,",
+            74
+          ],
+          [
+            "on",
+            89
+          ],
+          [
+            "his",
+            105
+          ],
+          [
+            "imperial",
+            110
+          ],
+          [
+            "throne.",
+            122
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/ae59d7a732141aaf.wav",
+        "frames": 221,
+        "text": "And that's it. A perfect score was 103. So, how many times did I get you? Tell me in the comments.",
+        "turn": 19,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            7
+          ],
+          [
+            "it.",
+            19
+          ],
+          [
+            "A",
+            36
+          ],
+          [
+            "perfect",
+            39
+          ],
+          [
+            "score",
+            49
+          ],
+          [
+            "was",
+            60
+          ],
+          [
+            "103.",
+            70
+          ],
+          [
+            "So,",
+            117
+          ],
+          [
+            "how",
+            136
+          ],
+          [
+            "many",
+            142
+          ],
+          [
+            "times",
+            146
+          ],
+          [
+            "did",
+            155
+          ],
+          [
+            "I",
+            160
+          ],
+          [
+            "get",
+            163
+          ],
+          [
+            "you?",
+            167
+          ],
+          [
+            "Tell",
+            188
+          ],
+          [
+            "me",
+            194
+          ],
+          [
+            "in",
+            197
+          ],
+          [
+            "the",
+            200
+          ],
+          [
+            "comments.",
+            202
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/6ec5e6de57e67ffd.wav",
+        "frames": 137,
+        "text": "There's a new quiz every day, so subscribe, and I'll see you at the next one.",
+        "words": [
+          [
+            "There's",
+            0
+          ],
+          [
+            "a",
+            7
+          ],
+          [
+            "new",
+            9
+          ],
+          [
+            "quiz",
+            14
+          ],
+          [
+            "every",
+            21
+          ],
+          [
+            "day,",
+            35
+          ],
+          [
+            "so",
+            53
+          ],
+          [
+            "subscribe,",
+            58
+          ],
+          [
+            "and",
+            85
+          ],
+          [
+            "I'll",
+            89
+          ],
+          [
+            "see",
+            92
+          ],
+          [
+            "you",
+            99
+          ],
+          [
+            "at",
+            108
+          ],
+          [
+            "the",
+            115
+          ],
+          [
+            "next",
+            118
+          ],
+          [
+            "one.",
+            124
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/1ccbe5e98939d5bd.wav",
+        "frames": 42,
+        "text": "Real, or fake?",
+        "words": [
+          [
+            "Real,",
+            0
+          ],
+          [
+            "or",
+            11
+          ],
+          [
+            "fake?",
+            25
+          ]
+        ]
+      },
+      "mini:claim:0": {
+        "src": "ep/voice/d5a53c9aa2a39b74.wav",
+        "frames": 38,
+        "text": "Is this The Scream?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            11
+          ],
+          [
+            "Scream?",
+            16
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/a542563329007994.wav",
+        "frames": 52,
+        "text": "Yep, that's The Scream.",
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "that's",
+            22
+          ],
+          [
+            "The",
+            29
+          ],
+          [
+            "Scream.",
+            33
+          ]
+        ]
+      },
+      "mini:claim:1": {
+        "src": "ep/voice/5aef5f7e8751736f.wav",
+        "frames": 48,
+        "text": "Is this Whistler's Mother?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Whistler's",
+            12
+          ],
+          [
+            "Mother?",
+            32
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/1252e997c558945c.wav",
+        "frames": 68,
+        "text": "Nope. That's American Gothic.",
+        "turn": 22,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            22
+          ],
+          [
+            "American",
+            34
+          ],
+          [
+            "Gothic.",
+            44
+          ]
+        ]
+      },
+      "mini:claim:2": {
+        "src": "ep/voice/1ca2274033762956.wav",
+        "frames": 42,
+        "text": "Is this The Night Watch?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Night",
+            19
+          ],
+          [
+            "Watch?",
+            25
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/4ffa1a8e5903a0cf.wav",
+        "frames": 56,
+        "text": "It is! The Night Watch.",
+        "turn": 13,
+        "words": [
+          [
+            "It",
+            0
+          ],
+          [
+            "is!",
+            5
+          ],
+          [
+            "The",
+            13
+          ],
+          [
+            "Night",
+            31
+          ],
+          [
+            "Watch.",
+            37
+          ]
+        ]
+      },
+      "mini:claim:3": {
+        "src": "ep/voice/a7db615240ac29d5.wav",
+        "frames": 82,
+        "text": "Is this Portrait of Adele Bloch-Bauer I?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Portrait",
+            11
+          ],
+          [
+            "of",
+            25
+          ],
+          [
+            "Adele",
+            32
+          ],
+          [
+            "Bloch-Bauer",
+            44
+          ],
+          [
+            "I?",
+            64
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/1d80b6ffa7b6e895.wav",
+        "frames": 52,
+        "text": "Fake. It's The Kiss.",
+        "turn": 19,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "It's",
+            19
+          ],
+          [
+            "The",
+            28
+          ],
+          [
+            "Kiss.",
+            32
+          ]
+        ]
+      },
+      "mini:claim:4": {
+        "src": "ep/voice/20642e0a6959209c.wav",
+        "frames": 50,
+        "text": "Is this Las Meninas?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Las",
+            13
+          ],
+          [
+            "Meninas?",
+            23
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/0c6462dd3fc79eec.wav",
+        "frames": 33,
+        "text": "That one's real.",
+        "words": [
+          [
+            "That",
+            0
+          ],
+          [
+            "one's",
+            6
+          ],
+          [
+            "real.",
+            14
+          ]
+        ]
+      },
+      "mini:claim:5": {
+        "src": "ep/voice/5c270fb2156d4e0c.wav",
+        "frames": 45,
+        "text": "Is this The Night Café?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            12
+          ],
+          [
+            "Night",
+            18
+          ],
+          [
+            "Café?",
+            25
+          ]
+        ]
+      },
+      "mini:answer:5": {
+        "src": "ep/voice/686fbe30fa0c02b3.wav",
+        "frames": 108,
+        "text": "Close! It's Café Terrace at Night. Did I get you?",
+        "turn": 26,
+        "words": [
+          [
+            "Close!",
+            0
+          ],
+          [
+            "It's",
+            26
+          ],
+          [
+            "Café",
+            32
+          ],
+          [
+            "Terrace",
+            41
+          ],
+          [
+            "at",
+            58
+          ],
+          [
+            "Night.",
+            63
+          ],
+          [
+            "Did",
+            83
+          ],
+          [
+            "I",
+            90
+          ],
+          [
+            "get",
+            94
+          ],
+          [
+            "you?",
+            97
+          ]
+        ]
+      },
+      "choices:hook": {
+        "src": "ep/voice/c6eb83f2ab86d8e9.wav",
+        "frames": 120,
+        "text": "Guess the painting. A, B, C, or D?",
+        "turn": 22,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            7
+          ],
+          [
+            "painting.",
+            13
+          ],
+          [
+            "A,",
+            22
+          ],
+          [
+            "B,",
+            57
+          ],
+          [
+            "C,",
+            79
+          ],
+          [
+            "or",
+            103
+          ],
+          [
+            "D?",
+            104
+          ]
+        ]
+      },
+      "choices:answer:0": {
+        "src": "ep/voice/884b9ce6f0c640b8.wav",
+        "frames": 85,
+        "text": "Girl with a Pearl Earring. Easy one.",
+        "turn": 53,
+        "words": [
+          [
+            "Girl",
+            0
+          ],
+          [
+            "with",
+            10
+          ],
+          [
+            "a",
+            17
+          ],
+          [
+            "Pearl",
+            20
+          ],
+          [
+            "Earring.",
+            28
+          ],
+          [
+            "Easy",
+            53
+          ],
+          [
+            "one.",
+            68
+          ]
+        ]
+      },
+      "choices:answer:1": {
+        "src": "ep/voice/81538e8c89947d1b.wav",
+        "frames": 59,
+        "text": "The Starry Night, of course.",
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Starry",
+            4
+          ],
+          [
+            "Night,",
+            17
+          ],
+          [
+            "of",
+            37
+          ],
+          [
+            "course.",
+            40
+          ]
+        ]
+      },
+      "choices:answer:2": {
+        "src": "ep/voice/cf9859f7f3697092.wav",
+        "frames": 47,
+        "text": "The Birth of Venus.",
+        "words": [
+          [
+            "The",
+            0
+          ],
+          [
+            "Birth",
+            5
+          ],
+          [
+            "of",
+            13
+          ],
+          [
+            "Venus.",
+            23
+          ]
+        ]
+      },
+      "choices:answer:3": {
+        "src": "ep/voice/9a2ff12e186ad36c.wav",
+        "frames": 44,
+        "text": "That's Nighthawks.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Nighthawks.",
+            12
+          ]
+        ]
+      },
+      "choices:answer:4": {
+        "src": "ep/voice/669bb2aa8ac27059.wav",
+        "frames": 104,
+        "text": "And that's Impression, Sunrise. Did you get all five?",
+        "turn": 68,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            5
+          ],
+          [
+            "Impression,",
+            16
+          ],
+          [
+            "Sunrise.",
+            30
+          ],
+          [
+            "Did",
+            68
+          ],
+          [
+            "you",
+            77
+          ],
+          [
+            "get",
+            80
+          ],
+          [
+            "all",
+            85
+          ],
+          [
+            "five?",
+            88
+          ]
+        ]
+      },
+      "missing-letters:hook": {
+        "src": "ep/voice/e85023cc91ccd3de.wav",
+        "frames": 90,
+        "text": "Guess the painting. Most of the letters are missing.",
+        "turn": 43,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "painting.",
+            14
+          ],
+          [
+            "Most",
+            43
+          ],
+          [
+            "of",
+            51
+          ],
+          [
+            "the",
+            57
+          ],
+          [
+            "letters",
+            61
+          ],
+          [
+            "are",
+            67
+          ],
+          [
+            "missing.",
+            74
+          ]
+        ]
+      },
+      "missing-letters:answer:0": {
+        "src": "ep/voice/e2522cbb00c127d6.wav",
+        "frames": 66,
+        "text": "Mona Lisa. Warming you up.",
+        "turn": 37,
+        "words": [
+          [
+            "Mona",
+            0
+          ],
+          [
+            "Lisa.",
+            8
+          ],
+          [
+            "Warming",
+            37
+          ],
+          [
+            "you",
+            53
+          ],
+          [
+            "up.",
+            58
+          ]
+        ]
+      },
+      "missing-letters:answer:1": {
+        "src": "ep/voice/2a0bb052bf56890b.wav",
+        "frames": 32,
+        "text": "Sunflowers.",
+        "words": [
+          [
+            "Sunflowers.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:2": {
+        "src": "ep/voice/18bee54d4d67e10d.wav",
+        "frames": 42,
+        "text": "That's Water Lilies.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Water",
+            10
+          ],
+          [
+            "Lilies.",
+            20
+          ]
+        ]
+      },
+      "missing-letters:answer:3": {
+        "src": "ep/voice/d2d219ad16029dd3.wav",
+        "frames": 36,
+        "text": "That's Ophelia.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Ophelia.",
+            11
+          ]
+        ]
+      },
+      "missing-letters:answer:4": {
+        "src": "ep/voice/b3436831a0be99d9.wav",
+        "frames": 26,
+        "text": "Irises.",
+        "words": [
+          [
+            "Irises.",
+            0
+          ]
+        ]
+      },
+      "missing-letters:answer:5": {
+        "src": "ep/voice/3f1d2d673e6c884b.wav",
+        "frames": 82,
+        "text": "And that's The Goldfinch. How many did you get?",
+        "turn": 49,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            6
+          ],
+          [
+            "The",
+            17
+          ],
+          [
+            "Goldfinch.",
+            20
+          ],
+          [
+            "How",
+            49
+          ],
+          [
+            "many",
+            56
+          ],
+          [
+            "did",
+            61
+          ],
+          [
+            "you",
+            67
+          ],
+          [
+            "get?",
+            71
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 0,
+  "score": [
+    "long",
+    "short-mini",
+    "short-choices",
+    "short-missing-letters"
+  ],
+  "scoreBy": "eleven-music"
+}

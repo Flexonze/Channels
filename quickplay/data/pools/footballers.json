@@ -1,0 +1,1352 @@
+{
+  "source": "wiki-image",
+  "from": [
+    "Ballon d'Or",
+    "List of men's footballers with 50 or more international goals"
+  ],
+  "built": "2026-11-30",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "cristiano-ronaldo",
+      "answer": "Cristiano Ronaldo",
+      "tier": 1,
+      "wiki": "Cristiano Ronaldo",
+      "views": 1572324,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/1280px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "harry-kane",
+      "answer": "Harry Kane",
+      "tier": 1,
+      "wiki": "Harry Kane",
+      "views": 1424640,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Harry_Kane_England_v_Ghana_23_June_2026-024_%28cropped%29.jpg/1280px-Harry_Kane_England_v_Ghana_23_June_2026-024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.721,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lionel-messi",
+      "answer": "Lionel Messi",
+      "tier": 1,
+      "wiki": "Lionel Messi",
+      "views": 1070916,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/1280px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lamine-yamal",
+      "answer": "Lamine Yamal",
+      "tier": 1,
+      "wiki": "Lamine Yamal",
+      "views": 663222,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lamine_Yamal_France_v_Spain_7.24.26-142.jpg/1280px-Lamine_Yamal_France_v_Spain_7.24.26-142.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jude-bellingham",
+      "answer": "Jude Bellingham",
+      "tier": 1,
+      "wiki": "Jude Bellingham",
+      "views": 656786,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg/1280px-Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kylian-mbappe",
+      "answer": "Kylian Mbappé",
+      "tier": 1,
+      "wiki": "Kylian Mbappé",
+      "views": 600323,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/1280px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "erling-haaland",
+      "answer": "Erling Haaland",
+      "tier": 1,
+      "wiki": "Erling Haaland",
+      "views": 508016,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Erling_Haaland_France_v_Norway_26_June_26-008.jpg/1280px-Erling_Haaland_France_v_Norway_26_June_26-008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "wayne-rooney",
+      "answer": "Wayne Rooney",
+      "tier": 1,
+      "wiki": "Wayne Rooney",
+      "views": 456400,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Wayne_Rooney_%2850121495731%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.657,
+      "credit": "All-Pro Reels from District of Columbia, USA (CC BY-SA 2.0)"
+    },
+    {
+      "id": "ronaldinho",
+      "answer": "Ronaldinho",
+      "tier": 1,
+      "wiki": "Ronaldinho",
+      "views": 401872,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg/1280px-2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.824,
+      "credit": "Web Summit (CC BY 2.0)"
+    },
+    {
+      "id": "neymar",
+      "answer": "Neymar",
+      "tier": 1,
+      "wiki": "Neymar",
+      "views": 335795,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg/1280px-Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "robert-lewandowski",
+      "answer": "Robert Lewandowski",
+      "tier": 1,
+      "wiki": "Robert Lewandowski",
+      "views": 315794,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg/1280px-Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ronaldo",
+      "answer": "Ronaldo",
+      "tier": 1,
+      "wiki": "Ronaldo (Brazilian footballer)",
+      "views": 304827,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.694,
+      "credit": "Lula Oficial (CC BY-SA 4.0)"
+    },
+    {
+      "id": "mohamed-salah",
+      "answer": "Mohamed Salah",
+      "tier": 1,
+      "wiki": "Mohamed Salah",
+      "views": 304325,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg/1280px-Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.69,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "david-beckham",
+      "answer": "David Beckham",
+      "tier": 1,
+      "wiki": "David Beckham",
+      "views": 296818,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.74,
+      "credit": "Soccer Aid for Unicef (CC BY 3.0)"
+    },
+    {
+      "id": "thierry-henry",
+      "answer": "Thierry Henry",
+      "tier": 1,
+      "wiki": "Thierry Henry",
+      "views": 256204,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Thierry_Henry_%2851649035951%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749,
+      "credit": "Web Summit (CC BY 2.0)"
+    },
+    {
+      "id": "zinedine-zidane",
+      "answer": "Zinedine Zidane",
+      "tier": 1,
+      "wiki": "Zinedine Zidane",
+      "views": 254425,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zinedine_Zidane_by_Tasnim_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.754,
+      "credit": "Hadi Abyar (CC BY 4.0)"
+    },
+    {
+      "id": "vinicius-junior",
+      "answer": "Vinícius Júnior",
+      "tier": 1,
+      "wiki": "Vinícius Júnior",
+      "views": 237311,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg/1280px-Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "luka-modric",
+      "answer": "Luka Modrić",
+      "tier": 1,
+      "wiki": "Luka Modrić",
+      "views": 236589,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg/1280px-Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "diego-maradona",
+      "answer": "Diego Maradona",
+      "tier": 1,
+      "wiki": "Diego Maradona",
+      "views": 231995,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Argentina_celebrando_copa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.638
+    },
+    {
+      "id": "zlatan-ibrahimovic",
+      "answer": "Zlatan Ibrahimović",
+      "tier": 1,
+      "wiki": "Zlatan Ibrahimović",
+      "views": 229580,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Zlatan_Ibrahimovi%C4%87_nyc.jpg/1280px-Zlatan_Ibrahimovi%C4%87_nyc.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "romelu-lukaku",
+      "answer": "Romelu Lukaku",
+      "tier": 1,
+      "wiki": "Romelu Lukaku",
+      "views": 222543,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Romelu_Lukaku_Belgium_v_USA_6_July_2026-038.jpg/1280px-Romelu_Lukaku_Belgium_v_USA_6_July_2026-038.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pele",
+      "answer": "Pelé",
+      "tier": 1,
+      "wiki": "Pelé",
+      "views": 220030,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.738
+    },
+    {
+      "id": "michael-owen",
+      "answer": "Michael Owen",
+      "tier": 1,
+      "wiki": "Michael Owen",
+      "views": 214371,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Michael_Owen.jpg/1280px-Michael_Owen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.721,
+      "credit": "David Seow (CC BY-SA 4.0)"
+    },
+    {
+      "id": "luis-suarez",
+      "answer": "Luis Suárez",
+      "tier": 1,
+      "wiki": "Luis Suárez (Uruguayan footballer)",
+      "views": 188617,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Luis_Su%C3%A1rez_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.746
+    },
+    {
+      "id": "ousmane-dembele",
+      "answer": "Ousmane Dembélé",
+      "tier": 1,
+      "wiki": "Ousmane Dembélé",
+      "views": 176398,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ousmane_Dembele_France_v_Senegal_16_June_2026-341_%28cropped%29_2.jpg/1280px-Ousmane_Dembele_France_v_Senegal_16_June_2026-341_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.671,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "virgil-van-dijk",
+      "answer": "Virgil van Dijk",
+      "tier": 1,
+      "wiki": "Virgil van Dijk",
+      "views": 173158,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/20160604_AUT_NED_8876_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.824,
+      "credit": "Ailura (CC BY-SA 3.0 at)"
+    },
+    {
+      "id": "karim-benzema",
+      "answer": "Karim Benzema",
+      "tier": 1,
+      "wiki": "Karim Benzema",
+      "views": 172051,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Karim_Benzema_vs._FC_Schalke_04_%2816647992937%29.jpg/1280px-Karim_Benzema_vs._FC_Schalke_04_%2816647992937%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.633,
+      "credit": "Chris Deahr (CC BY 2.0)"
+    },
+    {
+      "id": "frank-lampard",
+      "answer": "Frank Lampard",
+      "tier": 1,
+      "wiki": "Frank Lampard",
+      "views": 171116,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Frank_Lampard_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.697,
+      "credit": "Mehdi Bolourian (CC BY 4.0)"
+    },
+    {
+      "id": "manuel-neuer",
+      "answer": "Manuel Neuer",
+      "tier": 1,
+      "wiki": "Manuel Neuer",
+      "views": 156144,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg/1280px-Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kevin-de-bruyne",
+      "answer": "Kevin De Bruyne",
+      "tier": 1,
+      "wiki": "Kevin De Bruyne",
+      "views": 155451,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg/1280px-Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "rodri",
+      "answer": "Rodri",
+      "tier": 1,
+      "wiki": "Rodri",
+      "views": 152334,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Rodri_Argentina_v_Spain_19_July_2026-187_%28cropped%29.jpg/1280px-Rodri_Argentina_v_Spain_19_July_2026-187_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.726,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "alexis-sanchez",
+      "answer": "Alexis Sánchez",
+      "tier": 1,
+      "wiki": "Alexis Sánchez",
+      "views": 149504,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Alexis_S%C3%A1nchez_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.713,
+      "credit": "Кирилл Венедиктов (CC BY-SA 3.0)"
+    },
+    {
+      "id": "kaka",
+      "answer": "Kaká",
+      "tier": 1,
+      "wiki": "Kaká",
+      "views": 143760,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kak%C3%A1_visited_Stadium_St._Petersburg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Евгений Асмолов (CC BY-SA 3.0)"
+    },
+    {
+      "id": "steven-gerrard",
+      "answer": "Steven Gerrard",
+      "tier": 1,
+      "wiki": "Steven Gerrard",
+      "views": 143570,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Steven_Gerrard_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.666,
+      "credit": "Эдгар Брещанов (CC BY-SA 3.0)"
+    },
+    {
+      "id": "son-heung-min",
+      "answer": "Son Heung-min",
+      "tier": 1,
+      "wiki": "Son Heung-min",
+      "views": 139162,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg/1280px-BFA_2023_-2_Heung-Min_Son_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.739,
+      "credit": "Ujishadow (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kevin-keegan",
+      "answer": "Kevin Keegan",
+      "tier": 1,
+      "wiki": "Kevin Keegan",
+      "views": 137073,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Kevin_keegan_panini_card_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.884
+    },
+    {
+      "id": "sergio-ramos",
+      "answer": "Sergio Ramos",
+      "tier": 1,
+      "wiki": "Sergio Ramos",
+      "views": 136404,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sergio_Ramos_Interview_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.741,
+      "credit": "Real Madrid (CC BY 3.0)"
+    },
+    {
+      "id": "george-best",
+      "answer": "George Best",
+      "tier": 1,
+      "wiki": "George Best",
+      "views": 125894,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/George_best_1976.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.722
+    },
+    {
+      "id": "samuel-eto-o",
+      "answer": "Samuel Eto'o",
+      "tier": 1,
+      "wiki": "Samuel Eto'o",
+      "views": 125485,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sammuel_Eto%27o_Fils_02.jpg/1280px-Sammuel_Eto%27o_Fils_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "BACHELOR45 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "xavi",
+      "answer": "Xavi",
+      "tier": 1,
+      "wiki": "Xavi (footballer, born 1980)",
+      "views": 117010,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Xavi%2C_Persepolis_vs._Al_Sadd%2C_20190520_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.748,
+      "credit": "Meysam Mehabadi (CC BY 4.0)"
+    },
+    {
+      "id": "johan-cruyff",
+      "answer": "Johan Cruyff",
+      "tier": 1,
+      "wiki": "Johan Cruyff",
+      "views": 113304,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Johan_Cruijff_%281974%29.jpg/1280px-Johan_Cruijff_%281974%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75
+    },
+    {
+      "id": "sadio-mane",
+      "answer": "Sadio Mané",
+      "tier": 2,
+      "wiki": "Sadio Mané",
+      "views": 113103,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sadio_Mane_France_v_Senegal_16_June_2026-450.jpg/1280px-Sadio_Mane_France_v_Senegal_16_June_2026-450.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kenny-dalglish",
+      "answer": "Kenny Dalglish",
+      "tier": 2,
+      "wiki": "Kenny Dalglish",
+      "views": 110274,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Kenny_Dalglish_2009_Singapore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.913,
+      "credit": "Saw from Singapore (CC BY-SA 2.0)"
+    },
+    {
+      "id": "antoine-griezmann",
+      "answer": "Antoine Griezmann",
+      "tier": 2,
+      "wiki": "Antoine Griezmann",
+      "views": 107585,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/FRA-ARG_%2810%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.83,
+      "credit": "Антон Зайцев (CC BY-SA 3.0)"
+    },
+    {
+      "id": "eric-cantona",
+      "answer": "Eric Cantona",
+      "tier": 2,
+      "wiki": "Eric Cantona",
+      "views": 106469,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Eric_Cantona_Cannes_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.74,
+      "credit": "Georges Biard (CC BY-SA 3.0)"
+    },
+    {
+      "id": "paolo-maldini",
+      "answer": "Paolo Maldini",
+      "tier": 2,
+      "wiki": "Paolo Maldini",
+      "views": 106021,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Paolo_Maldini_AC_Milan_Technical_director_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.972,
+      "credit": "GOAL TV (CC BY 3.0)"
+    },
+    {
+      "id": "robin-van-persie",
+      "answer": "Robin van Persie",
+      "tier": 2,
+      "wiki": "Robin van Persie",
+      "views": 105229,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Loco-Fener_%2810%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.818,
+      "credit": "Елена Рыбакова (CC BY-SA 3.0)"
+    },
+    {
+      "id": "george-weah",
+      "answer": "George Weah",
+      "tier": 2,
+      "wiki": "George Weah",
+      "views": 99789,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Clar_Weah%2C_George_Weah%2C_Joe_Biden%2C_Jill_Biden_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.749
+    },
+    {
+      "id": "didier-drogba",
+      "answer": "Didier Drogba",
+      "tier": 2,
+      "wiki": "Didier Drogba",
+      "views": 98238,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Didier_Drogba_%282019%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.775,
+      "credit": "Y.Leclercq© (CC BY-SA 4.0)"
+    },
+    {
+      "id": "edin-dzeko",
+      "answer": "Edin Džeko",
+      "tier": 2,
+      "wiki": "Edin Džeko",
+      "views": 97864,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/20150331_2026_AUT_BIH_2177_Edin_D%C5%BEeko_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Ailura (CC BY-SA 3.0 at)"
+    },
+    {
+      "id": "fernando-torres",
+      "answer": "Fernando Torres",
+      "tier": 2,
+      "wiki": "Fernando Torres",
+      "views": 96237,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Fernando_Torres_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.71,
+      "credit": "cristina cifuentes (CC BY 2.0)"
+    },
+    {
+      "id": "vitinha",
+      "answer": "Vitinha",
+      "tier": 2,
+      "wiki": "Vitinha",
+      "views": 94943,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Vitinha_USMNT_v_Portugal_Mar_31_2026-50_%28cropped%29.jpg/1280px-Vitinha_USMNT_v_Portugal_Mar_31_2026-50_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "luis-figo",
+      "answer": "Luís Figo",
+      "tier": 2,
+      "wiki": "Luís Figo",
+      "views": 93122,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Luis_Figo_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.641
+    },
+    {
+      "id": "gary-lineker",
+      "answer": "Gary Lineker",
+      "tier": 2,
+      "wiki": "Gary Lineker",
+      "views": 91899,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Prime_Minister_Keir_Starmer_hosts_St_George%27s_Day_Reception_%2854470857860%29_%28cropped%29.jpg/1280px-Prime_Minister_Keir_Starmer_hosts_St_George%27s_Day_Reception_%2854470857860%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Lauren Hurley / No 10 Downing Street (OGL 3)"
+    },
+    {
+      "id": "andriy-shevchenko",
+      "answer": "Andriy Shevchenko",
+      "tier": 2,
+      "wiki": "Andriy Shevchenko",
+      "views": 91289,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Andriy_Shevchenko_Volia_Space_03_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.773,
+      "credit": "Міністерство молоді та спорту України (CC BY 4.0)"
+    },
+    {
+      "id": "romario",
+      "answer": "Romário",
+      "tier": 2,
+      "wiki": "Romário",
+      "views": 90465,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Senadores_da_57%C2%AA_Legislatura_%2852689451805%29_%28cropped_-_3x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.756,
+      "credit": "Agência Senado from Brasilia, Brazil (CC BY 2.0)"
+    },
+    {
+      "id": "bobby-charlton",
+      "answer": "Bobby Charlton",
+      "tier": 2,
+      "wiki": "Bobby Charlton",
+      "views": 88004,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/LondonHouseAmsterdam1966_Bobby_Charlton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.705
+    },
+    {
+      "id": "gianluigi-buffon",
+      "answer": "Gianluigi Buffon",
+      "tier": 2,
+      "wiki": "Gianluigi Buffon",
+      "views": 86744,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Norway_Italy_-_June_2025_A_44_%28Gianluigi_Buffon%29.jpg/1280px-Norway_Italy_-_June_2025_A_44_%28Gianluigi_Buffon%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.793,
+      "credit": "MichaelEmilio (CC BY 4.0)"
+    },
+    {
+      "id": "marco-van-basten",
+      "answer": "Marco van Basten",
+      "tier": 2,
+      "wiki": "Marco van Basten",
+      "views": 85228,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Marco_van_Basten_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Paul Blank (CC BY 2.5)"
+    },
+    {
+      "id": "lev-yashin",
+      "answer": "Lev Yashin",
+      "tier": 2,
+      "wiki": "Lev Yashin",
+      "views": 84746,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/LevYashin.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Kroon, Ron for Anefo (CC BY-SA 3.0 nl)"
+    },
+    {
+      "id": "alfredo-di-stefano",
+      "answer": "Alfredo Di Stéfano",
+      "tier": 2,
+      "wiki": "Alfredo Di Stéfano",
+      "views": 82824,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Alfredo_Di_Stefano_River_Plate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.737
+    },
+    {
+      "id": "edinson-cavani",
+      "answer": "Edinson Cavani",
+      "tier": 2,
+      "wiki": "Edinson Cavani",
+      "views": 78829,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/PALMEIRAS_X_BOCA_JUNIORS_-_COPA_LIBERTADORES_2023_-_53286889335_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.773
+    },
+    {
+      "id": "javier-hernandez",
+      "answer": "Javier Hernández",
+      "tier": 2,
+      "wiki": "Javier Hernández",
+      "views": 77671,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Javier_Hern%C3%A1ndez_Paley_Center_Fox_Sports_Soccer-12.jpg/1280px-Javier_Hern%C3%A1ndez_Paley_Center_Fox_Sports_Soccer-12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "robbie-keane",
+      "answer": "Robbie Keane",
+      "tier": 2,
+      "wiki": "Robbie Keane",
+      "views": 75678,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/2013_Robbie_Keane_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.689,
+      "credit": "Michael Kranewitter (CC BY-SA 3.0 at)"
+    },
+    {
+      "id": "andres-iniesta",
+      "answer": "Andrés Iniesta",
+      "tier": 2,
+      "wiki": "Andrés Iniesta",
+      "views": 75479,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_%28cropped%29.jpg/1280px-Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.789,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ruud-gullit",
+      "answer": "Ruud Gullit",
+      "tier": 2,
+      "wiki": "Ruud Gullit",
+      "views": 69897,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/25th_Laureus_World_Sports_Awards_-_Ruud_Gullit_-_240422_131911_%28cropped%29.jpg/1280px-25th_Laureus_World_Sports_Awards_-_Ruud_Gullit_-_240422_131911_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.71,
+      "credit": "Barcex (CC BY-SA 4.0)"
+    },
+    {
+      "id": "franz-beckenbauer",
+      "answer": "Franz Beckenbauer",
+      "tier": 2,
+      "wiki": "Franz Beckenbauer",
+      "views": 68604,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Franz_Beckenbauer_%281975%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.731
+    },
+    {
+      "id": "roberto-baggio",
+      "answer": "Roberto Baggio",
+      "tier": 2,
+      "wiki": "Roberto Baggio",
+      "views": 67357,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%D8%B1%D9%88%D8%A8%D8%B1%D8%AA%D9%88_%D8%A8%D8%A7%D8%AC%D9%88_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.788,
+      "credit": "AbolfaZl0990 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "sunil-chhetri",
+      "answer": "Sunil Chhetri",
+      "tier": 2,
+      "wiki": "Sunil Chhetri",
+      "views": 65231,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/The_President%2C_Shri_Ram_Nath_Kovind_presenting_the_Major_Dhyan_Chand_Khel_Ratna_Award%2C_2021_to_Shri_Sunil_Chhetri_for_Football%2C_at_Rashtrapati_Bhavan%2C_in_New_Delhi_on_13_November_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.755,
+      "credit": "President's Secretariat (GODL-India)"
+    },
+    {
+      "id": "jorginho",
+      "answer": "Jorginho",
+      "tier": 2,
+      "wiki": "Jorginho (footballer, born December 1991)",
+      "views": 64421,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Jorginho%2C_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.577,
+      "credit": "Vyacheslav Yevdokimov (CC BY-SA 3.0)"
+    },
+    {
+      "id": "fabio-cannavaro",
+      "answer": "Fabio Cannavaro",
+      "tier": 2,
+      "wiki": "Fabio Cannavaro",
+      "views": 63399,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Fabio_Cannavaro_2011.jpg/1280px-Fabio_Cannavaro_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.781,
+      "credit": "Doha Stadium Plus Qatar (CC BY 2.0)"
+    },
+    {
+      "id": "eusebio",
+      "answer": "Eusébio",
+      "tier": 2,
+      "wiki": "Eusébio",
+      "views": 62172,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Eusebio_en_1973.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.753
+    },
+    {
+      "id": "andrea-pirlo",
+      "answer": "Andrea Pirlo",
+      "tier": 2,
+      "wiki": "Andrea Pirlo",
+      "views": 61172,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Andrea_Pirlo_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Clément Bucco-Lechat (CC BY-SA 3.0)"
+    },
+    {
+      "id": "gerd-muller",
+      "answer": "Gerd Müller",
+      "tier": 2,
+      "wiki": "Gerd Müller",
+      "views": 60791,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Gerd_M%C3%BCller_c1973_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.752
+    },
+    {
+      "id": "ferenc-puskas",
+      "answer": "Ferenc Puskás",
+      "tier": 2,
+      "wiki": "Ferenc Puskás",
+      "views": 60197,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ferenc_Puskas_en_1965.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.775
+    },
+    {
+      "id": "memphis-depay",
+      "answer": "Memphis Depay",
+      "tier": 2,
+      "wiki": "Memphis Depay",
+      "views": 59328,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Memphis_Depay_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.8,
+      "credit": "Derivative work: Joe Sins (CC BY-SA 4.0)"
+    },
+    {
+      "id": "roberto-carlos",
+      "answer": "Roberto Carlos",
+      "tier": 2,
+      "wiki": "Roberto Carlos",
+      "views": 58800,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/LS3_1288_%2853332367864%29_%28cropped%29.jpg/1280px-LS3_1288_%2853332367864%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Web Summit (CC BY 2.0)"
+    },
+    {
+      "id": "karl-heinz-rummenigge",
+      "answer": "Karl-Heinz Rummenigge",
+      "tier": 2,
+      "wiki": "Karl-Heinz Rummenigge",
+      "views": 56656,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/2015-02-06_Rummenigge_0370_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Michael Lucan (CC BY-SA 3.0 de)"
+    },
+    {
+      "id": "lothar-matthaus",
+      "answer": "Lothar Matthäus",
+      "tier": 2,
+      "wiki": "Lothar Matthäus",
+      "views": 56528,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2019_Lothar_Matth%C3%A4us.jpg/1280px-2019_Lothar_Matth%C3%A4us.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.681,
+      "credit": "Steffen Prößdorf (CC BY-SA 4.0)"
+    },
+    {
+      "id": "gabriel-batistuta",
+      "answer": "Gabriel Batistuta",
+      "tier": 2,
+      "wiki": "Gabriel Batistuta",
+      "views": 54919,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Omar_Batistuta_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Roberto Vicario (CC BY-SA 3.0)"
+    },
+    {
+      "id": "franck-ribery",
+      "answer": "Franck Ribéry",
+      "tier": 2,
+      "wiki": "Franck Ribéry",
+      "views": 52165,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Franck_Ribery_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.775,
+      "credit": "Sven Mandel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "miroslav-klose",
+      "answer": "Miroslav Klose",
+      "tier": 2,
+      "wiki": "Miroslav Klose",
+      "views": 51318,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2016209185719_2016-07-27_Champions_for_Charity_-_Sven_-_1D_X_-_0149_-_DV3P4742_mod.jpg/1280px-2016209185719_2016-07-27_Champions_for_Charity_-_Sven_-_1D_X_-_0149_-_DV3P4742_mod.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Sven Mandel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "david-villa",
+      "answer": "David Villa",
+      "tier": 3,
+      "wiki": "David Villa",
+      "views": 51196,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Spain-Tahiti%2C_Confederations_Cup_2013_%2802%29_%28Villa_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.679,
+      "credit": "Tânia Rêgo/ABr (CC BY 3.0 br)"
+    },
+    {
+      "id": "pavel-nedved",
+      "answer": "Pavel Nedvěd",
+      "tier": 3,
+      "wiki": "Pavel Nedvěd",
+      "views": 49277,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Pavel_Nedv%C4%9Bd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.692,
+      "credit": "Pavel Lebeda (CC BY-SA 2.0)"
+    },
+    {
+      "id": "raul",
+      "answer": "Raúl",
+      "tier": 3,
+      "wiki": "Raúl González",
+      "views": 48979,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/25th_Laureus_World_Sports_Awards_-_Ra%C3%BAl_-_240422_132916-2_%28cropped%29.jpg/1280px-25th_Laureus_World_Sports_Awards_-_Ra%C3%BAl_-_240422_132916-2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.094,
+      "credit": "Barcex (CC BY-SA 4.0)"
+    },
+    {
+      "id": "cafu",
+      "answer": "Cafu",
+      "tier": 3,
+      "wiki": "Cafu",
+      "views": 47864,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Cafu_-_26.02.2026_-_Cerim%C3%B4nia_de_apresenta%C3%A7%C3%A3o_das_ta%C3%A7as_da_Copa_do_Mundo_de_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.793,
+      "credit": "Lula Oficial (CC BY-SA 4.0)"
+    },
+    {
+      "id": "paulo-futre",
+      "answer": "Paulo Futre",
+      "tier": 3,
+      "wiki": "Paulo Futre",
+      "views": 47520,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Paulo_Futre_holding_the_Copa_del_Rey_trophy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75
+    },
+    {
+      "id": "denis-law",
+      "answer": "Denis Law",
+      "tier": 3,
+      "wiki": "Denis Law",
+      "views": 46142,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Denis_Law_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.8,
+      "credit": "Danny Molyneux (CC BY 2.0)"
+    },
+    {
+      "id": "hristo-stoichkov",
+      "answer": "Hristo Stoichkov",
+      "tier": 3,
+      "wiki": "Hristo Stoichkov",
+      "views": 45900,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Stoichkov_in_2016.jpg/1280px-Stoichkov_in_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Biser Todorov (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jimmy-greaves",
+      "answer": "Jimmy Greaves",
+      "tier": 3,
+      "wiki": "Jimmy Greaves",
+      "views": 45714,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Jimmy_Greaves_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.767,
+      "credit": "Jack de Nijs for Anefo / Anefo (CC BY-SA 3.0 nl)"
+    },
+    {
+      "id": "frank-rijkaard",
+      "answer": "Frank Rijkaard",
+      "tier": 3,
+      "wiki": "Frank Rijkaard",
+      "views": 45016,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/FrankRijkaard2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.115,
+      "credit": "Unknown author (CC BY-SA 3.0)"
+    },
+    {
+      "id": "bobby-moore",
+      "answer": "Bobby Moore",
+      "tier": 3,
+      "wiki": "Bobby Moore",
+      "views": 44227,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Bobby_moore_elgrafico_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.885
+    },
+    {
+      "id": "franco-baresi",
+      "answer": "Franco Baresi",
+      "tier": 3,
+      "wiki": "Franco Baresi",
+      "views": 43661,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Franco_baresi_panini_card_1979.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.805
+    },
+    {
+      "id": "philipp-lahm",
+      "answer": "Philipp Lahm",
+      "tier": 3,
+      "wiki": "Philipp Lahm",
+      "views": 42986,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Philipp_Lahm_auf_der_Berlinale_2024%2C_Ausschnitt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.721,
+      "credit": "Elena Ternovaja (CC BY-SA 3.0)"
+    },
+    {
+      "id": "deco",
+      "answer": "Deco",
+      "tier": 3,
+      "wiki": "Deco",
+      "views": 42604,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Deco_com_o_Fluminense_em_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.674,
+      "credit": "Fotos Flu (CC BY 2.0)"
+    },
+    {
+      "id": "jurgen-klinsmann",
+      "answer": "Jürgen Klinsmann",
+      "tier": 3,
+      "wiki": "Jürgen Klinsmann",
+      "views": 40902,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/J%C3%BCrgen_Klinsmann_14021113000678638425063004371092_64131.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.76,
+      "credit": "M. Sadegh Nikgostar (CC BY 4.0)"
+    },
+    {
+      "id": "kazuyoshi-miura",
+      "answer": "Kazuyoshi Miura",
+      "tier": 3,
+      "wiki": "Kazuyoshi Miura",
+      "views": 40584,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Kazu_Miura_at_Matsuda_tribute_match_20120122_%28edited%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.76,
+      "credit": "Original: norio nakayama / Derivative work: Danyele (CC BY-SA 2.0)"
+    },
+    {
+      "id": "oliver-kahn",
+      "answer": "Oliver Kahn",
+      "tier": 3,
+      "wiki": "Oliver Kahn",
+      "views": 39307,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3179_by_Stepro.jpg/1280px-2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3179_by_Stepro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1,
+      "credit": "Steffen Prößdorf (CC BY-SA 4.0)"
+    },
+    {
+      "id": "davor-suker",
+      "answer": "Davor Šuker",
+      "tier": 3,
+      "wiki": "Davor Šuker",
+      "views": 37746,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Football_against_poverty_2014_-_Davor_%C5%A0uker_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.722,
+      "credit": "Ludovic Péron (CC BY-SA 3.0)"
+    },
+    {
+      "id": "jean-pierre-papin",
+      "answer": "Jean-Pierre Papin",
+      "tier": 3,
+      "wiki": "Jean-Pierre Papin",
+      "views": 36845,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/PapinJP1997_%28cropped%29.jpg/1280px-PapinJP1997_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.699,
+      "credit": "Leo Medvedev/Лев Леонидович Медведев (CC BY-SA 4.0)"
+    },
+    {
+      "id": "matthias-sammer",
+      "answer": "Matthias Sammer",
+      "tier": 3,
+      "wiki": "Matthias Sammer",
+      "views": 35912,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Matthias_Sammer_2722.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.107,
+      "credit": "Harald Bischoff (CC BY-SA 3.0)"
+    },
+    {
+      "id": "jari-litmanen",
+      "answer": "Jari Litmanen",
+      "tier": 3,
+      "wiki": "Jari Litmanen",
+      "views": 35337,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jari_Litmanen_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.824,
+      "credit": "Soppakanuuna (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ali-daei",
+      "answer": "Ali Daei",
+      "tier": 3,
+      "wiki": "Ali Daei",
+      "views": 27817,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ali_Daei%2C_Saipa_vs._Al-Rayyan_pre-match_conference.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.786,
+      "credit": "Mahdi Zare (CC BY 4.0)"
+    },
+    {
+      "id": "paolo-rossi",
+      "answer": "Paolo Rossi",
+      "tier": 3,
+      "wiki": "Paolo Rossi",
+      "views": 27441,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Paolo_Rossi_Vicenza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.775
+    },
+    {
+      "id": "mario-kempes",
+      "answer": "Mario Kempes",
+      "tier": 3,
+      "wiki": "Mario Kempes",
+      "views": 24770,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mario_Kempes_Argentina_v_Spain_19_July_2026-036_%28cropped%29.jpg/1280px-Mario_Kempes_Argentina_v_Spain_19_July_2026-036_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.65,
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "garrincha",
+      "answer": "Garrincha",
+      "tier": 3,
+      "wiki": "Garrincha",
+      "views": 24428,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Manoel_Francisco_dos_Santos-Garrincha.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.758
+    },
+    {
+      "id": "raymond-kopa",
+      "answer": "Raymond Kopa",
+      "tier": 3,
+      "wiki": "Raymond Kopa",
+      "views": 24158,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Raymond_Kopa%2C_Estadio%2C_1962-03-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.672
+    },
+    {
+      "id": "oleg-blokhin",
+      "answer": "Oleg Blokhin",
+      "tier": 3,
+      "wiki": "Oleg Blokhin",
+      "views": 21571,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Oleg_Blokhin2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.66,
+      "credit": "Илья Хохлов (CC BY-SA 3.0)"
+    },
+    {
+      "id": "hakan-sukur",
+      "answer": "Hakan Şükür",
+      "tier": 3,
+      "wiki": "Hakan Şükür",
+      "views": 20195,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hakan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Vulkahn at German Wikipedia (CC BY-SA 3.0)"
+    },
+    {
+      "id": "igor-belanov",
+      "answer": "Igor Belanov",
+      "tier": 3,
+      "wiki": "Igor Belanov",
+      "views": 19790,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ihor_Belanov.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.735,
+      "credit": "Илья Хохлов (CC BY-SA 3.0)"
+    },
+    {
+      "id": "salomon-rondon",
+      "answer": "Salomón Rondón",
+      "tier": 3,
+      "wiki": "Salomón Rondón",
+      "views": 19688,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Salom%C3%B3n_Rond%C3%B3n_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.748,
+      "credit": "Антон Зайцев (CC BY-SA 3.0)"
+    },
+    {
+      "id": "john-charles",
+      "answer": "John Charles",
+      "tier": 3,
+      "wiki": "John Charles",
+      "views": 19544,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/John_Charles%2C_Wales_versus_Scotland%2C_Ninian_Park%2C_1954.jpg/1280px-John_Charles%2C_Wales_versus_Scotland%2C_Ninian_Park%2C_1954.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Geoff Charles (CC BY 2.0)"
+    },
+    {
+      "id": "jan-koller",
+      "answer": "Jan Koller",
+      "tier": 3,
+      "wiki": "Jan Koller",
+      "views": 18654,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Jan_Koller_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.707,
+      "credit": "David Sedlecký (CC BY-SA 4.0)"
+    },
+    {
+      "id": "allan-simonsen",
+      "answer": "Allan Simonsen",
+      "tier": 3,
+      "wiki": "Allan Simonsen",
+      "views": 17934,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Allan_Simonsen_%281976%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.741
+    },
+    {
+      "id": "asamoah-gyan",
+      "answer": "Asamoah Gyan",
+      "tier": 3,
+      "wiki": "Asamoah Gyan",
+      "views": 17604,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Asamoah_Gyan_%282014%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.829,
+      "credit": "Puma (CC BY 3.0)"
+    },
+    {
+      "id": "dino-zoff",
+      "answer": "Dino Zoff",
+      "tier": 4,
+      "wiki": "Dino Zoff",
+      "views": 16294,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Dino_Zoff_%281974%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Bert Verhoeff for Anefo (CC BY-SA 3.0 nl)"
+    },
+    {
+      "id": "emilio-butragueno",
+      "answer": "Emilio Butragueño",
+      "tier": 4,
+      "wiki": "Emilio Butragueño",
+      "views": 14626,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Emilio_Butrague%C3%B1o_-_240422_191751-2_%28cropped%29.jpg/1280px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Emilio_Butrague%C3%B1o_-_240422_191751-2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.741,
+      "credit": "Barcex (CC BY-SA 4.0)"
+    },
+    {
+      "id": "cha-bum-kun",
+      "answer": "Cha Bum-kun",
+      "tier": 4,
+      "wiki": "Cha Bum-kun",
+      "views": 14210,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cha_Bum_Kun.jpg/1280px-Cha_Bum_Kun.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.61,
+      "credit": "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie (CC BY-SA 3.0 nl)"
+    },
+    {
+      "id": "predrag-mijatovic",
+      "answer": "Predrag Mijatović",
+      "tier": 4,
+      "wiki": "Predrag Mijatović",
+      "views": 14100,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Predrag_Mijatovi%C4%87_2007_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.37,
+      "credit": "Мельников Александр (CC BY-SA 3.0)"
+    },
+    {
+      "id": "jon-dahl-tomasson",
+      "answer": "Jon Dahl Tomasson",
+      "tier": 4,
+      "wiki": "Jon Dahl Tomasson",
+      "views": 13956,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Dahl_Thomasson_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.744,
+      "credit": "Vyacheslav Evdokimov (CC BY-SA 3.0)"
+    },
+    {
+      "id": "gigi-riva",
+      "answer": "Gigi Riva",
+      "tier": 4,
+      "wiki": "Gigi Riva",
+      "views": 13499,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Gigi_Riva%2C_Italia%2C_1968_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.759
+    },
+    {
+      "id": "uwe-seeler",
+      "answer": "Uwe Seeler",
+      "tier": 4,
+      "wiki": "Uwe Seeler",
+      "views": 13458,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Uwe_Seeler_1966_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.743
+    },
+    {
+      "id": "johan-neeskens",
+      "answer": "Johan Neeskens",
+      "tier": 4,
+      "wiki": "Johan Neeskens",
+      "views": 13381,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Johan_Neeskens_1974.jpg/1280px-Johan_Neeskens_1974.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Mieremet, Rob / Anefo (CC BY-SA 3.0 nl)"
+    },
+    {
+      "id": "bernd-schuster",
+      "answer": "Bernd Schuster",
+      "tier": 4,
+      "wiki": "Bernd Schuster",
+      "views": 12946,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Bernd_Schuster_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.669,
+      "credit": "mustapha ennaimi from casablanca, maroc (CC BY 2.0)"
+    },
+    {
+      "id": "just-fontaine",
+      "answer": "Just Fontaine",
+      "tier": 4,
+      "wiki": "Just Fontaine",
+      "views": 12904,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Just_Fontaine_en_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.786
+    },
+    {
+      "id": "sardar-azmoun",
+      "answer": "Sardar Azmoun",
+      "tier": 4,
+      "wiki": "Sardar Azmoun",
+      "views": 11381,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Sardar_Azmoun_-_IRN_vs_USA_-_FIFA_WC_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.806,
+      "credit": "Hossein Zohrevand (CC BY 4.0)"
+    },
+    {
+      "id": "stern-john",
+      "answer": "Stern John",
+      "tier": 4,
+      "wiki": "Stern John",
+      "views": 10819,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Stern_John_Central_FC_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.974,
+      "credit": "PIO DEPORTES (CC BY 3.0)"
+    },
+    {
+      "id": "shinji-okazaki",
+      "answer": "Shinji Okazaki",
+      "tier": 4,
+      "wiki": "Shinji Okazaki",
+      "views": 10474,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Shinji_Okazaki_Japan_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.6
+    },
+    {
+      "id": "carlos-alberto",
+      "answer": "Carlos Alberto",
+      "tier": 4,
+      "wiki": "Carlos Alberto Torres",
+      "views": 10444,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Carlos_alberto_cosmos.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.651
+    },
+    {
+      "id": "paul-breitner",
+      "answer": "Paul Breitner",
+      "tier": 4,
+      "wiki": "Paul Breitner",
+      "views": 10253,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Paul_Breitner.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.782
+    },
+    {
+      "id": "zbigniew-boniek",
+      "answer": "Zbigniew Boniek",
+      "tier": 4,
+      "wiki": "Zbigniew Boniek",
+      "views": 9220,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Zbigniew_Boniek_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.68,
+      "credit": "Roger Gor (CC BY 3.0)"
+    },
+    {
+      "id": "sandor-kocsis",
+      "answer": "Sándor Kocsis",
+      "tier": 4,
+      "wiki": "Sándor Kocsis",
+      "views": 9070,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Kocsis_S%C3%A1ndor_Fortepan_261526.jpg/1280px-Kocsis_S%C3%A1ndor_Fortepan_261526.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.671,
+      "credit": "Fortepan/Faragó György (CC BY-SA 3.0)"
+    },
+    {
+      "id": "giacinto-facchetti",
+      "answer": "Giacinto Facchetti",
+      "tier": 4,
+      "wiki": "Giacinto Facchetti",
+      "views": 7184,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/1966%E2%80%9367_Inter_Milan_-_Giacinto_Facchetti.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.939
+    },
+    {
+      "id": "almoez-ali",
+      "answer": "Almoez Ali",
+      "tier": 4,
+      "wiki": "Almoez Ali",
+      "views": 6068,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Almoez_Ali_2026.jpg/1280px-Almoez_Ali_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.945,
+      "credit": "Ali Mohammed Mahdi (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ali-mabkhout",
+      "answer": "Ali Mabkhout",
+      "tier": 4,
+      "wiki": "Ali Mabkhout",
+      "views": 5430,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Lebanon_v_United_Arab_Emirates%2C_16_November_2021_32_%28Ali_Mabkhout%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.76,
+      "credit": "Mohammad Moussa (CC BY-SA 4.0)"
+    },
+    {
+      "id": "carlos-ruiz",
+      "answer": "Carlos Ruiz",
+      "tier": 4,
+      "wiki": "Carlos Ruiz (Guatemalan footballer)",
+      "views": 4781,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Carlos_Ruiz.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.431,
+      "credit": "Jason Gulledge from Dallas, TX, USA (CC BY 2.0)"
+    },
+    {
+      "id": "younis-mahmoud",
+      "answer": "Younis Mahmoud",
+      "tier": 4,
+      "wiki": "Younis Mahmoud",
+      "views": 4174,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Younis_Mahmoud_2012_2.jpg/1280px-Younis_Mahmoud_2012_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.683,
+      "credit": "Doha Stadium Plus Qatar (CC BY 2.0)"
+    }
+  ]
+}

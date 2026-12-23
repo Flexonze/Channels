@@ -1,0 +1,402 @@
+[
+  {
+    "n": 1,
+    "id": "weimaraner",
+    "answer": "Weimaraner",
+    "title": "Weimaraner",
+    "url": "https://en.wikipedia.org/wiki/Weimaraner",
+    "extract": "The Weimaraner is a German breed of hunting dog of medium to large size, with history going back at least to the nineteenth century. It originated in the area of the city of Weimar (then in Saxe-Weimar-Eisenach, now in the state of Thuringia), for which it is named. It was recognised as a breed in 1891. It is an all-purpose gun dog, characterised by its speed and stamina, its good nose and eye, and its courage and intelligence; in Germany it is not considered suitable for keeping as a companion dog. "
+  },
+  {
+    "n": 2,
+    "id": "siberian-husky",
+    "answer": "Siberian Husky",
+    "title": "Siberian Husky",
+    "url": "https://en.wikipedia.org/wiki/Siberian_Husky",
+    "extract": "The Siberian Husky is a breed of medium-sized working sled dog. The breed belongs to the Spitz genetic family. It is recognizable by its thickly furred double coat, erect triangular ears, and distinctive markings, and is smaller than the similar-looking Alaskan Malamute. Siberian Huskies originated in the Russian Far East, where the breed was first developed by the Chukchi people for sled pulling and companionship. Other indigenous Siberian peoples in North Asia, such as the Koryak, Yukaghir, and Kamchadal, also breed them. It is an active, energetic, resilient breed, whose ancestors lived in the extremely cold and harsh environment of the Siberian Arctic. William Goosak, a Russian fur trader, introduced them to Nome, Alaska, during the Nome Gold Rush, initially as sled dogs to work the mining fields and for expeditions through otherwise impassable terrain. Today, the Siberian Husky is typically kept as a house pet, though they are still frequently used as sled dogs by competitive and recreational mushers. "
+  },
+  {
+    "n": 3,
+    "id": "pug",
+    "answer": "Pug",
+    "title": "Pug",
+    "url": "https://en.wikipedia.org/wiki/Pug",
+    "extract": "The Pug is a breed of dog with the physically distinctive features of a wrinkly, short-muzzled face, and curled tail. Pugs have a coat that is fine, smooth, soft, short, and glossy, coming in a variety of colors, most often fawn (light brown) or black, and a compact, square body with well developed and thick muscles all over the body. Pugs were brought from China to Europe in the sixteenth century and were popularized in Western Europe by the House of Orange of the Netherlands, and the House of Stuart. In the United Kingdom, in the nineteenth century, Queen Victoria developed a passion for Pugs which she passed on to other members of the royal family. Pugs are known for being sociable and gentle companion dogs. The American Kennel Club describes the breed's personality as \"even-tempered and charming\". Pugs remain popular into the twenty-first century, with some famous celebrity owners. The dogs are susceptible to various health problems due to their bred traits."
+  },
+  {
+    "n": 4,
+    "id": "great-pyrenees",
+    "answer": "Great Pyrenees",
+    "title": "Pyrenean Mountain Dog",
+    "url": "https://en.wikipedia.org/wiki/Pyrenean_Mountain_Dog",
+    "extract": "The Pyrenean Mountain Dog (Chien de Montagne des Pyrénées) is a French breed of livestock guardian dog. In France, it is commonly called the Patou. It is known as the Great Pyrenees in the US. The breed originates from the eastern or French side of the Pyrenees Mountains (which separate France and Spain). It is recognised as a separate breed from the Mastín del Pirineo or Pyrenean Mastiff from the Spanish side of the mountains, but they are closely related. The Patou is widely used throughout France as a livestock guardian, particularly in the French Alps and the Pyrenees, protecting flocks from predation by wolves and bears. In the US, it is also used to protect flocks from various predators."
+  },
+  {
+    "n": 5,
+    "id": "chihuahua",
+    "answer": "Chihuahua",
+    "title": "Chihuahua (dog breed)",
+    "url": "https://en.wikipedia.org/wiki/Chihuahua_(dog_breed)",
+    "extract": "The Chihuahua or Chihuahueño is a Mexican breed of toy dog and the smallest recognized dog breed in the world. It is primarily kept as a companion animal and is characterized by its compact size, large erect ears, and rounded skull. The breed occurs in both short- and long-coated varieties, with a wide range of colors and patterns. Genetic studies indicate that the Chihuahua retains a small proportion of pre-Columbian indigenous American dog ancestry, distinguishing it from most modern breeds, which are largely of European origin. The breed was formally recognized in the early twentieth century and has since become one of the most popular companion dogs worldwide. "
+  },
+  {
+    "n": 6,
+    "id": "golden-retriever",
+    "answer": "Golden Retriever",
+    "title": "Golden Retriever",
+    "url": "https://en.wikipedia.org/wiki/Golden_Retriever",
+    "extract": "The Golden Retriever is a British breed of retriever dog of medium-large size. It is characterised by a gentle and affectionate nature and a striking golden coat. It is a working dog, and registration is subject to successful completion of a working trial. It is commonly kept as a companion dog and is among the most frequently registered breeds in several Western countries; some may compete in dog shows or obedience trials, or work as guide dogs. The Golden Retriever was bred by Sir Dudley Marjoribanks at his Scottish estate Guisachan in the late nineteenth century. He cross-bred Flat-coated Retrievers with Tweed Water Spaniels, with some further infusions of Red Setter, Labrador Retriever and Bloodhound. It was recognised by the Kennel Club in 1913, and during the interwar period spread to many parts of the world. "
+  },
+  {
+    "n": 7,
+    "id": "yorkshire-terrier",
+    "answer": "Yorkshire Terrier",
+    "title": "Yorkshire Terrier",
+    "url": "https://en.wikipedia.org/wiki/Yorkshire_Terrier",
+    "extract": "The Yorkshire Terrier, also known as a Yorkie, is a British breed of toy dog of terrier type. It is among the smallest of the terriers and indeed of all dog breeds, with a weight of no more than 3.2 kg (7 lb). It originated in the nineteenth century in the English county of Yorkshire, after which it is named. The coat is tan on the head and dark steel-grey on the body; no other colour is accepted by either The Kennel Club or the Fédération Cynologique Internationale. It is playful and energetic, usually kept as a companion dog. It has contributed to the development of other breeds including the Silky Terrier, and also to cross-breeds such as the Yorkipoo. "
+  },
+  {
+    "n": 8,
+    "id": "bloodhound",
+    "answer": "Bloodhound",
+    "title": "Bloodhound",
+    "url": "https://en.wikipedia.org/wiki/Bloodhound",
+    "extract": "The bloodhound is a large scent hound, originally bred for hunting deer, wild boar, rabbits, and since the Middle Ages, for tracking people. Believed to be descended from hounds once kept at the Abbey of Saint-Hubert, Belgium, in French it is called le chien de Saint-Hubert. This breed is known for its ability to discern human scent over large distances and extended periods of time through its keen sense of smell and strong tracking instincts. Bloodhounds are used by police and law enforcement around the world to track fugitives, missing people, and lost pets."
+  },
+  {
+    "n": 9,
+    "id": "labrador-retriever",
+    "answer": "Labrador Retriever",
+    "title": "Labrador Retriever",
+    "url": "https://en.wikipedia.org/wiki/Labrador_Retriever",
+    "extract": "The Labrador Retriever, also known simply as the Labrador or Lab, is a British breed of retriever gun dog. It was developed in the United Kingdom from St. John's water dogs imported from the Colony of Newfoundland, and was named after the Labrador region in that colony. It is among the most commonly kept dogs in several countries, particularly in the Western world. Labradors are often friendly, energetic and playful. It was bred as a sporting and hunting dog, but is widely kept as a companion dog. Though content as a companion, these dogs are intelligent and require both physical and mental stimulation. It may also be trained as a guide or assistance dog, or for rescue or therapy work. In the 1830s the 10th Earl of Home and his nephews, the 5th Duke of Buccleuch and Lord John Scott, imported progenitors of the breed from Newfoundland to Europe for use as gun dogs. Another early advocate of these Newfoundland fishing dogs was the 2nd Earl of Malmesbury, who bred them for their expertise in waterfowling. During the 1880s the 3rd Earl of Malmesbury, the 6th Duke of Buccleuch and the 12th Earl of Home collaborated to develop and establish the Labrador Retriever breed. The dogs Buccleuch Avon and Buccleuch Ned, given by Malmesbury to Buccleuch, were mated with bitches carrying blood from those originally imported by the 5th Duke and the 10th Earl of Home. The offspring are the ancestors of all modern Labradors. "
+  },
+  {
+    "n": 10,
+    "id": "shiba-inu",
+    "answer": "Shiba Inu",
+    "title": "Shiba Inu",
+    "url": "https://en.wikipedia.org/wiki/Shiba_Inu",
+    "extract": "The Shiba Inu (Japanese: 柴犬; Japanese pronunciation: [ɕi.ba.i.nɯ]) is a breed of hunting dog from Japan. A small-to-medium breed, it is the smallest of the six original dog breeds native to Japan. The Shiba Inu was originally bred for hunting. Its name literally translates to \"brushwood dog\", as it is used to flush game. The Shiba Inu is a small, alert, and agile dog that copes  well with mountainous terrain and hiking trails. Its appearance is similar to other Japanese dog breeds such as the Akita Inu or Hokkaido, but the Shiba Inu is a different breed with a distinct bloodline, temperament, and smaller size than other Japanese dog breeds."
+  },
+  {
+    "n": 11,
+    "id": "staffordshire-bull-terrier",
+    "answer": "Staffordshire Bull Terrier",
+    "title": "Staffordshire Bull Terrier",
+    "url": "https://en.wikipedia.org/wiki/Staffordshire_Bull_Terrier",
+    "extract": "The Staffordshire Bull Terrier, also called the Staffy or Stafford, is a purebred dog of small to medium size in the terrier group that originated in the northern parts of Birmingham and in Staffordshire, for which it is named. They descended from 19th-century bull terriers that were developed by crossing bulldogs with various terriers to create a generic type of dog generally known as bull and terriers. Staffords share the same ancestry with the modern Bull Terrier, although the two breeds developed along independent lines, and do not resemble each other. Modern Staffords more closely resemble the old type of bull terrier and were first recognised as a purebred dog breed by The Kennel Club of Great Britain in 1935. Within the broad sweep of dog history, the story behind the modern Stafford is rather brief and somewhat confusing because of the multiple aliases attached to these dogs in centuries past, such as the \"Patched Fighting Terrier\", \"Staffordshire Pit-dog\", \"Brindle Bull\" and \"Bull-and-Terrier\". Similar crosses also had aliases such as half-and-halves and half-breds. Blood sports such as bull-baiting and bear-baiting were outlawed with the passing of the Cruelty to Animals Act 1835 by Parliament, making it illegal to bait animals but promoting the matching of dogs against each other. Dog breeders migrated away from the heavier bulldogs, and introduced terrier blood into their crosses for gameness and agility. These bull and terrier crosses produced the ancestral breed"
+  },
+  {
+    "n": 12,
+    "id": "australian-cattle-dog",
+    "answer": "Australian Cattle Dog",
+    "title": "Australian Cattle Dog",
+    "url": "https://en.wikipedia.org/wiki/Australian_Cattle_Dog",
+    "extract": "The Australian Cattle Dog, or simply Cattle Dog, is a breed of herding dog developed in Australia for droving cattle over long distances across rough terrain. This breed is a medium-sized, short-coated dog that occurs in two main colour forms. It has either red or black hair distributed fairly evenly through a white coat, which gives the appearance of a \"red\" or \"blue\" dog. As with dogs from other working breeds, the Australian Cattle Dog is energetic and intelligent with an independent streak. It responds well to structured training, particularly if it is interesting and challenging. It was originally bred to herd by biting, and is known to nip running children. It forms a strong attachment to its owners, and can be protective of them and their possessions. It is easy to groom and maintain, requiring little more than brushing during the shedding period. The most common health problems are deafness and progressive blindness (both hereditary conditions) and accidental injury. Thomas Simpson Hall, pastoralist and son of pioneer Hawkesbury region colonist George Hall, developed an Australian working dog for cattle farming during the mid 1800s. Robert Kaleski, who wrote the first standard for the cattle dog (later, the Australian cattle dog), called Hall's dogs \"Halls Heelers\". Thomas Hall imported dogs from the United Kingdom, in particular blue-speckled Highland Collies, and crossed them with selected dingoes to create the breed. The Halls Heelers were later developed, in parti"
+  },
+  {
+    "n": 13,
+    "id": "german-shepherd",
+    "answer": "German Shepherd",
+    "title": "German Shepherd",
+    "url": "https://en.wikipedia.org/wiki/German_Shepherd",
+    "extract": "The German Shepherd, also known in Britain as an Alsatian, is a German breed of working dog of medium to large size. It is characterized by its intelligent and obedient nature. It was developed in Germany from 1899 by Max von Stephanitz, using various traditional German herding dogs, and gained international recognition after the end of the First World War. It was bred as a herding dog, for herding sheep, but has since been used in many other types of work, including disability assistance, search-and-rescue, police work, and warfare. It is commonly kept as a companion dog, and is among the most frequently registered breeds world-wide."
+  },
+  {
+    "n": 14,
+    "id": "shih-tzu",
+    "answer": "Shih Tzu",
+    "title": "Shih Tzu",
+    "url": "https://en.wikipedia.org/wiki/Shih_Tzu",
+    "extract": "The Shih Tzu (UK: , US: ) is a toy dog or pet dog breed originating from Tibet and believed to be bred from the Pekingese and the Lhasa Apso. "
+  },
+  {
+    "n": 15,
+    "id": "dalmatian",
+    "answer": "Dalmatian",
+    "title": "Dalmatian dog",
+    "url": "https://en.wikipedia.org/wiki/Dalmatian_dog",
+    "extract": "The Dalmatian is a breed of dog with a white coat marked with dark-coloured spots. Originally bred as a hunting dog, it was also used as a carriage dog by firefighters in the days of horse-drawn firehouse carriages. The origins of this breed can be traced to Croatia and the historical region of Dalmatia. It is thought that early ancestors of the breed were certain breeds of pointers and a spotted Great Dane. The modern breed has become a popular companion dog commonly entered by Dalmatian enthusiasts into kennel club competitions. "
+  },
+  {
+    "n": 16,
+    "id": "boxer",
+    "answer": "Boxer",
+    "title": "Boxer (dog breed)",
+    "url": "https://en.wikipedia.org/wiki/Boxer_(dog_breed)",
+    "extract": "The Boxer is a medium to large, short-haired dog breed of mastiff-type, developed in Germany. The coat is smooth and tight-fitting; colors are fawn or brindled, with or without white markings. Boxers are brachycephalic (they have broad, short skulls), have a square muzzle, mandibular prognathism (an underbite), very strong jaws, and a powerful bite ideal for hanging on to large prey. The Boxer was bred from the Old English Bulldog and the now extinct Bullenbeisser, which became extinct by crossbreeding rather than by a decadence of the breed. The Boxer is a member of both The Kennel Club and American Kennel Club (AKC) Working Group. The first Boxer club was founded in 1895, with Boxers being first exhibited in a dog show for St. Bernards in Munich the next year. Based on 2013 AKC statistics, Boxers held steady as the seventh-most popular breed of dog in the United States for the fourth consecutive year. According to the AKC's website, though, the boxer is now the 11th-most popular dog breed in the United States. "
+  },
+  {
+    "n": 17,
+    "id": "flat-coated-retriever",
+    "answer": "Flat-coated Retriever",
+    "title": "Flat-coated Retriever",
+    "url": "https://en.wikipedia.org/wiki/Flat-coated_Retriever",
+    "extract": "The Flat-coated Retriever is a gun dog breed originating from England. It was developed as a retriever both on land and in the water."
+  },
+  {
+    "n": 18,
+    "id": "italian-greyhound",
+    "answer": "Italian Greyhound",
+    "title": "Italian Greyhound",
+    "url": "https://en.wikipedia.org/wiki/Italian_Greyhound",
+    "extract": "The Italian Greyhound or Piccolo Levriero Italiano is an Italian breed of small sighthound. It was bred to hunt hare and rabbit, but is kept mostly as a companion dog. The English-language name used for it by the Fédération Cynologique Internationale is Italian Sighthound. "
+  },
+  {
+    "n": 19,
+    "id": "west-highland-white-terrier",
+    "answer": "West Highland White Terrier",
+    "title": "West Highland White Terrier",
+    "url": "https://en.wikipedia.org/wiki/West_Highland_White_Terrier",
+    "extract": "The West Highland White Terrier (commonly shortened to Westie) is a Scottish dog breed with a distinctive white harsh coat and somewhat soft white undercoat. It is a medium-sized terrier but has longer legs than other Scottish terriers. It has a white double coat of fur which fills out its face, giving it a rounded appearance. The Westie is intelligent and quick to learn. It is social and can be good with children, but rarely tolerates rough handling and sometimes prefers solitude. Having been bred to hunt small rodents on farms, it is an energetic and boisterous breed with a high prey drive and thus needs regular exercise of around one hour per day. The modern breed is descended from a number of pre-20th century breeding programmes of white terriers in Scotland. Edward Donald Malcolm, 16th Laird of Poltalloch, is credited with the creation of the modern breed from his Poltalloch Terrier, but did not want to be known as such. The Westie is a cousin of the Cairn Terrier and is related to other breeds such as the Roseneath Terrier (bred by George Campbell, 8th Duke of Argyll) and Pittenweem Terrier (bred by Americ Edwin Flaxman). The Westie was given its modern name for the first time in 1908, with recognition by major kennel clubs occurring around the same time. The breed remains very popular in the United Kingdom, with multiple wins at Crufts, and has been in the top third of all breeds in the United States since the 1960s. Several breed-specific and non-specific health probl"
+  },
+  {
+    "n": 20,
+    "id": "pembroke-welsh-corgi",
+    "answer": "Pembroke Welsh Corgi",
+    "title": "Pembroke Welsh Corgi",
+    "url": "https://en.wikipedia.org/wiki/Pembroke_Welsh_Corgi",
+    "extract": "The Pembroke Welsh Corgi (; Welsh for \"dwarf dog\") is a cattle herding dog breed that originated in Pembrokeshire, Wales. The name Corgi is of Welsh origin, and is a compound of the words cor and ci (mutated to gi), meaning \"dwarf\" and \"dog\", respectively. It is one of two breeds known as a Welsh Corgi, the other being the Cardigan Welsh Corgi. Pembroke Welsh Corgis are descended from the Spitz family of dog.  Pembroke Welsh Corgis are famous as the preferred breed of Queen Elizabeth II, who owned more than 30 Royal corgis during her reign. Although these dogs have been favoured by British royalty for more than seventy years, among the British public they have recently fallen into decline in terms of popularity and demand. However, they remain very popular in the United States. Cities such as New York, Boston, Los Angeles, and San Francisco hold annual \"Corgi Meetups\" in which hundreds of dogs and their owners congregate to spend the day. The Pembroke Welsh Corgi has been ranked 11th in Stanley Coren's The Intelligence of Dogs, which states that the breed is considered an excellent working dog. Pembroke Welsh Corgis were ranked 11th most popular breed of dog in 2020 according to the American Kennel Club."
+  },
+  {
+    "n": 21,
+    "id": "portuguese-water-dog",
+    "answer": "Portuguese Water Dog",
+    "title": "Portuguese Water Dog",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_Water_Dog",
+    "extract": "The Portuguese Water Dog (PWD; Portuguese: cão de água IPA: [ˈkɐ̃w dɨ ˈaɣwɐ]), also known as the Algarvian Water Dog (cão de água algarvio), or Portuguese Fishing Dog (cão pescador português), is a breed of dog that originated from the Algarve region of Portugal. From there the breed expanded to all around Portugal's coast, where they were taught to herd fish into fishermen's nets, retrieve lost tackle or broken nets, and act as couriers from ship to ship, or ship to shore. Portuguese Water Dogs rode in fishing trawlers as they worked their way from the Atlantic waters of Portugal to the waters off the coast of Iceland fishing for cod. The Portuguese Water Dog is a fairly rare breed; only 36 Portuguese Water Dogs were entered for Great Britain's Crufts competition in 2013. Though some breeders claim they are a hypoallergenic dog breed, there is no scientific evidence to support the claim that hypoallergenic dog breeds exist. Their non-shedding qualities have made them more popular in recent years. The Portuguese Water Dog was the chosen breed of US President Barack Obama, who had two of them, Bo and Sunny. The Obama family chose Sunny for the breed's comparatively hypoallergenic nature, while Bo was given to them by Senator Ted Kennedy."
+  },
+  {
+    "n": 22,
+    "id": "chinese-crested-dog",
+    "answer": "Chinese Crested Dog",
+    "title": "Chinese Crested Dog",
+    "url": "https://en.wikipedia.org/wiki/Chinese_Crested_Dog",
+    "extract": "The Chinese Crested Dog is a hairless breed of dog. Like most hairless dog breeds, the Chinese Crested Dog comes in two varieties, without hair and with hair, which can be born in the same litter: the hairless and the powderpuff."
+  },
+  {
+    "n": 23,
+    "id": "tibetan-terrier",
+    "answer": "Tibetan Terrier",
+    "title": "Tibetan Terrier",
+    "url": "https://en.wikipedia.org/wiki/Tibetan_Terrier",
+    "extract": "The Tibetan Terrier is a medium-sized breed of dog that originated in Tibet. Despite its name, it is not a member of the terrier group. The breed was given its English name by European travelers due to its resemblance to known terrier breeds. The Tibetan name for the breed, Tsang Apso, roughly translates to \"shaggy or bearded (\"apso\") dog, from the province of Tsang\". Some old travelers' accounts refer to the dog as Dokhi Apso or \"outdoor\" Apso, indicating a shaggy or bearded working dog which lives outdoors."
+  },
+  {
+    "n": 24,
+    "id": "pointer",
+    "answer": "Pointer",
+    "title": "Pointer (dog breed)",
+    "url": "https://en.wikipedia.org/wiki/Pointer_(dog_breed)",
+    "extract": "The Pointer, sometimes called the English Pointer, is a medium-sized breed of pointing dog developed in England. Pointers are used to find game for hunters, and are considered by gundog enthusiasts to be one of the finest breeds of its type; however, unlike most other hunting breeds, its purpose is to point, not retrieve game. The popular belief is that the Pointer descends from the Old Spanish Pointer that was brought to England from Spain with returning soldiers at the beginning of the 18th century. Once in England, they were crossed with local dog breeds to improve the breed's hunting abilities."
+  },
+  {
+    "n": 25,
+    "id": "english-mastiff",
+    "answer": "English Mastiff",
+    "title": "English Mastiff",
+    "url": "https://en.wikipedia.org/wiki/English_Mastiff",
+    "extract": "The English Mastiff, or simply the Mastiff, is a British breed of very large dog of mastiff type. It is likely descended from the ancient Alaunt and Pugnax Britanniae, with a significant input from the Alpine Mastiff in the 19th century. Distinguished by its enormous size, massive head, short coat in a limited range of colours, and always displaying a black mask, the Mastiff is noted for its gentle and loving nature. The lineage of modern dogs can be traced back to the early 19th century, but the modern type was stabilised in the 1880s and refined since. Following a period of sharp decline, the Mastiff has increased its worldwide popularity, although it continues to be classed as a vulnerable breed in its country of origin, with only 104 registered births recorded in the UK in 2020. Throughout its history the Mastiff has contributed to the development of a number of dog breeds, some generally known as mastiff-type dogs or, confusingly, just as \"mastiffs\". It is the largest living canine, outweighing the wolf by up to 50 kg (110 lbs) on average."
+  },
+  {
+    "n": 26,
+    "id": "english-cocker-spaniel",
+    "answer": "English Cocker Spaniel",
+    "title": "English Cocker Spaniel",
+    "url": "https://en.wikipedia.org/wiki/English_Cocker_Spaniel",
+    "extract": "The English Cocker Spaniel is a breed of gun dog. It is noteworthy for producing one of the most varied numbers of pups in a litter among all dog breeds. The English Cocker Spaniel is an active, good-natured, sporting dog standing well up at the withers and compactly built. There are \"field\" or \"working\" cockers and \"house\" cockers. It is one of several varieties of spaniel and is the foundation of its American cousin, the American Cocker Spaniel. The English Cocker is closer to the working-dog form of the Field Spaniel and the English Springer Spaniel. English Cocker Spaniels are also known as the \"Merry Spaniel\" due to their constantly wagging tails. Outside the US, the breed is usually known simply as the Cocker Spaniel, as is the American Cocker Spaniel within the US. The OED states that the word cocker is derived from the fact the breed was used to flush woodcocks. "
+  },
+  {
+    "n": 27,
+    "id": "boston-terrier",
+    "answer": "Boston Terrier",
+    "title": "Boston Terrier",
+    "url": "https://en.wikipedia.org/wiki/Boston_Terrier",
+    "extract": "The Boston Terrier is a breed of dog originating in the United States of America. It was accepted in 1893 by the American Kennel Club as a non-sporting breed. The dogs are small and compact, with a short tail and erect ears. The Boston Terrier ranked as the 23rd-most registered breed with the American Kennel Club in 2024."
+  },
+  {
+    "n": 28,
+    "id": "rough-collie",
+    "answer": "Rough Collie",
+    "title": "Rough Collie",
+    "url": "https://en.wikipedia.org/wiki/Rough_Collie",
+    "extract": "The Rough Collie or Long-Haired Collie is a British breed of long-coated herding dog of medium to large size. It is identical to the Smooth Collie in all respects but the length of the coat. Dogs of both breeds were bred for herding sheep in Scotland. In the twenty-first century the Rough Collie is commonly kept as a companion dog, or may be bred for showing. The recognised coat colours are sable or merle in various shades, tri-coloured or colour-headed white. The Rough Collie is similar in appearance to the smaller Shetland Sheepdog, but a genetic link between the two breeds is not established."
+  },
+  {
+    "n": 29,
+    "id": "american-bulldog",
+    "answer": "American Bulldog",
+    "title": "American Bulldog",
+    "url": "https://en.wikipedia.org/wiki/American_Bulldog",
+    "extract": "The American Bulldog is a large, muscular breed of mastiff-type dog. Their ancestors were brought to the British North American colonies where they worked on small farms and ranches. "
+  },
+  {
+    "n": 30,
+    "id": "dogue-de-bordeaux",
+    "answer": "Dogue de Bordeaux",
+    "title": "Dogue de Bordeaux",
+    "url": "https://en.wikipedia.org/wiki/Dogue_de_Bordeaux",
+    "extract": "The Dogue de Bordeaux, also known as the Bordeaux Mastiff, French Mastiff or Bordeauxdog, is a large French mastiff breed. A typical brachycephalic mastiff breed, the Bordeaux is a very powerful dog, with a very muscular body."
+  },
+  {
+    "n": 31,
+    "id": "eurasier",
+    "answer": "Eurasier",
+    "title": "Eurasier",
+    "url": "https://en.wikipedia.org/wiki/Eurasier",
+    "extract": "The Eurasier, or Eurasian, is a spitz type breed of dog that originated in Germany through cross-breeding between popular European and Asian Spitz. It is widely known as a wonderful companion that maintains its own personality, has a dignified reserve with strangers, has a strong bond to its family, and is relatively easy to train."
+  },
+  {
+    "n": 32,
+    "id": "finnish-lapphund",
+    "answer": "Finnish Lapphund",
+    "title": "Finnish Lapphund",
+    "url": "https://en.wikipedia.org/wiki/Finnish_Lapphund",
+    "extract": "The Finnish Lapphund (or Finnish Lapponian Dog) (Finnish: Suomenlapinkoira [ˈsuo̯menˌlɑpinˌkoi̯rɑ]) is a hardy, easy-going, medium-size breed of Spitz type. Traditionally it has been used for herding reindeer. Although it is one of the most popular dog breeds in its native country, Finland, it is not very numerous outside of the Nordic countries."
+  },
+  {
+    "n": 33,
+    "id": "dandie-dinmont-terrier",
+    "answer": "Dandie Dinmont Terrier",
+    "title": "Dandie Dinmont Terrier",
+    "url": "https://en.wikipedia.org/wiki/Dandie_Dinmont_Terrier",
+    "extract": "A Dandie Dinmont Terrier is a small Scottish dog breed in the terrier family. The breed has a very long body, short legs, and a distinctive topknot of hair on the head. They are friendly but tough, and are suitable for interaction with older children. There are breed-specific health concerns: they can be affected by spinal problems due to their elongated body, and the breed is affected by canine cancer at a higher than average rate. The breed is named after a fictional character in Sir Walter Scott's novel, Guy Mannering. This character, Dandie Dinmont, is thought to be partly based on James Davidson, who is credited as the originator of the modern breed. Davidson's dogs descended from earlier terrier-owning families, including the Allans of Holystone, Northumberland. There are three breed clubs in the UK supporting the breed, although it is registered as a Vulnerable Native Breed by the Kennel Club due to its low number of puppy registrations per year."
+  },
+  {
+    "n": 34,
+    "id": "greater-swiss-mountain-dog",
+    "answer": "Greater Swiss Mountain Dog",
+    "title": "Greater Swiss Mountain Dog",
+    "url": "https://en.wikipedia.org/wiki/Greater_Swiss_Mountain_Dog",
+    "extract": "The Greater Swiss Mountain Dog (German: Grosser Schweizer Sennenhund or French: Grand Bouvier Suisse) is a dog breed which was developed in the Swiss Alps. The name Sennenhund refers to people called Senn or Senner, dairymen and herders in the Swiss Alps. Greater Swiss Mountain Dogs are almost certainly the result of indigenous dogs mating with large mastiff-type dogs brought to Switzerland by foreign settlers. It was assumed to have almost died out by the late 19th century, since its work was being done by other breeds or machines, but was rediscovered in the early 1900s. Its breed standard calls for a black, white, and rust colored coat. Among the four Sennenhunde, or Swiss mountain dogs, this breed is considered the oldest, and is also the largest. "
+  },
+  {
+    "n": 35,
+    "id": "bearded-collie",
+    "answer": "Bearded Collie",
+    "title": "Bearded Collie",
+    "url": "https://en.wikipedia.org/wiki/Bearded_Collie",
+    "extract": "The Bearded Collie, also called Beardie, Highland Collie, or Hairy Mountain Dog is a British breed of herding dog of the collie type originating in Scotland. It was formerly used primarily by Scottish shepherds, but now commonly kept as a family companion. Weights are usually in the range 18–27 kg (40–60 lb), while height at the withers varies from about 51 to 56 cm (20 to 22 in)."
+  },
+  {
+    "n": 36,
+    "id": "black-russian-terrier",
+    "answer": "Black Russian Terrier",
+    "title": "Black Russian Terrier",
+    "url": "https://en.wikipedia.org/wiki/Black_Russian_Terrier",
+    "extract": "The Black Russian Terrier (Russian: Русский чёрный терьер), also known as the Chornyi Terrier (chornyi being Russian for black), is a breed of dog from the USSR. It was originally bred in the Red Star (Krasnaya Zvezda) Kennel during the late 1940s and the early 1950s for use as a military/working dog. The Black Russian Terrier is a breed recognized by the FCI (September 1983), AKC (July 2004), CKC, KC, ANKC, NZKC and other cynological organizations. The contemporary Black Russian Terrier is a working dog, guarding dog, sporting and companion dog. Despite its name, the Black Russian Terrier is not a true terrier: it is believed that about seventeen breeds were used in its development, including the Airedale Terrier, the Giant Schnauzer, the Rottweiler, the Newfoundland, the Caucasian Shepherd Dog, the South Russian Shepherd Dog and other breeds. "
+  },
+  {
+    "n": 37,
+    "id": "lakeland-terrier",
+    "answer": "Lakeland Terrier",
+    "title": "Lakeland Terrier",
+    "url": "https://en.wikipedia.org/wiki/Lakeland_Terrier",
+    "extract": "The Lakeland Terrier is a dog breed, which takes its name from its place of origin, the Lake District  in England. The dog is a small to mid-size member of the Terrier family. While independent in personality, it interacts well with owners and all family members. In the United Kingdom, the Lakeland Terrier is considered a vulnerable dog breed at risk of going extinct through low levels of breeding, according to The Kennel Club. In the United States, the Lakeland Terrier ranked 156 out of 202 breeds by number of American Kennel Club puppy registrations in 2024."
+  },
+  {
+    "n": 38,
+    "id": "ibizan-hound",
+    "answer": "Ibizan Hound",
+    "title": "Ibizan Hound",
+    "url": "https://en.wikipedia.org/wiki/Ibizan_Hound",
+    "extract": "The Ibizan Hound (Spanish: podenco ibicenco, Catalan: ca eivissenc) is a lean, agile dog of the hound family. There are two hair types of the breed: smooth and wire. The more commonly seen type is the smooth. "
+  },
+  {
+    "n": 39,
+    "id": "norfolk-terrier",
+    "answer": "Norfolk Terrier",
+    "title": "Norfolk Terrier",
+    "url": "https://en.wikipedia.org/wiki/Norfolk_Terrier",
+    "extract": "The Norfolk Terrier is a British breed of dog. Prior to gaining recognition as an independent breed in 1964, it was a variety of the Norwich Terrier, distinguished from the \"prick eared\" Norwich by its \"drop ears\" (or folded ears). Together, the Norfolk and Norwich Terriers are the smallest of the working terriers."
+  },
+  {
+    "n": 40,
+    "id": "norwegian-lundehund",
+    "answer": "Norwegian Lundehund",
+    "title": "Norwegian Lundehund",
+    "url": "https://en.wikipedia.org/wiki/Norwegian_Lundehund",
+    "extract": "The Norwegian Lundehund (Norwegian: Norsk lundehund) is a small dog breed of the Spitz type that originates from Norway. Its name is a compound noun composed of the elements lunde, meaning 'puffin', and hund, meaning 'dog'. The breed was originally developed for the hunting of puffins and their eggs on inaccessible nesting places in caves and on cliffs.  The breed was at the brink of extinction in the 1960s and preservation efforts have since been underway."
+  },
+  {
+    "n": 41,
+    "id": "norwegian-elkhound",
+    "answer": "Norwegian Elkhound",
+    "title": "Norwegian Elkhound",
+    "url": "https://en.wikipedia.org/wiki/Norwegian_Elkhound",
+    "extract": "The Norwegian Elkhound is one of the Northern Spitz-type breeds of dog and is the National Dog of Norway. The Elkhound has served as a hunter, guardian, herder, and defender. It is known for its courage in tracking and hunting elk and other large game, such as bears or wolves. The Norwegian Elkhound was first presented at a dog exhibition in Norway in 1877. The Norwegian name of the breed is Norsk elghund grå. The breed's object in the hunt is to independently track down and hold the elk at bay—jumping in and out toward the elk, distracting its attention, while signaling to the hunters by barking very loudly—until the hunter who follows the sound can arrive to shoot it. The dog will only bark while the elk is stationary, but it can also slowly drive the elk towards shooters lying in wait. The Norwegian Elkhound is also used on a leash. In this mode of hunting, the dog leads the hunter in the direction of the elk while keeping quiet. "
+  },
+  {
+    "n": 42,
+    "id": "basset-fauve-de-bretagne",
+    "answer": "Basset Fauve de Bretagne",
+    "title": "Basset Fauve de Bretagne",
+    "url": "https://en.wikipedia.org/wiki/Basset_Fauve_de_Bretagne",
+    "extract": "The Basset Fauve de Bretagne is a short-legged hunting breed of dog of the scent hound type, originally from Brittany, a historical duchy of France."
+  },
+  {
+    "n": 43,
+    "id": "berger-picard",
+    "answer": "Berger Picard",
+    "title": "Berger Picard",
+    "url": "https://en.wikipedia.org/wiki/Berger_Picard",
+    "extract": "The Berger Picard ( bair-ZHAY pih-KAR, French: [bɛʁʒe pikaʁ]) or Picardy Shepherd, is a French herding dog originating in Picardy. These dogs nearly became extinct after both World War I and World War II and remains a rare breed."
+  },
+  {
+    "n": 44,
+    "id": "thai-ridgeback",
+    "answer": "Thai Ridgeback",
+    "title": "Thai Ridgeback",
+    "url": "https://en.wikipedia.org/wiki/Thai_Ridgeback",
+    "extract": "The Thai Ridgeback (Thai: ไทยหลังอาน, RTGS: Thai lang-an) is a dog breed from Thailand."
+  },
+  {
+    "n": 45,
+    "id": "kerry-blue-terrier",
+    "answer": "Kerry Blue Terrier",
+    "title": "Kerry Blue Terrier",
+    "url": "https://en.wikipedia.org/wiki/Kerry_Blue_Terrier",
+    "extract": "The Kerry Blue Terrier or Irish Blue Terrier (Irish: An Brocaire Gorm) is an Irish breed of dog of terrier type. It was originally bred to control vermin including rats, rabbits, badgers, ferrets, foxes, otters, hares, deer and wolves, but later became a general working dog used for a variety of jobs including herding cattle and sheep. A Kerry Blue won \"Best In Show\" at Crufts in 2000. In the twenty-first century it is an endangered breed."
+  },
+  {
+    "n": 46,
+    "id": "icelandic-sheepdog",
+    "answer": "Icelandic Sheepdog",
+    "title": "Icelandic Sheepdog",
+    "url": "https://en.wikipedia.org/wiki/Icelandic_Sheepdog",
+    "extract": "The Icelandic Sheepdog (Icelandic: Íslenskur fjárhundur, pronounced [ˈistlɛnskʏr ˈfjaurˌhʏntʏr̥]), is an Icelandic breed of dog of Nordic Spitz type. It derives from dogs brought to Iceland by Viking settlers in the ninth century; it is both similar and closely related to the Buhund of Norway and the Vallhund and Norrbottenpets of Sweden, which derive from the same ancestral stock. It is the only dog breed indigenous to Iceland. Its traditional uses include herding of both sheep and horses."
+  },
+  {
+    "n": 47,
+    "id": "japanese-chin",
+    "answer": "Japanese Chin",
+    "title": "Japanese Chin",
+    "url": "https://en.wikipedia.org/wiki/Japanese_Chin",
+    "extract": "The Japanese Chin (Japanese: 狆, chin), also known as the Japanese Spaniel, is a toy dog breed from Japan, being both a lap dog and a companion dog, with a distinctive heritage."
+  },
+  {
+    "n": 48,
+    "id": "american-water-spaniel",
+    "answer": "American Water Spaniel",
+    "title": "American Water Spaniel",
+    "url": "https://en.wikipedia.org/wiki/American_Water_Spaniel",
+    "extract": "The American Water Spaniel (often abbreviated to AWS) is a breed of spaniel which originated in the United States. It was developed in the state of Wisconsin during the 19th century from a number of other breeds, including the Irish and English Water Spaniels. The breed was saved by Dr. Fred J. Pfeifer, who set up the breed club and standard, and whose work led to recognition for the breed by the United Kennel Club, and later, the American Kennel Club. While they are the state dog of Wisconsin, they remain a rare breed. They are medium-sized dogs, and have a double layered coat, which comes in a variety of brown related shades. A versatile hunting dog, they are also suitable for apartment life due to work by breeders to develop a breed with an even temperament. The AWS may have been involved in the development of the Boykin Spaniel."
+  },
+  {
+    "n": 49,
+    "id": "azawakh",
+    "answer": "Azawakh",
+    "title": "Azawakh",
+    "url": "https://en.wikipedia.org/wiki/Azawakh",
+    "extract": "The Azawakh is a breed of dog from West Africa. With ancient origins, it is raised throughout the Sahelian zone of Mali, Niger, and Burkina Faso.  This region includes the Azawagh Valley for which the breed is named. While commonly associated with the nomadic Tuareg people, the dogs are also bred and owned by other ethnic groups, such as the Peulh, Bella, and Hausa. The Azawakh is more related to the Sloughi than it is to the Saluki."
+  },
+  {
+    "n": 50,
+    "id": "hokkaido",
+    "answer": "Hokkaido",
+    "title": "Hokkaido (dog breed)",
+    "url": "https://en.wikipedia.org/wiki/Hokkaido_(dog_breed)",
+    "extract": "The Hokkaido (北海道犬, Hokkaidō Inu, Hokkaidō-ken; Japanese pronunciation: [hok.kai.doꜜː i.nɯ]) is a breed of dog originating from Japan. Other names for the breed include Ainu-ken, Seta, Ainu dog, and (in Japan) its name is sometimes shortened to Dō-ken (道犬). The Hokkaido is native to the prefecture of the same name in Japan. "
+  }
+]

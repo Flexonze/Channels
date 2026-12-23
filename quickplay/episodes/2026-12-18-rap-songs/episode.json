@@ -1,0 +1,938 @@
+{
+  "id": "2026-12-18-rap-songs",
+  "date": "2026-12-18",
+  "format": "rap-songs",
+  "title": {
+    "lead": "guess the rap",
+    "highlight": "song"
+  },
+  "noun": "songs",
+  "prompt": [
+    "what",
+    "song*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 8
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 6
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "black-and-yellow",
+      "answer": "Black and Yellow",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/black-and-yellow.mp3",
+        "start": 10.5,
+        "seconds": 6,
+        "artist": "Wiz Khalifa",
+        "art": "ep/audio/black-and-yellow.jpg",
+        "checked": true
+      },
+      "byline": "Wiz Khalifa",
+      "fact": "The song is about Pittsburgh, but the lyrics never mention the city by name.",
+      "factSource": "https://en.wikipedia.org/wiki/Black_and_Yellow"
+    },
+    {
+      "id": "99-problems",
+      "answer": "99 Problems",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/99-problems.mp3",
+        "start": 17.5,
+        "seconds": 6,
+        "artist": "JAY-Z",
+        "art": "ep/audio/99-problems.jpg",
+        "checked": true
+      },
+      "byline": "JAY-Z"
+    },
+    {
+      "id": "thrift-shop",
+      "answer": "Thrift Shop",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/thrift-shop.mp3",
+        "start": 19.5,
+        "seconds": 6,
+        "artist": "Macklemore & Ryan Lewis",
+        "art": "ep/audio/thrift-shop.jpg",
+        "checked": true
+      },
+      "byline": "Macklemore & Ryan Lewis"
+    },
+    {
+      "id": "hotline-bling",
+      "answer": "Hotline Bling",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hotline-bling.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Drake",
+        "art": "ep/audio/hotline-bling.jpg",
+        "checked": true
+      },
+      "byline": "Drake"
+    },
+    {
+      "id": "fight-the-power",
+      "answer": "Fight the Power",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/fight-the-power.mp3",
+        "start": 1.5,
+        "seconds": 6,
+        "artist": "Public Enemy",
+        "art": "ep/audio/fight-the-power.jpg",
+        "checked": true
+      },
+      "byline": "Public Enemy"
+    },
+    {
+      "id": "ice-ice-baby",
+      "answer": "Ice Ice Baby",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/ice-ice-baby.mp3",
+        "start": 20.5,
+        "seconds": 6,
+        "artist": "Vanilla Ice",
+        "art": "ep/audio/ice-ice-baby.jpg",
+        "checked": true
+      },
+      "byline": "Vanilla Ice",
+      "fact": "It was the first hip-hop single to top the Billboard Hot 100.",
+      "factSource": "https://en.wikipedia.org/wiki/Ice_Ice_Baby"
+    },
+    {
+      "id": "get-low",
+      "answer": "Get Low",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/get-low.mp3",
+        "start": 10.2,
+        "seconds": 6,
+        "artist": "Lil Jon & The East Side Boyz",
+        "art": "ep/audio/get-low.jpg",
+        "checked": true
+      },
+      "byline": "Lil Jon & The East Side Boyz"
+    },
+    {
+      "id": "not-like-us",
+      "answer": "Not Like Us",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/not-like-us.mp3",
+        "start": 2.5,
+        "seconds": 6,
+        "artist": "Kendrick Lamar",
+        "art": "ep/audio/not-like-us.jpg",
+        "checked": true
+      },
+      "byline": "Kendrick Lamar"
+    },
+    {
+      "id": "big-pimpin",
+      "answer": "Big Pimpin'",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/big-pimpin.mp3",
+        "start": 13.9,
+        "seconds": 6,
+        "artist": "JAY-Z",
+        "art": "ep/audio/big-pimpin.jpg",
+        "checked": true
+      },
+      "byline": "JAY-Z"
+    },
+    {
+      "id": "ms-jackson",
+      "answer": "Ms. Jackson",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/ms-jackson.mp3",
+        "start": 10.5,
+        "seconds": 6,
+        "artist": "Outkast",
+        "art": "ep/audio/ms-jackson.jpg",
+        "checked": true
+      },
+      "byline": "Outkast",
+      "fact": "Its music video features animals nodding along to the song.",
+      "factSource": "https://en.wikipedia.org/wiki/Ms._Jackson"
+    },
+    {
+      "id": "it-was-a-good-day",
+      "answer": "It Was a Good Day",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/it-was-a-good-day.mp3",
+        "start": 5.1,
+        "seconds": 6,
+        "artist": "Ice Cube",
+        "art": "ep/audio/it-was-a-good-day.jpg",
+        "checked": true
+      },
+      "byline": "Ice Cube"
+    },
+    {
+      "id": "low",
+      "answer": "Low",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/low.mp3",
+        "start": 1.5,
+        "seconds": 6,
+        "artist": "Flo Rida",
+        "art": "ep/audio/low.jpg",
+        "checked": true
+      },
+      "byline": "Flo Rida"
+    },
+    {
+      "id": "drop-it-like-it-s-hot",
+      "answer": "Drop It Like It's Hot",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/drop-it-like-it-s-hot.mp3",
+        "start": 15.5,
+        "seconds": 6,
+        "artist": "Snoop Dogg",
+        "art": "ep/audio/drop-it-like-it-s-hot.jpg",
+        "checked": true
+      },
+      "byline": "Snoop Dogg"
+    },
+    {
+      "id": "california-love",
+      "answer": "California Love",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/california-love.mp3",
+        "start": 17.5,
+        "seconds": 6,
+        "artist": "2Pac",
+        "art": "ep/audio/california-love.jpg",
+        "checked": true
+      },
+      "byline": "2Pac"
+    },
+    {
+      "id": "old-town-road",
+      "answer": "Old Town Road",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/old-town-road.mp3",
+        "start": 10.5,
+        "seconds": 6,
+        "artist": "Lil Nas X",
+        "art": "ep/audio/old-town-road.jpg",
+        "checked": true
+      },
+      "byline": "Lil Nas X",
+      "fact": "Lil Nas X bought the beat for $30 and recorded the song in one day.",
+      "factSource": "https://en.wikipedia.org/wiki/Old_Town_Road"
+    },
+    {
+      "id": "get-ur-freak-on",
+      "answer": "Get Ur Freak On",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/get-ur-freak-on.mp3",
+        "start": 21.5,
+        "seconds": 5,
+        "artist": "Missy Elliott",
+        "art": "ep/audio/get-ur-freak-on.jpg",
+        "checked": true
+      },
+      "byline": "Missy Elliott"
+    },
+    {
+      "id": "young-wild-free",
+      "answer": "Young, Wild & Free",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/young-wild-free.mp3",
+        "start": 7,
+        "seconds": 5,
+        "artist": "Snoop Dogg",
+        "art": "ep/audio/young-wild-free.jpg",
+        "checked": true
+      },
+      "byline": "Snoop Dogg"
+    },
+    {
+      "id": "forgot-about-dre",
+      "answer": "Forgot About Dre",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/forgot-about-dre.mp3",
+        "start": 3.5,
+        "seconds": 5,
+        "artist": "Dr. Dre",
+        "art": "ep/audio/forgot-about-dre.jpg",
+        "checked": true
+      },
+      "byline": "Dr. Dre"
+    },
+    {
+      "id": "power",
+      "answer": "Power",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/power.mp3",
+        "start": 2.5,
+        "seconds": 5,
+        "artist": "Kanye West",
+        "art": "ep/audio/power.jpg",
+        "checked": true
+      },
+      "byline": "Kanye West",
+      "fact": "Kanye West said 5,000 man-hours went into making this song.",
+      "factSource": "https://en.wikipedia.org/wiki/Power_(Kanye_West_song)"
+    },
+    {
+      "id": "nothin-on-you",
+      "answer": "Nothin' on You",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/nothin-on-you.mp3",
+        "start": 15.5,
+        "seconds": 5,
+        "artist": "B.o.B",
+        "art": "ep/audio/nothin-on-you.jpg",
+        "checked": true
+      },
+      "byline": "B.o.B"
+    },
+    {
+      "id": "insane-in-the-brain",
+      "answer": "Insane in the Brain",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/insane-in-the-brain.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "Cypress Hill",
+        "art": "ep/audio/insane-in-the-brain.jpg",
+        "checked": true
+      },
+      "byline": "Cypress Hill"
+    },
+    {
+      "id": "gin-and-juice",
+      "answer": "Gin and Juice",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/gin-and-juice.mp3",
+        "start": 3.7,
+        "seconds": 5,
+        "artist": "Snoop Dogg",
+        "art": "ep/audio/gin-and-juice.jpg",
+        "checked": true
+      },
+      "byline": "Snoop Dogg",
+      "fact": "Its music video includes a parody of the 1990 movie Home Alone.",
+      "factSource": "https://en.wikipedia.org/wiki/Gin_and_Juice"
+    },
+    {
+      "id": "bedrock",
+      "answer": "BedRock",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/bedrock.mp3",
+        "start": 17,
+        "seconds": 5,
+        "artist": "Young Money",
+        "art": "ep/audio/bedrock.jpg",
+        "checked": true
+      },
+      "byline": "Young Money"
+    },
+    {
+      "id": "humble",
+      "answer": "Humble",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/humble.mp3",
+        "start": 4.2,
+        "seconds": 5,
+        "artist": "Kendrick Lamar",
+        "art": "ep/audio/humble.jpg",
+        "checked": true
+      },
+      "byline": "Kendrick Lamar"
+    },
+    {
+      "id": "bound-2",
+      "answer": "Bound 2",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/bound-2.mp3",
+        "start": 16.6,
+        "seconds": 5,
+        "artist": "Kanye West",
+        "art": "ep/audio/bound-2.jpg",
+        "checked": true
+      },
+      "byline": "Kanye West"
+    },
+    {
+      "id": "ayo-technology",
+      "answer": "Ayo Technology",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/ayo-technology.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "50 Cent",
+        "art": "ep/audio/ayo-technology.jpg",
+        "checked": true
+      },
+      "byline": "50 Cent"
+    },
+    {
+      "id": "can-t-tell-me-nothing",
+      "answer": "Can't Tell Me Nothing",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/can-t-tell-me-nothing.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Kanye West",
+        "art": "ep/audio/can-t-tell-me-nothing.jpg",
+        "checked": true
+      },
+      "byline": "Kanye West"
+    },
+    {
+      "id": "intergalactic",
+      "answer": "Intergalactic",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/intergalactic.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Beastie Boys",
+        "art": "ep/audio/intergalactic.jpg",
+        "checked": true
+      },
+      "byline": "Beastie Boys"
+    },
+    {
+      "id": "nice-for-what",
+      "answer": "Nice for What",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/nice-for-what.mp3",
+        "start": 3.5,
+        "seconds": 5,
+        "artist": "Drake",
+        "art": "ep/audio/nice-for-what.jpg",
+        "checked": true
+      },
+      "byline": "Drake",
+      "fact": "It samples a Lauryn Hill song that itself samples the Wu-Tang Clan.",
+      "factSource": "https://en.wikipedia.org/wiki/Nice_for_What"
+    },
+    {
+      "id": "good-life",
+      "answer": "Good Life",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/good-life.mp3",
+        "start": 15.7,
+        "seconds": 5,
+        "artist": "Kanye West",
+        "art": "ep/audio/good-life.jpg",
+        "checked": true
+      },
+      "byline": "Kanye West"
+    },
+    {
+      "id": "hip-hop-hooray",
+      "answer": "Hip Hop Hooray",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hip-hop-hooray.mp3",
+        "start": 4.6,
+        "seconds": 4,
+        "artist": "Naughty By Nature",
+        "art": "ep/audio/hip-hop-hooray.jpg",
+        "checked": true
+      },
+      "byline": "Naughty By Nature",
+      "fact": "The Seattle Mariners played it when Ken Griffey Jr. came up to bat.",
+      "factSource": "https://en.wikipedia.org/wiki/Hip_Hop_Hooray"
+    },
+    {
+      "id": "i-m-the-one",
+      "answer": "I'm the One",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-m-the-one.mp3",
+        "start": 17.5,
+        "seconds": 4,
+        "artist": "DJ Khaled",
+        "art": "ep/audio/i-m-the-one.jpg",
+        "checked": true
+      },
+      "byline": "DJ Khaled"
+    },
+    {
+      "id": "savage",
+      "answer": "Savage",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/savage.mp3",
+        "start": 15.7,
+        "seconds": 4,
+        "artist": "Megan Thee Stallion",
+        "art": "ep/audio/savage.jpg",
+        "checked": true
+      },
+      "byline": "Megan Thee Stallion"
+    },
+    {
+      "id": "black-widow",
+      "answer": "Black Widow",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/black-widow.mp3",
+        "start": 3.8,
+        "seconds": 4,
+        "artist": "Iggy Azalea",
+        "art": "ep/audio/black-widow.jpg",
+        "checked": true
+      },
+      "byline": "Iggy Azalea",
+      "fact": "Katy Perry recorded it first, then handed the demo to Iggy Azalea.",
+      "factSource": "https://en.wikipedia.org/wiki/Black_Widow_(Iggy_Azalea_song)"
+    },
+    {
+      "id": "mercy",
+      "answer": "Mercy",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/mercy.mp3",
+        "start": 11.8,
+        "seconds": 4,
+        "artist": "Kanye West",
+        "art": "ep/audio/mercy.jpg",
+        "checked": true
+      },
+      "byline": "Kanye West"
+    },
+    {
+      "id": "started-from-the-bottom",
+      "answer": "Started from the Bottom",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/started-from-the-bottom.mp3",
+        "start": 2.5,
+        "seconds": 4,
+        "artist": "Drake",
+        "art": "ep/audio/started-from-the-bottom.jpg",
+        "checked": true
+      },
+      "byline": "Drake"
+    },
+    {
+      "id": "swagga-like-us",
+      "answer": "Swagga Like Us",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/swagga-like-us.mp3",
+        "start": 22,
+        "seconds": 4,
+        "artist": "T.I.",
+        "art": "ep/audio/swagga-like-us.jpg",
+        "checked": true
+      },
+      "byline": "T.I."
+    },
+    {
+      "id": "dior",
+      "answer": "Dior",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/dior.mp3",
+        "start": 5.6,
+        "seconds": 4,
+        "artist": "Pop Smoke",
+        "art": "ep/audio/dior.jpg",
+        "checked": true
+      },
+      "byline": "Pop Smoke"
+    },
+    {
+      "id": "just-the-two-of-us",
+      "answer": "Just the Two of Us",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/just-the-two-of-us.mp3",
+        "start": 10.5,
+        "seconds": 4,
+        "artist": "Will Smith",
+        "art": "ep/audio/just-the-two-of-us.jpg",
+        "checked": true
+      },
+      "byline": "Will Smith",
+      "fact": "Dr. Evil parodied this song in a 1999 Austin Powers movie.",
+      "factSource": "https://en.wikipedia.org/wiki/Just_the_Two_of_Us_(Will_Smith_song)"
+    },
+    {
+      "id": "don-t-phunk-with-my-heart",
+      "answer": "Don't Phunk with My Heart",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/don-t-phunk-with-my-heart.mp3",
+        "start": 9,
+        "seconds": 4,
+        "artist": "The Black Eyed Peas",
+        "art": "ep/audio/don-t-phunk-with-my-heart.jpg",
+        "checked": true
+      },
+      "byline": "The Black Eyed Peas"
+    },
+    {
+      "id": "way-2-sexy",
+      "answer": "Way 2 Sexy",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/way-2-sexy.mp3",
+        "start": 25,
+        "seconds": 4,
+        "artist": "Drake",
+        "art": "ep/audio/way-2-sexy.jpg",
+        "checked": true
+      },
+      "byline": "Drake",
+      "fact": "It samples Right Said Fred's 1991 song I'm Too Sexy all through the chorus.",
+      "factSource": "https://en.wikipedia.org/wiki/Way_2_Sexy"
+    },
+    {
+      "id": "put-your-hands-where-my-eyes-could-see",
+      "answer": "Put Your Hands Where My Eyes Could See",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/put-your-hands-where-my-eyes-could-see.mp3",
+        "start": 9.5,
+        "seconds": 4,
+        "artist": "Busta Rhymes",
+        "art": "ep/audio/put-your-hands-where-my-eyes-could-see.jpg",
+        "checked": true
+      },
+      "byline": "Busta Rhymes"
+    },
+    {
+      "id": "overnight-celebrity",
+      "answer": "Overnight Celebrity",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/overnight-celebrity.mp3",
+        "start": 10,
+        "seconds": 3,
+        "artist": "Twista",
+        "art": "ep/audio/overnight-celebrity.jpg",
+        "checked": true
+      },
+      "byline": "Twista"
+    },
+    {
+      "id": "we-fly-high",
+      "answer": "We Fly High",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/we-fly-high.mp3",
+        "start": 1,
+        "seconds": 3,
+        "artist": "Jim Jones",
+        "art": "ep/audio/we-fly-high.jpg",
+        "checked": true
+      },
+      "byline": "Jim Jones"
+    },
+    {
+      "id": "superstar",
+      "answer": "Superstar",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/superstar.mp3",
+        "start": 23,
+        "seconds": 3,
+        "artist": "Lupe Fiasco",
+        "art": "ep/audio/superstar.jpg",
+        "checked": true
+      },
+      "byline": "Lupe Fiasco"
+    },
+    {
+      "id": "hot-boyz",
+      "answer": "Hot Boyz",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hot-boyz.mp3",
+        "start": 1,
+        "seconds": 3,
+        "artist": "Missy Elliott",
+        "art": "ep/audio/hot-boyz.jpg",
+        "checked": true
+      },
+      "byline": "Missy Elliott"
+    },
+    {
+      "id": "family-ties",
+      "answer": "Family Ties",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/family-ties.mp3",
+        "start": 11,
+        "seconds": 3,
+        "artist": "Baby Keem",
+        "art": "ep/audio/family-ties.jpg",
+        "checked": true
+      },
+      "byline": "Baby Keem",
+      "fact": "Baby Keem and Kendrick Lamar, the two rappers on this song, are cousins.",
+      "factSource": "https://en.wikipedia.org/wiki/Family_Ties_(song)"
+    },
+    {
+      "id": "highest-in-the-room",
+      "answer": "Highest in the Room",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/highest-in-the-room.mp3",
+        "start": 5.5,
+        "seconds": 3,
+        "artist": "Travis Scott",
+        "art": "ep/audio/highest-in-the-room.jpg",
+        "checked": true
+      },
+      "byline": "Travis Scott"
+    },
+    {
+      "id": "what-you-know",
+      "answer": "What You Know",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/what-you-know.mp3",
+        "start": 12.6,
+        "seconds": 3,
+        "artist": "T.I.",
+        "art": "ep/audio/what-you-know.jpg",
+        "checked": true
+      },
+      "byline": "T.I."
+    },
+    {
+      "id": "just-a-lil-bit",
+      "answer": "Just a Lil Bit",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/just-a-lil-bit.mp3",
+        "start": 1.5,
+        "seconds": 3,
+        "artist": "50 Cent",
+        "art": "ep/audio/just-a-lil-bit.jpg",
+        "checked": true
+      },
+      "byline": "50 Cent"
+    }
+  ],
+  "short": {
+    "seconds": 7,
+    "picks": [
+      12,
+      16,
+      24,
+      31,
+      35,
+      49
+    ],
+    "loop": true
+  },
+  "teaser": [
+    18,
+    32,
+    36
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "gold-digger",
+      "hot-in-herre",
+      "luther",
+      "boom-boom-pow",
+      "fancy"
+    ],
+    "medium": [
+      "black-beatles",
+      "mama-said-knock-you-out",
+      "work-it",
+      "nuthin-but-a-g-thang",
+      "big-poppa",
+      "industry-baby"
+    ],
+    "hard": [
+      "how-i-could-just-kill-a-man",
+      "lovers-and-friends",
+      "put-on",
+      "slow-motion"
+    ],
+    "impossible": [
+      "3005",
+      "gimme-some-more",
+      "woo-hah-got-you-all-in-check",
+      "dead-and-gone"
+    ]
+  },
+  "copy": {
+    "titles": [
+      "Guess the Rap Song | 50 Hip-Hop Hits from Easy to Impossible",
+      "Rap Quiz: Name 50 Hip-Hop Songs from a Few Seconds",
+      "Can You Name These 50 Rap Songs? Hip-Hop Music Quiz"
+    ],
+    "title": "Guess the Rap Song | 50 Hip-Hop Hits from Easy to Impossible",
+    "description": "50 rap songs, from Public Enemy and Ice Cube to Missy Elliott, Drake and Kendrick Lamar. Each one plays for just a few seconds, and the clips get shorter as the levels go up, from six seconds on easy to three on impossible.\n\nSome answers come with a quick story about the song. Keep score and see how many you can name.",
+    "tags": [
+      "guess the rap song",
+      "rap quiz",
+      "hip hop quiz",
+      "guess the song",
+      "rap song quiz",
+      "rap songs",
+      "hip hop songs",
+      "music quiz",
+      "song quiz",
+      "name that tune",
+      "guess the song challenge",
+      "90s rap",
+      "2000s rap"
+    ],
+    "short": {
+      "title": "Can you name all 6 of these rap songs? #shorts",
+      "description": "Six rap songs, a few seconds each. All 50 are in the full quiz.\n#rap #hiphop #musicquiz"
+    },
+    "pinnedComment": "How many of the 50 rap songs did you name? Post your score and the one you knew from the first second."
+  },
+  "log": [
+    "2026-12-15T16:09:38.339Z created with 50 questions",
+    "2026-12-15T16:11:23.704Z swap Q12: Let's Get It Started -> Still D.R.E.",
+    "2026-12-15T16:11:27.084Z swap Q14: Anaconda -> California Love",
+    "2026-12-15T16:11:30.616Z swap Q24: Bust a Move -> Humble",
+    "2026-12-15T16:11:34.691Z swap Q28: Wild Wild West -> Intergalactic",
+    "2026-12-15T16:11:38.014Z swap Q32: Party Like a Rockstar -> I'm the One",
+    "2026-12-15T16:11:41.564Z swap Q34: Sucker for Pain -> Black Widow",
+    "2026-12-15T16:12:20.092Z swap Q12: Still D.R.E. -> Low",
+    "2026-12-15T16:17:28.542Z rendered",
+    "2026-12-15T16:17:56.606Z packaged",
+    "2026-12-15T16:18:33.866Z uploaded long: https://youtu.be/bv8CB1XV6p4",
+    "2026-12-15T16:18:41.541Z uploaded short: https://youtube.com/shorts/XRyFA4TjknA",
+    "2026-12-15T16:19:27.482Z uploaded",
+    "2026-12-16T20:51:45.510Z replaced by 2026-12-18-rap-songs-2, uploads off the schedule"
+  ],
+  "music": [
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    }
+  ],
+  "supersededBy": "2026-12-18-rap-songs-2"
+}

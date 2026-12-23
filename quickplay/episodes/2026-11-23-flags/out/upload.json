@@ -1,0 +1,61 @@
+{
+  "id": "2026-11-23-flags",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "8:44",
+    "title": "Guess the Country by Its Flag | 50 Flags from Easy to Impossible",
+    "titleOptions": [
+      "Guess the Country by Its Flag | 50 Flags from Easy to Impossible",
+      "Flag Quiz: Can You Name All 50 Flags?",
+      "How Many of These 50 Flags Do You Know? Easy to Impossible"
+    ],
+    "description": "50 national flags, four levels, a few seconds each. Keep score and see how far you get before the flags stop looking familiar.\n\nEasy starts with flags you would see at any Olympics. Impossible ends with Pacific islands, the Caribbean and a few countries that rarely make the news. Some answers come with a quick fact about the flag.\n\nChapters\n0:00 Level 1: Easy\n2:10 Level 2: Medium\n4:34 Level 3: Hard\n6:42 Level 4: Impossible\n8:15 How did you do?\n\nCredits\nMusic: \"Carefree\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Wallpaper\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nFlag artwork: flag-icons (MIT).",
+    "tags": [
+      "guess the flag",
+      "flag quiz",
+      "flags of the world",
+      "country flags",
+      "guess the country",
+      "geography quiz",
+      "flag challenge",
+      "world flags",
+      "quiz",
+      "trivia",
+      "brain games",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 50 flags did you get? Which one caught you out?"
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:40",
+    "title": "Name these 6 flags in 3 seconds each #shorts",
+    "description": "6 flags, 3 seconds each. All 50 are in the full quiz.\n#flagquiz #geography #shorts\n\nMusic: \"Carefree\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nFlag artwork: flag-icons (MIT).",
+    "tags": [
+      "guess the flag",
+      "flag quiz",
+      "flags of the world",
+      "country flags",
+      "guess the country",
+      "geography quiz",
+      "flag challenge",
+      "world flags",
+      "quiz",
+      "trivia",
+      "brain games",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

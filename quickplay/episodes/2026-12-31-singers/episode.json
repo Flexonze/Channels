@@ -1,0 +1,5891 @@
+{
+  "id": "2026-12-31-singers",
+  "date": "2026-12-31",
+  "format": "singers",
+  "mode": "real-or-fake",
+  "style": "sticker",
+  "handle": "@quickplay-daily",
+  "title": {
+    "lead": "guess the",
+    "highlight": "singer"
+  },
+  "noun": "singers",
+  "prompt": [
+    "which",
+    "singer*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 17,
+      "seconds": 4
+    },
+    {
+      "key": "medium",
+      "count": 17,
+      "seconds": 4
+    },
+    {
+      "key": "hard",
+      "count": 9,
+      "seconds": 5
+    },
+    {
+      "key": "impossible",
+      "count": 5,
+      "seconds": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "frank-sinatra",
+      "answer": "Frank Sinatra",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/frank-sinatra.jpg",
+        "aspect": 0.76
+      },
+      "claim": "Frank Sinatra",
+      "fact": "He retired in 1971, and came back two years later.",
+      "factSource": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+      "line": "Real. Frank Sinatra. He retired in 1971, and that lasted about two years."
+    },
+    {
+      "id": "harry-styles",
+      "answer": "Harry Styles",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/harry-styles.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Raph_PH (CC BY 2.0)",
+      "claim": "Harry Styles",
+      "fact": "Every member of One Direction was first eliminated from The X Factor as a solo act.",
+      "factSource": "https://en.wikipedia.org/wiki/Harry_Styles",
+      "line": "Yep, Harry Styles. All of One Direction got eliminated from The X Factor first, as solo acts."
+    },
+    {
+      "id": "cher",
+      "answer": "Cher",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cher.jpg",
+        "aspect": 0.743
+      },
+      "credit": "Raph_PH (CC BY-SA 4.0)",
+      "claim": "Cher",
+      "fact": "Cher is her full legal name. She has no last name.",
+      "factSource": "https://en.wikipedia.org/wiki/Cher",
+      "line": "That's real. And legally, that's the whole name. Just Cher."
+    },
+    {
+      "id": "selena-gomez",
+      "answer": "Selena Gomez",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/selena-gomez.jpg",
+        "aspect": 0.742
+      },
+      "credit": "Frank Sun (CC BY-SA 4.0)",
+      "claim": "Demi Lovato",
+      "fact": "She began her career as a child actress on Barney & Friends.",
+      "factSource": "https://en.wikipedia.org/wiki/Selena_Gomez",
+      "line": "Nope, that's Selena Gomez. Her first job was on Barney and Friends."
+    },
+    {
+      "id": "lana-del-rey",
+      "answer": "Lana Del Rey",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lana-del-rey.jpg",
+        "aspect": 0.709
+      },
+      "credit": "Raph_PH (CC BY 2.0)",
+      "claim": "Olivia Rodrigo",
+      "line": "Fake. That's Lana Del Rey."
+    },
+    {
+      "id": "britney-spears",
+      "answer": "Britney Spears",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/britney-spears.jpg",
+        "aspect": 0.629
+      },
+      "credit": "Glenn Francis (CC BY-SA 4.0)",
+      "claim": "Jessica Simpson",
+      "fact": "She was in the final two seasons of The All-New Mickey Mouse Club.",
+      "factSource": "https://en.wikipedia.org/wiki/Britney_Spears",
+      "line": "No, that's Britney. And before all of it, she was on The Mickey Mouse Club."
+    },
+    {
+      "id": "michael-jackson",
+      "answer": "Michael Jackson",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/michael-jackson.jpg",
+        "aspect": 0.752
+      },
+      "claim": "Michael Jackson",
+      "fact": "He made his debut at six, as the lead singer of the Jackson 5.",
+      "factSource": "https://en.wikipedia.org/wiki/Michael_Jackson",
+      "line": "Michael Jackson, for real. He was six when he started singing lead for the Jackson 5."
+    },
+    {
+      "id": "dua-lipa",
+      "answer": "Dua Lipa",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dua-lipa.jpg",
+        "aspect": 0.65
+      },
+      "credit": "Harald Krichel (CC BY-SA 4.0)",
+      "claim": "Dua Lipa",
+      "line": "Yep. Dua Lipa."
+    },
+    {
+      "id": "phil-collins",
+      "answer": "Phil Collins",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/phil-collins.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Will Ireland, Courtesy of Concord (CC BY-SA 4.0)",
+      "claim": "Phil Collins",
+      "fact": "Counting Genesis, he had more US top 40 singles in the 1980s than anyone.",
+      "factSource": "https://en.wikipedia.org/wiki/Phil_Collins",
+      "line": "Real. Phil Collins. If you count Genesis, nobody had more US top 40 hits in the 80s."
+    },
+    {
+      "id": "prince",
+      "answer": "Prince",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/prince.png",
+        "aspect": 0.784
+      },
+      "claim": "Lenny Kravitz",
+      "fact": "In 1984 he had the number one film, album and single in the US at the same time.",
+      "factSource": "https://en.wikipedia.org/wiki/Prince_(musician)",
+      "line": "I lied. That's Prince. In 1984 he had the number one movie, album and single, all at the same time."
+    },
+    {
+      "id": "miley-cyrus",
+      "answer": "Miley Cyrus",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/miley-cyrus.jpg",
+        "aspect": 0.693
+      },
+      "credit": "Raphael Pour-Hashemi (CC BY 2.0)",
+      "claim": "Miley Cyrus",
+      "line": "It's her. Miley Cyrus."
+    },
+    {
+      "id": "bob-dylan",
+      "answer": "Bob Dylan",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bob-dylan.jpg",
+        "aspect": 0.748
+      },
+      "credit": "Raph_PH (CC BY 2.0)",
+      "claim": "Neil Young",
+      "fact": "He was born Robert Allen Zimmerman.",
+      "factSource": "https://en.wikipedia.org/wiki/Bob_Dylan",
+      "line": "Nope. Bob Dylan. Well, Robert Zimmerman, originally."
+    },
+    {
+      "id": "elvis-presley",
+      "answer": "Elvis Presley",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/elvis-presley.jpg",
+        "aspect": 0.775
+      },
+      "claim": "Johnny Cash",
+      "line": "Fake, obviously. That's Elvis."
+    },
+    {
+      "id": "bruno-mars",
+      "answer": "Bruno Mars",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bruno-mars.jpg",
+        "aspect": 0.731
+      },
+      "credit": "slgckgc (CC BY 4.0)",
+      "claim": "Bruno Mars",
+      "fact": "As a child in Hawaii he was known for impersonating Elvis Presley.",
+      "factSource": "https://en.wikipedia.org/wiki/Bruno_Mars",
+      "line": "Real. Bruno Mars. As a kid in Hawaii, he was a little Elvis impersonator."
+    },
+    {
+      "id": "barbra-streisand",
+      "answer": "Barbra Streisand",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/barbra-streisand.jpg",
+        "aspect": 0.728
+      },
+      "claim": "Bette Midler",
+      "fact": "She took lower pay from her label in exchange for full artistic control.",
+      "factSource": "https://en.wikipedia.org/wiki/Barbra_Streisand",
+      "line": "No, that's Barbra Streisand. Her record deal was basically, pay me less, and I'm in charge."
+    },
+    {
+      "id": "stevie-wonder",
+      "answer": "Stevie Wonder",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/stevie-wonder.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Raph_PH (CC BY 2.0)",
+      "claim": "Ray Charles",
+      "fact": "His single Fingertips topped the Hot 100 when he was 13.",
+      "factSource": "https://en.wikipedia.org/wiki/Stevie_Wonder",
+      "line": "Nope, Stevie Wonder. He had a number one hit at 13. At 13, I had a bike."
+    },
+    {
+      "id": "olivia-rodrigo",
+      "answer": "Olivia Rodrigo",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/olivia-rodrigo.jpg",
+        "aspect": 0.679
+      },
+      "credit": "Raph_PH (CC BY 4.0)",
+      "claim": "Selena Gomez",
+      "line": "Fake. Now that is Olivia Rodrigo."
+    },
+    {
+      "id": "billie-eilish",
+      "answer": "Billie Eilish",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/billie-eilish.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Raph_PH (CC BY 4.0)",
+      "claim": "Billie Eilish",
+      "fact": "One of her middle names is Pirate.",
+      "factSource": "https://en.wikipedia.org/wiki/Billie_Eilish",
+      "line": "Yep, Billie Eilish. And one of her middle names is Pirate. Also real."
+    },
+    {
+      "id": "beyonce",
+      "answer": "Beyoncé",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/beyonce.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Raph_PH (CC BY 2.0)",
+      "claim": "Beyoncé",
+      "line": "Real. Beyoncé."
+    },
+    {
+      "id": "celine-dion",
+      "answer": "Celine Dion",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/celine-dion.jpg",
+        "aspect": 0.706
+      },
+      "credit": "Georges Biard (CC BY-SA 3.0)",
+      "claim": "Mariah Carey",
+      "fact": "The Canadian singer won Eurovision in 1988, representing Switzerland.",
+      "factSource": "https://en.wikipedia.org/wiki/Celine_Dion",
+      "line": "Nope. Celine Dion. She won Eurovision in 1988, for Switzerland. She's Canadian."
+    },
+    {
+      "id": "olivia-newton-john",
+      "answer": "Olivia Newton-John",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/olivia-newton-john.jpg",
+        "aspect": 0.64
+      },
+      "credit": "Eva Rinaldi (CC BY-SA 2.0)",
+      "claim": "Debbie Harry",
+      "fact": "Physical is Billboard's highest-ranking Hot 100 single of the 1980s.",
+      "factSource": "https://en.wikipedia.org/wiki/Olivia_Newton-John",
+      "line": "That's Olivia Newton-John, so, fake. And Physical was Billboard's top single of the entire 80s."
+    },
+    {
+      "id": "tina-turner",
+      "answer": "Tina Turner",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tina-turner.png",
+        "aspect": 0.658
+      },
+      "claim": "Chaka Khan",
+      "line": "I made that up. That's Tina Turner."
+    },
+    {
+      "id": "diana-ross",
+      "answer": "Diana Ross",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/diana-ross.jpg",
+        "aspect": 0.823
+      },
+      "credit": "Raph_PH (CC BY 2.0)",
+      "claim": "Diana Ross",
+      "fact": "She had 12 number ones with the Supremes, then six more after leaving.",
+      "factSource": "https://en.wikipedia.org/wiki/Diana_Ross",
+      "line": "Real. Diana Ross. 12 number ones with the Supremes. Then she left, and got six more."
+    },
+    {
+      "id": "whitney-houston",
+      "answer": "Whitney Houston",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/whitney-houston.jpeg",
+        "aspect": 0.704
+      },
+      "claim": "Toni Braxton",
+      "fact": "Her first album is still the best-selling debut by a solo artist.",
+      "factSource": "https://en.wikipedia.org/wiki/Whitney_Houston",
+      "line": "Fake. Whitney Houston. And no solo artist has ever had a debut album sell more than hers."
+    },
+    {
+      "id": "the-weeknd",
+      "answer": "The Weeknd",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-weeknd.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Brian Ziff (CC BY-SA 4.0)",
+      "claim": "The Weeknd",
+      "fact": "He began releasing music anonymously in 2009.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Weeknd",
+      "line": "Yep. {The Weeknd|The Weekend}. When he started out, he put his songs up without saying who he was."
+    },
+    {
+      "id": "tom-petty",
+      "answer": "Tom Petty",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tom-petty.jpg",
+        "aspect": 0.836
+      },
+      "credit": "Ирина Лепнёва (CC BY-SA 3.0)",
+      "claim": "Tom Petty",
+      "fact": "He had a recurring voice role on King of the Hill.",
+      "factSource": "https://en.wikipedia.org/wiki/Tom_Petty",
+      "line": "That one's real. Tom Petty. He was also Lucky, on King of the Hill."
+    },
+    {
+      "id": "taylor-swift",
+      "answer": "Taylor Swift",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/taylor-swift.png",
+        "aspect": 0.703
+      },
+      "credit": "iHeartRadioCA (CC BY 3.0)",
+      "claim": "Taylor Swift",
+      "line": "Real. Taylor Swift. Moving on."
+    },
+    {
+      "id": "christina-aguilera",
+      "answer": "Christina Aguilera",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/christina-aguilera.jpg",
+        "aspect": 0.7
+      },
+      "credit": "nagi usano from Tokyo, Japan (CC BY-SA 2.0)",
+      "claim": "Gwen Stefani",
+      "fact": "She was on The All New Mickey Mouse Club in 1993 and 1994.",
+      "factSource": "https://en.wikipedia.org/wiki/Christina_Aguilera",
+      "line": "Nope, Christina Aguilera. Another one from The Mickey Mouse Club."
+    },
+    {
+      "id": "janet-jackson",
+      "answer": "Janet Jackson",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/janet-jackson.jpg",
+        "aspect": 0.787
+      },
+      "credit": "Rich Esteban (CC BY-SA 4.0)",
+      "claim": "Janet Jackson",
+      "line": "Yep, Janet Jackson. The youngest of ten."
+    },
+    {
+      "id": "billy-joel",
+      "answer": "Billy Joel",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/billy-joel.jpg",
+        "aspect": 0.731
+      },
+      "credit": "Raph_PH (CC BY 2.0)",
+      "claim": "Neil Diamond",
+      "fact": "He started piano lessons because his mother insisted.",
+      "factSource": "https://en.wikipedia.org/wiki/Billy_Joel",
+      "line": "Fake. Billy Joel. The Piano Man took lessons because his mom insisted."
+    },
+    {
+      "id": "bob-marley",
+      "answer": "Bob Marley",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bob-marley.jpg",
+        "aspect": 0.75
+      },
+      "claim": "Jimmy Cliff",
+      "line": "No. That's Bob Marley."
+    },
+    {
+      "id": "tim-mcgraw",
+      "answer": "Tim McGraw",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/tim-mcgraw.jpg",
+        "aspect": 0.747
+      },
+      "credit": "Steve Kwak (CC BY 2.0)",
+      "claim": "Kenny Chesney",
+      "fact": "He tours with his wife, the singer Faith Hill.",
+      "factSource": "https://en.wikipedia.org/wiki/Tim_McGraw",
+      "line": "Nope, wrong hat. That's Tim McGraw. And his wife is Faith Hill."
+    },
+    {
+      "id": "kelly-clarkson",
+      "answer": "Kelly Clarkson",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kelly-clarkson.jpg",
+        "aspect": 0.677
+      },
+      "claim": "Kelly Clarkson",
+      "fact": "She won the first season of American Idol.",
+      "factSource": "https://en.wikipedia.org/wiki/Kelly_Clarkson",
+      "line": "Real. Kelly Clarkson. She won American Idol the very first time they did it."
+    },
+    {
+      "id": "rod-stewart",
+      "answer": "Rod Stewart",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/rod-stewart.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Michael Cohn Photo (CC BY-SA 4.0)",
+      "claim": "Rod Stewart",
+      "fact": "He started out in 1962, busking with a harmonica.",
+      "factSource": "https://en.wikipedia.org/wiki/Rod_Stewart",
+      "line": "Yep, Rod Stewart. He started out busking on the street, with a harmonica."
+    },
+    {
+      "id": "cliff-richard",
+      "answer": "Cliff Richard",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cliff-richard.jpg",
+        "aspect": 0.737
+      },
+      "credit": "Raph_PH (CC BY 2.0)",
+      "claim": "Tom Jones",
+      "fact": "In UK singles sales, only the Beatles and Elvis are ahead of him.",
+      "factSource": "https://en.wikipedia.org/wiki/Cliff_Richard",
+      "line": "Fake. That's Cliff Richard. In Britain, only two acts have sold more singles. The Beatles, and Elvis."
+    },
+    {
+      "id": "ed-sheeran",
+      "answer": "Ed Sheeran",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ed-sheeran.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Number 10 (CC BY 2.0)",
+      "claim": "Ed Sheeran",
+      "fact": "His own record label is called Gingerbread Man Records.",
+      "factSource": "https://en.wikipedia.org/wiki/Ed_Sheeran",
+      "line": "That's really Ed Sheeran. He has his own record label, and he called it Gingerbread Man."
+    },
+    {
+      "id": "enya",
+      "answer": "Enya",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/enya.jpg",
+        "aspect": 0.892
+      },
+      "claim": "Annie Lennox",
+      "aside": "Look at the hair.",
+      "fact": "She started out in Clannad, her family's Irish folk band.",
+      "factSource": "https://en.wikipedia.org/wiki/Enya",
+      "line": "Nope. Enya. She started out in the family band, and then she quit the family band."
+    },
+    {
+      "id": "kenny-rogers",
+      "answer": "Kenny Rogers",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kenny-rogers.jpg",
+        "aspect": 0.618
+      },
+      "credit": "John Mathew Smith & www.celebrity-photos.com from Laurel Mar (CC BY-SA 2.0)",
+      "claim": "Barry Gibb",
+      "fact": "In 1966 he was playing double bass in a folk group.",
+      "factSource": "https://en.wikipedia.org/wiki/Kenny_Rogers",
+      "line": "I lied. Kenny Rogers. Back in 1966, he was playing double bass in a folk group."
+    },
+    {
+      "id": "sza",
+      "answer": "SZA",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sza.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Raph_PH (CC BY 4.0)",
+      "claim": "Rihanna",
+      "aside": "Don't rush this one.",
+      "fact": "SOS was the first album by a woman to spend 100 weeks in the Billboard top ten.",
+      "factSource": "https://en.wikipedia.org/wiki/SZA",
+      "line": "Nope. That's {SZA|Sizza}. First woman to keep an album in the top ten for 100 weeks."
+    },
+    {
+      "id": "shania-twain",
+      "answer": "Shania Twain",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shania-twain.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Raph_PH (CC BY 2.0)",
+      "claim": "Shania Twain",
+      "line": "Real. That's Shania Twain."
+    },
+    {
+      "id": "lionel-richie",
+      "answer": "Lionel Richie",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lionel-richie.jpg",
+        "aspect": 0.749
+      },
+      "claim": "Lionel Richie",
+      "fact": "He wrote and produced Lady, the number one hit for Kenny Rogers.",
+      "factSource": "https://en.wikipedia.org/wiki/Lionel_Richie",
+      "line": "Yep, Lionel Richie. And he wrote Lady, for Kenny Rogers."
+    },
+    {
+      "id": "bob-seger",
+      "answer": "Bob Seger",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bob-seger.jpg",
+        "aspect": 0.685
+      },
+      "credit": "Adam Freese - Mitchell, SD (CC BY 2.0)",
+      "claim": "Willie Nelson",
+      "aside": "Nice headband.",
+      "fact": "He co-wrote Heartache Tonight, a number one for the Eagles.",
+      "factSource": "https://en.wikipedia.org/wiki/Bob_Seger",
+      "line": "Fake. That's {Bob Seger|Bob Seeger}. He also helped write Heartache Tonight, for the Eagles."
+    },
+    {
+      "id": "sia",
+      "answer": "Sia",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/sia.jpg",
+        "aspect": 0.767
+      },
+      "credit": "Sia performing at The Parish (a music venue) during SxSW in  (CC BY-SA 2.0)",
+      "claim": "Kylie Minogue",
+      "aside": "Right country, at least.",
+      "fact": "Uneasy with fame, she wrote for others, including Diamonds for Rihanna.",
+      "factSource": "https://en.wikipedia.org/wiki/Sia",
+      "line": "Nope, that's {Sia|See-uh}. She's also a songwriter. Diamonds, for Rihanna? That's hers."
+    },
+    {
+      "id": "adele",
+      "answer": "Adele",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/adele.jpg",
+        "aspect": 0.753
+      },
+      "credit": "Marc E. (CC BY 2.0)",
+      "claim": "Meghan Trainor",
+      "fact": "Her album 21 is the best-selling album of the 21st century.",
+      "factSource": "https://en.wikipedia.org/wiki/Adele",
+      "line": "Fake. That's Adele. And 21 is still the best-selling album of this century."
+    },
+    {
+      "id": "donna-summer",
+      "answer": "Donna Summer",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/donna-summer.jpg",
+        "aspect": 0.71
+      },
+      "claim": "Donna Summer",
+      "aside": "Think disco.",
+      "line": "Real. Donna Summer. The Queen of Disco."
+    },
+    {
+      "id": "garth-brooks",
+      "answer": "Garth Brooks",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/garth-brooks.jpg",
+        "aspect": 0.809
+      },
+      "claim": "Toby Keith",
+      "fact": "Nine of his albums are certified Diamond. The Beatles have six.",
+      "factSource": "https://en.wikipedia.org/wiki/Garth_Brooks",
+      "line": "No, that's Garth Brooks. Nine of his albums went Diamond. The Beatles have six."
+    },
+    {
+      "id": "usher",
+      "answer": "Usher",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/usher.jpg",
+        "aspect": 0.78
+      },
+      "claim": "Usher",
+      "fact": "He was 15 when his first album came out, in 1994.",
+      "factSource": "https://en.wikipedia.org/wiki/Usher_(musician)",
+      "line": "Yep, that one's real. Usher. His first album came out when he was 15."
+    },
+    {
+      "id": "shakira",
+      "answer": "Shakira",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shakira.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Junta de Andalucía (CC BY-SA 2.0)",
+      "claim": "Jennifer Lopez",
+      "aside": "Last one. No pressure.",
+      "fact": "She made her recording debut in Colombia at the age of 14.",
+      "factSource": "https://en.wikipedia.org/wiki/Shakira",
+      "line": "And the last one's a fake. That's Shakira. She made her first record at 14."
+    }
+  ],
+  "teaser": [
+    5,
+    15,
+    3
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "david-bowie",
+      "katy-perry",
+      "paul-mccartney",
+      "elton-john",
+      "madonna",
+      "ariana-grande",
+      "rihanna",
+      "taylor-swift"
+    ],
+    "medium": [
+      "aretha-franklin",
+      "justin-bieber",
+      "eric-clapton",
+      "robbie-williams",
+      "bruce-springsteen",
+      "neil-diamond",
+      "johnny-cash",
+      "sabrina-carpenter",
+      "pink"
+    ],
+    "hard": [
+      "alicia-keys",
+      "diljit-dosanjh",
+      "meat-loaf"
+    ],
+    "impossible": [
+      "andrea-bocelli"
+    ]
+  },
+  "log": [
+    "2026-12-22T23:17:53.341Z created with 48 questions",
+    "2026-12-22T23:20:10.624Z swap Q6: George Michael -> Britney Spears",
+    "2026-12-22T23:20:11.373Z swap Q27: Linda Ronstadt -> Taylor Swift",
+    "2026-12-22T23:20:12.423Z swap Q36: Sidhu Moose Wala -> Ed Sheeran",
+    "2026-12-22T23:20:13.310Z swap Q41: Bryan Adams -> Lionel Richie",
+    "2026-12-22T23:20:14.250Z swap Q46: Shreya Ghoshal -> Garth Brooks",
+    "2026-12-22T23:20:24.117Z swap Q47: James Taylor -> Usher",
+    "2026-12-22T23:26:17.366Z voice: long 9:42",
+    "2026-12-22T23:28:03.870Z voice: long 9:18",
+    "2026-12-22T23:39:49.707Z rendered",
+    "2026-12-22T23:40:27.076Z packaged",
+    "2026-12-22T23:41:40.147Z uploaded long: https://youtu.be/guTjW02aNqI",
+    "2026-12-22T23:41:47.757Z uploaded short mini: https://youtube.com/shorts/cSX-kk_yC_Q",
+    "2026-12-22T23:41:54.705Z uploaded short choices: https://youtube.com/shorts/IijFJAHB2nw",
+    "2026-12-22T23:42:01.422Z uploaded short missing-letters: https://youtube.com/shorts/ar_dHaKO2fU",
+    "2026-12-22T23:42:54.967Z uploaded"
+  ],
+  "shorts": [
+    {
+      "kind": "mini",
+      "seconds": 4,
+      "items": [
+        {
+          "q": 2
+        },
+        {
+          "q": 11
+        },
+        {
+          "q": 3
+        },
+        {
+          "q": 14
+        },
+        {
+          "q": 26
+        },
+        {
+          "q": 27
+        }
+      ]
+    },
+    {
+      "kind": "choices",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 12,
+          "options": [
+            "Johnny Cash",
+            "Buddy Holly",
+            "Jerry Lee Lewis",
+            "Elvis Presley"
+          ]
+        },
+        {
+          "q": 9,
+          "options": [
+            "Lenny Kravitz",
+            "Rick James",
+            "Prince",
+            "Little Richard"
+          ]
+        },
+        {
+          "q": 0,
+          "options": [
+            "Dean Martin",
+            "Frank Sinatra",
+            "Tony Bennett",
+            "Bing Crosby"
+          ]
+        },
+        {
+          "q": 22,
+          "options": [
+            "Diana Ross",
+            "Donna Summer",
+            "Chaka Khan",
+            "Gloria Gaynor"
+          ]
+        },
+        {
+          "q": 23,
+          "options": [
+            "Toni Braxton",
+            "Aretha Franklin",
+            "Mariah Carey",
+            "Whitney Houston"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "missing-letters",
+      "seconds": 5,
+      "items": [
+        {
+          "q": 15
+        },
+        {
+          "q": 5
+        },
+        {
+          "q": 7
+        },
+        {
+          "q": 6
+        },
+        {
+          "q": 30
+        },
+        {
+          "q": 28
+        }
+      ]
+    }
+  ],
+  "host": {
+    "intro": "48 famous singers. The faces are right. The names, not always.",
+    "level:2": "Two points each now. And if I haven't fooled you yet, subscribe. I'd like another shot at it.",
+    "level:3": "Three points each from here. And the fakes get closer.",
+    "level:4": "Five left, five points each. Trust your gut. Not me.",
+    "outro": "And that's all of them. A perfect score was 103. So, what'd you get? And which fake name got you? Tell me in the comments.",
+    "subscribe": "That was my last lie of the year. Subscribe, have a happy New Year, and I'll see you in 2027.",
+    "mini:answer:0": "Real. That's Cher.",
+    "mini:answer:1": "Nope. That's Bob Dylan.",
+    "mini:answer:2": "Fake. Selena Gomez.",
+    "mini:answer:3": "No, that's Barbra Streisand.",
+    "mini:answer:4": "Yep. Taylor Swift.",
+    "mini:answer:5": "And fake. Christina Aguilera. Did you catch all six?",
+    "choices:answer:0": "D. That's Elvis.",
+    "choices:answer:1": "C, Prince.",
+    "choices:answer:2": "It's B. Frank Sinatra.",
+    "choices:answer:3": "A. Diana Ross.",
+    "choices:answer:4": "And D, Whitney Houston. Did you get all five?",
+    "missing-letters:answer:0": "Stevie Wonder.",
+    "missing-letters:answer:1": "Britney Spears.",
+    "missing-letters:answer:2": "That's Dua Lipa.",
+    "missing-letters:answer:3": "Michael Jackson.",
+    "missing-letters:answer:4": "Bob Marley.",
+    "missing-letters:answer:5": "And Janet Jackson. How many did you get?"
+  },
+  "copy": {
+    "titles": [
+      "Famous Singers Quiz: Real or Fake? | 48 Faces",
+      "Singer Quiz: Is That Really Them? 48 Stars, Real or Fake",
+      "Guess the Singer: Right Name or Wrong Name? | 48 Stars"
+    ],
+    "title": "Famous Singers Quiz: Real or Fake? | 48 Faces",
+    "description": "48 famous singers, and a name for each one. Some of the names are right, and some belong to somebody else. Say real or fake before the timer runs out.\n\nIt starts with faces like Frank Sinatra and Britney Spears and gets harder through four levels. Later levels are worth more points, and a perfect score is 103.",
+    "tags": [
+      "singer quiz",
+      "guess the singer",
+      "real or fake",
+      "music quiz",
+      "famous singers",
+      "guess the celebrity",
+      "pop star quiz",
+      "80s singers",
+      "90s singers",
+      "country singers",
+      "music trivia",
+      "celebrity quiz",
+      "quiz",
+      "trivia"
+    ],
+    "shorts": {
+      "mini": {
+        "title": "Real or fake? 6 singers, 6 names #shorts",
+        "description": "Six famous singers, and some of the names are wrong. Can you tell which? #singers #musicquiz #quiz"
+      },
+      "choices": {
+        "title": "Guess the singer: A, B, C or D? #shorts",
+        "description": "Five music legends, four choices each. #singers #musicquiz #quiz"
+      },
+      "missing-letters": {
+        "title": "Guess the singer with most letters missing #shorts",
+        "description": "Six singers, and most of the letters are gone. Can you fill them in? #singers #musicquiz #quiz"
+      }
+    },
+    "pinnedComment": "What did you score out of 103? And which fake name fooled you?"
+  },
+  "voice": {
+    "name": "eleven_v4_turbo:UgBBYS2sOqTuMpoF3BR0",
+    "lines": {
+      "intro": {
+        "src": "ep/voice/16bccd571d950f1e.wav",
+        "frames": 152,
+        "text": "48 famous singers. The faces are right. The names, not always.",
+        "turn": 59,
+        "words": [
+          [
+            "48",
+            0
+          ],
+          [
+            "famous",
+            10
+          ],
+          [
+            "singers.",
+            27
+          ],
+          [
+            "The",
+            59
+          ],
+          [
+            "faces",
+            63
+          ],
+          [
+            "are",
+            71
+          ],
+          [
+            "right.",
+            79
+          ],
+          [
+            "The",
+            100
+          ],
+          [
+            "names,",
+            102
+          ],
+          [
+            "not",
+            123
+          ],
+          [
+            "always.",
+            131
+          ]
+        ]
+      },
+      "level:2": {
+        "src": "ep/voice/37b61d09ef64b60b.wav",
+        "frames": 160,
+        "text": "Two points each now. And if I haven't fooled you yet, subscribe. I'd like another shot at it.",
+        "turn": 20,
+        "words": [
+          [
+            "Two",
+            0
+          ],
+          [
+            "points",
+            5
+          ],
+          [
+            "each",
+            13
+          ],
+          [
+            "now.",
+            20
+          ],
+          [
+            "And",
+            41
+          ],
+          [
+            "if",
+            49
+          ],
+          [
+            "I",
+            53
+          ],
+          [
+            "haven't",
+            57
+          ],
+          [
+            "fooled",
+            67
+          ],
+          [
+            "you",
+            71
+          ],
+          [
+            "yet,",
+            77
+          ],
+          [
+            "subscribe.",
+            93
+          ],
+          [
+            "I'd",
+            122
+          ],
+          [
+            "like",
+            128
+          ],
+          [
+            "another",
+            131
+          ],
+          [
+            "shot",
+            138
+          ],
+          [
+            "at",
+            147
+          ],
+          [
+            "it.",
+            153
+          ]
+        ]
+      },
+      "level:3": {
+        "src": "ep/voice/50d6a8a20cb04b2c.wav",
+        "frames": 102,
+        "text": "Three points each from here. And the fakes get closer.",
+        "turn": 32,
+        "words": [
+          [
+            "Three",
+            0
+          ],
+          [
+            "points",
+            6
+          ],
+          [
+            "each",
+            14
+          ],
+          [
+            "from",
+            24
+          ],
+          [
+            "here.",
+            32
+          ],
+          [
+            "And",
+            49
+          ],
+          [
+            "the",
+            59
+          ],
+          [
+            "fakes",
+            63
+          ],
+          [
+            "get",
+            76
+          ],
+          [
+            "closer.",
+            81
+          ]
+        ]
+      },
+      "level:4": {
+        "src": "ep/voice/e90da3d03b8011b3.wav",
+        "frames": 126,
+        "text": "Five left, five points each. Trust your gut. Not me.",
+        "turn": 47,
+        "words": [
+          [
+            "Five",
+            0
+          ],
+          [
+            "left,",
+            6
+          ],
+          [
+            "five",
+            29
+          ],
+          [
+            "points",
+            37
+          ],
+          [
+            "each.",
+            47
+          ],
+          [
+            "Trust",
+            68
+          ],
+          [
+            "your",
+            78
+          ],
+          [
+            "gut.",
+            84
+          ],
+          [
+            "Not",
+            100
+          ],
+          [
+            "me.",
+            109
+          ]
+        ]
+      },
+      "claim:0": {
+        "src": "ep/voice/483c4129f70a2757.wav",
+        "frames": 48,
+        "text": "Is this Frank Sinatra?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Frank",
+            11
+          ],
+          [
+            "Sinatra?",
+            23
+          ]
+        ]
+      },
+      "answer:0": {
+        "src": "ep/voice/128abe20a32d8027.wav",
+        "frames": 185,
+        "text": "Real. Frank Sinatra. He retired in 1971, and that lasted about two years.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Frank",
+            23
+          ],
+          [
+            "Sinatra.",
+            31
+          ],
+          [
+            "He",
+            61
+          ],
+          [
+            "retired",
+            66
+          ],
+          [
+            "in",
+            75
+          ],
+          [
+            "1971,",
+            83
+          ],
+          [
+            "and",
+            123
+          ],
+          [
+            "that",
+            130
+          ],
+          [
+            "lasted",
+            136
+          ],
+          [
+            "about",
+            147
+          ],
+          [
+            "two",
+            155
+          ],
+          [
+            "years.",
+            165
+          ]
+        ]
+      },
+      "claim:1": {
+        "src": "ep/voice/a77801ac01977a84.wav",
+        "frames": 48,
+        "text": "Is this Harry Styles?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Harry",
+            13
+          ],
+          [
+            "Styles?",
+            23
+          ]
+        ]
+      },
+      "answer:1": {
+        "src": "ep/voice/4a68f2d9d33fee37.wav",
+        "frames": 191,
+        "text": "Yep, Harry Styles. All of One Direction got eliminated from The X Factor first, as solo acts.",
+        "turn": 58,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "Harry",
+            19
+          ],
+          [
+            "Styles.",
+            25
+          ],
+          [
+            "All",
+            58
+          ],
+          [
+            "of",
+            65
+          ],
+          [
+            "One",
+            70
+          ],
+          [
+            "Direction",
+            74
+          ],
+          [
+            "got",
+            86
+          ],
+          [
+            "eliminated",
+            93
+          ],
+          [
+            "from",
+            104
+          ],
+          [
+            "The",
+            114
+          ],
+          [
+            "X",
+            118
+          ],
+          [
+            "Factor",
+            125
+          ],
+          [
+            "first,",
+            134
+          ],
+          [
+            "as",
+            148
+          ],
+          [
+            "solo",
+            164
+          ],
+          [
+            "acts.",
+            173
+          ]
+        ]
+      },
+      "claim:2": {
+        "src": "ep/voice/9e78b2cd5b26de8e.wav",
+        "frames": 34,
+        "text": "Is this Cher?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Cher?",
+            12
+          ]
+        ]
+      },
+      "answer:2": {
+        "src": "ep/voice/a4966001e7afb067.wav",
+        "frames": 129,
+        "text": "That's real. And legally, that's the whole name. Just Cher.",
+        "turn": 31,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "real.",
+            11
+          ],
+          [
+            "And",
+            31
+          ],
+          [
+            "legally,",
+            40
+          ],
+          [
+            "that's",
+            61
+          ],
+          [
+            "the",
+            69
+          ],
+          [
+            "whole",
+            72
+          ],
+          [
+            "name.",
+            80
+          ],
+          [
+            "Just",
+            101
+          ],
+          [
+            "Cher.",
+            107
+          ]
+        ]
+      },
+      "claim:3": {
+        "src": "ep/voice/8e80a0d7632edf17.wav",
+        "frames": 45,
+        "text": "Is this Demi Lovato?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Demi",
+            11
+          ],
+          [
+            "Lovato?",
+            24
+          ]
+        ]
+      },
+      "answer:3": {
+        "src": "ep/voice/02e273ec52d64dee.wav",
+        "frames": 132,
+        "text": "Nope, that's Selena Gomez. Her first job was on Barney and Friends.",
+        "turn": 67,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "that's",
+            20
+          ],
+          [
+            "Selena",
+            28
+          ],
+          [
+            "Gomez.",
+            35
+          ],
+          [
+            "Her",
+            67
+          ],
+          [
+            "first",
+            71
+          ],
+          [
+            "job",
+            78
+          ],
+          [
+            "was",
+            88
+          ],
+          [
+            "on",
+            93
+          ],
+          [
+            "Barney",
+            97
+          ],
+          [
+            "and",
+            110
+          ],
+          [
+            "Friends.",
+            113
+          ]
+        ]
+      },
+      "claim:4": {
+        "src": "ep/voice/fad5502af7a962cf.wav",
+        "frames": 54,
+        "text": "Is this Olivia Rodrigo?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Olivia",
+            11
+          ],
+          [
+            "Rodrigo?",
+            26
+          ]
+        ]
+      },
+      "answer:4": {
+        "src": "ep/voice/dffb8abaf2c3a0de.wav",
+        "frames": 62,
+        "text": "Fake. That's Lana Del Rey.",
+        "turn": 19,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            19
+          ],
+          [
+            "Lana",
+            31
+          ],
+          [
+            "Del",
+            38
+          ],
+          [
+            "Rey.",
+            46
+          ]
+        ]
+      },
+      "claim:5": {
+        "src": "ep/voice/24117a6442ecb887.wav",
+        "frames": 48,
+        "text": "Is this Jessica Simpson?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Jessica",
+            11
+          ],
+          [
+            "Simpson?",
+            25
+          ]
+        ]
+      },
+      "answer:5": {
+        "src": "ep/voice/dcef71695afef6a3.wav",
+        "frames": 138,
+        "text": "No, that's Britney. And before all of it, she was on The Mickey Mouse Club.",
+        "turn": 54,
+        "words": [
+          [
+            "No,",
+            0
+          ],
+          [
+            "that's",
+            19
+          ],
+          [
+            "Britney.",
+            26
+          ],
+          [
+            "And",
+            54
+          ],
+          [
+            "before",
+            59
+          ],
+          [
+            "all",
+            67
+          ],
+          [
+            "of",
+            76
+          ],
+          [
+            "it,",
+            80
+          ],
+          [
+            "she",
+            91
+          ],
+          [
+            "was",
+            96
+          ],
+          [
+            "on",
+            100
+          ],
+          [
+            "The",
+            104
+          ],
+          [
+            "Mickey",
+            108
+          ],
+          [
+            "Mouse",
+            114
+          ],
+          [
+            "Club.",
+            123
+          ]
+        ]
+      },
+      "claim:6": {
+        "src": "ep/voice/8ed1330715674129.wav",
+        "frames": 41,
+        "text": "Is this Michael Jackson?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Michael",
+            11
+          ],
+          [
+            "Jackson?",
+            19
+          ]
+        ]
+      },
+      "answer:6": {
+        "src": "ep/voice/90bb6edaa1297673.wav",
+        "frames": 163,
+        "text": "Michael Jackson, for real. He was six when he started singing lead for the Jackson 5.",
+        "turn": 40,
+        "words": [
+          [
+            "Michael",
+            0
+          ],
+          [
+            "Jackson,",
+            10
+          ],
+          [
+            "for",
+            35
+          ],
+          [
+            "real.",
+            40
+          ],
+          [
+            "He",
+            67
+          ],
+          [
+            "was",
+            70
+          ],
+          [
+            "six",
+            76
+          ],
+          [
+            "when",
+            87
+          ],
+          [
+            "he",
+            95
+          ],
+          [
+            "started",
+            98
+          ],
+          [
+            "singing",
+            106
+          ],
+          [
+            "lead",
+            115
+          ],
+          [
+            "for",
+            127
+          ],
+          [
+            "the",
+            133
+          ],
+          [
+            "Jackson",
+            136
+          ],
+          [
+            "5.",
+            145
+          ]
+        ]
+      },
+      "claim:7": {
+        "src": "ep/voice/ff73dbbbb45763df.wav",
+        "frames": 39,
+        "text": "Is this Dua Lipa?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Dua",
+            11
+          ],
+          [
+            "Lipa?",
+            22
+          ]
+        ]
+      },
+      "answer:7": {
+        "src": "ep/voice/ea6cfeb5004d24f0.wav",
+        "frames": 52,
+        "text": "Yep. Dua Lipa.",
+        "turn": 28,
+        "words": [
+          [
+            "Yep.",
+            0
+          ],
+          [
+            "Dua",
+            28
+          ],
+          [
+            "Lipa.",
+            35
+          ]
+        ]
+      },
+      "claim:8": {
+        "src": "ep/voice/682b5fc19899cefc.wav",
+        "frames": 42,
+        "text": "Is this Phil Collins?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Phil",
+            10
+          ],
+          [
+            "Collins?",
+            19
+          ]
+        ]
+      },
+      "answer:8": {
+        "src": "ep/voice/97b964b1e22e527b.wav",
+        "frames": 201,
+        "text": "Real. Phil Collins. If you count Genesis, nobody had more US top 40 hits in the 80s.",
+        "turn": 24,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Phil",
+            24
+          ],
+          [
+            "Collins.",
+            33
+          ],
+          [
+            "If",
+            65
+          ],
+          [
+            "you",
+            70
+          ],
+          [
+            "count",
+            73
+          ],
+          [
+            "Genesis,",
+            79
+          ],
+          [
+            "nobody",
+            109
+          ],
+          [
+            "had",
+            120
+          ],
+          [
+            "more",
+            130
+          ],
+          [
+            "US",
+            136
+          ],
+          [
+            "top",
+            148
+          ],
+          [
+            "40",
+            156
+          ],
+          [
+            "hits",
+            166
+          ],
+          [
+            "in",
+            173
+          ],
+          [
+            "the",
+            178
+          ],
+          [
+            "80s.",
+            181
+          ]
+        ]
+      },
+      "claim:9": {
+        "src": "ep/voice/d0d0435d0b81fe6d.wav",
+        "frames": 45,
+        "text": "Is this Lenny Kravitz?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Lenny",
+            11
+          ],
+          [
+            "Kravitz?",
+            23
+          ]
+        ]
+      },
+      "answer:9": {
+        "src": "ep/voice/c816879e39f9136e.wav",
+        "frames": 234,
+        "text": "I lied. That's Prince. In 1984 he had the number one movie, album and single, all at the same time.",
+        "turn": 24,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "lied.",
+            5
+          ],
+          [
+            "That's",
+            24
+          ],
+          [
+            "Prince.",
+            34
+          ],
+          [
+            "In",
+            63
+          ],
+          [
+            "1984",
+            68
+          ],
+          [
+            "he",
+            97
+          ],
+          [
+            "had",
+            101
+          ],
+          [
+            "the",
+            106
+          ],
+          [
+            "number",
+            109
+          ],
+          [
+            "one",
+            119
+          ],
+          [
+            "movie,",
+            127
+          ],
+          [
+            "album",
+            151
+          ],
+          [
+            "and",
+            169
+          ],
+          [
+            "single,",
+            173
+          ],
+          [
+            "all",
+            196
+          ],
+          [
+            "at",
+            202
+          ],
+          [
+            "the",
+            206
+          ],
+          [
+            "same",
+            209
+          ],
+          [
+            "time.",
+            216
+          ]
+        ]
+      },
+      "claim:10": {
+        "src": "ep/voice/46564e9f1722390e.wav",
+        "frames": 47,
+        "text": "Is this Miley Cyrus?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Miley",
+            10
+          ],
+          [
+            "Cyrus?",
+            22
+          ]
+        ]
+      },
+      "answer:10": {
+        "src": "ep/voice/1ff555a12c850241.wav",
+        "frames": 63,
+        "text": "It's her. Miley Cyrus.",
+        "turn": 28,
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "her.",
+            7
+          ],
+          [
+            "Miley",
+            28
+          ],
+          [
+            "Cyrus.",
+            38
+          ]
+        ]
+      },
+      "claim:11": {
+        "src": "ep/voice/ddfc6b570c6b4a19.wav",
+        "frames": 38,
+        "text": "Is this Neil Young?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Neil",
+            11
+          ],
+          [
+            "Young?",
+            18
+          ]
+        ]
+      },
+      "answer:11": {
+        "src": "ep/voice/eef3f0700e2622a1.wav",
+        "frames": 131,
+        "text": "Nope. Bob Dylan. Well, Robert Zimmerman, originally.",
+        "turn": 23,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "Bob",
+            23
+          ],
+          [
+            "Dylan.",
+            33
+          ],
+          [
+            "Well,",
+            58
+          ],
+          [
+            "Robert",
+            75
+          ],
+          [
+            "Zimmerman,",
+            84
+          ],
+          [
+            "originally.",
+            102
+          ]
+        ]
+      },
+      "claim:12": {
+        "src": "ep/voice/561162058fe71d5a.wav",
+        "frames": 44,
+        "text": "Is this Johnny Cash?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Johnny",
+            12
+          ],
+          [
+            "Cash?",
+            24
+          ]
+        ]
+      },
+      "answer:12": {
+        "src": "ep/voice/82e2108fcac5cabd.wav",
+        "frames": 80,
+        "text": "Fake, obviously. That's Elvis.",
+        "turn": 52,
+        "words": [
+          [
+            "Fake,",
+            0
+          ],
+          [
+            "obviously.",
+            19
+          ],
+          [
+            "That's",
+            52
+          ],
+          [
+            "Elvis.",
+            60
+          ]
+        ]
+      },
+      "claim:13": {
+        "src": "ep/voice/871901ae362f423b.wav",
+        "frames": 47,
+        "text": "Is this Bruno Mars?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Bruno",
+            11
+          ],
+          [
+            "Mars?",
+            22
+          ]
+        ]
+      },
+      "answer:13": {
+        "src": "ep/voice/cbc3d38f8af86a3e.wav",
+        "frames": 158,
+        "text": "Real. Bruno Mars. As a kid in Hawaii, he was a little Elvis impersonator.",
+        "turn": 10,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Bruno",
+            10
+          ],
+          [
+            "Mars.",
+            32
+          ],
+          [
+            "As",
+            46
+          ],
+          [
+            "a",
+            68
+          ],
+          [
+            "kid",
+            71
+          ],
+          [
+            "in",
+            76
+          ],
+          [
+            "Hawaii,",
+            79
+          ],
+          [
+            "he",
+            100
+          ],
+          [
+            "was",
+            106
+          ],
+          [
+            "a",
+            110
+          ],
+          [
+            "little",
+            115
+          ],
+          [
+            "Elvis",
+            119
+          ],
+          [
+            "impersonator.",
+            129
+          ]
+        ]
+      },
+      "claim:14": {
+        "src": "ep/voice/aa873d94913ed934.wav",
+        "frames": 40,
+        "text": "Is this Bette Midler?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Bette",
+            10
+          ],
+          [
+            "Midler?",
+            22
+          ]
+        ]
+      },
+      "answer:14": {
+        "src": "ep/voice/d31e3ac52d945d23.wav",
+        "frames": 177,
+        "text": "No, that's Barbra Streisand. Her record deal was basically, pay me less, and I'm in charge.",
+        "turn": 68,
+        "words": [
+          [
+            "No,",
+            0
+          ],
+          [
+            "that's",
+            21
+          ],
+          [
+            "Barbra",
+            28
+          ],
+          [
+            "Streisand.",
+            34
+          ],
+          [
+            "Her",
+            68
+          ],
+          [
+            "record",
+            74
+          ],
+          [
+            "deal",
+            82
+          ],
+          [
+            "was",
+            90
+          ],
+          [
+            "basically,",
+            95
+          ],
+          [
+            "pay",
+            120
+          ],
+          [
+            "me",
+            128
+          ],
+          [
+            "less,",
+            132
+          ],
+          [
+            "and",
+            142
+          ],
+          [
+            "I'm",
+            152
+          ],
+          [
+            "in",
+            157
+          ],
+          [
+            "charge.",
+            160
+          ]
+        ]
+      },
+      "claim:15": {
+        "src": "ep/voice/4750deee9c15699d.wav",
+        "frames": 42,
+        "text": "Is this Ray Charles?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Ray",
+            11
+          ],
+          [
+            "Charles?",
+            21
+          ]
+        ]
+      },
+      "answer:15": {
+        "src": "ep/voice/22d658d75051ac13.wav",
+        "frames": 204,
+        "text": "Nope, Stevie Wonder. He had a number one hit at 13. At 13, I had a bike.",
+        "turn": 62,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "Stevie",
+            26
+          ],
+          [
+            "Wonder.",
+            33
+          ],
+          [
+            "He",
+            62
+          ],
+          [
+            "had",
+            66
+          ],
+          [
+            "a",
+            71
+          ],
+          [
+            "number",
+            74
+          ],
+          [
+            "one",
+            82
+          ],
+          [
+            "hit",
+            90
+          ],
+          [
+            "at",
+            97
+          ],
+          [
+            "13.",
+            104
+          ],
+          [
+            "At",
+            144
+          ],
+          [
+            "13,",
+            149
+          ],
+          [
+            "I",
+            175
+          ],
+          [
+            "had",
+            179
+          ],
+          [
+            "a",
+            184
+          ],
+          [
+            "bike.",
+            187
+          ]
+        ]
+      },
+      "claim:16": {
+        "src": "ep/voice/8af8be6bdfa25023.wav",
+        "frames": 47,
+        "text": "Is this Selena Gomez?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Selena",
+            11
+          ],
+          [
+            "Gomez?",
+            23
+          ]
+        ]
+      },
+      "answer:16": {
+        "src": "ep/voice/9b06d1abb8ac3bdf.wav",
+        "frames": 92,
+        "text": "Fake. Now that is Olivia Rodrigo.",
+        "turn": 19,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "Now",
+            19
+          ],
+          [
+            "that",
+            29
+          ],
+          [
+            "is",
+            42
+          ],
+          [
+            "Olivia",
+            54
+          ],
+          [
+            "Rodrigo.",
+            64
+          ]
+        ]
+      },
+      "claim:17": {
+        "src": "ep/voice/65ee37ec3805a573.wav",
+        "frames": 41,
+        "text": "Is this Billie Eilish?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Billie",
+            9
+          ],
+          [
+            "Eilish?",
+            19
+          ]
+        ]
+      },
+      "answer:17": {
+        "src": "ep/voice/26f7726b5cabecac.wav",
+        "frames": 156,
+        "text": "Yep, Billie Eilish. And one of her middle names is Pirate. Also real.",
+        "turn": 54,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "Billie",
+            19
+          ],
+          [
+            "Eilish.",
+            26
+          ],
+          [
+            "And",
+            54
+          ],
+          [
+            "one",
+            61
+          ],
+          [
+            "of",
+            65
+          ],
+          [
+            "her",
+            68
+          ],
+          [
+            "middle",
+            72
+          ],
+          [
+            "names",
+            80
+          ],
+          [
+            "is",
+            89
+          ],
+          [
+            "Pirate.",
+            96
+          ],
+          [
+            "Also",
+            126
+          ],
+          [
+            "real.",
+            137
+          ]
+        ]
+      },
+      "claim:18": {
+        "src": "ep/voice/2b7070cd324d3c06.wav",
+        "frames": 36,
+        "text": "Is this Beyoncé?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Beyoncé?",
+            11
+          ]
+        ]
+      },
+      "answer:18": {
+        "src": "ep/voice/3c7e0aadd23c4e1d.wav",
+        "frames": 51,
+        "text": "Real. Beyoncé.",
+        "turn": 24,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Beyoncé.",
+            24
+          ]
+        ]
+      },
+      "claim:19": {
+        "src": "ep/voice/5064a069e9b3e68d.wav",
+        "frames": 42,
+        "text": "Is this Mariah Carey?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Mariah",
+            10
+          ],
+          [
+            "Carey?",
+            23
+          ]
+        ]
+      },
+      "answer:19": {
+        "src": "ep/voice/e25490b572be1db8.wav",
+        "frames": 195,
+        "text": "Nope. Celine Dion. She won Eurovision in 1988, for Switzerland. She's Canadian.",
+        "turn": 24,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "Celine",
+            24
+          ],
+          [
+            "Dion.",
+            35
+          ],
+          [
+            "She",
+            67
+          ],
+          [
+            "won",
+            74
+          ],
+          [
+            "Eurovision",
+            81
+          ],
+          [
+            "in",
+            97
+          ],
+          [
+            "1988,",
+            103
+          ],
+          [
+            "for",
+            124
+          ],
+          [
+            "Switzerland.",
+            141
+          ],
+          [
+            "She's",
+            172
+          ],
+          [
+            "Canadian.",
+            177
+          ]
+        ]
+      },
+      "claim:20": {
+        "src": "ep/voice/50192cce00c5a999.wav",
+        "frames": 41,
+        "text": "Is this Debbie Harry?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Debbie",
+            11
+          ],
+          [
+            "Harry?",
+            21
+          ]
+        ]
+      },
+      "answer:20": {
+        "src": "ep/voice/088441c1b792d3d8.wav",
+        "frames": 212,
+        "text": "That's Olivia Newton-John, so, fake. And Physical was Billboard's top single of the entire 80s.",
+        "turn": 58,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Olivia",
+            11
+          ],
+          [
+            "Newton-John,",
+            17
+          ],
+          [
+            "so,",
+            50
+          ],
+          [
+            "fake.",
+            58
+          ],
+          [
+            "And",
+            91
+          ],
+          [
+            "Physical",
+            99
+          ],
+          [
+            "was",
+            111
+          ],
+          [
+            "Billboard's",
+            122
+          ],
+          [
+            "top",
+            139
+          ],
+          [
+            "single",
+            148
+          ],
+          [
+            "of",
+            160
+          ],
+          [
+            "the",
+            168
+          ],
+          [
+            "entire",
+            172
+          ],
+          [
+            "80s.",
+            187
+          ]
+        ]
+      },
+      "claim:21": {
+        "src": "ep/voice/bd067dfe3a2211c3.wav",
+        "frames": 43,
+        "text": "Is this Chaka Khan?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Chaka",
+            11
+          ],
+          [
+            "Khan?",
+            24
+          ]
+        ]
+      },
+      "answer:21": {
+        "src": "ep/voice/8da6c9acd93970c9.wav",
+        "frames": 70,
+        "text": "I made that up. That's Tina Turner.",
+        "turn": 17,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "made",
+            6
+          ],
+          [
+            "that",
+            11
+          ],
+          [
+            "up.",
+            17
+          ],
+          [
+            "That's",
+            34
+          ],
+          [
+            "Tina",
+            44
+          ],
+          [
+            "Turner.",
+            49
+          ]
+        ]
+      },
+      "claim:22": {
+        "src": "ep/voice/a5abbde6935fe0a8.wav",
+        "frames": 46,
+        "text": "Is this Diana Ross?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Diana",
+            11
+          ],
+          [
+            "Ross?",
+            22
+          ]
+        ]
+      },
+      "answer:22": {
+        "src": "ep/voice/f25c72f259cc29a7.wav",
+        "frames": 204,
+        "text": "Real. Diana Ross. 12 number ones with the Supremes. Then she left, and got six more.",
+        "turn": 25,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Diana",
+            25
+          ],
+          [
+            "Ross.",
+            36
+          ],
+          [
+            "12",
+            65
+          ],
+          [
+            "number",
+            76
+          ],
+          [
+            "ones",
+            85
+          ],
+          [
+            "with",
+            98
+          ],
+          [
+            "the",
+            105
+          ],
+          [
+            "Supremes.",
+            108
+          ],
+          [
+            "Then",
+            139
+          ],
+          [
+            "she",
+            144
+          ],
+          [
+            "left,",
+            149
+          ],
+          [
+            "and",
+            158
+          ],
+          [
+            "got",
+            169
+          ],
+          [
+            "six",
+            174
+          ],
+          [
+            "more.",
+            185
+          ]
+        ]
+      },
+      "claim:23": {
+        "src": "ep/voice/878bf1d48e00f34d.wav",
+        "frames": 47,
+        "text": "Is this Toni Braxton?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Toni",
+            10
+          ],
+          [
+            "Braxton?",
+            22
+          ]
+        ]
+      },
+      "answer:23": {
+        "src": "ep/voice/852688153556606f.wav",
+        "frames": 190,
+        "text": "Fake. Whitney Houston. And no solo artist has ever had a debut album sell more than hers.",
+        "turn": 23,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "Whitney",
+            23
+          ],
+          [
+            "Houston.",
+            32
+          ],
+          [
+            "And",
+            60
+          ],
+          [
+            "no",
+            68
+          ],
+          [
+            "solo",
+            76
+          ],
+          [
+            "artist",
+            86
+          ],
+          [
+            "has",
+            98
+          ],
+          [
+            "ever",
+            105
+          ],
+          [
+            "had",
+            117
+          ],
+          [
+            "a",
+            124
+          ],
+          [
+            "debut",
+            127
+          ],
+          [
+            "album",
+            136
+          ],
+          [
+            "sell",
+            146
+          ],
+          [
+            "more",
+            155
+          ],
+          [
+            "than",
+            166
+          ],
+          [
+            "hers.",
+            172
+          ]
+        ]
+      },
+      "claim:24": {
+        "src": "ep/voice/a1659370a2d2416a.wav",
+        "frames": 35,
+        "text": "Is this The Weeknd?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "The",
+            11
+          ],
+          [
+            "Weeknd?",
+            17
+          ]
+        ]
+      },
+      "answer:24": {
+        "src": "ep/voice/92db48fcf9b54dea.wav",
+        "frames": 167,
+        "text": "Yep. {The Weeknd|The Weekend}. When he started out, he put his songs up without saying who he was.",
+        "turn": 21,
+        "words": [
+          [
+            "Yep.",
+            0
+          ],
+          [
+            "The",
+            21
+          ],
+          [
+            "Weeknd.",
+            25
+          ],
+          [
+            "When",
+            55
+          ],
+          [
+            "he",
+            61
+          ],
+          [
+            "started",
+            64
+          ],
+          [
+            "out,",
+            73
+          ],
+          [
+            "he",
+            88
+          ],
+          [
+            "put",
+            93
+          ],
+          [
+            "his",
+            98
+          ],
+          [
+            "songs",
+            102
+          ],
+          [
+            "up",
+            111
+          ],
+          [
+            "without",
+            118
+          ],
+          [
+            "saying",
+            125
+          ],
+          [
+            "who",
+            136
+          ],
+          [
+            "he",
+            143
+          ],
+          [
+            "was.",
+            148
+          ]
+        ]
+      },
+      "claim:25": {
+        "src": "ep/voice/bcd059ea678b7b8a.wav",
+        "frames": 38,
+        "text": "Is this Tom Petty?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Tom",
+            10
+          ],
+          [
+            "Petty?",
+            20
+          ]
+        ]
+      },
+      "answer:25": {
+        "src": "ep/voice/736267247f2ff2ae.wav",
+        "frames": 140,
+        "text": "That one's real. Tom Petty. He was also Lucky, on King of the Hill.",
+        "turn": 35,
+        "words": [
+          [
+            "That",
+            0
+          ],
+          [
+            "one's",
+            7
+          ],
+          [
+            "real.",
+            14
+          ],
+          [
+            "Tom",
+            35
+          ],
+          [
+            "Petty.",
+            43
+          ],
+          [
+            "He",
+            70
+          ],
+          [
+            "was",
+            73
+          ],
+          [
+            "also",
+            76
+          ],
+          [
+            "Lucky,",
+            83
+          ],
+          [
+            "on",
+            98
+          ],
+          [
+            "King",
+            112
+          ],
+          [
+            "of",
+            120
+          ],
+          [
+            "the",
+            123
+          ],
+          [
+            "Hill.",
+            126
+          ]
+        ]
+      },
+      "claim:26": {
+        "src": "ep/voice/abf3f2aeb119d456.wav",
+        "frames": 43,
+        "text": "Is this Taylor Swift?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Taylor",
+            13
+          ],
+          [
+            "Swift?",
+            26
+          ]
+        ]
+      },
+      "answer:26": {
+        "src": "ep/voice/9b1698b992fb4a0a.wav",
+        "frames": 85,
+        "text": "Real. Taylor Swift. Moving on.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Taylor",
+            23
+          ],
+          [
+            "Swift.",
+            32
+          ],
+          [
+            "Moving",
+            61
+          ],
+          [
+            "on.",
+            70
+          ]
+        ]
+      },
+      "claim:27": {
+        "src": "ep/voice/99b57349bd3f0adb.wav",
+        "frames": 45,
+        "text": "Is this Gwen Stefani?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Gwen",
+            11
+          ],
+          [
+            "Stefani?",
+            22
+          ]
+        ]
+      },
+      "answer:27": {
+        "src": "ep/voice/3c4cc7a18016f83b.wav",
+        "frames": 123,
+        "text": "Nope, Christina Aguilera. Another one from The Mickey Mouse Club.",
+        "turn": 69,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "Christina",
+            21
+          ],
+          [
+            "Aguilera.",
+            33
+          ],
+          [
+            "Another",
+            69
+          ],
+          [
+            "one",
+            77
+          ],
+          [
+            "from",
+            85
+          ],
+          [
+            "The",
+            91
+          ],
+          [
+            "Mickey",
+            94
+          ],
+          [
+            "Mouse",
+            99
+          ],
+          [
+            "Club.",
+            106
+          ]
+        ]
+      },
+      "claim:28": {
+        "src": "ep/voice/4e93e97ca832fc74.wav",
+        "frames": 44,
+        "text": "Is this Janet Jackson?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Janet",
+            10
+          ],
+          [
+            "Jackson?",
+            22
+          ]
+        ]
+      },
+      "answer:28": {
+        "src": "ep/voice/c97ea2d676ededcd.wav",
+        "frames": 104,
+        "text": "Yep, Janet Jackson. The youngest of ten.",
+        "turn": 58,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "Janet",
+            25
+          ],
+          [
+            "Jackson.",
+            31
+          ],
+          [
+            "The",
+            58
+          ],
+          [
+            "youngest",
+            64
+          ],
+          [
+            "of",
+            72
+          ],
+          [
+            "ten.",
+            83
+          ]
+        ]
+      },
+      "claim:29": {
+        "src": "ep/voice/58bb9cd63f9c4090.wav",
+        "frames": 39,
+        "text": "Is this Neil Diamond?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Neil",
+            11
+          ],
+          [
+            "Diamond?",
+            19
+          ]
+        ]
+      },
+      "answer:29": {
+        "src": "ep/voice/6bdf88a2865cfa17.wav",
+        "frames": 152,
+        "text": "Fake. Billy Joel. The Piano Man took lessons because his mom insisted.",
+        "turn": 20,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "Billy",
+            20
+          ],
+          [
+            "Joel.",
+            29
+          ],
+          [
+            "The",
+            61
+          ],
+          [
+            "Piano",
+            64
+          ],
+          [
+            "Man",
+            73
+          ],
+          [
+            "took",
+            80
+          ],
+          [
+            "lessons",
+            87
+          ],
+          [
+            "because",
+            100
+          ],
+          [
+            "his",
+            112
+          ],
+          [
+            "mom",
+            118
+          ],
+          [
+            "insisted.",
+            128
+          ]
+        ]
+      },
+      "claim:30": {
+        "src": "ep/voice/3554a5f63b576673.wav",
+        "frames": 37,
+        "text": "Is this Jimmy Cliff?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Jimmy",
+            11
+          ],
+          [
+            "Cliff?",
+            21
+          ]
+        ]
+      },
+      "answer:30": {
+        "src": "ep/voice/812791e10f8ab4c3.wav",
+        "frames": 61,
+        "text": "No. That's Bob Marley.",
+        "turn": 22,
+        "words": [
+          [
+            "No.",
+            0
+          ],
+          [
+            "That's",
+            22
+          ],
+          [
+            "Bob",
+            32
+          ],
+          [
+            "Marley.",
+            40
+          ]
+        ]
+      },
+      "claim:31": {
+        "src": "ep/voice/32fd8eedf0b57599.wav",
+        "frames": 42,
+        "text": "Is this Kenny Chesney?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Kenny",
+            10
+          ],
+          [
+            "Chesney?",
+            20
+          ]
+        ]
+      },
+      "answer:31": {
+        "src": "ep/voice/6f6f9eba802c7c97.wav",
+        "frames": 138,
+        "text": "Nope, wrong hat. That's Tim McGraw. And his wife is Faith Hill.",
+        "turn": 49,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "wrong",
+            20
+          ],
+          [
+            "hat.",
+            25
+          ],
+          [
+            "That's",
+            49
+          ],
+          [
+            "Tim",
+            56
+          ],
+          [
+            "McGraw.",
+            60
+          ],
+          [
+            "And",
+            83
+          ],
+          [
+            "his",
+            92
+          ],
+          [
+            "wife",
+            96
+          ],
+          [
+            "is",
+            106
+          ],
+          [
+            "Faith",
+            113
+          ],
+          [
+            "Hill.",
+            121
+          ]
+        ]
+      },
+      "claim:32": {
+        "src": "ep/voice/9147ebfb6525af96.wav",
+        "frames": 42,
+        "text": "Is this Kelly Clarkson?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Kelly",
+            10
+          ],
+          [
+            "Clarkson?",
+            19
+          ]
+        ]
+      },
+      "answer:32": {
+        "src": "ep/voice/4114a3ba19f4b776.wav",
+        "frames": 147,
+        "text": "Real. Kelly Clarkson. She won American Idol the very first time they did it.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Kelly",
+            23
+          ],
+          [
+            "Clarkson.",
+            31
+          ],
+          [
+            "She",
+            61
+          ],
+          [
+            "won",
+            67
+          ],
+          [
+            "American",
+            73
+          ],
+          [
+            "Idol",
+            83
+          ],
+          [
+            "the",
+            94
+          ],
+          [
+            "very",
+            101
+          ],
+          [
+            "first",
+            111
+          ],
+          [
+            "time",
+            119
+          ],
+          [
+            "they",
+            129
+          ],
+          [
+            "did",
+            134
+          ],
+          [
+            "it.",
+            139
+          ]
+        ]
+      },
+      "claim:33": {
+        "src": "ep/voice/2d212735f34ace45.wav",
+        "frames": 42,
+        "text": "Is this Rod Stewart?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Rod",
+            11
+          ],
+          [
+            "Stewart?",
+            23
+          ]
+        ]
+      },
+      "answer:33": {
+        "src": "ep/voice/e98cd0bf0f69e96a.wav",
+        "frames": 150,
+        "text": "Yep, Rod Stewart. He started out busking on the street, with a harmonica.",
+        "turn": 58,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "Rod",
+            22
+          ],
+          [
+            "Stewart.",
+            30
+          ],
+          [
+            "He",
+            58
+          ],
+          [
+            "started",
+            64
+          ],
+          [
+            "out",
+            73
+          ],
+          [
+            "busking",
+            78
+          ],
+          [
+            "on",
+            93
+          ],
+          [
+            "the",
+            97
+          ],
+          [
+            "street,",
+            101
+          ],
+          [
+            "with",
+            111
+          ],
+          [
+            "a",
+            125
+          ],
+          [
+            "harmonica.",
+            128
+          ]
+        ]
+      },
+      "claim:34": {
+        "src": "ep/voice/42614e42b037fbf9.wav",
+        "frames": 42,
+        "text": "Is this Tom Jones?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Tom",
+            11
+          ],
+          [
+            "Jones?",
+            20
+          ]
+        ]
+      },
+      "answer:34": {
+        "src": "ep/voice/2743a6491ac2103c.wav",
+        "frames": 221,
+        "text": "Fake. That's Cliff Richard. In Britain, only two acts have sold more singles. The Beatles, and Elvis.",
+        "turn": 29,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            0
+          ],
+          [
+            "Cliff",
+            29
+          ],
+          [
+            "Richard.",
+            36
+          ],
+          [
+            "In",
+            64
+          ],
+          [
+            "Britain,",
+            69
+          ],
+          [
+            "only",
+            88
+          ],
+          [
+            "two",
+            93
+          ],
+          [
+            "acts",
+            104
+          ],
+          [
+            "have",
+            117
+          ],
+          [
+            "sold",
+            122
+          ],
+          [
+            "more",
+            129
+          ],
+          [
+            "singles.",
+            139
+          ],
+          [
+            "The",
+            169
+          ],
+          [
+            "Beatles,",
+            172
+          ],
+          [
+            "and",
+            179
+          ],
+          [
+            "Elvis.",
+            198
+          ]
+        ]
+      },
+      "claim:35": {
+        "src": "ep/voice/e013594182d42e4b.wav",
+        "frames": 44,
+        "text": "Is this Ed Sheeran?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Ed",
+            13
+          ],
+          [
+            "Sheeran?",
+            23
+          ]
+        ]
+      },
+      "answer:35": {
+        "src": "ep/voice/2b18887668d3ae10.wav",
+        "frames": 161,
+        "text": "That's really Ed Sheeran. He has his own record label, and he called it Gingerbread Man.",
+        "turn": 59,
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "really",
+            11
+          ],
+          [
+            "Ed",
+            22
+          ],
+          [
+            "Sheeran.",
+            30
+          ],
+          [
+            "He",
+            59
+          ],
+          [
+            "has",
+            64
+          ],
+          [
+            "his",
+            70
+          ],
+          [
+            "own",
+            74
+          ],
+          [
+            "record",
+            80
+          ],
+          [
+            "label,",
+            89
+          ],
+          [
+            "and",
+            107
+          ],
+          [
+            "he",
+            109
+          ],
+          [
+            "called",
+            112
+          ],
+          [
+            "it",
+            119
+          ],
+          [
+            "Gingerbread",
+            124
+          ],
+          [
+            "Man.",
+            143
+          ]
+        ]
+      },
+      "claim:36": {
+        "src": "ep/voice/a634186409b64ba7.wav",
+        "frames": 47,
+        "text": "Is this Annie Lennox?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Annie",
+            13
+          ],
+          [
+            "Lennox?",
+            23
+          ]
+        ]
+      },
+      "aside:36": {
+        "src": "ep/voice/e41e4f3e4f3d3fdd.wav",
+        "frames": 32,
+        "text": "Look at the hair.",
+        "words": [
+          [
+            "Look",
+            0
+          ],
+          [
+            "at",
+            6
+          ],
+          [
+            "the",
+            10
+          ],
+          [
+            "hair.",
+            13
+          ]
+        ]
+      },
+      "answer:36": {
+        "src": "ep/voice/7c6a79ef2513ccae.wav",
+        "frames": 161,
+        "text": "Nope. Enya. She started out in the family band, and then she quit the family band.",
+        "turn": 27,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "Enya.",
+            27
+          ],
+          [
+            "She",
+            53
+          ],
+          [
+            "started",
+            59
+          ],
+          [
+            "out",
+            68
+          ],
+          [
+            "in",
+            74
+          ],
+          [
+            "the",
+            78
+          ],
+          [
+            "family",
+            81
+          ],
+          [
+            "band,",
+            90
+          ],
+          [
+            "and",
+            109
+          ],
+          [
+            "then",
+            116
+          ],
+          [
+            "she",
+            121
+          ],
+          [
+            "quit",
+            126
+          ],
+          [
+            "the",
+            133
+          ],
+          [
+            "family",
+            138
+          ],
+          [
+            "band.",
+            147
+          ]
+        ]
+      },
+      "claim:37": {
+        "src": "ep/voice/ecd6259027acf808.wav",
+        "frames": 36,
+        "text": "Is this Barry Gibb?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Barry",
+            10
+          ],
+          [
+            "Gibb?",
+            20
+          ]
+        ]
+      },
+      "answer:37": {
+        "src": "ep/voice/0a62ef19fc17c9d6.wav",
+        "frames": 188,
+        "text": "I lied. Kenny Rogers. Back in 1966, he was playing double bass in a folk group.",
+        "turn": 28,
+        "words": [
+          [
+            "I",
+            0
+          ],
+          [
+            "lied.",
+            5
+          ],
+          [
+            "Kenny",
+            28
+          ],
+          [
+            "Rogers.",
+            38
+          ],
+          [
+            "Back",
+            72
+          ],
+          [
+            "in",
+            79
+          ],
+          [
+            "1966,",
+            85
+          ],
+          [
+            "he",
+            126
+          ],
+          [
+            "was",
+            129
+          ],
+          [
+            "playing",
+            133
+          ],
+          [
+            "double",
+            140
+          ],
+          [
+            "bass",
+            150
+          ],
+          [
+            "in",
+            160
+          ],
+          [
+            "a",
+            166
+          ],
+          [
+            "folk",
+            169
+          ],
+          [
+            "group.",
+            175
+          ]
+        ]
+      },
+      "claim:38": {
+        "src": "ep/voice/5ce1b17f9525f5c1.wav",
+        "frames": 32,
+        "text": "Is this Rihanna?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Rihanna?",
+            10
+          ]
+        ]
+      },
+      "aside:38": {
+        "src": "ep/voice/c47069b38ff36378.wav",
+        "frames": 40,
+        "text": "Don't rush this one.",
+        "words": [
+          [
+            "Don't",
+            0
+          ],
+          [
+            "rush",
+            10
+          ],
+          [
+            "this",
+            16
+          ],
+          [
+            "one.",
+            24
+          ]
+        ]
+      },
+      "answer:38": {
+        "src": "ep/voice/6b0275a8d89a8231.wav",
+        "frames": 176,
+        "text": "Nope. That's {SZA|Sizza}. First woman to keep an album in the top ten for 100 weeks.",
+        "turn": 24,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            24
+          ],
+          [
+            "SZA.",
+            32
+          ],
+          [
+            "First",
+            58
+          ],
+          [
+            "woman",
+            66
+          ],
+          [
+            "to",
+            76
+          ],
+          [
+            "keep",
+            81
+          ],
+          [
+            "an",
+            86
+          ],
+          [
+            "album",
+            90
+          ],
+          [
+            "in",
+            100
+          ],
+          [
+            "the",
+            105
+          ],
+          [
+            "top",
+            108
+          ],
+          [
+            "ten",
+            116
+          ],
+          [
+            "for",
+            125
+          ],
+          [
+            "100",
+            131
+          ],
+          [
+            "weeks.",
+            152
+          ]
+        ]
+      },
+      "claim:39": {
+        "src": "ep/voice/c6da82f052a4d6ed.wav",
+        "frames": 42,
+        "text": "Is this Shania Twain?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Shania",
+            11
+          ],
+          [
+            "Twain?",
+            22
+          ]
+        ]
+      },
+      "answer:39": {
+        "src": "ep/voice/bf0c1241680964bc.wav",
+        "frames": 62,
+        "text": "Real. That's Shania Twain.",
+        "turn": 24,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "That's",
+            24
+          ],
+          [
+            "Shania",
+            35
+          ],
+          [
+            "Twain.",
+            43
+          ]
+        ]
+      },
+      "claim:40": {
+        "src": "ep/voice/f872e05485f8cee6.wav",
+        "frames": 44,
+        "text": "Is this Lionel Richie?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Lionel",
+            11
+          ],
+          [
+            "Richie?",
+            26
+          ]
+        ]
+      },
+      "answer:40": {
+        "src": "ep/voice/cef9d9f205eabb7b.wav",
+        "frames": 122,
+        "text": "Yep, Lionel Richie. And he wrote Lady, for Kenny Rogers.",
+        "turn": 52,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "Lionel",
+            20
+          ],
+          [
+            "Richie.",
+            31
+          ],
+          [
+            "And",
+            52
+          ],
+          [
+            "he",
+            61
+          ],
+          [
+            "wrote",
+            65
+          ],
+          [
+            "Lady,",
+            71
+          ],
+          [
+            "for",
+            80
+          ],
+          [
+            "Kenny",
+            93
+          ],
+          [
+            "Rogers.",
+            100
+          ]
+        ]
+      },
+      "claim:41": {
+        "src": "ep/voice/2e3c295d611d426f.wav",
+        "frames": 43,
+        "text": "Is this Willie Nelson?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Willie",
+            10
+          ],
+          [
+            "Nelson?",
+            21
+          ]
+        ]
+      },
+      "aside:41": {
+        "src": "ep/voice/19ccf1ce9f359ec2.wav",
+        "frames": 31,
+        "text": "Nice headband.",
+        "words": [
+          [
+            "Nice",
+            0
+          ],
+          [
+            "headband.",
+            8
+          ]
+        ]
+      },
+      "answer:41": {
+        "src": "ep/voice/038027ae316120b5.wav",
+        "frames": 146,
+        "text": "Fake. That's {Bob Seger|Bob Seeger}. He also helped write Heartache Tonight, for the Eagles.",
+        "turn": 19,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            19
+          ],
+          [
+            "Bob",
+            29
+          ],
+          [
+            "Seger.",
+            34
+          ],
+          [
+            "He",
+            64
+          ],
+          [
+            "also",
+            68
+          ],
+          [
+            "helped",
+            75
+          ],
+          [
+            "write",
+            85
+          ],
+          [
+            "Heartache",
+            91
+          ],
+          [
+            "Tonight,",
+            104
+          ],
+          [
+            "for",
+            114
+          ],
+          [
+            "the",
+            124
+          ],
+          [
+            "Eagles.",
+            128
+          ]
+        ]
+      },
+      "claim:42": {
+        "src": "ep/voice/ade5a3551f03f1bc.wav",
+        "frames": 44,
+        "text": "Is this Kylie Minogue?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Kylie",
+            10
+          ],
+          [
+            "Minogue?",
+            22
+          ]
+        ]
+      },
+      "aside:42": {
+        "src": "ep/voice/f80e149f8bd0da90.wav",
+        "frames": 54,
+        "text": "Right country, at least.",
+        "words": [
+          [
+            "Right",
+            0
+          ],
+          [
+            "country,",
+            7
+          ],
+          [
+            "at",
+            33
+          ],
+          [
+            "least.",
+            37
+          ]
+        ]
+      },
+      "answer:42": {
+        "src": "ep/voice/36c81773d51705d7.wav",
+        "frames": 180,
+        "text": "Nope, that's {Sia|See-uh}. She's also a songwriter. Diamonds, for Rihanna? That's hers.",
+        "turn": 58,
+        "words": [
+          [
+            "Nope,",
+            0
+          ],
+          [
+            "that's",
+            22
+          ],
+          [
+            "Sia.",
+            29
+          ],
+          [
+            "She's",
+            58
+          ],
+          [
+            "also",
+            65
+          ],
+          [
+            "a",
+            71
+          ],
+          [
+            "songwriter.",
+            77
+          ],
+          [
+            "Diamonds,",
+            107
+          ],
+          [
+            "for",
+            131
+          ],
+          [
+            "Rihanna?",
+            135
+          ],
+          [
+            "That's",
+            159
+          ],
+          [
+            "hers.",
+            164
+          ]
+        ]
+      },
+      "claim:43": {
+        "src": "ep/voice/a571153370ae785f.wav",
+        "frames": 42,
+        "text": "Is this Meghan Trainor?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Meghan",
+            10
+          ],
+          [
+            "Trainor?",
+            20
+          ]
+        ]
+      },
+      "answer:43": {
+        "src": "ep/voice/a4894a1e664b498d.wav",
+        "frames": 160,
+        "text": "Fake. That's Adele. And 21 is still the best-selling album of this century.",
+        "turn": 28,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "That's",
+            0
+          ],
+          [
+            "Adele.",
+            28
+          ],
+          [
+            "And",
+            53
+          ],
+          [
+            "21",
+            64
+          ],
+          [
+            "is",
+            76
+          ],
+          [
+            "still",
+            86
+          ],
+          [
+            "the",
+            97
+          ],
+          [
+            "best-selling",
+            103
+          ],
+          [
+            "album",
+            119
+          ],
+          [
+            "of",
+            130
+          ],
+          [
+            "this",
+            136
+          ],
+          [
+            "century.",
+            140
+          ]
+        ]
+      },
+      "claim:44": {
+        "src": "ep/voice/33813262297c0cb4.wav",
+        "frames": 43,
+        "text": "Is this Donna Summer?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Donna",
+            13
+          ],
+          [
+            "Summer?",
+            23
+          ]
+        ]
+      },
+      "aside:44": {
+        "src": "ep/voice/478c16fdbdcd2af4.wav",
+        "frames": 36,
+        "text": "Think disco.",
+        "words": [
+          [
+            "Think",
+            0
+          ],
+          [
+            "disco.",
+            5
+          ]
+        ]
+      },
+      "answer:44": {
+        "src": "ep/voice/7f69c8266c320a34.wav",
+        "frames": 97,
+        "text": "Real. Donna Summer. The Queen of Disco.",
+        "turn": 24,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "Donna",
+            24
+          ],
+          [
+            "Summer.",
+            34
+          ],
+          [
+            "The",
+            58
+          ],
+          [
+            "Queen",
+            62
+          ],
+          [
+            "of",
+            71
+          ],
+          [
+            "Disco.",
+            75
+          ]
+        ]
+      },
+      "claim:45": {
+        "src": "ep/voice/70fe2058659fc94b.wav",
+        "frames": 36,
+        "text": "Is this Toby Keith?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Toby",
+            11
+          ],
+          [
+            "Keith?",
+            20
+          ]
+        ]
+      },
+      "answer:45": {
+        "src": "ep/voice/e090fb2e6bb35c7a.wav",
+        "frames": 169,
+        "text": "No, that's Garth Brooks. Nine of his albums went Diamond. The Beatles have six.",
+        "turn": 62,
+        "words": [
+          [
+            "No,",
+            0
+          ],
+          [
+            "that's",
+            20
+          ],
+          [
+            "Garth",
+            27
+          ],
+          [
+            "Brooks.",
+            35
+          ],
+          [
+            "Nine",
+            62
+          ],
+          [
+            "of",
+            73
+          ],
+          [
+            "his",
+            79
+          ],
+          [
+            "albums",
+            82
+          ],
+          [
+            "went",
+            89
+          ],
+          [
+            "Diamond.",
+            98
+          ],
+          [
+            "The",
+            127
+          ],
+          [
+            "Beatles",
+            130
+          ],
+          [
+            "have",
+            137
+          ],
+          [
+            "six.",
+            145
+          ]
+        ]
+      },
+      "claim:46": {
+        "src": "ep/voice/264d74f7c08f712f.wav",
+        "frames": 35,
+        "text": "Is this Usher?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Usher?",
+            13
+          ]
+        ]
+      },
+      "answer:46": {
+        "src": "ep/voice/9f2d7d8e963ae34f.wav",
+        "frames": 152,
+        "text": "Yep, that one's real. Usher. His first album came out when he was 15.",
+        "turn": 50,
+        "words": [
+          [
+            "Yep,",
+            0
+          ],
+          [
+            "that",
+            17
+          ],
+          [
+            "one's",
+            21
+          ],
+          [
+            "real.",
+            28
+          ],
+          [
+            "Usher.",
+            50
+          ],
+          [
+            "His",
+            76
+          ],
+          [
+            "first",
+            81
+          ],
+          [
+            "album",
+            88
+          ],
+          [
+            "came",
+            99
+          ],
+          [
+            "out",
+            107
+          ],
+          [
+            "when",
+            113
+          ],
+          [
+            "he",
+            118
+          ],
+          [
+            "was",
+            121
+          ],
+          [
+            "15.",
+            125
+          ]
+        ]
+      },
+      "claim:47": {
+        "src": "ep/voice/0ca85fcf4ffa776d.wav",
+        "frames": 48,
+        "text": "Is this Jennifer Lopez?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Jennifer",
+            10
+          ],
+          [
+            "Lopez?",
+            22
+          ]
+        ]
+      },
+      "aside:47": {
+        "src": "ep/voice/660688956458cf03.wav",
+        "frames": 51,
+        "text": "Last one. No pressure.",
+        "turn": 25,
+        "words": [
+          [
+            "Last",
+            0
+          ],
+          [
+            "one.",
+            7
+          ],
+          [
+            "No",
+            25
+          ],
+          [
+            "pressure.",
+            32
+          ]
+        ]
+      },
+      "answer:47": {
+        "src": "ep/voice/a501225f6987d958.wav",
+        "frames": 159,
+        "text": "And the last one's a fake. That's Shakira. She made her first record at 14.",
+        "turn": 52,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "the",
+            4
+          ],
+          [
+            "last",
+            8
+          ],
+          [
+            "one's",
+            16
+          ],
+          [
+            "a",
+            24
+          ],
+          [
+            "fake.",
+            26
+          ],
+          [
+            "That's",
+            52
+          ],
+          [
+            "Shakira.",
+            61
+          ],
+          [
+            "She",
+            86
+          ],
+          [
+            "made",
+            93
+          ],
+          [
+            "her",
+            98
+          ],
+          [
+            "first",
+            103
+          ],
+          [
+            "record",
+            111
+          ],
+          [
+            "at",
+            122
+          ],
+          [
+            "14.",
+            130
+          ]
+        ]
+      },
+      "outro": {
+        "src": "ep/voice/0e8958fb4d768e5c.wav",
+        "frames": 258,
+        "text": "And that's all of them. A perfect score was 103. So, what'd you get? And which fake name got you? Tell me in the comments.",
+        "turn": 44,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "that's",
+            8
+          ],
+          [
+            "all",
+            19
+          ],
+          [
+            "of",
+            23
+          ],
+          [
+            "them.",
+            28
+          ],
+          [
+            "A",
+            44
+          ],
+          [
+            "perfect",
+            47
+          ],
+          [
+            "score",
+            58
+          ],
+          [
+            "was",
+            70
+          ],
+          [
+            "103.",
+            79
+          ],
+          [
+            "So,",
+            126
+          ],
+          [
+            "what'd",
+            142
+          ],
+          [
+            "you",
+            149
+          ],
+          [
+            "get?",
+            151
+          ],
+          [
+            "And",
+            169
+          ],
+          [
+            "which",
+            175
+          ],
+          [
+            "fake",
+            181
+          ],
+          [
+            "name",
+            189
+          ],
+          [
+            "got",
+            197
+          ],
+          [
+            "you?",
+            205
+          ],
+          [
+            "Tell",
+            223
+          ],
+          [
+            "me",
+            229
+          ],
+          [
+            "in",
+            233
+          ],
+          [
+            "the",
+            236
+          ],
+          [
+            "comments.",
+            238
+          ]
+        ]
+      },
+      "subscribe": {
+        "src": "ep/voice/0c304c9cc541163e.wav",
+        "frames": 189,
+        "text": "That was my last lie of the year. Subscribe, have a happy New Year, and I'll see you in 2027.",
+        "turn": 45,
+        "words": [
+          [
+            "That",
+            0
+          ],
+          [
+            "was",
+            7
+          ],
+          [
+            "my",
+            12
+          ],
+          [
+            "last",
+            17
+          ],
+          [
+            "lie",
+            28
+          ],
+          [
+            "of",
+            37
+          ],
+          [
+            "the",
+            41
+          ],
+          [
+            "year.",
+            45
+          ],
+          [
+            "Subscribe,",
+            65
+          ],
+          [
+            "have",
+            94
+          ],
+          [
+            "a",
+            97
+          ],
+          [
+            "happy",
+            102
+          ],
+          [
+            "New",
+            110
+          ],
+          [
+            "Year,",
+            117
+          ],
+          [
+            "and",
+            132
+          ],
+          [
+            "I'll",
+            134
+          ],
+          [
+            "see",
+            139
+          ],
+          [
+            "you",
+            145
+          ],
+          [
+            "in",
+            149
+          ],
+          [
+            "2027.",
+            153
+          ]
+        ]
+      },
+      "mini:hook": {
+        "src": "ep/voice/1ccbe5e98939d5bd.wav",
+        "frames": 42,
+        "text": "Real, or fake?",
+        "words": [
+          [
+            "Real,",
+            0
+          ],
+          [
+            "or",
+            11
+          ],
+          [
+            "fake?",
+            25
+          ]
+        ]
+      },
+      "mini:claim:0": {
+        "src": "ep/voice/9e78b2cd5b26de8e.wav",
+        "frames": 34,
+        "text": "Is this Cher?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Cher?",
+            12
+          ]
+        ]
+      },
+      "mini:answer:0": {
+        "src": "ep/voice/481952a2257b710d.wav",
+        "frames": 51,
+        "text": "Real. That's Cher.",
+        "turn": 23,
+        "words": [
+          [
+            "Real.",
+            0
+          ],
+          [
+            "That's",
+            23
+          ],
+          [
+            "Cher.",
+            34
+          ]
+        ]
+      },
+      "mini:claim:1": {
+        "src": "ep/voice/ddfc6b570c6b4a19.wav",
+        "frames": 38,
+        "text": "Is this Neil Young?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Neil",
+            11
+          ],
+          [
+            "Young?",
+            18
+          ]
+        ]
+      },
+      "mini:answer:1": {
+        "src": "ep/voice/68d4b54076676f0d.wav",
+        "frames": 60,
+        "text": "Nope. That's Bob Dylan.",
+        "turn": 25,
+        "words": [
+          [
+            "Nope.",
+            0
+          ],
+          [
+            "That's",
+            25
+          ],
+          [
+            "Bob",
+            35
+          ],
+          [
+            "Dylan.",
+            42
+          ]
+        ]
+      },
+      "mini:claim:2": {
+        "src": "ep/voice/8e80a0d7632edf17.wav",
+        "frames": 45,
+        "text": "Is this Demi Lovato?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Demi",
+            11
+          ],
+          [
+            "Lovato?",
+            24
+          ]
+        ]
+      },
+      "mini:answer:2": {
+        "src": "ep/voice/7640614a0b2e4501.wav",
+        "frames": 60,
+        "text": "Fake. Selena Gomez.",
+        "turn": 20,
+        "words": [
+          [
+            "Fake.",
+            0
+          ],
+          [
+            "Selena",
+            20
+          ],
+          [
+            "Gomez.",
+            35
+          ]
+        ]
+      },
+      "mini:claim:3": {
+        "src": "ep/voice/aa873d94913ed934.wav",
+        "frames": 40,
+        "text": "Is this Bette Midler?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Bette",
+            10
+          ],
+          [
+            "Midler?",
+            22
+          ]
+        ]
+      },
+      "mini:answer:3": {
+        "src": "ep/voice/e1cbdb01a9912ee5.wav",
+        "frames": 62,
+        "text": "No, that's Barbra Streisand.",
+        "words": [
+          [
+            "No,",
+            0
+          ],
+          [
+            "that's",
+            21
+          ],
+          [
+            "Barbra",
+            28
+          ],
+          [
+            "Streisand.",
+            35
+          ]
+        ]
+      },
+      "mini:claim:4": {
+        "src": "ep/voice/abf3f2aeb119d456.wav",
+        "frames": 43,
+        "text": "Is this Taylor Swift?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            5
+          ],
+          [
+            "Taylor",
+            13
+          ],
+          [
+            "Swift?",
+            26
+          ]
+        ]
+      },
+      "mini:answer:4": {
+        "src": "ep/voice/7f75b8450b8d8187.wav",
+        "frames": 50,
+        "text": "Yep. Taylor Swift.",
+        "turn": 23,
+        "words": [
+          [
+            "Yep.",
+            0
+          ],
+          [
+            "Taylor",
+            23
+          ],
+          [
+            "Swift.",
+            29
+          ]
+        ]
+      },
+      "mini:claim:5": {
+        "src": "ep/voice/99b57349bd3f0adb.wav",
+        "frames": 45,
+        "text": "Is this Gwen Stefani?",
+        "words": [
+          [
+            "Is",
+            0
+          ],
+          [
+            "this",
+            4
+          ],
+          [
+            "Gwen",
+            11
+          ],
+          [
+            "Stefani?",
+            22
+          ]
+        ]
+      },
+      "mini:answer:5": {
+        "src": "ep/voice/6e1a2d4404d3305a.wav",
+        "frames": 121,
+        "text": "And fake. Christina Aguilera. Did you catch all six?",
+        "turn": 35,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "fake.",
+            7
+          ],
+          [
+            "Christina",
+            35
+          ],
+          [
+            "Aguilera.",
+            49
+          ],
+          [
+            "Did",
+            80
+          ],
+          [
+            "you",
+            87
+          ],
+          [
+            "catch",
+            91
+          ],
+          [
+            "all",
+            98
+          ],
+          [
+            "six?",
+            103
+          ]
+        ]
+      },
+      "choices:hook": {
+        "src": "ep/voice/6e7219949b75a090.wav",
+        "frames": 120,
+        "text": "Guess the singer. A, B, C, or D?",
+        "turn": 22,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            7
+          ],
+          [
+            "singer.",
+            13
+          ],
+          [
+            "A,",
+            22
+          ],
+          [
+            "B,",
+            57
+          ],
+          [
+            "C,",
+            79
+          ],
+          [
+            "or",
+            103
+          ],
+          [
+            "D?",
+            105
+          ]
+        ]
+      },
+      "choices:answer:0": {
+        "src": "ep/voice/8c631f7ea0b1b7ec.wav",
+        "frames": 57,
+        "text": "D. That's Elvis.",
+        "turn": 23,
+        "words": [
+          [
+            "D.",
+            0
+          ],
+          [
+            "That's",
+            23
+          ],
+          [
+            "Elvis.",
+            35
+          ]
+        ]
+      },
+      "choices:answer:1": {
+        "src": "ep/voice/61af20c31ba09b9a.wav",
+        "frames": 45,
+        "text": "C, Prince.",
+        "words": [
+          [
+            "C,",
+            23
+          ],
+          [
+            "Prince.",
+            23
+          ]
+        ]
+      },
+      "choices:answer:2": {
+        "src": "ep/voice/ce0789edbe20466e.wav",
+        "frames": 63,
+        "text": "It's B. Frank Sinatra.",
+        "turn": 27,
+        "words": [
+          [
+            "It's",
+            0
+          ],
+          [
+            "B.",
+            7
+          ],
+          [
+            "Frank",
+            27
+          ],
+          [
+            "Sinatra.",
+            38
+          ]
+        ]
+      },
+      "choices:answer:3": {
+        "src": "ep/voice/a03fc4cc6adb959a.wav",
+        "frames": 57,
+        "text": "A. Diana Ross.",
+        "turn": 20,
+        "words": [
+          [
+            "A.",
+            0
+          ],
+          [
+            "Diana",
+            20
+          ],
+          [
+            "Ross.",
+            33
+          ]
+        ]
+      },
+      "choices:answer:4": {
+        "src": "ep/voice/f19cc6355b9c7376.wav",
+        "frames": 105,
+        "text": "And D, Whitney Houston. Did you get all five?",
+        "turn": 73,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "D,",
+            6
+          ],
+          [
+            "Whitney",
+            26
+          ],
+          [
+            "Houston.",
+            37
+          ],
+          [
+            "Did",
+            73
+          ],
+          [
+            "you",
+            78
+          ],
+          [
+            "get",
+            82
+          ],
+          [
+            "all",
+            86
+          ],
+          [
+            "five?",
+            89
+          ]
+        ]
+      },
+      "missing-letters:hook": {
+        "src": "ep/voice/99a70c485bbd3dcb.wav",
+        "frames": 89,
+        "text": "Guess the singer. Most of the letters are missing.",
+        "turn": 41,
+        "words": [
+          [
+            "Guess",
+            0
+          ],
+          [
+            "the",
+            8
+          ],
+          [
+            "singer.",
+            15
+          ],
+          [
+            "Most",
+            41
+          ],
+          [
+            "of",
+            49
+          ],
+          [
+            "the",
+            55
+          ],
+          [
+            "letters",
+            58
+          ],
+          [
+            "are",
+            64
+          ],
+          [
+            "missing.",
+            73
+          ]
+        ]
+      },
+      "missing-letters:answer:0": {
+        "src": "ep/voice/d6eacbcc7a10629a.wav",
+        "frames": 32,
+        "text": "Stevie Wonder.",
+        "words": [
+          [
+            "Stevie",
+            0
+          ],
+          [
+            "Wonder.",
+            10
+          ]
+        ]
+      },
+      "missing-letters:answer:1": {
+        "src": "ep/voice/900c9987a477030c.wav",
+        "frames": 36,
+        "text": "Britney Spears.",
+        "words": [
+          [
+            "Britney",
+            0
+          ],
+          [
+            "Spears.",
+            8
+          ]
+        ]
+      },
+      "missing-letters:answer:2": {
+        "src": "ep/voice/126418ad934b1ccb.wav",
+        "frames": 38,
+        "text": "That's Dua Lipa.",
+        "words": [
+          [
+            "That's",
+            0
+          ],
+          [
+            "Dua",
+            10
+          ],
+          [
+            "Lipa.",
+            19
+          ]
+        ]
+      },
+      "missing-letters:answer:3": {
+        "src": "ep/voice/982f9ebf0d7dac05.wav",
+        "frames": 33,
+        "text": "Michael Jackson.",
+        "words": [
+          [
+            "Michael",
+            0
+          ],
+          [
+            "Jackson.",
+            8
+          ]
+        ]
+      },
+      "missing-letters:answer:4": {
+        "src": "ep/voice/ba1ab8533ae553cd.wav",
+        "frames": 30,
+        "text": "Bob Marley.",
+        "words": [
+          [
+            "Bob",
+            0
+          ],
+          [
+            "Marley.",
+            8
+          ]
+        ]
+      },
+      "missing-letters:answer:5": {
+        "src": "ep/voice/20bccb5448f3a936.wav",
+        "frames": 85,
+        "text": "And Janet Jackson. How many did you get?",
+        "turn": 53,
+        "words": [
+          [
+            "And",
+            0
+          ],
+          [
+            "Janet",
+            10
+          ],
+          [
+            "Jackson.",
+            23
+          ],
+          [
+            "How",
+            53
+          ],
+          [
+            "many",
+            59
+          ],
+          [
+            "did",
+            64
+          ],
+          [
+            "you",
+            70
+          ],
+          [
+            "get?",
+            73
+          ]
+        ]
+      }
+    }
+  },
+  "pace": 0,
+  "score": [
+    "long",
+    "short-mini",
+    "short-choices",
+    "short-missing-letters"
+  ],
+  "scoreBy": "eleven-music"
+}

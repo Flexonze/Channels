@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-01-movie-frames",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "8:55",
+    "title": "Guess the Movie from One Frame | 36 Movies from Easy to Impossible",
+    "titleOptions": [
+      "Guess the Movie from One Frame | 36 Movies from Easy to Impossible",
+      "Movie Quiz: Can You Name These 36 Films from a Single Scene?",
+      "How Many of These 36 Movies Can You Name from a Still?"
+    ],
+    "description": "36 movies, guessed from still frames. Each one opens on a hard scene, then one or two more frames come in as hints before the answer. Keep score and see how far you get.\n\nEasy starts with films almost everyone has seen. Impossible ends with ones only real film fans will place. Some answers come with a quick fact about the movie.\n\nChapters\n0:00 Level 1: Easy\n2:08 Level 2: Medium\n4:15 Level 3: Hard\n6:53 Level 4: Impossible\n8:27 How did you do?\n\nCredits\nMusic: \"Funkorama\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+    "tags": [
+      "guess the movie",
+      "movie quiz",
+      "film quiz",
+      "guess the movie from the scene",
+      "movie trivia",
+      "film trivia",
+      "movie scene quiz",
+      "guess the film",
+      "cinema quiz",
+      "quiz",
+      "trivia",
+      "brain games",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 36 movies did you get? Which one needed every frame?"
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:57",
+    "title": "Name all 5 movies before the last frame #shorts",
+    "description": "5 movies, a new frame every few seconds. All 36 are in the full quiz.\n#moviequiz #movies #shorts\n\nMusic: \"Funkorama\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nStills via FILMGRAB and official trailers. Films and stills belong to their studios and are shown for quiz purposes.",
+    "tags": [
+      "guess the movie",
+      "movie quiz",
+      "film quiz",
+      "guess the movie from the scene",
+      "movie trivia",
+      "film trivia",
+      "movie scene quiz",
+      "guess the film",
+      "cinema quiz",
+      "quiz",
+      "trivia",
+      "brain games",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

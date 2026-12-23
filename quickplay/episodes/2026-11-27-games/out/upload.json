@@ -1,0 +1,61 @@
+{
+  "id": "2026-11-27-games",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "8:56",
+    "title": "Guess the Game from a Screenshot | 36 Games from Easy to Impossible",
+    "titleOptions": [
+      "Guess the Game from a Screenshot | 36 Games from Easy to Impossible",
+      "Video Game Quiz: Can You Name These 36 Games from Screenshots?",
+      "How Many of These 36 Video Games Can You Name? Screenshot Quiz"
+    ],
+    "description": "36 video games, guessed from their screenshots. Each one starts on a tricky shot, then one or two more screenshots come in as hints before the answer. Keep score and see how far you get.\n\nEasy starts with games half the internet has played. Impossible ends with small indie games that mostly their fans will recognize. Some answers come with a quick fact about the game.\n\nChapters\n0:00 Level 1: Easy\n2:10 Level 2: Medium\n4:15 Level 3: Hard\n6:53 Level 4: Impossible\n8:28 How did you do?\n\nCredits\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Funkorama\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nScreenshots come from each game's Steam store page and are shown for quiz purposes. Games and screenshots belong to their publishers.",
+    "tags": [
+      "guess the game",
+      "video game quiz",
+      "game quiz",
+      "guess the video game",
+      "gaming quiz",
+      "screenshot quiz",
+      "video game trivia",
+      "gamer quiz",
+      "quiz",
+      "trivia",
+      "brain games",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 36 games did you get? Which one needed every screenshot?"
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:57",
+    "title": "Name all 5 games before the last screenshot #shorts",
+    "description": "5 games, a new screenshot every few seconds. All 36 are in the full quiz.\n#videogames #gamequiz #shorts\n\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nScreenshots come from each game's Steam store page and are shown for quiz purposes. Games and screenshots belong to their publishers.",
+    "tags": [
+      "guess the game",
+      "video game quiz",
+      "game quiz",
+      "guess the video game",
+      "gaming quiz",
+      "screenshot quiz",
+      "video game trivia",
+      "gamer quiz",
+      "quiz",
+      "trivia",
+      "brain games",
+      "quiz game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

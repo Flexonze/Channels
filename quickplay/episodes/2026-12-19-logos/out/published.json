@@ -1,0 +1,64 @@
+{
+  "replaced": [
+    "ClhNG9zglYw",
+    "cI_iyRYY02Q",
+    "_BQY2KGoSbs",
+    "52k8hnij89A",
+    "nNJI8J6z8E0",
+    "EIF5GJUJo0c",
+    "vii70cXilEQ",
+    "OyxEjYO8faM",
+    "_iX1XWKnhZU",
+    "i9Wbk_Gy5wA",
+    "r2SvIEHRAOs",
+    "26-uRNUDiJI",
+    "NsvhMBPTgHQ"
+  ],
+  "long": {
+    "id": "roJtHglU8Zc",
+    "url": "https://youtu.be/roJtHglU8Zc",
+    "uploadedAt": "2026-12-16T17:27:05.685Z",
+    "privacy": "private",
+    "processed": true,
+    "thumbnail": "out/thumb.png",
+    "playlists": [
+      "Zoomed In Quizzes",
+      "Logo and Brand Quizzes"
+    ]
+  },
+  "shorts": {
+    "mini": {
+      "id": "u3rDvKSQluc",
+      "url": "https://youtube.com/shorts/u3rDvKSQluc",
+      "uploadedAt": "2026-12-16T17:27:10.223Z",
+      "privacy": "private",
+      "processed": true,
+      "thumbnail": "out/thumb-mini.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "real-or-fake": {
+      "id": "OME1budePJo",
+      "url": "https://youtube.com/shorts/OME1budePJo",
+      "uploadedAt": "2026-12-16T17:27:13.538Z",
+      "privacy": "private",
+      "processed": true,
+      "thumbnail": "out/thumb-real-or-fake.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "missing-letters": {
+      "id": "HwtDcDX4UDw",
+      "url": "https://youtube.com/shorts/HwtDcDX4UDw",
+      "uploadedAt": "2026-12-16T19:13:48.815Z",
+      "privacy": "private",
+      "processed": true,
+      "thumbnail": "out/thumb-missing-letters.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    }
+  }
+}

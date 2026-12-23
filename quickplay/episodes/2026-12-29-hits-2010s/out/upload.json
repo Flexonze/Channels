@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-29-hits-2010s",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:00",
+    "title": "2010s Music Quiz: 72 Songs, 4 Seconds Each",
+    "titleOptions": [
+      "Guess the 2010s Song in 4 Seconds | 72 Hits",
+      "2010s Music Quiz: 72 Songs, 4 Seconds Each",
+      "Name That 2010s Hit | Speed Round, 72 Songs"
+    ],
+    "description": "72 hits from the 2010s, and only four seconds to name each one.\n\nThis is the speed round, so there's no time to think: say it out loud and keep going. It starts with songs like Party Rock Anthem and Firework, and gets harder through four levels. Later songs are worth more points, and a perfect score is 151.\n\nA new quiz every day on @quickplay-daily\n\nChapters\n0:00 Level 1: Easy\n3:07 Level 2: Medium\n6:03 Level 3: Hard\n7:54 Level 4: Impossible\n8:40 How did you do?\n\nCredits\nMusic: made with Eleven Music (AI generated)\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+    "tags": [
+      "2010s music quiz",
+      "guess the song",
+      "guess the song 2010s",
+      "2010s songs",
+      "2010s hits",
+      "music quiz",
+      "name that tune",
+      "speed round",
+      "throwback songs",
+      "song quiz",
+      "pop music quiz",
+      "quiz",
+      "trivia"
+    ],
+    "thumbnail": "out/thumb.png",
+    "songs": true,
+    "ai": true,
+    "comment": "What did you score out of 151? And which song had you completely forgotten?"
+  },
+  "shorts": [
+    {
+      "kind": "mini",
+      "file": "out/short-mini.mp4",
+      "duration": "0:52",
+      "title": "Guess the 2010s song in 3 seconds #shorts",
+      "description": "Eight throwbacks, three seconds each. How many can you name?\n#2010s #musicquiz #throwback\n\nFull quiz: \"2010s Music Quiz: 72 Songs, 4 Seconds Each\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+      "tags": [
+        "2010s music quiz",
+        "guess the song",
+        "guess the song 2010s",
+        "2010s songs",
+        "2010s hits",
+        "music quiz",
+        "name that tune",
+        "speed round",
+        "throwback songs",
+        "song quiz",
+        "pop music quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-mini.png",
+      "songs": true,
+      "ai": true
+    },
+    {
+      "kind": "choices",
+      "file": "out/short-choices.mp4",
+      "duration": "0:48",
+      "title": "Guess the 2010s song: A, B, C or D? #shorts",
+      "description": "Five hits from the 2010s, four choices each.\n#2010smusic #musicquiz #quiz\n\nFull quiz: \"2010s Music Quiz: 72 Songs, 4 Seconds Each\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+      "tags": [
+        "2010s music quiz",
+        "guess the song",
+        "guess the song 2010s",
+        "2010s songs",
+        "2010s hits",
+        "music quiz",
+        "name that tune",
+        "speed round",
+        "throwback songs",
+        "song quiz",
+        "pop music quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-choices.png",
+      "songs": true,
+      "ai": true
+    },
+    {
+      "kind": "missing-letters",
+      "file": "out/short-missing-letters.mp4",
+      "duration": "0:48",
+      "title": "Guess the 2010s song with most letters missing #shorts",
+      "description": "Six throwback hits, and most of the letters are gone.\n#2010s #musicquiz #quiz\n\nFull quiz: \"2010s Music Quiz: 72 Songs, 4 Seconds Each\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+      "tags": [
+        "2010s music quiz",
+        "guess the song",
+        "guess the song 2010s",
+        "2010s songs",
+        "2010s hits",
+        "music quiz",
+        "name that tune",
+        "speed round",
+        "throwback songs",
+        "song quiz",
+        "pop music quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-missing-letters.png",
+      "ai": true
+    }
+  ]
+}

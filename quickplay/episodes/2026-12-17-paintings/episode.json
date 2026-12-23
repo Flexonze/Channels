@@ -1,0 +1,702 @@
+{
+  "id": "2026-12-17-paintings",
+  "date": "2026-12-17",
+  "format": "paintings",
+  "title": {
+    "lead": "guess the",
+    "highlight": "painting"
+  },
+  "noun": "paintings",
+  "prompt": [
+    "name",
+    "this",
+    "|",
+    "painting*"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 5
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "mona-lisa",
+      "answer": "Mona Lisa",
+      "fact": "Part of its fame comes from a theft. It was stolen in 1911 and recovered in 1914.",
+      "factSource": "https://en.wikipedia.org/wiki/Mona_Lisa",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mona-lisa.jpg",
+        "aspect": 0.671
+      }
+    },
+    {
+      "id": "the-milkmaid",
+      "answer": "The Milkmaid",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-milkmaid.png",
+        "aspect": 0.89
+      }
+    },
+    {
+      "id": "the-starry-night",
+      "answer": "The Starry Night",
+      "fact": "It shows the view from Van Gogh's asylum window, plus a village he made up.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Starry_Night",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-starry-night.jpg",
+        "aspect": 1.253
+      }
+    },
+    {
+      "id": "nighthawks",
+      "answer": "Nighthawks",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/nighthawks.jpg",
+        "aspect": 1.832
+      }
+    },
+    {
+      "id": "girl-with-a-pearl-earring",
+      "answer": "Girl with a Pearl Earring",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/girl-with-a-pearl-earring.jpg",
+        "aspect": 0.844
+      }
+    },
+    {
+      "id": "impression-sunrise",
+      "answer": "Impression, Sunrise",
+      "fact": "This painting is credited with inspiring the name of the Impressionist movement.",
+      "factSource": "https://en.wikipedia.org/wiki/Impression,_Sunrise",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/impression-sunrise.jpg",
+        "aspect": 1.289
+      }
+    },
+    {
+      "id": "ophelia",
+      "answer": "Ophelia",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ophelia.jpg",
+        "aspect": 1.471
+      }
+    },
+    {
+      "id": "the-last-supper",
+      "answer": "The Last Supper",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-last-supper.jpg",
+        "aspect": 2
+      }
+    },
+    {
+      "id": "the-raft-of-the-medusa",
+      "answer": "The Raft of the Medusa",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-raft-of-the-medusa.jpg",
+        "aspect": 1.465
+      }
+    },
+    {
+      "id": "american-gothic",
+      "answer": "American Gothic",
+      "fact": "The models were the artist's sister and the family dentist.",
+      "factSource": "https://en.wikipedia.org/wiki/American_Gothic",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/american-gothic.jpg",
+        "aspect": 0.827
+      }
+    },
+    {
+      "id": "the-scream",
+      "answer": "The Scream",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-scream.jpg",
+        "aspect": 0.806
+      }
+    },
+    {
+      "id": "the-kiss",
+      "answer": "The Kiss",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-kiss.jpg",
+        "aspect": 0.997
+      }
+    },
+    {
+      "id": "the-night-watch",
+      "answer": "The Night Watch",
+      "fact": "The title is a mistake. The painting doesn't show a night scene.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Night_Watch",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-night-watch.jpg",
+        "aspect": 1.23
+      }
+    },
+    {
+      "id": "the-gleaners",
+      "answer": "The Gleaners",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-gleaners.jpg",
+        "aspect": 1.336
+      }
+    },
+    {
+      "id": "a-sunday-on-la-grande-jatte",
+      "answer": "A Sunday on La Grande Jatte",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/a-sunday-on-la-grande-jatte.jpg",
+        "aspect": 1.502
+      }
+    },
+    {
+      "id": "mr-and-mrs-andrews",
+      "answer": "Mr and Mrs Andrews",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/mr-and-mrs-andrews.jpg",
+        "aspect": 1.727
+      }
+    },
+    {
+      "id": "the-art-of-painting",
+      "answer": "The Art of Painting",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-art-of-painting.jpg",
+        "aspect": 0.842
+      }
+    },
+    {
+      "id": "dance-at-le-moulin-de-la-galette",
+      "answer": "Dance at Le Moulin de la Galette",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dance-at-le-moulin-de-la-galette.jpg",
+        "aspect": 1.345
+      }
+    },
+    {
+      "id": "the-cardsharps",
+      "answer": "The Cardsharps",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-cardsharps.jpg",
+        "aspect": 1.39
+      }
+    },
+    {
+      "id": "the-hay-wain",
+      "answer": "The Hay Wain",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-hay-wain.jpg",
+        "aspect": 1.449
+      }
+    },
+    {
+      "id": "the-goldfinch",
+      "answer": "The Goldfinch",
+      "fact": "It was lost for more than two centuries before it turned up in Brussels.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Goldfinch_(painting)",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-goldfinch.jpg",
+        "aspect": 0.655
+      }
+    },
+    {
+      "id": "the-battle-of-alexander-at-issus",
+      "answer": "The Battle of Alexander at Issus",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-battle-of-alexander-at-issus.jpg",
+        "aspect": 0.765
+      }
+    },
+    {
+      "id": "when-will-you-marry",
+      "answer": "When Will You Marry?",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/when-will-you-marry.jpg",
+        "aspect": 0.754
+      }
+    },
+    {
+      "id": "the-blue-boy",
+      "answer": "The Blue Boy",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-blue-boy.jpg",
+        "aspect": 0.676
+      }
+    },
+    {
+      "id": "a-burial-at-ornans",
+      "answer": "A Burial at Ornans",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/a-burial-at-ornans.jpg",
+        "aspect": 2.174
+      }
+    },
+    {
+      "id": "the-death-of-general-wolfe",
+      "answer": "The Death of General Wolfe",
+      "fact": "It includes people who weren't actually there when the general died.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Death_of_General_Wolfe",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-death-of-general-wolfe.jpg",
+        "aspect": 1.5
+      }
+    },
+    {
+      "id": "irises",
+      "answer": "Irises",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/irises.jpg",
+        "aspect": 1.309
+      }
+    },
+    {
+      "id": "skull-of-a-skeleton-with-burning-cigarette",
+      "answer": "Skull of a Skeleton with Burning Cigarette",
+      "fact": "Van Gogh most likely painted it to mock the conservative art academies.",
+      "factSource": "https://en.wikipedia.org/wiki/Skull_of_a_Skeleton_with_Burning_Cigarette",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/skull-of-a-skeleton-with-burning-cigarette.jpg",
+        "aspect": 0.754
+      }
+    },
+    {
+      "id": "view-of-delft",
+      "answer": "View of Delft",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/view-of-delft.jpg",
+        "aspect": 1.205
+      }
+    },
+    {
+      "id": "where-do-we-come-from",
+      "answer": "Where Do We Come From?",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/where-do-we-come-from.jpg",
+        "aspect": 2.715
+      }
+    },
+    {
+      "id": "syndics-of-the-drapers-guild",
+      "answer": "Syndics of the Drapers' Guild",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/syndics-of-the-drapers-guild.jpg",
+        "aspect": 1.48
+      }
+    },
+    {
+      "id": "the-sleeping-gypsy",
+      "answer": "The Sleeping Gypsy",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-sleeping-gypsy.jpg",
+        "aspect": 1.565
+      }
+    },
+    {
+      "id": "the-ballet-class",
+      "answer": "The Ballet Class",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-ballet-class.jpg",
+        "aspect": 0.871
+      }
+    },
+    {
+      "id": "the-harvesters",
+      "answer": "The Harvesters",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-harvesters.jpg",
+        "aspect": 1.373
+      }
+    },
+    {
+      "id": "the-yellow-house",
+      "answer": "The Yellow House",
+      "fact": "Paul Gauguin lived in Van Gogh's guest room here for nine weeks.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Yellow_House",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-yellow-house.jpg",
+        "aspect": 1.289
+      }
+    },
+    {
+      "id": "the-astronomer",
+      "answer": "The Astronomer",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-astronomer.jpg",
+        "aspect": 0.88
+      }
+    },
+    {
+      "id": "lady-with-a-fan",
+      "answer": "Lady with a Fan",
+      "fact": "It was on an easel in Klimt's studio when he died in 1918.",
+      "factSource": "https://en.wikipedia.org/wiki/Lady_with_a_Fan_(Klimt)",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lady-with-a-fan.jpeg",
+        "aspect": 1.004
+      }
+    },
+    {
+      "id": "the-sea-of-ice",
+      "answer": "The Sea of Ice",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-sea-of-ice.jpg",
+        "aspect": 1.338
+      }
+    },
+    {
+      "id": "the-burning-of-the-houses-of-parliament",
+      "answer": "The Burning of the Houses of Parliament",
+      "fact": "Turner watched the fire himself and made sketches of it, some from a rented boat.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Burning_of_the_Houses_of_Lords_and_Commons",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-burning-of-the-houses-of-parliament.jpg",
+        "aspect": 1.344
+      }
+    },
+    {
+      "id": "belshazzar-s-feast",
+      "answer": "Belshazzar's Feast",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/belshazzar-s-feast.jpg",
+        "aspect": 1.257
+      }
+    },
+    {
+      "id": "the-colossus",
+      "answer": "The Colossus",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-colossus.jpg",
+        "aspect": 0.89
+      }
+    },
+    {
+      "id": "napoleon-on-his-imperial-throne",
+      "answer": "Napoleon on His Imperial Throne",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/napoleon-on-his-imperial-throne.jpg",
+        "aspect": 0.609
+      }
+    },
+    {
+      "id": "aristotle-with-a-bust-of-homer",
+      "answer": "Aristotle with a Bust of Homer",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/aristotle-with-a-bust-of-homer.jpg",
+        "aspect": 0.952
+      }
+    },
+    {
+      "id": "the-railway",
+      "answer": "The Railway",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-railway.jpg",
+        "aspect": 1.228
+      }
+    },
+    {
+      "id": "girl-with-peaches",
+      "answer": "Girl with Peaches",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/girl-with-peaches.jpg",
+        "aspect": 0.882
+      }
+    },
+    {
+      "id": "the-balcony",
+      "answer": "The Balcony",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/the-balcony.jpg",
+        "aspect": 0.719
+      }
+    },
+    {
+      "id": "women-in-the-garden",
+      "answer": "Women in the Garden",
+      "fact": "To paint the upper half, Monet lowered the huge canvas into a trench he had dug.",
+      "factSource": "https://en.wikipedia.org/wiki/Women_in_the_Garden",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/women-in-the-garden.jpg",
+        "aspect": 0.813
+      }
+    },
+    {
+      "id": "dempsey-and-firpo",
+      "answer": "Dempsey and Firpo",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dempsey-and-firpo.jpg",
+        "aspect": 1.232
+      }
+    },
+    {
+      "id": "self-portrait-with-two-circles",
+      "answer": "Self-Portrait with Two Circles",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/self-portrait-with-two-circles.jpg",
+        "aspect": 0.83
+      }
+    },
+    {
+      "id": "portrait-of-a-lady",
+      "answer": "Portrait of a Lady",
+      "fact": "X-rays in 1996 showed that Klimt had painted it over one of his lost portraits.",
+      "factSource": "https://en.wikipedia.org/wiki/Portrait_of_a_Lady_(Klimt)",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/portrait-of-a-lady.jpg",
+        "aspect": 0.787
+      }
+    }
+  ],
+  "short": {
+    "seconds": 5,
+    "picks": [
+      2,
+      9,
+      18,
+      20,
+      23,
+      33,
+      36,
+      48
+    ],
+    "loop": true
+  },
+  "teaser": [
+    0,
+    10,
+    4
+  ],
+  "copy": {
+    "titles": [
+      "Art Quiz: Guess 50 Famous Paintings from Easy to Impossible",
+      "Guess the Painting | 50 Famous Paintings, Easy to Impossible",
+      "Can You Name These 50 Famous Paintings? Art History Quiz"
+    ],
+    "title": "Art Quiz: Guess 50 Famous Paintings from Easy to Impossible",
+    "description": "50 famous paintings, from Leonardo and Vermeer to Van Gogh, Klimt and Monet. Each one stays on screen for a few seconds, then you get its title.\n\nEasy is the art everyone has seen on a mug. Impossible is for people who read the labels in museums. Some answers come with a quick story about the painting. Keep score and see how far you get.",
+    "tags": [
+      "guess the painting",
+      "art quiz",
+      "famous paintings",
+      "famous paintings quiz",
+      "art history quiz",
+      "painting quiz",
+      "name the painting",
+      "art trivia",
+      "van gogh",
+      "leonardo da vinci",
+      "quiz",
+      "trivia",
+      "quiz game",
+      "quickplay"
+    ],
+    "short": {
+      "title": "Can you name these 8 famous paintings? #shorts",
+      "description": "8 famous paintings, a few seconds each. All 50 are in the full quiz.\n#art #artquiz #shorts"
+    },
+    "pinnedComment": "How many of the 50 paintings did you name? Post your score and the one you've seen in person."
+  },
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "landscape-with-the-fall-of-icarus",
+      "the-fighting-temeraire",
+      "water-lilies",
+      "the-triumph-of-death",
+      "bedroom-in-arles",
+      "a-bar-at-the-folies-bergere",
+      "the-birth-of-venus",
+      "ghent-altarpiece"
+    ],
+    "medium": [
+      "annunciation",
+      "portrait-of-louis-xiv",
+      "the-red-vineyard",
+      "the-anatomy-lesson-of-dr-nicolaes-tulp",
+      "portrait-of-pope-innocent-x",
+      "ginevra-de-benci",
+      "narcissus",
+      "la-belle-ferronniere"
+    ],
+    "hard": [
+      "the-little-street",
+      "the-descent-from-the-cross",
+      "supper-at-emmaus",
+      "the-church-at-auvers"
+    ],
+    "impossible": [
+      "a-lion-attacking-a-horse",
+      "portrait-of-a-halberdier",
+      "the-hungry-lion",
+      "chalk-cliffs-on-rugen"
+    ]
+  },
+  "log": [
+    "2026-12-14T16:37:01.835Z created with 50 questions",
+    "2026-12-14T16:37:24.807Z swap Q1: Shot Marilyns -> Mona Lisa",
+    "2026-12-14T16:37:25.625Z swap Q3: Starry Night Over the Rhône -> The Starry Night",
+    "2026-12-14T16:37:26.422Z swap Q5: The Storm on the Sea of Galilee -> Girl with a Pearl Earring",
+    "2026-12-14T16:37:27.194Z swap Q8: The Calling of Saint Matthew -> The Last Supper",
+    "2026-12-14T16:37:28.012Z swap Q10: The Last Judgment -> American Gothic",
+    "2026-12-14T16:37:28.875Z swap Q12: Luncheon of the Boating Party -> The Kiss",
+    "2026-12-14T16:37:29.676Z swap Q13: The Third of May 1808 -> The Night Watch",
+    "2026-12-14T16:37:30.563Z swap Q21: The Gross Clinic -> The Goldfinch",
+    "2026-12-14T16:37:31.390Z swap Q33: Diana and Actaeon -> The Ballet Class",
+    "2026-12-14T16:37:32.176Z swap Q35: The Child's Bath -> The Yellow House",
+    "2026-12-14T16:37:33.026Z swap Q42: The Music Lesson -> Napoleon on His Imperial Throne",
+    "2026-12-14T16:41:07.049Z rendered",
+    "2026-12-14T16:42:08.153Z rendered",
+    "2026-12-14T16:42:23.860Z packaged",
+    "2026-12-14T16:42:56.322Z uploaded long: https://youtu.be/osaVgVaQUs8",
+    "2026-12-14T16:43:10.841Z uploaded short: https://youtube.com/shorts/Qpu5NKWaK0Y",
+    "2026-12-14T16:44:17.137Z uploaded",
+    "2026-12-16T20:48:58.973Z replaced by 2026-12-17-paintings-2, uploads off the schedule"
+  ],
+  "music": [
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    }
+  ],
+  "supersededBy": "2026-12-17-paintings-2"
+}

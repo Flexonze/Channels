@@ -1,0 +1,53 @@
+{
+  "long": {
+    "id": "SI1Ba_imDv8",
+    "url": "https://youtu.be/SI1Ba_imDv8",
+    "uploadedAt": "2026-12-23T01:53:10.880Z",
+    "privacy": "private",
+    "publishAt": "2027-01-04T16:00:00.000Z",
+    "processed": true,
+    "thumbnail": "out/thumb.png",
+    "playlists": [
+      "A, B, C or D Quizzes",
+      "Logo and Brand Quizzes"
+    ]
+  },
+  "shorts": {
+    "mini": {
+      "id": "gH9z2d6OfkM",
+      "url": "https://youtube.com/shorts/gH9z2d6OfkM",
+      "uploadedAt": "2026-12-23T01:53:14.758Z",
+      "privacy": "private",
+      "publishAt": "2027-01-04T16:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-mini.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "real-or-fake": {
+      "id": "1E05kQ5EfLw",
+      "url": "https://youtube.com/shorts/1E05kQ5EfLw",
+      "uploadedAt": "2026-12-23T01:53:18.246Z",
+      "privacy": "private",
+      "publishAt": "2027-01-04T20:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-real-or-fake.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    },
+    "missing-letters": {
+      "id": "-rQC7PmyZOE",
+      "url": "https://youtube.com/shorts/-rQC7PmyZOE",
+      "uploadedAt": "2026-12-23T01:53:22.405Z",
+      "privacy": "private",
+      "publishAt": "2027-01-05T00:00:00.000Z",
+      "processed": true,
+      "thumbnail": "out/thumb-missing-letters.png",
+      "playlists": [
+        "Quiz Shorts"
+      ]
+    }
+  }
+}

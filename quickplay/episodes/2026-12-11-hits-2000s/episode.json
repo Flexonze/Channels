@@ -1,0 +1,987 @@
+{
+  "id": "2026-12-11-hits-2000s",
+  "date": "2026-12-11",
+  "format": "hits-2000s",
+  "title": {
+    "lead": "guess the 2000s",
+    "highlight": "song"
+  },
+  "noun": "songs",
+  "prompt": [
+    "what",
+    "song*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 8
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 6
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "complicated",
+      "answer": "Complicated",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/complicated.mp3",
+        "start": 4.5,
+        "seconds": 6,
+        "artist": "Avril Lavigne",
+        "art": "ep/audio/complicated.jpg",
+        "checked": true
+      },
+      "year": 2002,
+      "byline": "Avril Lavigne"
+    },
+    {
+      "id": "boulevard-of-broken-dreams",
+      "answer": "Boulevard of Broken Dreams",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/boulevard-of-broken-dreams.mp3",
+        "start": 2.5,
+        "seconds": 6,
+        "artist": "Green Day",
+        "art": "ep/audio/boulevard-of-broken-dreams.jpg",
+        "checked": true
+      },
+      "year": 2005,
+      "byline": "Green Day"
+    },
+    {
+      "id": "just-dance",
+      "answer": "Just Dance",
+      "fact": "Lady Gaga wrote it in 10 minutes, meaning it as a happy record.",
+      "factSource": "https://en.wikipedia.org/wiki/Just_Dance_(song)",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/just-dance.mp3",
+        "start": 18.5,
+        "seconds": 6,
+        "artist": "Lady Gaga",
+        "art": "ep/audio/just-dance.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Lady Gaga"
+    },
+    {
+      "id": "where-is-the-love",
+      "answer": "Where Is the Love?",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/where-is-the-love.mp3",
+        "start": 8.5,
+        "seconds": 6,
+        "artist": "The Black Eyed Peas",
+        "art": "ep/audio/where-is-the-love.jpg",
+        "checked": true
+      },
+      "year": 2003,
+      "byline": "The Black Eyed Peas"
+    },
+    {
+      "id": "without-me",
+      "answer": "Without Me",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/without-me.mp3",
+        "start": 5.5,
+        "seconds": 6,
+        "artist": "Eminem",
+        "art": "ep/audio/without-me.jpg",
+        "checked": true
+      },
+      "year": 2002,
+      "byline": "Eminem"
+    },
+    {
+      "id": "party-in-the-u-s-a",
+      "answer": "Party in the U.S.A.",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/party-in-the-u-s-a.mp3",
+        "start": 22.5,
+        "seconds": 6,
+        "artist": "Miley Cyrus",
+        "art": "ep/audio/party-in-the-u-s-a.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Miley Cyrus"
+    },
+    {
+      "id": "wake-me-up-when-september-ends",
+      "answer": "Wake Me Up When September Ends",
+      "fact": "Billie Joe Armstrong wrote it about his father, who died in September 1982.",
+      "factSource": "https://en.wikipedia.org/wiki/Wake_Me_Up_When_September_Ends",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/wake-me-up-when-september-ends.mp3",
+        "start": 7.5,
+        "seconds": 6,
+        "artist": "Green Day",
+        "art": "ep/audio/wake-me-up-when-september-ends.jpg",
+        "checked": true
+      },
+      "year": 2005,
+      "byline": "Green Day"
+    },
+    {
+      "id": "paper-planes",
+      "answer": "Paper Planes",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/paper-planes.mp3",
+        "start": 1.5,
+        "seconds": 6,
+        "artist": "M.I.A.",
+        "art": "ep/audio/paper-planes.jpg",
+        "checked": true
+      },
+      "year": 2008,
+      "byline": "M.I.A."
+    },
+    {
+      "id": "she-will-be-loved",
+      "answer": "She Will Be Loved",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/she-will-be-loved.mp3",
+        "start": 4.5,
+        "seconds": 6,
+        "artist": "Maroon 5",
+        "art": "ep/audio/she-will-be-loved.jpg",
+        "checked": true
+      },
+      "year": 2004,
+      "byline": "Maroon 5"
+    },
+    {
+      "id": "hey-ya",
+      "answer": "Hey Ya!",
+      "fact": "Rolling Stone ranked it number 10 on its 2021 list of the 500 Greatest Songs of All Time.",
+      "factSource": "https://en.wikipedia.org/wiki/Hey_Ya!",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hey-ya.mp3",
+        "start": 21.5,
+        "seconds": 6,
+        "artist": "OutKast",
+        "art": "ep/audio/hey-ya.jpg",
+        "checked": true
+      },
+      "year": 2003,
+      "byline": "OutKast"
+    },
+    {
+      "id": "hey-there-delilah",
+      "answer": "Hey There Delilah",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hey-there-delilah.mp3",
+        "start": 21,
+        "seconds": 6,
+        "artist": "Plain White T's",
+        "art": "ep/audio/hey-there-delilah.jpg",
+        "checked": true
+      },
+      "year": 2007,
+      "byline": "Plain White T's"
+    },
+    {
+      "id": "crazy-in-love",
+      "answer": "Crazy in Love",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/crazy-in-love.mp3",
+        "start": 10,
+        "seconds": 6,
+        "artist": "Beyoncé",
+        "art": "ep/audio/crazy-in-love.jpg",
+        "checked": true
+      },
+      "year": 2003,
+      "byline": "Beyoncé"
+    },
+    {
+      "id": "all-the-small-things",
+      "answer": "All the Small Things",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/all-the-small-things.mp3",
+        "start": 11,
+        "seconds": 6,
+        "artist": "blink-182",
+        "art": "ep/audio/all-the-small-things.jpg",
+        "checked": true
+      },
+      "year": 2000,
+      "byline": "blink-182"
+    },
+    {
+      "id": "empire-state-of-mind",
+      "answer": "Empire State of Mind",
+      "fact": "Two songwriters wrote it about New York first. Jay-Z kept the hook and rewrote the verses.",
+      "factSource": "https://en.wikipedia.org/wiki/Empire_State_of_Mind",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/empire-state-of-mind.mp3",
+        "start": 1,
+        "seconds": 6,
+        "artist": "Jay-Z",
+        "art": "ep/audio/empire-state-of-mind.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Jay-Z"
+    },
+    {
+      "id": "i-m-with-you",
+      "answer": "I'm with You",
+      "level": "easy",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-m-with-you.mp3",
+        "start": 9,
+        "seconds": 6,
+        "artist": "Avril Lavigne",
+        "art": "ep/audio/i-m-with-you.jpg",
+        "checked": true
+      },
+      "year": 2003,
+      "byline": "Avril Lavigne"
+    },
+    {
+      "id": "the-sweet-escape",
+      "answer": "The Sweet Escape",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/the-sweet-escape.mp3",
+        "start": 2,
+        "seconds": 5,
+        "artist": "Gwen Stefani",
+        "art": "ep/audio/the-sweet-escape.jpg",
+        "checked": true
+      },
+      "year": 2007,
+      "byline": "Gwen Stefani"
+    },
+    {
+      "id": "whatcha-say",
+      "answer": "Whatcha Say",
+      "fact": "Its chorus comes from Imogen Heap's 2005 song Hide and Seek.",
+      "factSource": "https://en.wikipedia.org/wiki/Whatcha_Say",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/whatcha-say.mp3",
+        "start": 3,
+        "seconds": 5,
+        "artist": "Jason Derulo",
+        "art": "ep/audio/whatcha-say.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Jason Derulo"
+    },
+    {
+      "id": "thnks-fr-th-mmrs",
+      "answer": "Thnks fr th Mmrs",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/thnks-fr-th-mmrs.mp3",
+        "start": 14,
+        "seconds": 5,
+        "artist": "Fall Out Boy",
+        "art": "ep/audio/thnks-fr-th-mmrs.jpg",
+        "checked": true
+      },
+      "year": 2007,
+      "byline": "Fall Out Boy"
+    },
+    {
+      "id": "because-of-you",
+      "answer": "Because of You",
+      "fact": "Kelly Clarkson wrote it at 16, to cope with her parents' divorce.",
+      "factSource": "https://en.wikipedia.org/wiki/Because_of_You_(Kelly_Clarkson_song)",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/because-of-you.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "Kelly Clarkson",
+        "art": "ep/audio/because-of-you.jpg",
+        "checked": true
+      },
+      "year": 2006,
+      "byline": "Kelly Clarkson"
+    },
+    {
+      "id": "say-it-right",
+      "answer": "Say It Right",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/say-it-right.mp3",
+        "start": 2.5,
+        "seconds": 5,
+        "artist": "Nelly Furtado",
+        "art": "ep/audio/say-it-right.jpg",
+        "checked": true
+      },
+      "year": 2007,
+      "byline": "Nelly Furtado"
+    },
+    {
+      "id": "wherever-you-will-go",
+      "answer": "Wherever You Will Go",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/wherever-you-will-go.mp3",
+        "start": 15,
+        "seconds": 5,
+        "artist": "The Calling",
+        "art": "ep/audio/wherever-you-will-go.jpg",
+        "checked": true
+      },
+      "year": 2002,
+      "byline": "The Calling"
+    },
+    {
+      "id": "white-flag",
+      "answer": "White Flag",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/white-flag.mp3",
+        "start": 11,
+        "seconds": 5,
+        "artist": "Dido",
+        "art": "ep/audio/white-flag.jpg",
+        "checked": true
+      },
+      "year": 2004,
+      "byline": "Dido"
+    },
+    {
+      "id": "everytime-we-touch",
+      "answer": "Everytime We Touch",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/everytime-we-touch.mp3",
+        "start": 1.5,
+        "seconds": 5,
+        "artist": "Cascada",
+        "art": "ep/audio/everytime-we-touch.jpg",
+        "checked": true
+      },
+      "year": 2006,
+      "byline": "Cascada"
+    },
+    {
+      "id": "if-i-were-a-boy",
+      "answer": "If I Were a Boy",
+      "fact": "BC Jean wrote and recorded it first, but her record label rejected it.",
+      "factSource": "https://en.wikipedia.org/wiki/If_I_Were_a_Boy",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/if-i-were-a-boy.mp3",
+        "start": 7.5,
+        "seconds": 5,
+        "artist": "Beyoncé",
+        "art": "ep/audio/if-i-were-a-boy.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Beyoncé"
+    },
+    {
+      "id": "holiday",
+      "answer": "Holiday",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/holiday.mp3",
+        "start": 23,
+        "seconds": 5,
+        "artist": "Green Day",
+        "art": "ep/audio/holiday.jpg",
+        "checked": true
+      },
+      "year": 2005,
+      "byline": "Green Day"
+    },
+    {
+      "id": "fallin",
+      "answer": "Fallin'",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/fallin.mp3",
+        "start": 13.5,
+        "seconds": 5,
+        "artist": "Alicia Keys",
+        "art": "ep/audio/fallin.jpg",
+        "checked": true
+      },
+      "year": 2001,
+      "byline": "Alicia Keys"
+    },
+    {
+      "id": "the-middle",
+      "answer": "The Middle",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/the-middle.mp3",
+        "start": 1.5,
+        "seconds": 5,
+        "artist": "Jimmy Eat World",
+        "art": "ep/audio/the-middle.jpg",
+        "checked": true
+      },
+      "year": 2002,
+      "byline": "Jimmy Eat World"
+    },
+    {
+      "id": "american-boy",
+      "answer": "American Boy",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/american-boy.mp3",
+        "start": 7,
+        "seconds": 5,
+        "artist": "Estelle",
+        "art": "ep/audio/american-boy.jpg",
+        "checked": true
+      },
+      "year": 2008,
+      "byline": "Estelle"
+    },
+    {
+      "id": "day-n-nite",
+      "answer": "Day 'n' Nite",
+      "fact": "Kid Cudi first put it out on his MySpace page.",
+      "factSource": "https://en.wikipedia.org/wiki/Day_%27n%27_Nite",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/day-n-nite.mp3",
+        "start": 1,
+        "seconds": 5,
+        "artist": "Kid Cudi",
+        "art": "ep/audio/day-n-nite.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Kid Cudi"
+    },
+    {
+      "id": "if-i-ain-t-got-you",
+      "answer": "If I Ain't Got You",
+      "level": "medium",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/if-i-ain-t-got-you.mp3",
+        "start": 24,
+        "seconds": 5,
+        "artist": "Alicia Keys",
+        "art": "ep/audio/if-i-ain-t-got-you.jpg",
+        "checked": true
+      },
+      "year": 2004,
+      "byline": "Alicia Keys"
+    },
+    {
+      "id": "i-know-you-want-me-calle-ocho",
+      "answer": "I Know You Want Me (Calle Ocho)",
+      "fact": "Calle Ocho is a street in Miami's Little Havana neighborhood.",
+      "factSource": "https://en.wikipedia.org/wiki/I_Know_You_Want_Me_(Calle_Ocho)",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-know-you-want-me-calle-ocho.mp3",
+        "start": 23.5,
+        "seconds": 4,
+        "artist": "Pitbull",
+        "art": "ep/audio/i-know-you-want-me-calle-ocho.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Pitbull"
+    },
+    {
+      "id": "hero",
+      "answer": "Hero",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hero.mp3",
+        "start": 1.5,
+        "seconds": 4,
+        "artist": "Enrique Iglesias",
+        "art": "ep/audio/hero.jpg",
+        "checked": true
+      },
+      "year": 2002,
+      "byline": "Enrique Iglesias"
+    },
+    {
+      "id": "let-me-blow-ya-mind",
+      "answer": "Let Me Blow Ya Mind",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/let-me-blow-ya-mind.mp3",
+        "start": 2,
+        "seconds": 4,
+        "artist": "Eve",
+        "art": "ep/audio/let-me-blow-ya-mind.jpg",
+        "checked": true
+      },
+      "year": 2001,
+      "byline": "Eve"
+    },
+    {
+      "id": "behind-these-hazel-eyes",
+      "answer": "Behind These Hazel Eyes",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/behind-these-hazel-eyes.mp3",
+        "start": 7,
+        "seconds": 4,
+        "artist": "Kelly Clarkson",
+        "art": "ep/audio/behind-these-hazel-eyes.jpg",
+        "checked": true
+      },
+      "year": 2005,
+      "byline": "Kelly Clarkson"
+    },
+    {
+      "id": "i-try",
+      "answer": "I Try",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-try.mp3",
+        "start": 3.5,
+        "seconds": 4,
+        "artist": "Macy Gray",
+        "art": "ep/audio/i-try.jpg",
+        "checked": true
+      },
+      "year": 2000,
+      "byline": "Macy Gray"
+    },
+    {
+      "id": "love-lockdown",
+      "answer": "Love Lockdown",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/love-lockdown.mp3",
+        "start": 5.5,
+        "seconds": 4,
+        "artist": "Kanye West",
+        "art": "ep/audio/love-lockdown.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Kanye West"
+    },
+    {
+      "id": "run-this-town",
+      "answer": "Run This Town",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/run-this-town.mp3",
+        "start": 7.5,
+        "seconds": 4,
+        "artist": "Jay-Z",
+        "art": "ep/audio/run-this-town.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Jay-Z"
+    },
+    {
+      "id": "down",
+      "answer": "Down",
+      "fact": "Jay Sean became the first solo artist of South Asian origin to top the Billboard Hot 100.",
+      "factSource": "https://en.wikipedia.org/wiki/Down_(Jay_Sean_song)",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/down.mp3",
+        "start": 17,
+        "seconds": 4,
+        "artist": "Jay Sean",
+        "art": "ep/audio/down.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Jay Sean"
+    },
+    {
+      "id": "give-it-to-me",
+      "answer": "Give It to Me",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/give-it-to-me.mp3",
+        "start": 2.5,
+        "seconds": 4,
+        "artist": "Timbaland",
+        "art": "ep/audio/give-it-to-me.jpg",
+        "checked": true
+      },
+      "year": 2007,
+      "byline": "Timbaland"
+    },
+    {
+      "id": "kiss-me-thru-the-phone",
+      "answer": "Kiss Me thru the Phone",
+      "fact": "Soulja Boy wanted Chris Brown to sing the hook, but Brown turned it down.",
+      "factSource": "https://en.wikipedia.org/wiki/Kiss_Me_thru_the_Phone",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/kiss-me-thru-the-phone.mp3",
+        "start": 12.5,
+        "seconds": 4,
+        "artist": "Soulja Boy Tell'em",
+        "art": "ep/audio/kiss-me-thru-the-phone.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Soulja Boy Tell'em"
+    },
+    {
+      "id": "hanging-by-a-moment",
+      "answer": "Hanging by a Moment",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/hanging-by-a-moment.mp3",
+        "start": 10,
+        "seconds": 4,
+        "artist": "Lifehouse",
+        "art": "ep/audio/hanging-by-a-moment.jpg",
+        "checked": true
+      },
+      "year": 2001,
+      "byline": "Lifehouse"
+    },
+    {
+      "id": "dirty-little-secret",
+      "answer": "Dirty Little Secret",
+      "level": "hard",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/dirty-little-secret.mp3",
+        "start": 23,
+        "seconds": 4,
+        "artist": "The All-American Rejects",
+        "art": "ep/audio/dirty-little-secret.jpg",
+        "checked": true
+      },
+      "year": 2006,
+      "byline": "The All-American Rejects"
+    },
+    {
+      "id": "my-life-would-suck-without-you",
+      "answer": "My Life Would Suck Without You",
+      "fact": "It jumped from number 97 to number 1 on the Billboard Hot 100 in one week.",
+      "factSource": "https://en.wikipedia.org/wiki/My_Life_Would_Suck_Without_You",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/my-life-would-suck-without-you.mp3",
+        "start": 4,
+        "seconds": 3,
+        "artist": "Kelly Clarkson",
+        "art": "ep/audio/my-life-would-suck-without-you.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Kelly Clarkson"
+    },
+    {
+      "id": "good-girls-go-bad",
+      "answer": "Good Girls Go Bad",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/good-girls-go-bad.mp3",
+        "start": 8,
+        "seconds": 3,
+        "artist": "Cobra Starship",
+        "art": "ep/audio/good-girls-go-bad.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "Cobra Starship"
+    },
+    {
+      "id": "u-remind-me",
+      "answer": "U Remind Me",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/u-remind-me.mp3",
+        "start": 13,
+        "seconds": 3,
+        "artist": "Usher",
+        "art": "ep/audio/u-remind-me.jpg",
+        "checked": true
+      },
+      "year": 2001,
+      "byline": "Usher"
+    },
+    {
+      "id": "what-would-you-do",
+      "answer": "What Would You Do?",
+      "fact": "It first appeared on the soundtrack of Life, a 1999 Eddie Murphy film.",
+      "factSource": "https://en.wikipedia.org/wiki/What_Would_You_Do%3F_(City_High_song)",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/what-would-you-do.mp3",
+        "start": 1,
+        "seconds": 3,
+        "artist": "City High",
+        "art": "ep/audio/what-would-you-do.jpg",
+        "checked": true
+      },
+      "year": 2001,
+      "byline": "City High"
+    },
+    {
+      "id": "gives-you-hell",
+      "answer": "Gives You Hell",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/gives-you-hell.mp3",
+        "start": 8.5,
+        "seconds": 3,
+        "artist": "The All-American Rejects",
+        "art": "ep/audio/gives-you-hell.jpg",
+        "checked": true
+      },
+      "year": 2009,
+      "byline": "The All-American Rejects"
+    },
+    {
+      "id": "beverly-hills",
+      "answer": "Beverly Hills",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/beverly-hills.mp3",
+        "start": 4,
+        "seconds": 3,
+        "artist": "Weezer",
+        "art": "ep/audio/beverly-hills.jpg",
+        "checked": true
+      },
+      "year": 2005,
+      "byline": "Weezer"
+    },
+    {
+      "id": "i-wanna-love-you",
+      "answer": "I Wanna Love You",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/i-wanna-love-you.mp3",
+        "start": 5.5,
+        "seconds": 3,
+        "artist": "Akon",
+        "art": "ep/audio/i-wanna-love-you.jpg",
+        "checked": true
+      },
+      "year": 2006,
+      "byline": "Akon"
+    },
+    {
+      "id": "kiss-kiss",
+      "answer": "Kiss Kiss",
+      "level": "impossible",
+      "media": {
+        "kind": "audio",
+        "src": "ep/audio/kiss-kiss.mp3",
+        "start": 13.5,
+        "seconds": 3,
+        "artist": "Chris Brown",
+        "art": "ep/audio/kiss-kiss.jpg",
+        "checked": true
+      },
+      "year": 2007,
+      "byline": "Chris Brown"
+    }
+  ],
+  "short": {
+    "seconds": 7,
+    "picks": [
+      14,
+      15,
+      23,
+      31,
+      32,
+      44
+    ],
+    "loop": true
+  },
+  "teaser": [
+    39,
+    17,
+    20
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "feel-good-inc",
+      "mr-brightside",
+      "how-to-save-a-life",
+      "toxic",
+      "say-my-name",
+      "butterfly",
+      "crazy",
+      "don-t-stop-the-music"
+    ],
+    "medium": [
+      "i-write-sins-not-tragedies",
+      "dani-california",
+      "rock-your-body",
+      "buttons",
+      "live-your-life",
+      "beautiful",
+      "right-round",
+      "candy-shop"
+    ],
+    "hard": [
+      "london-bridge",
+      "get-busy",
+      "get-ur-freak-on",
+      "work-it",
+      "i-m-yours",
+      "cleanin-out-my-closet"
+    ],
+    "impossible": [
+      "21-questions",
+      "i-m-real",
+      "forever",
+      "shake-it"
+    ]
+  },
+  "copy": {
+    "titles": [
+      "2000s Song Quiz: Name 50 Throwback Hits from a Few Seconds",
+      "Guess the 2000s Song | 50 Throwback Hits from Easy to Impossible",
+      "Can You Name These 50 Hits from the 2000s? Music Quiz"
+    ],
+    "title": "2000s Song Quiz: Name 50 Throwback Hits from a Few Seconds",
+    "description": "50 hit songs from the 2000s, from Avril Lavigne and OutKast to Lady Gaga and Kid Cudi. Each one plays for just a few seconds, and the clips get shorter as the levels go up, from six seconds on easy to three on impossible. Keep score and see how many you can name.",
+    "tags": [
+      "2000s song quiz",
+      "guess the song",
+      "guess the 2000s song",
+      "2000s songs",
+      "2000s hits",
+      "2000s music quiz",
+      "music quiz",
+      "song quiz",
+      "throwback songs",
+      "name that tune",
+      "guess the song challenge",
+      "2000s throwback"
+    ],
+    "short": {
+      "title": "Name all 6 of these 2000s hits from a few seconds #shorts",
+      "description": "Six 2000s hits, a few seconds each. How many can you name? #musicquiz #2000s #guessthesong"
+    },
+    "pinnedComment": "How many of the 50 songs did you name? Post your score, and the one that got you on impossible."
+  },
+  "log": [
+    "2026-12-08T16:09:12.713Z created with 50 questions",
+    "2026-12-08T16:13:47.565Z rendered",
+    "2026-12-08T16:14:11.652Z packaged",
+    "2026-12-08T16:14:42.431Z uploaded long: https://youtu.be/5nPAShFotkY",
+    "2026-12-08T16:14:48.415Z uploaded short: https://youtube.com/shorts/0btb6fMFIr0",
+    "2026-12-08T16:15:32.343Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    }
+  ]
+}

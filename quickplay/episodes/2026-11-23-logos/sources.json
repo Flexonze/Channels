@@ -1,0 +1,402 @@
+[
+  {
+    "n": 1,
+    "id": "paypal",
+    "answer": "PayPal",
+    "title": "PayPal",
+    "url": "https://en.wikipedia.org/wiki/PayPal",
+    "extract": "PayPal Holdings, Inc. is an American multinational financial technology company operating an online payments system in the majority of countries that support online money transfers; it serves as an electronic alternative to traditional paper methods such as checks and money orders. The company operates as a payment processor for online vendors, auction sites and many other commercial and company users, which involve a fee.  Established in March 2000 after a merger between Confinity and X.com, PayPal went public through an IPO in 2002. It became a wholly owned subsidiary of eBay later that year, valued at $1.5 billion. In 2015, eBay spun off PayPal to its shareholders, and PayPal became an independent company again. The company was ranked 143rd on the 2022 Fortune 500 of the largest United States corporations by revenue."
+  },
+  {
+    "n": 2,
+    "id": "telegram",
+    "answer": "Telegram",
+    "title": "Telegram",
+    "url": "https://en.wikipedia.org/wiki/Telegram",
+    "extract": "A telegram is a written or printed message, originally sent through telegraphy. The use of the telegrams was popular for social and business correspondence in the latter half of the 19th and the first half of the 20th century. Even in the telephone age, the telegram remained popular, and spawned its own style of writing that in turn persisted in other media. Telegram services still exist today, though the popularity has largely waned, replaced by other forms of text communication."
+  },
+  {
+    "n": 3,
+    "id": "android",
+    "answer": "Android",
+    "title": "Android (operating system)",
+    "url": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+    "extract": "Android is an operating system developed by Google, designed primarily for smartphones and tablets (touchscreen-based mobile devices originally; later for other devices, such as TVs), based on a modified version of the Linux kernel and other open-source software. First released in 2008, Android is the most popular operating system in the world with 4 billion users, and the most used operating system for smartphones. The latest version, released on June 16, 2026, is Android 17. At its core, the operating system is known as the Android Open Source Project (AOSP), that was originally only made for a smartphone, and is free and open-source software (FOSS) primarily licensed under the Apache License. However, most devices run the proprietary Android open-core version developed by Google, which ships with additional proprietary closed-source software pre-installed, most notably Google Mobile Services (GMS), which includes core apps such as Google Chrome, the digital distribution platform Google Play, and the associated Google Play Services development platform. Other Google services including Firebase Cloud Messaging, used for push notifications, are recommended for applications. While AOSP is free, the \"Android\" name and logo are trademarks of Google, who restrict the use of Android branding on \"uncertified\" products. The majority of smartphones and other devices based on AOSP run Google's ecosystem—which is known simply as Android—some with vendor-customized user interfaces and s"
+  },
+  {
+    "n": 4,
+    "id": "mastercard",
+    "answer": "Mastercard",
+    "title": "Mastercard",
+    "url": "https://en.wikipedia.org/wiki/Mastercard",
+    "extract": "Mastercard Inc. (stylized as MasterCard from 1979 to 2016 and as mastercard since 2016) is an American multinational payment card services corporation headquartered in Purchase, New York. It provides payment transaction processing and other related-payment services, including travel-related payments and bookings. Its principal business globally is to process payments between the banks of merchants and the card-issuing banks or credit unions of purchasers who use its branded debit, credit and prepaid cards to make purchases. Mastercard has been publicly traded since 2006. Mastercard (originally Interbank, then Master Charge) was created by an alliance of several banks and regional bankcard associations in response to the BankAmericard issued by Bank of America, which later became Visa and remains its biggest competitor. Both companies have faced numerous antitrust lawsuits. Prior to its initial public offering, Mastercard Worldwide was a cooperative owned by the more than 25,000 financial institutions that issue its branded cards."
+  },
+  {
+    "n": 5,
+    "id": "whatsapp",
+    "answer": "WhatsApp",
+    "title": "WhatsApp",
+    "url": "https://en.wikipedia.org/wiki/WhatsApp",
+    "extract": "WhatsApp Messenger, commonly known simply as WhatsApp, is an American social media, instant messaging (IM), and Voice over IP (VoIP) service accessible via desktop and mobile app. Owned by Meta Platforms, the service allows users to send text messages, voice messages, and video messages, make voice and video calls, and share images, documents, user locations, and other content. The service requires a cellular mobile telephone number to register. WhatsApp was launched in May 2009. In January 2018, WhatsApp released a standalone business app called WhatsApp Business which can communicate with the standard WhatsApp client. As of May 2025, the service had 3 billion monthly active users, making it the most popular messenger app. The name of the app is meant to sound like \"what's up\". The service was created by WhatsApp Inc. of Mountain View, California, which was acquired by Facebook in February 2014 for approximately US$19.3 billion. It became the world's most popular messaging application in 2015, with 900 million users, and had more than 2 billion active users worldwide in February 2020. WhatsApp Business had approximately 200 million monthly users in 2023. By 2016, it had become the primary means of Internet communication in regions including the Americas, the Indian subcontinent, and large parts of Europe and Africa."
+  },
+  {
+    "n": 6,
+    "id": "googlemaps",
+    "answer": "Google Maps",
+    "title": "Google Maps",
+    "url": "https://en.wikipedia.org/wiki/Google_Maps",
+    "extract": "Google Maps is a web mapping platform and consumer application developed by Google. It offers satellite imagery, aerial photography, street maps, 360° interactive panoramic views of streets (Street View), real-time traffic conditions, and route planning for traveling by foot, car, bike, and public transportation. It also provides access to Google Flights for air travel planning. As of 2020, Google Maps was being used by over one billion people every month around the world. Google Maps began as a C++ desktop program developed by brothers Lars and Jens Rasmussen, Stephen Ma and Noel Gordon in Australia at Where 2 Technologies. In October 2004, the company was acquired by Google, which converted it into a web application. After additional acquisitions of a geospatial data visualization company and a real-time traffic analyzer, Google Maps was launched in February 2005. The service's front end utilizes JavaScript, XML, and Ajax. Google Maps offers an API that allows maps to be embedded on third-party websites, and offers a locator for businesses and other organizations in numerous countries around the world. Google Map Maker allowed users to collaboratively expand and update the service's mapping worldwide but was discontinued in March 2017. Crowdsourced contributions to Google Maps were not discontinued as the company announced those features would be transferred to the Google Local Guides program, although users that are not Local Guides can still contribute. Google Maps's sate"
+  },
+  {
+    "n": 7,
+    "id": "tiktok",
+    "answer": "TikTok",
+    "title": "TikTok",
+    "url": "https://en.wikipedia.org/wiki/TikTok",
+    "extract": "TikTok is a Chinese social networking service and short-form online video platform. It hosts user-submitted videos, which range in duration from three seconds to 60 minutes. It can be accessed through a mobile app or through its website. Despite being a Chinese-made app, TikTok is blocked in mainland China and Hong Kong, with Douyin being available there instead. While TikTok and Douyin share a similar user interface, the platforms operate separately.  Since its launch, TikTok has become one of the world's most popular social media platforms, using recommendation algorithms to connect content creators and influencers with new audiences. In April 2020, TikTok surpassed two billion mobile downloads worldwide. The popularity of TikTok has allowed viral trends in food, fashion, and music to take off and increase the platform's cultural impact worldwide. TikTok has come under scrutiny due to data privacy violations, mental health concerns, misinformation, offensive content, addictive algorithm, its role during the Gaza war, and, following its 2026 divestiture in the U.S., alleged censorship of criticism of Donald Trump and discussions of Jeffrey Epstein. While TikTok remains accessible to users in most countries, a minority of countries (including China, India and Afghanistan) have implemented full or partial bans. Many other countries limit TikTok's use on government-issued devices for security or privacy reasons. "
+  },
+  {
+    "n": 8,
+    "id": "apple",
+    "answer": "Apple",
+    "title": "Apple Inc.",
+    "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "extract": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, in Silicon Valley, and known for consumer electronics, software and online services. Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak and Ronald Wayne, the company was incorporated by Jobs and Wozniak as Apple Computer, Inc. the following year. Its current name was adopted in 2007 as the company expanded its focus from computers to consumer electronics. Apple is one of the Big Tech companies. The company was founded to market Wozniak's Apple I computer. Its successor, the Apple II, became one of the first successful mass-produced personal microcomputers. Apple introduced the Lisa in 1983 and the Macintosh in 1984, popularizing graphical user interfaces navigated by a mouse. By 1985, internal conflicts led to Jobs leaving the company to form NeXT, while Wozniak had assumed a less active role for personal reasons. During the 1990s, Apple lost considerable market share to lower-priced Wintel computers, Intel-powered PC clones running Windows. By 1997, Apple was reporting major losses and struggling to deliver a modernized operating system, leading it to acquire NeXT, which brought Jobs back to the company. Under his leadership, Apple returned to profitability through the iMac, iPod, iPhone, and iPad, the iTunes Store, the Apple Store retail chain, and the \"Think different\" advertising campaign. Jobs resigned in 2011 for health reasons and died later that year."
+  },
+  {
+    "n": 9,
+    "id": "netflix",
+    "answer": "Netflix",
+    "title": "Netflix",
+    "url": "https://en.wikipedia.org/wiki/Netflix",
+    "extract": "Netflix is an American subscription video on-demand over-the-top streaming media service. The service primarily distributes original and acquired films and television shows from various genres. It is available internationally in multiple languages. Launched in 2007, nearly a decade after Netflix, Inc. began its pioneering DVD-by-mail movie rental service, Netflix is the most-subscribed video on demand global streaming media service, with 325 million paid memberships in more than 190 countries as of 2026. By 2022, \"Netflix Original\" productions accounted for half of its library in the United States and the namesake company had ventured into other categories, such as video game publishing of mobile games through its flagship service. As of 2026, Netflix is the 22nd most-visited website in the world, with 20.08% of its traffic coming from the US, followed by India at 6.71%, the United Kingdom at 4.68%, and Brazil at 4.7%, according to Similarweb data. Netflix also ranked first among streaming brands in the US on Similarweb's AI visibility leaderboard for ChatGPT, with a visibility score of 86%."
+  },
+  {
+    "n": 10,
+    "id": "reddit",
+    "answer": "Reddit",
+    "title": "Reddit",
+    "url": "https://en.wikipedia.org/wiki/Reddit",
+    "extract": "Reddit (  RED-it, stylized reddit) is an American social news website, news aggregator, forum and social media platform. Registered users (commonly referred to as \"redditors\") submit content to the site such as links, text posts, images, and videos, which are then voted up or down (\"upvoted\" or \"downvoted\") by other members. Posts are organized by subject into user-created boards called \"subreddits\". Submissions with more upvotes appear towards the top of their subreddit and, if they receive enough upvotes, ultimately on the site's front page. Reddit administrators moderate the communities. Moderation is also conducted by subreddit-specific moderators, who are unpaid volunteers. It is operated by Reddit, Inc., based in San Francisco. As of October 2026, Reddit was ranked as the ninth-most-visited website in the world, with 46.65 percent of its traffic originating from the United States, according to Similarweb data. Reddit also ranked tenth among social media brands in the United States on Similarweb's AI visibility leaderboard for ChatGPT, with a visibility score of 12 percent. Approximately 10% of the company's revenue comes from licensing deals with Google and OpenAI, expiring in 2027, to license data to train models for artificial intelligence. The company's remaining revenue comes from internet advertising; a small portion comes from products sold directly to users. Reddit was founded by University of Virginia roommates Steve Huffman and Alexis Ohanian in June 2005, who "
+  },
+  {
+    "n": 11,
+    "id": "starbucks",
+    "answer": "Starbucks",
+    "title": "Starbucks",
+    "url": "https://en.wikipedia.org/wiki/Starbucks",
+    "extract": "Starbucks Corporation is an American multinational chain of coffeehouses and roastery reserves headquartered in Seattle, Washington. It was founded in 1971 by Jerry Baldwin, Zev Siegl, and Gordon Bowker at Seattle's Pike Place Market initially as a coffee bean wholesaler. Starbucks was converted into a coffee shop serving espresso-based drinks under the ownership of Howard Schultz, who was chief executive officer from 1986 to 2000 and led the aggressive expansion of the franchise across the West Coast of the United States. As of November 2022, the company had 35,711 stores in 80 countries, 15,873 of which were located in the United States. Of Starbucks' U.S.-based stores, over 8,900 are company-operated, while the remainder are licensed. It is the world's largest coffeehouse chain. The company is ranked 120th on the Fortune 500 and 303rd on the Forbes Global 2000, as of 2022. The rise of the second wave of coffee culture is generally attributed to Starbucks, which introduced a wider variety of coffee experiences. Starbucks serves hot and cold drinks, whole-bean coffee, micro-ground instant coffee, espresso, caffe latte, full and loose-leaf teas, juices, Frappuccino beverages, pastries, and snacks. Some offerings are seasonal or specific to the locality of the store. Depending on the country, most locations provide free Wi-Fi Internet access. The company has been subject to multiple controversies related to its business practices. Conversely, its franchise has commanded substa"
+  },
+  {
+    "n": 12,
+    "id": "audi",
+    "answer": "Audi",
+    "title": "Audi",
+    "url": "https://en.wikipedia.org/wiki/Audi",
+    "extract": "Audi AG is a German automotive manufacturer of luxury vehicles headquartered in Ingolstadt, Bavaria, Germany. As a wholly owned subsidiary of the Volkswagen Group, Audi produces vehicles in nine production facilities worldwide. The origins of the company are complex, dating back to the early 20th century and the initial enterprises (Horch and the Audiwerke) founded by engineer August Horch. Two other manufacturers (DKW and Wanderer) also contributed to the foundation of Auto Union in 1932. The modern Audi era began in the 1960s, when Auto Union was acquired by Volkswagen from Daimler-Benz. Volkswagen relaunched the Audi brand with the 1965 introduction of the Audi F103 series, and merged Auto Union with NSU Motorenwerke in 1969, thus creating the present-day form of the company. The company name is based on the Latin translation of the surname of the founder, August Horch. Horch, meaning 'listen, hark' in German, translates to audi in Latin. The four rings of the Audi logo each represent one of four car companies that banded together to create Audi's predecessor company, Auto Union. Audi's slogan is Vorsprung durch Technik, which is translated as 'Progress through Technology'. Audi became a sister to Dr. Ing. h.c. F. Porsche AG (more commonly known as Porsche AG) following Volkswagen Group's 100% acquisition of the latter in 2012, and along with German brands BMW and Mercedes-Benz, is among the best-selling luxury automobile brands in the world."
+  },
+  {
+    "n": 13,
+    "id": "tesla",
+    "answer": "Tesla",
+    "title": "Tesla, Inc.",
+    "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+    "extract": "Tesla, Inc. ( TEZ-lə or   TESS-lə) is an American multinational automotive and clean energy company. Headquartered in Austin, Texas, it designs, manufactures, and sells battery electric vehicles (BEVs), stationary battery energy storage devices from home to grid-scale, solar panels, and related products and services. The company was incorporated in July 2003 by Martin Eberhard and Marc Tarpenning as Tesla Motors. Its name is a tribute to the inventor and electrical engineer Nikola Tesla. In February 2004, Elon Musk led Tesla's first funding round and became the company's chairman; a 2009 lawsuit settlement allows him and four others to call themselves co-founders. In 2008, he was named chief executive officer. The company began production of its first car model, the Roadster sports car, in 2008; the Model S sedan in 2012; the Model X SUV in 2015; the Model 3 sedan in 2017; the Model Y crossover in 2020; the Tesla Semi truck in 2022; and the Cybertruck pickup truck in 2023. Tesla is one of the world's most valuable companies in terms of market capitalization. Starting in July 2020, it has been the world's most valuable automaker. From October 2021 to March 2022, Tesla was a US$1 trillion company, the sixth US company to reach that valuation. In 2023, the company was ranked 69th in the Forbes Global 2000. In 2024, the company led the battery electric vehicle market, with 17.6% share. Tesla exceeded $1 trillion in market capitalization again between November 2024 and February 20"
+  },
+  {
+    "n": 14,
+    "id": "duolingo",
+    "answer": "Duolingo",
+    "title": "Duolingo",
+    "url": "https://en.wikipedia.org/wiki/Duolingo",
+    "extract": "Duolingo, Inc. is an American educational technology company that produces learning apps and provides language certification. Duolingo offers courses on 42 languages, ranging from English, French, and Spanish to less commonly studied languages such as Hawaiian, Scottish Gaelic, and Navajo, and even constructed languages such as Esperanto, Klingon and High Valyrian It also offers courses on music, math, and chess. The learning method incorporates gamification to motivate users with points, rewards and interactive lessons featuring spaced repetition. The app promotes short, daily lessons for consistent, phased practice. Duolingo also offers the Duolingo English Test, an online language assessment, and Duolingo ABC, a literacy app designed for children. The company follows a freemium model, where some content is provided for free with advertising, and users can pay for ad-free services which provide additional features."
+  },
+  {
+    "n": 15,
+    "id": "messenger",
+    "answer": "Messenger",
+    "title": "Facebook Messenger",
+    "url": "https://en.wikipedia.org/wiki/Facebook_Messenger",
+    "extract": "Messenger is an American proprietary instant messaging service developed by Meta Platforms, the company that operates Facebook. Originally developed as Facebook Chat in 2008, the client application of Messenger is currently available on iOS and Android mobile platforms, through the Messenger.com web application, and on the standalone Meta Portal hardware. Messenger is used to send messages and exchange photos, videos, stickers, audio, and files, and also react to other users' messages and interact with bots. The service also supports voice and video calling. The standalone apps support using multiple accounts, conversations with end-to-end encryption, and playing games. There are also group chats where you can connect with multiple people at once in a private space such as Panama Chat. With a monthly userbase of over 1 billion people, it is among the largest social media platforms."
+  },
+  {
+    "n": 16,
+    "id": "suzuki",
+    "answer": "Suzuki",
+    "title": "Suzuki",
+    "url": "https://en.wikipedia.org/wiki/Suzuki",
+    "extract": "Suzuki Motor Corporation (Japanese: スズキ株式会社, Hepburn: Suzuki Kabushiki gaisha) is a Japanese multinational mobility manufacturer headquartered in Hamamatsu, Shizuoka. It manufactures automobiles, motorcycles, all-terrain vehicles (ATVs), outboard marine engines, wheelchairs and a variety of other small internal combustion engines. In 2016, Suzuki was the eleventh biggest automaker by production worldwide. Suzuki has over 45,000 employees and has 35 production facilities in 23 countries, and 133 distributors in 192 countries. The worldwide sales volume of automobiles is the world's tenth largest, while domestic sales volume is the third largest in Japan."
+  },
+  {
+    "n": 17,
+    "id": "shopify",
+    "answer": "Shopify",
+    "title": "Shopify",
+    "url": "https://en.wikipedia.org/wiki/Shopify",
+    "extract": "Shopify Inc. is a Canadian multinational e-commerce company headquartered in Ottawa, Ontario, that operates a cloud e-commerce management platform (CEMP) for retail point-of-sale systems. The company has over five million customers and processed US$292.3 billion in transactions in 2024, of which 57% was in the United States. Major customers include Tesla, LVMH, Nestlé, PepsiCo, AB InBev, Kraft Heinz, Lindt, Whole Foods Market, Red Bull, and Hyatt. The company's software has been praised for its ease of use and reasonable fee structure. It has been described as the \"go-to e-commerce platform for startups\"."
+  },
+  {
+    "n": 18,
+    "id": "binance",
+    "answer": "Binance",
+    "title": "Binance",
+    "url": "https://en.wikipedia.org/wiki/Binance",
+    "extract": "Binance Holdings Ltd., branded Binance, is the largest cryptocurrency exchange in terms of daily trading volume of cryptocurrencies. Binance was founded in 2017 by Changpeng Zhao. It was initially based in China, then moved to Japan, subsequently left Japan for Malta, and now has no official company headquarters.  Binance has been the subject of lawsuits and challenges from regulatory authorities. As a result, it has been banned from operating or ordered to cease operations in some countries, and has been issued fines. On 21 November 2023, Binance pleaded guilty to violating U.S. anti–money laundering rules and paid a $4.3 billion fine. The United Kingdom's Financial Conduct Authority ordered Binance to stop all regulated activity in the UK in June 2021. In March 2025, The Wall Street Journal uncovered that the company was in talks with Donald Trump's family about business dealings. In August 2025, The Wall Street Journal found that Binance was quietly administering a trading platform for the Trump family's World Liberty Financial. The company paid lobbyists $800,000 to lobby for a pardon for Zhao from President Trump, which was granted in October 2025. Binance pledged zero tolerance for illicit activities on the exchange in 2023, but investigative journalists have found that it continues to profit from money laundering for organized crime groups and sanctioned entities. Internal investigators at Binance found evidence that Russia and Iran, two sanctioned states, continued to"
+  },
+  {
+    "n": 19,
+    "id": "chevrolet",
+    "answer": "Chevrolet",
+    "title": "Chevrolet",
+    "url": "https://en.wikipedia.org/wiki/Chevrolet",
+    "extract": "Chevrolet is an American automobile division of the manufacturer General Motors (GM). In North America, Chevrolet produces and sells a wide range of vehicles, from subcompact automobiles to medium-duty commercial trucks. Due to the prominence and name recognition of Chevrolet as one of General Motors' global marques, \"Chevrolet\" or its affectionate nickname Chevy is used at times as a synonym for General Motors or its products, one example being the GM LS1 engine, commonly known by the name or a variant thereof of its progenitor, the Chevrolet small-block engine. Louis Chevrolet (1878–1941), an American born in French-speaking Switzerland, Arthur Chevrolet (1884–1946), Louis's middle brother, and ousted General Motors founder William C. Durant (1861–1947) started the company on November 3, 1911 as the Chevrolet Motor Car Company. Durant used the Chevrolet Motor Car Company to acquire a controlling stake in General Motors with a reverse merger occurring on May 2, 1918, and propelled himself back to the GM presidency. After Durant's second ousting in 1919, Alfred Sloan, with his maxim \"a car for every purse and purpose\", picked the Chevrolet brand to become the volume leader in the General Motors family, selling mainstream vehicles to compete with Henry Ford's Model T in 1919 and overtaking Ford as the best-selling car in the United States by 1929 with the Chevrolet International. Chevrolet-branded vehicles are sold in most automotive markets worldwide. In Oceania, Chevrolet wa"
+  },
+  {
+    "n": 20,
+    "id": "waze",
+    "answer": "Waze",
+    "title": "Waze",
+    "url": "https://en.wikipedia.org/wiki/Waze",
+    "extract": "Waze Mobile Ltd, (; Hebrew: ווייז מובייל בע״מ) doing business as Waze (ווייז), formerly FreeMap Israel, is a subsidiary company of Google that provides satellite navigation software on smartphones and other computers that support the Global Positioning System (GPS). In addition to turn-by-turn navigation, it incorporates user-submitted travel times and route details while downloading location-dependent information over a cellular network. Waze describes its application as a community-driven initiative that is free to download and use. The software was originally developed in Israel by Waze Mobile, a company founded by Israeli entrepreneurs Ehud Shabtai, Amir Shinar, and Uri Levine, who are also veterans of Unit 8200. Funding for the initial project was provided by two Israeli venture capital firms, Magma and Vertex Ventures Israel, as well as by an early-stage American venture capital firm, Bluerun Ventures. In June 2013, Waze Mobile was acquired by Google for US$1.3 billion. The application generates revenue through hyperlocal advertising to an estimated 130 million users."
+  },
+  {
+    "n": 21,
+    "id": "nba",
+    "answer": "NBA",
+    "title": "National Basketball Association",
+    "url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+    "extract": "The National Basketball Association (NBA) is a professional basketball league in North America composed of 30 teams (29 in the United States and 1 in Canada). The NBA is one of the major professional sports leagues in the United States and Canada and is considered the premier basketball league in the world. The league is headquartered in New York City and Secaucus, New Jersey. The NBA was created on August 3, 1949, with the merger of the Basketball Association of America (BAA) and the National Basketball League (NBL). The league later adopted the BAA's history and considers its founding on June 6, 1946, as its own. In 1976, the NBA and the American Basketball Association (ABA) merged, adding four franchises to the NBA. The NBA's regular season runs from October to April, with each team playing 82 games. The league's playoff tournament extends into June, culminating with the NBA Finals championship series. The NBA is a member of USA Basketball (USAB), which is recognized by the International Basketball Federation (FIBA) as the governing body for basketball in the United States. The NBA is the second-wealthiest professional sports league in the world by revenue after the National Football League (NFL). As of 2020, NBA players are the world's highest paid athletes by average annual salary per player. In 1996, the NBA created a women's league, the Women's National Basketball Association (WNBA). The NBA also operates the NBA G League, NBA 2K League, and the Basketball Africa Leagu"
+  },
+  {
+    "n": 22,
+    "id": "leagueoflegends",
+    "answer": "League of Legends",
+    "title": "League of Legends",
+    "url": "https://en.wikipedia.org/wiki/League_of_Legends",
+    "extract": "League of Legends (LoL), commonly referred to as League, is a multiplayer online battle arena video game developed and published by Riot Games. Inspired by Defense of the Ancients, a custom map for Warcraft III, Riot's founders sought to develop a stand-alone game in the same genre. Since its release in October 2009, League has been free-to-play and is monetized through purchasable character customization. The game is available for Windows and macOS. In the game's main mode, Summoner's Rift, two teams of five players battle in player-versus-player combat. Each player controls a character, known as a \"champion\", with unique abilities and styles of play. During a match, champions become more powerful by collecting experience points, earning gold, and purchasing items to defeat the opposing team. Teams defend their base and win by pushing toward the enemy base and destroying a large structure within it, the \"Nexus\". League of Legends has received generally favorable reviews, which have highlighted its accessibility, character designs, and production value. The game's long lifespan has resulted in a critical reappraisal, with reviews trending favorably; it is widely considered one of the greatest video games ever made. However, rude and abusive in-game player behavior, criticized since the game's early days, persists despite Riot's attempts to fix the problem. In 2019, League regularly peaked at eight million concurrent players, and its popularity has led to tie-ins such as music"
+  },
+  {
+    "n": 23,
+    "id": "nvidia",
+    "answer": "Nvidia",
+    "title": "Nvidia",
+    "url": "https://en.wikipedia.org/wiki/Nvidia",
+    "extract": "Nvidia Corporation ( en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications. Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem, Nvidia is among the largest companies by market capitalization. Originally focused on GPUs for gaming, Nvidia broadened their usage into other markets, including AI, professional visualization, and supercomputing. The company's product lines include GeForce GPUs for gaming and creative workloads, and professional GPUs for edge computing, scientific research, and industrial applications. In 2025, Nvidia became the first company to surpass US$4 trillion and US$5 trillion in market capitalization, largely driven by the AI boom and soaring demand for its AI data center hardware. "
+  },
+  {
+    "n": 24,
+    "id": "patreon",
+    "answer": "Patreon",
+    "title": "Patreon",
+    "url": "https://en.wikipedia.org/wiki/Patreon",
+    "extract": "Patreon (, ) is an American monetization platform operated by Patreon, Inc.. The Patreon platform allows users to run a subscription service, as well as sell individual digital products. Through Patreon, creators may earn a recurring income by providing rewards and perks to their subscribers, who act as patrons. Patreon charges a commission of 8 to 12 percent of creators' monthly income, in addition to payment processing fees. The company is based in San Francisco, and was founded in 2013. As of April 2026, Patreon reports having over 80 million users, although not all of those are paying members."
+  },
+  {
+    "n": 25,
+    "id": "infiniti",
+    "answer": "Infiniti",
+    "title": "Infiniti",
+    "url": "https://en.wikipedia.org/wiki/Infiniti",
+    "extract": "Infiniti (インフィニティ; IPA: [iɰ̃ɸiniti]) (stylized in all caps) is the luxury car division of the Japanese automaker Nissan. The brand began on November 8, 1989, initially in North America. The marketing network for Infiniti vehicles included dealers in over 50 countries in the 2010s. As of 2020, there were 25 markets served by new car dealers, primarily North America, China, Taiwan, and the Middle East. According to Nissan, the Infiniti logo is a stylized representation of a road extending to the horizon—and of Mount Fuji, reflecting its Japanese origins."
+  },
+  {
+    "n": 26,
+    "id": "soundcloud",
+    "answer": "SoundCloud",
+    "title": "SoundCloud",
+    "url": "https://en.wikipedia.org/wiki/SoundCloud",
+    "extract": "SoundCloud is a German multinational  company and streaming service founded in Stockholm and headquartered in Berlin. It is owned and operated by SoundCloud Global Limited & Co. KG. The service allows its users to upload, promote, and share audio. Founded in 2007 by Alexander Ljung and Eric Wahlforss, SoundCloud is one of the largest music streaming services in the world and is available in 190 countries and territories. The service has upwards of 76 million active monthly users and over 200 million audio tracks as of November 2021."
+  },
+  {
+    "n": 27,
+    "id": "bitcoin",
+    "answer": "Bitcoin",
+    "title": "Bitcoin",
+    "url": "https://en.wikipedia.org/wiki/Bitcoin",
+    "extract": "Bitcoin (abbreviation: BTC; sign: ₿) is the first decentralized cryptocurrency. Based on a free-market ideology, bitcoin was invented in 2008 when an unknown person published a white paper under the pseudonym of Satoshi Nakamoto. Use of bitcoin as a currency began in 2009, with the release of its open-source implementation. From 2021 to 2025, El Salvador adopted it as legal tender currency before revoking it. As bitcoin is pseudonymous, its use by criminals has attracted the attention of regulators, leading to its ban by several countries. Bitcoin works through the collaboration of computers, each of which acts as a node in the peer-to-peer bitcoin network. Each node maintains an independent copy of a public distributed ledger of transactions, called a blockchain, without central oversight. Transactions are validated through the use of cryptography, preventing one person from spending another person's bitcoin, as long as the owner of the bitcoin keeps certain sensitive data secret. Consensus between nodes about the content of the blockchain is achieved using a computationally intensive process based on proof of work, called mining, which is performed by purpose-built computers. Mining consumes large quantities of electricity and has been criticized for its environmental impact."
+  },
+  {
+    "n": 28,
+    "id": "seat",
+    "answer": "SEAT",
+    "title": "SEAT",
+    "url": "https://en.wikipedia.org/wiki/SEAT",
+    "extract": "SEAT S.A. (English: ; Spanish: [ˈse.at]; from Spanish Sociedad Española de Automóviles de Turismo, lit. 'Spanish Passenger Car Company') is a Spanish car manufacturer that sells its vehicles under the SEAT and Cupra brands. Founded on 9 May 1950, it was created as a joint venture between Spain's government-owned Instituto Nacional de Industria, which held a majority stake, Spanish private banks, and Fiat. After being listed as an independent automaker for 36 years, the Spanish government sold SEAT to the Volkswagen Group in 1986, and it remains a fully owned subsidiary of the group. The headquarters of SEAT S.A. is located in Martorell, near Barcelona, at the company's industrial complex. Over 468,000 units were produced in 2020, with more than 427,000 cars exported to over 75 countries worldwide."
+  },
+  {
+    "n": 29,
+    "id": "fortnite",
+    "answer": "Fortnite",
+    "title": "Fortnite",
+    "url": "https://en.wikipedia.org/wiki/Fortnite",
+    "extract": "Fortnite is a 2017 online video game and game platform developed and released by Epic Games. It is available in seven distinct game mode versions that otherwise share the same general gameplay and game engine: Fortnite Battle Royale, a battle royale game in which up to 100 players fight to be the last person standing; Fortnite Save the World, a cooperative hybrid tower defense-shooter and survival game in which up to four players fight off zombie-like creatures and defend objects with traps and fortifications they can build; Fortnite Creative, in which players are given complete freedom to create worlds and battle arenas; Lego Fortnite, an open world game collection divided between survival game Lego Fortnite Odyssey and social game Lego Fortnite Brick Life; Fortnite Festival, a rhythm game; Rocket Racing (2023–2026), a racing game; Fortnite Ballistic (2024–2026), a tactical first-person shooter. All game modes are free-to-play. Save the World and Battle Royale were released in 2017 as early access titles, while Creative was released on December 6, 2018. While Save the World and Creative versions have been successful for Epic Games, Fortnite Battle Royale in particular became an overwhelming success and a cultural phenomenon, drawing more than 125 million players in less than a year and earning hundreds of millions of dollars per month. Fortnite as a whole generated $9 billion in gross revenue up until December 2019, making it one of the highest-grossing media franchises of a"
+  },
+  {
+    "n": 30,
+    "id": "ryanair",
+    "answer": "Ryanair",
+    "title": "Ryanair",
+    "url": "https://en.wikipedia.org/wiki/Ryanair",
+    "extract": "Ryanair is an Irish ultra-low-cost airline headquartered in Swords, County Dublin, Ireland. It is the largest airline in Europe by scheduled passengers carried, fleet size, and total flights. Globally, it is the largest airline by international passengers carried, the third-largest by market capitalisation behind Delta Air Lines and United Airlines, and the fifth-most profitable by net income. In 2025, the company sold 208 million airline tickets, averaging €70 in total revenue against €62 in costs per ticket sold. It is widely considered to be the cheapest airline operating in Europe. The airline was founded in 1984 by Christopher Ryan and Tony Ryan, from whom it takes its name. Today, the parent company, Ryanair Holdings plc, operates airline subsidiaries Ryanair DACTooltip Designated activity company, Buzz, Malta Air, Lauda Europe, and Ryanair UK. Combined, the group manages a fleet of 651 aircraft and operates over 3,500 short-haul flights per day, serving approximately 230 airports in 36 countries. Its primary operational bases are at Dublin, London Stansted, and Milan Bergamo. To maintain low operating expenses, the company dynamically manages its network, frequently cutting routes or reducing capacity in response to increases in regional airport fees, taxes, or environmental levies. Ryanair operates an ultra-low-cost, no-frills business model, generating nearly one-third of its income from ancillary revenue by charging additional fees for seat selection, cabin and chec"
+  },
+  {
+    "n": 31,
+    "id": "huawei",
+    "answer": "Huawei",
+    "title": "Huawei",
+    "url": "https://en.wikipedia.org/wiki/Huawei",
+    "extract": "Huawei Technologies Co., Ltd. (sometimes stylized as HUAWEI;  HWAH-way; Chinese: 华为; pinyin: ) is a Chinese multinational technology conglomerate company headquartered in Longgang, Shenzhen, Guangdong. Its main product lines include telecommunications equipment, consumer electronics, electric vehicle autonomous driving systems, and rooftop solar power products. The company was founded in Shenzhen in 1987 by Ren Zhengfei, a veteran officer of the People's Liberation Army (PLA). Initially focused on manufacturing phone switches, Huawei has expanded to more than 170 countries to include building telecommunications network infrastructures, providing equipment, operational and consulting services, and manufacturing communications devices for the consumer market. In 2012, it surpassed Ericsson to become the world's largest telecommunications equipment manufacturer. As of 2025, Huawei is the largest smartphone vendor in China with an 18.1% market share. Huawei's biggest area of business is in telecommunications equipment. Its largest customer is the Chinese government. Amidst its rise, Huawei has been accused of intellectual property infringement, for which it has settled with Cisco. Questions regarding the extent of state influence on Huawei have revolved around its national champions role in China, subsidies and financing support from state entities, and reactions of the Chinese government in light of opposition in certain countries to Huawei's participation in 5G. Its software an"
+  },
+  {
+    "n": 32,
+    "id": "bugatti",
+    "answer": "Bugatti",
+    "title": "Bugatti",
+    "url": "https://en.wikipedia.org/wiki/Bugatti",
+    "extract": "Automobiles Ettore Bugatti was a French manufacturer of high-performance automobiles. The company was founded in 1909 in the then-German city of Molsheim, Alsace, by the Italian-born industrial designer Ettore Bugatti. The cars were known for their design beauty and numerous race victories. Famous Bugatti automobiles include the Type 35 Grand Prix cars, the Type 41 \"Royale\", the Type 57 \"Atlantic\" and the Type 55 sports car.   The death of Ettore Bugatti in 1947 proved to be a severe blow to the marque, and the death of his son Jean in 1939 meant that there was no successor to lead the factory. With no more than about 8,000 cars made, the company struggled financially, and it released one last model in the 1950s before eventually being purchased for its airplane parts business in 1963. In 1987, an Italian entrepreneur bought the brand name and revived it as Bugatti Automobili S.p.A. The name is owned by Bugatti Rimac since 2021.  A film about the founding of Bugatti is being produced by Andrea Iervolino."
+  },
+  {
+    "n": 33,
+    "id": "alipay",
+    "answer": "Alipay",
+    "title": "Alipay",
+    "url": "https://en.wikipedia.org/wiki/Alipay",
+    "extract": "Alipay (simplified Chinese: 支付宝; traditional Chinese: 支付寶; pinyin: zhīfùbǎo) is a third-party mobile and online payment platform, established in Hangzhou, China, in February 2004 by Alibaba Group and its founder Jack Ma. In 2015, Alipay moved its headquarters to Pudong, Shanghai, although its parent company Ant Financial remains Hangzhou-based. Alipay overtook PayPal as the world's largest mobile (digital) payment platform in 2013. As of June 2020, Alipay serves over 1.3 billion users and 80 million merchants. According to the statistics of the fourth quarter of 2018, Alipay has a 55.32% share of the third-party payment market in mainland China, and it continues to grow. Along with WeChat, Alipay has been described to be China's super-app with a wide range of functionalities including ridesharing, travel booking and medical appointments."
+  },
+  {
+    "n": 34,
+    "id": "unrealengine",
+    "answer": "Unreal Engine",
+    "title": "Unreal Engine",
+    "url": "https://en.wikipedia.org/wiki/Unreal_Engine",
+    "extract": "Unreal Engine (UE) is a 3D computer graphics game engine developed by Epic Games, initially made for use in the 1998 first-person shooter video game Unreal. Originally developed for PC first-person shooters, it has since been used in a variety of genres of games and has been adopted by other industries, most notably the film and television industry. Unreal Engine is written in C++ and features a high degree of portability, supporting a wide range of desktop, mobile, console, and virtual reality platforms. The latest generation, Unreal Engine 5, was launched in April 2022. Its source code is available on GitHub, and commercial use is granted based on a royalty model, with Epic charging 5% of revenues over US$1 million, which is waived for games published exclusively on the Epic Games Store. Epic has incorporated features in the engine from acquired companies such as Quixel."
+  },
+  {
+    "n": 35,
+    "id": "viber",
+    "answer": "Viber",
+    "title": "Viber",
+    "url": "https://en.wikipedia.org/wiki/Viber",
+    "extract": "Rakuten Viber, commonly known as Viber, is an Israeli cross-platform voice over IP (VoIP) and instant messaging (IM) software application. Launched in Israel in 2010, the app is now owned by the Japanese technology company Rakuten Group. The service is available as freeware for Android, iOS, Microsoft Windows, macOS and Linux. Users are registered and identified through a mobile phone number, although the service can also be accessed on desktop platforms without mobile connectivity. In addition to instant messaging, the platform allows users to exchange media such as images, videos and files, and provides a paid international calling service called Viber Out. The software was launched in 2010 by the company Viber Media, founded by Talmon Marco and Igor Magazinnik. Rakuten acquired Viber Media in 2014 and later renamed the company Rakuten Viber. The company is headquartered in Cyprus and maintains offices in London, Manila, Paris, San Francisco, Singapore, Tokyo and Beijing."
+  },
+  {
+    "n": 36,
+    "id": "strava",
+    "answer": "Strava",
+    "title": "Strava",
+    "url": "https://en.wikipedia.org/wiki/Strava",
+    "extract": "Strava is an American internet service for tracking physical exercise which incorporates social networking features. It started out tracking mostly outdoor cycling and running activities using Global Positioning System (GPS) data, but now incorporates several dozen other exercise types, including indoor activities. Strava uses a freemium model with some features only available in the paid subscription plan. The service was founded in 2009 by Mark Gainey and Michael Horvath, along with co-founders Davis Kitchel, Chris Donahue, Mark Shaw, and Pelle Sommansson, and is based in San Francisco, California."
+  },
+  {
+    "n": 37,
+    "id": "goodreads",
+    "answer": "Goodreads",
+    "title": "Goodreads",
+    "url": "https://en.wikipedia.org/wiki/Goodreads",
+    "extract": "Goodreads is an American social cataloging website operated by Goodreads, Inc., a subsidiary of Amazon. Users can search its database of books, annotations, quotes, and reviews and expand the database by registering books to generate library catalogs and reading lists. They can also create their own groups of book suggestions, surveys, polls, blogs, and discussions. The website's offices are located in San Francisco. Goodreads was founded in December 2006 and launched in January 2007 by Otis Chandler and Elizabeth Khuri Chandler. In December 2007, the site had 650,000 members and 10 million books had been added. By July 2012, the site reported 10 million members, 20 million monthly visits, and 30 employees. On March 28, 2013, Amazon announced its acquisition of Goodreads, and by July 23, 2013, Goodreads announced its user base had grown to 20 million members. By September 2023, the site had more than 150 million members."
+  },
+  {
+    "n": 38,
+    "id": "peloton",
+    "answer": "Peloton",
+    "title": "Peloton",
+    "url": "https://en.wikipedia.org/wiki/Peloton",
+    "extract": "In a road bicycle race, the peloton (from French, originally meaning 'platoon') is the main group or pack of riders. Riders in a group save energy by riding behind or close to other riders (drafting, or slipstreaming). The reduction in drag is dramatic; riding in the middle of a well-developed group, drag can be reduced by as much as 95%. Exploitation of this potential energy saving leads to complex cooperative and competitive interactions between riders and teams in race tactics. The term is also used to refer to the community of professional cyclists in general."
+  },
+  {
+    "n": 39,
+    "id": "motorola",
+    "answer": "Motorola",
+    "title": "Motorola",
+    "url": "https://en.wikipedia.org/wiki/Motorola",
+    "extract": "Motorola, Inc. () was an American multinational telecommunications company based in Schaumburg, Illinois. It was founded by brothers Paul and Joseph Galvin in 1928 as Galvin Manufacturing Corporation and was renamed Motorola in 1947. Many of Motorola's products had been radio-related communication equipment such as two-way radios, consumer walkie-talkies, cellular infrastructure, mobile phones, satellite communicators, pagers, as well as cable modems and semiconductors. After having lost $4.3 billion from 2007 to 2009, Motorola was split into two independent public companies: Motorola Solutions (its legal successor) and Motorola Mobility (spun off), on January 4, 2011. Motorola designed and sold wireless network equipment such as cellular transmission base stations and signal amplifiers. Its business and government customers consisted mainly of wireless voice and broadband systems (used to build private networks), and public safety communications systems like Astro and Dimetra. Motorola's home and broadcast network products included set-top boxes, digital video recorders, and network equipment used to enable video broadcasting, computer telephony, and high-definition television. These businesses, except for set-top boxes and cable modems, became part of Motorola Solutions after the split of Motorola in 2011. Motorola's wireless telephone handset division was a pioneer in cellular telephones. Also known as the Personal Communication Sector (PCS) prior to 2004, it pioneered the"
+  },
+  {
+    "n": 40,
+    "id": "atari",
+    "answer": "Atari",
+    "title": "Atari",
+    "url": "https://en.wikipedia.org/wiki/Atari",
+    "extract": "Atari () is a brand name that has been owned by several entities since its inception in 1972. It is currently owned by Luxembourgish holding company Atari SA (formerly Infogrames) and its focus is on \"video games, consumer hardware, and licensing\".  The original Atari, Inc. was founded in Sunnyvale, California, United States, in 1972 by Nolan Bushnell and Ted Dabney. This company was a pioneer in arcade games, home video game consoles, and home computers. The company's products, such as Pong and the Atari 2600, helped define the electronic entertainment industry from the 1970s to the mid-1980s. After the video game crash of 1983, the assets of the home console and computer divisions of the original Atari Inc. were sold off to Jack Tramiel's Tramel Technology Ltd. in 1984, which then renamed itself to Atari Corporation, while the remaining part of Atari, Inc. was renamed Atari Games Inc. In early 1985, Warner established a new corporation jointly with Namco subsequently named Atari Games Corporation, which took control of Atari's coin-operated games division. The rights to Atari, Inc.'s game properties were shared between the two companies: Atari Corporation receiving the trademarks and the home rights, while Atari Games receiving the rights to use the logo and brand name with appended text \"Games\" on arcade products. In 1996, Atari Corporation reverse-merged with disk-drive manufacturer JT Storage (JTS) and effectively perished. In 1998, Hasbro Interactive, part of the toy co"
+  },
+  {
+    "n": 41,
+    "id": "bookingdotcom",
+    "answer": "Booking.com",
+    "title": "Booking.com",
+    "url": "https://en.wikipedia.org/wiki/Booking.com",
+    "extract": "Booking.com is a Dutch online travel agency headquartered in Amsterdam, Netherlands, a subsidiary of Booking Holdings. Booking.com is one of the largest online travel agencies, providing lodging reservation services for about 3.4 million properties, including 475,000 hotels, motels, and resorts, and 2.9 million apartments in over 220 countries, and in over 40 languages."
+  },
+  {
+    "n": 42,
+    "id": "dungeonsanddragons",
+    "answer": "Dungeons & Dragons",
+    "title": "Dungeons & Dragons",
+    "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+    "extract": "Dungeons & Dragons (commonly abbreviated as D&D or DnD) is a fantasy tabletop role-playing game (TTRPG) originally created and designed by Gary Gygax and Dave Arneson. The game was first published in 1974 by Tactical Studies Rules (TSR). It has been published by Wizards of the Coast, later a subsidiary of Hasbro, since 1997. The game was derived from miniature wargames, with a variation of the 1971 game Chainmail serving as the initial rule system. D&D's publication is commonly recognized as the beginning of modern role-playing games and the role-playing game industry, which also deeply influenced video games, especially the role-playing video game genre. D&D departs from traditional wargaming by allowing each player to create their own character to play instead of a military formation. These characters embark upon adventures within a fantasy setting. A Dungeon Master (DM) serves as referee and storyteller for the game, while maintaining the setting in which the adventures occur, and playing the role of the inhabitants of the game world, known as non-player characters (NPCs). The characters form a party and they interact with the setting's inhabitants and each other. Together they solve problems, engage in battles, explore, and gather treasure and knowledge. In the process, player characters earn experience points (XP) to level up, and become increasingly powerful over a series of separate gaming sessions. Players choose a class when they create their character, which gives t"
+  },
+  {
+    "n": 43,
+    "id": "tata",
+    "answer": "Tata",
+    "title": "Tata Group",
+    "url": "https://en.wikipedia.org/wiki/Tata_Group",
+    "extract": "The Tata Group () is an Indian multinational conglomerate headquartered in Mumbai. Established in 1868, it is India's largest conglomerate. Tata Group comprises numerous affiliate companies, with Tata Sons as the holding company and promoter. As of October 2025, there are more than 20 publicly listed Tata Group affiliate companies, with a combined market capitalisation of ₹31.17 trillion (US$330 billion)."
+  },
+  {
+    "n": 44,
+    "id": "cdprojekt",
+    "answer": "CD Projekt",
+    "title": "CD Projekt Red",
+    "url": "https://en.wikipedia.org/wiki/CD_Projekt_Red",
+    "extract": "CD Projekt Red S.A. (Polish: [ˌt͡sɛˈdɛ ˈprɔjɛkt]) is a Polish video game company based in Warsaw, founded in May 1994 by Marcin Iwiński and Michał Kiciński. Iwiński and Kiciński were video game retailers before they founded the company, which initially acted as a distributor of foreign video games for the domestic market. The department responsible for developing original games, CD Projekt Red, best known for The Witcher series and Cyberpunk 2077, was formed in 2002. In 2008, CD Projekt launched the digital distribution service Good Old Games, now known as GOG.com; the platform was sold to CD Projekt co-founder Michał Kiciński in 2025. The company began by translating major video game releases into Polish, collaborating with Interplay Entertainment for two Baldur's Gate games. CD Projekt was working on the PC version of Baldur's Gate: Dark Alliance when Interplay experienced financial difficulties. The game was cancelled and the company decided to reuse the code for its own video game. It became The Witcher, a 2007 video game based on the works of novelist Andrzej Sapkowski. After the release of The Witcher, CD Projekt worked on a console port called The Witcher: White Wolf; however, development issues and increasing costs led the company to the brink of bankruptcy. CD Projekt later released The Witcher 2: Assassins of Kings in 2011 and The Witcher 3: Wild Hunt in 2015, with the latter winning various Game of the Year awards. In 2020, the company released Cyberpunk 2077, a ro"
+  },
+  {
+    "n": 45,
+    "id": "bandcamp",
+    "answer": "Bandcamp",
+    "title": "Bandcamp",
+    "url": "https://en.wikipedia.org/wiki/Bandcamp",
+    "extract": "Bandcamp is an American online music distribution platform, founded in 2008, with an office and record store in Oakland, California. It was acquired by Epic Games in March 2022 and sold to the music-licensing company Songtradr in October 2023; about half of Bandcamp staff did not receive offers to continue under the new owner."
+  },
+  {
+    "n": 46,
+    "id": "squareenix",
+    "answer": "Square Enix",
+    "title": "Square Enix",
+    "url": "https://en.wikipedia.org/wiki/Square_Enix",
+    "extract": "Square Enix Holdings Co., Ltd. is a Japanese multinational holding company, video game developer, publisher, and entertainment conglomerate. It releases role-playing game franchises, such as Final Fantasy, Kingdom Hearts, and Dragon Quest among numerous others. Outside of video game publishing and development, it is also in the business of merchandise, arcade facilities, and manga publication under its Gangan Comics brand. The original Square Enix Co., Ltd. was formed in April 2003 from a merger between Square and Enix, with the latter as the surviving company. Each share of Square's common stock was exchanged for 0.85 shares of Enix's common stock. At the time, 80% of Square Enix staff were made up of former Square employees. As part of the merger, former Square president Yoichi Wada was appointed the president of the new corporation, while former Enix president Keiji Honda was named vice president. Yasuhiro Fukushima, the largest shareholder of the combined corporation and founder of Enix, became chairman. In October 2008, Square Enix conducted a company split between its corporate business and video game operations, reorganizing itself as the holding company Square Enix Holdings Co., Ltd., while its internally domestic video game operations were formed under the subsidiary Square Enix Co., Ltd. The group operates American, Chinese and European branches, based in Los Angeles, Beijing, Paris, Hamburg, and London respectively. Several of Square Enix's franchises have sold ove"
+  },
+  {
+    "n": 47,
+    "id": "carrefour",
+    "answer": "Carrefour",
+    "title": "Carrefour",
+    "url": "https://en.wikipedia.org/wiki/Carrefour",
+    "extract": "Carrefour Group, S.A. (French: Groupe Carrefour, [kaʁfuʁ] ) is a French multinational retail and wholesaling corporation headquartered in Massy, France. It operates a chain of hypermarkets, grocery stores and convenience stores. By 2024, the group had 14,000 stores in 40 countries. It is the seventh-largest retailer in the world by revenue."
+  },
+  {
+    "n": 48,
+    "id": "debian",
+    "answer": "Debian",
+    "title": "Debian",
+    "url": "https://en.wikipedia.org/wiki/Debian",
+    "extract": "Debian () is a free, general-purpose operating system developed by the Debian Project, a worldwide volunteer association founded by Ian Murdock on August 16, 1993. It is the second-oldest Linux distribution still maintained, after Slackware, and forms the base of many others. It is deployed across servers, personal computers, and embedded devices. Among Linux distributions, it ranks second only to Ubuntu (a Debian derivative), with 16% of the overall market. According to the 2025 Stack Overflow Developer Survey, 11.4% of developers use it as their primary personal operating system and 10.4% professionally. Its emphasis on stability and long-term support over frequent package updates has made it prevalent in server and embedded deployments. Development is led by the Project Leader and guided by two foundational documents: the Debian Social Contract, a summary of the project's commitments that includes the Debian Free Software Guidelines (DFSG), and the Debian Constitution, which describes the organizational structure. The project publishes three concurrent development branches: stable, testing, and unstable, which correspond to different levels of software maturity. As of November 2026, the stable release is Debian 13 \"Trixie\", which was released on August 9, 2025, and includes tens of thousands of packages maintained by more than a thousand active contributors. Since 1997, the project has operated independently through Software in the Public Interest, a non-profit corporation"
+  },
+  {
+    "n": 49,
+    "id": "trivago",
+    "answer": "Trivago",
+    "title": "Trivago",
+    "url": "https://en.wikipedia.org/wiki/Trivago",
+    "extract": "Trivago N.V. is an international technology company owned by US-based Expedia Group that specializes in travel and lodging. Its main product is the Trivago online search engine and accommodation booking website that lists prices provided by hotels and other booking websites. Trivago is headquartered in Düsseldorf, where its international operations are managed. Trivago is a subsidiary of Expedia Group and employs staff across product development, marketing, and data analytics functions, with its platform serving users globally."
+  },
+  {
+    "n": 50,
+    "id": "koenigsegg",
+    "answer": "Koenigsegg",
+    "title": "Koenigsegg",
+    "url": "https://en.wikipedia.org/wiki/Koenigsegg",
+    "extract": "Koenigsegg Automotive AB (Swedish: [ˈkø̌ːnɪɡsɛɡ] ) is a Swedish manufacturer of high-performance sports cars based in Ängelholm, Skåne County. Founded in 1994 by Christian von Koenigsegg, the company is noted for its high degree of vertical integration, developing core systems—such as engines, transmissions, and software—entirely in-house. The manufacturer has set several world records for production car performance, most notably with the CCR and the Agera RS, the latter of which achieved a two-way average top speed of 447 km/h (277.8 mph) in 2017. Koenigsegg is a pioneer in automotive technology, introducing innovations such as the Freevalve camless engine, and the Light Speed Transmission (LST). As of 2026, Koenigsegg's production includes the Jesko hypercar, the four-seat Gemera, and the CC850. The company operates from a major production and R&D complex at a former Swedish Air Force base and employs approximately 850 staff."
+  }
+]

@@ -1,0 +1,731 @@
+{
+  "id": "2026-11-30-celebrities",
+  "date": "2026-11-30",
+  "format": "celebrities",
+  "title": {
+    "lead": "guess the",
+    "highlight": "celebrity"
+  },
+  "noun": "celebrities",
+  "prompt": [
+    "which",
+    "celebrity*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 5
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "lebron-james",
+      "answer": "LeBron James",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lebron-james.jpg",
+        "aspect": 0.863
+      },
+      "credit": "Erik Drost (CC BY 2.0)"
+    },
+    {
+      "id": "will-smith",
+      "answer": "Will Smith",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/will-smith.jpg",
+        "aspect": 0.739
+      },
+      "credit": "TechCrunch (CC BY 2.0)"
+    },
+    {
+      "id": "david-beckham",
+      "fact": "He is the only English player to win a league title in four different countries.",
+      "factSource": "https://en.wikipedia.org/wiki/David_Beckham",
+      "answer": "David Beckham",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/david-beckham.jpg",
+        "aspect": 0.74
+      },
+      "credit": "Soccer Aid for Unicef (CC BY 3.0)"
+    },
+    {
+      "id": "taylor-swift",
+      "answer": "Taylor Swift",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/taylor-swift.png",
+        "aspect": 0.703
+      },
+      "credit": "iHeartRadioCA (CC BY 3.0)"
+    },
+    {
+      "id": "jennifer-lopez",
+      "answer": "Jennifer Lopez",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jennifer-lopez.jpg",
+        "aspect": 0.779
+      },
+      "credit": "Everwest (CC BY 4.0)"
+    },
+    {
+      "id": "dua-lipa",
+      "answer": "Dua Lipa",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dua-lipa.jpg",
+        "aspect": 0.65
+      },
+      "credit": "Harald Krichel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lionel-messi",
+      "answer": "Lionel Messi",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lionel-messi.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kim-kardashian",
+      "answer": "Kim Kardashian",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kim-kardashian.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Eva Rinaldi (CC BY-SA 2.0)"
+    },
+    {
+      "id": "miley-cyrus",
+      "fact": "Miley Cyrus was born Destiny Hope Cyrus.",
+      "factSource": "https://en.wikipedia.org/wiki/Miley_Cyrus",
+      "answer": "Miley Cyrus",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/miley-cyrus.png",
+        "aspect": 0.667
+      },
+      "credit": "TNT Brasil (CC BY 3.0)"
+    },
+    {
+      "id": "eminem",
+      "answer": "Eminem",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/eminem.jpg",
+        "aspect": 0.756
+      }
+    },
+    {
+      "id": "kylie-jenner",
+      "answer": "Kylie Jenner",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kylie-jenner.png",
+        "aspect": 0.816
+      },
+      "credit": "Hayu (CC BY 3.0)"
+    },
+    {
+      "id": "billie-eilish",
+      "answer": "Billie Eilish",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/billie-eilish.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "michael-jackson",
+      "fact": "He made his public debut at age six as the lead singer of the Jackson 5.",
+      "factSource": "https://en.wikipedia.org/wiki/Michael_Jackson",
+      "answer": "Michael Jackson",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/michael-jackson.jpg",
+        "aspect": 0.752
+      }
+    },
+    {
+      "id": "cristiano-ronaldo",
+      "answer": "Cristiano Ronaldo",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cristiano-ronaldo.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Bryan Berlin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "zendaya",
+      "answer": "Zendaya",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/zendaya.jpg",
+        "aspect": 0.665
+      },
+      "credit": "PhilipRomano (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kevin-hart",
+      "answer": "Kevin Hart",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kevin-hart.jpg",
+        "aspect": 0.74
+      },
+      "credit": "Eva Rinaldi (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jimmy-fallon",
+      "answer": "Jimmy Fallon",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jimmy-fallon.jpg",
+        "aspect": 0.714
+      },
+      "credit": "Montclair Film (CC BY 2.0)"
+    },
+    {
+      "id": "virat-kohli",
+      "answer": "Virat Kohli",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/virat-kohli.jpg",
+        "aspect": 0.801
+      },
+      "credit": "Prime Minister's Office (GODL-India)"
+    },
+    {
+      "id": "cardi-b",
+      "answer": "Cardi B",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/cardi-b.jpg",
+        "aspect": 0.738
+      },
+      "credit": "Runawaymo (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bob-marley",
+      "fact": "His first group, the Teenagers, went on to become the Wailers.",
+      "factSource": "https://en.wikipedia.org/wiki/Bob_Marley",
+      "answer": "Bob Marley",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/bob-marley.jpg",
+        "aspect": 0.75
+      }
+    },
+    {
+      "id": "kendall-jenner",
+      "answer": "Kendall Jenner",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kendall-jenner.jpg",
+        "aspect": 0.738
+      },
+      "credit": "Colleen Sturtevant (CC BY-SA 4.0)"
+    },
+    {
+      "id": "gal-gadot",
+      "answer": "Gal Gadot",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/gal-gadot.jpg",
+        "aspect": 0.719
+      },
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "jason-statham",
+      "fact": "He competed for England in diving at the 1990 Commonwealth Games.",
+      "factSource": "https://en.wikipedia.org/wiki/Jason_Statham",
+      "answer": "Jason Statham",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jason-statham.jpg",
+        "aspect": 0.778
+      },
+      "credit": "MTV International (CC BY 3.0)"
+    },
+    {
+      "id": "drake",
+      "answer": "Drake",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/drake.jpg",
+        "aspect": 0.722
+      },
+      "credit": "GabboT (CC BY-SA 2.0)"
+    },
+    {
+      "id": "justin-timberlake",
+      "fact": "As a child he was a cast member of Disney's The All New Mickey Mouse Club.",
+      "factSource": "https://en.wikipedia.org/wiki/Justin_Timberlake",
+      "answer": "Justin Timberlake",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/justin-timberlake.jpg",
+        "aspect": 0.62
+      },
+      "credit": "Gage Skidmore (CC BY-SA 3.0)"
+    },
+    {
+      "id": "kourtney-kardashian",
+      "answer": "Kourtney Kardashian",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kourtney-kardashian.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Toglenn (CC BY-SA 3.0)"
+    },
+    {
+      "id": "shakira",
+      "answer": "Shakira",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shakira.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Junta de Andalucía (CC BY-SA 2.0)"
+    },
+    {
+      "id": "snoop-dogg",
+      "fact": "His debut album Doggystyle sold 806,000 copies in its first week.",
+      "factSource": "https://en.wikipedia.org/wiki/Snoop_Dogg",
+      "answer": "Snoop Dogg",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/snoop-dogg.jpg",
+        "aspect": 0.779
+      },
+      "credit": "Diego Serrano (CC BY 2.0)"
+    },
+    {
+      "id": "britney-spears",
+      "answer": "Britney Spears",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/britney-spears.jpg",
+        "aspect": 0.629
+      },
+      "credit": "Glenn Francis (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ellen-degeneres",
+      "answer": "Ellen DeGeneres",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ellen-degeneres.jpg",
+        "aspect": 0.671
+      },
+      "credit": "Toglenn (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jennie",
+      "answer": "Jennie",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jennie.jpg",
+        "aspect": 0.785
+      },
+      "credit": "티비텐 (CC BY 4.0)"
+    },
+    {
+      "id": "kimberly-loaiza",
+      "answer": "Kimberly Loaiza",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/kimberly-loaiza.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Juan De Dios Pantoja OFICIAL (CC BY 3.0)"
+    },
+    {
+      "id": "khloe-kardashian",
+      "fact": "She married Lamar Odom one month after they first met.",
+      "factSource": "https://en.wikipedia.org/wiki/Khlo%C3%A9_Kardashian",
+      "answer": "Khloé Kardashian",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/khloe-kardashian.png",
+        "aspect": 0.719
+      },
+      "credit": "Eric Longden (CC BY 3.0)"
+    },
+    {
+      "id": "younes-zarou",
+      "answer": "Younes Zarou",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/younes-zarou.jpg",
+        "aspect": 0.666
+      },
+      "credit": "Xbox México (CC BY 3.0)"
+    },
+    {
+      "id": "lisa",
+      "answer": "Lisa",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/lisa.jpg",
+        "aspect": 0.731
+      },
+      "credit": "티비텐 (CC BY 3.0)"
+    },
+    {
+      "id": "addison-rae",
+      "answer": "Addison Rae",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/addison-rae.jpg",
+        "aspect": 0.749
+      },
+      "credit": "Raph_PH (CC BY 4.0)"
+    },
+    {
+      "id": "amitabh-bachchan",
+      "fact": "French director François Truffaut called him a one-man industry.",
+      "factSource": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+      "answer": "Amitabh Bachchan",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/amitabh-bachchan.jpg",
+        "aspect": 0.721
+      },
+      "credit": "File:Amitabh Bacchan and Shrinivas Kulkarni.jpg: Shrinivasku (CC BY-SA 4.0)"
+    },
+    {
+      "id": "alia-bhatt",
+      "answer": "Alia Bhatt",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/alia-bhatt.jpg",
+        "aspect": 0.659
+      },
+      "credit": "Gabriel Hutchinson (CC BY-SA 4.0)"
+    },
+    {
+      "id": "khaby-lame",
+      "fact": "As of 2026, he is the most-followed user on TikTok.",
+      "factSource": "https://en.wikipedia.org/wiki/Khaby_Lame",
+      "answer": "Khaby Lame",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/khaby-lame.jpg",
+        "aspect": 0.75
+      },
+      "credit": "Web Summit (CC BY 4.0)"
+    },
+    {
+      "id": "akshay-kumar",
+      "answer": "Akshay Kumar",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/akshay-kumar.jpg",
+        "aspect": 0.941
+      },
+      "credit": "Vice President's Secretariat (GODL-India)"
+    },
+    {
+      "id": "ishowspeed",
+      "answer": "IShowSpeed",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ishowspeed.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Chin Yu Chu (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jason-derulo",
+      "answer": "Jason Derulo",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/jason-derulo.jpg",
+        "aspect": 0.685
+      },
+      "credit": "Amy Martin Photography (CC BY-SA 4.0)"
+    },
+    {
+      "id": "shraddha-kapoor",
+      "fact": "She is the daughter of actor Shakti Kapoor.",
+      "factSource": "https://en.wikipedia.org/wiki/Shraddha_Kapoor",
+      "answer": "Shraddha Kapoor",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/shraddha-kapoor.jpg",
+        "aspect": 0.681
+      },
+      "credit": "Bollywood Hungama (CC BY 3.0)"
+    },
+    {
+      "id": "ria-ricis",
+      "answer": "Ria Ricis",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/ria-ricis.png",
+        "aspect": 0.751
+      },
+      "credit": "Harrisvriza (CC BY 3.0)"
+    },
+    {
+      "id": "spencer-x",
+      "answer": "Spencer X",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/spencer-x.png",
+        "aspect": 0.773
+      }
+    },
+    {
+      "id": "zach-king",
+      "fact": "He became famous on Vine in 2013 for his six-second magic videos.",
+      "factSource": "https://en.wikipedia.org/wiki/Zach_King",
+      "answer": "Zach King",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/zach-king.jpg",
+        "aspect": 0.767
+      },
+      "credit": "Muhammad Ali Khalid (CC BY-SA 3.0)"
+    },
+    {
+      "id": "dixie-d-amelio",
+      "answer": "Dixie D'Amelio",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/dixie-d-amelio.jpg",
+        "aspect": 0.667
+      },
+      "credit": "Photobra (CC BY 4.0)"
+    },
+    {
+      "id": "brent-rivera",
+      "answer": "Brent Rivera",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/brent-rivera.jpg",
+        "aspect": 0.892
+      },
+      "credit": "Stokes Twins (CC BY 3.0)"
+    },
+    {
+      "id": "loren-gray",
+      "answer": "Loren Gray",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/loren-gray.jpg",
+        "aspect": 0.751
+      },
+      "credit": "Sarran Hamilton (CC BY-SA 4.0)"
+    },
+    {
+      "id": "czn-burak",
+      "fact": "His nickname CZN comes from a mispronunciation of Cinzano, his father's textile shop.",
+      "factSource": "https://en.wikipedia.org/wiki/CZN_Burak",
+      "answer": "CZN Burak",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/photos/czn-burak.jpg",
+        "aspect": 0.755
+      },
+      "credit": "Tuba Geçkil (CC BY 3.0)"
+    }
+  ],
+  "copy": {
+    "titles": [
+      "Guess the Celebrity | 50 Famous Faces from Easy to Impossible",
+      "Celebrity Quiz: Can You Name These 50 Famous Faces?",
+      "Name the Celebrity from One Photo | Easy to Impossible"
+    ],
+    "title": "Guess the Celebrity | 50 Famous Faces from Easy to Impossible",
+    "description": "Fifty famous faces, from global superstars to internet stars only the very online will know. You get a few seconds per photo, and the levels get harder as you go. Keep score and post it in the comments.",
+    "tags": [
+      "guess the celebrity",
+      "celebrity quiz",
+      "famous faces quiz",
+      "guess the face",
+      "celebrity trivia",
+      "who is this celebrity",
+      "pop culture quiz",
+      "quiz",
+      "trivia",
+      "easy to impossible",
+      "taylor swift",
+      "cristiano ronaldo",
+      "kim kardashian",
+      "guess who"
+    ],
+    "short": {
+      "title": "Can you name all 8 celebrities? #shorts",
+      "description": "Five seconds per face. How many can you name? #quiz #celebrity"
+    },
+    "pinnedComment": "How many of the 50 celebrities did you name? Tell us your score."
+  },
+  "short": {
+    "seconds": 5,
+    "picks": [
+      8,
+      13,
+      16,
+      17,
+      20,
+      34,
+      35,
+      42
+    ],
+    "loop": true
+  },
+  "teaser": [
+    27,
+    23,
+    39
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "kylian-mbappe",
+      "beyonce",
+      "jackie-chan",
+      "dwayne-johnson",
+      "lady-gaga",
+      "selena-gomez",
+      "rihanna"
+    ],
+    "medium": [
+      "adele",
+      "lamine-yamal",
+      "demi-lovato",
+      "shah-rukh-khan",
+      "rose",
+      "charli-d-amelio",
+      "karol-g"
+    ],
+    "hard": [
+      "domelipa",
+      "michael-le"
+    ],
+    "impossible": []
+  },
+  "log": [
+    "2026-11-27T22:15:05.366Z created with 47 questions",
+    "2026-11-27T22:20:00.000Z added Q48-Q50 (Brent Rivera, Loren Gray, CZN Burak) to impossible from the tier-4 items left in hard spares; selection had only 5 tier-4 items left for impossible",
+    "2026-11-27T22:16:19.163Z fetch: 3 questions updated",
+    "2026-11-27T22:16:48.921Z swap Q14: Justin Bieber -> Cristiano Ronaldo",
+    "2026-11-27T22:16:49.894Z swap Q18: Vin Diesel -> Virat Kohli",
+    "2026-11-27T22:16:50.983Z swap Q32: Bella Poarch -> Kimberly Loaiza",
+    "2026-11-27T22:20:51.919Z rendered",
+    "2026-11-27T22:21:12.447Z packaged",
+    "2026-11-27T22:21:41.986Z uploaded long: https://youtu.be/ylNqCw0t3hA",
+    "2026-11-27T22:21:53.442Z uploaded short: https://youtube.com/shorts/2qTJztlUiYU",
+    "2026-11-27T22:22:36.460Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    }
+  ]
+}

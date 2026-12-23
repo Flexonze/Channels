@@ -1,0 +1,1144 @@
+{
+  "id": "2026-12-07-disney-emoji",
+  "date": "2026-12-07",
+  "format": "disney-emoji",
+  "title": {
+    "lead": "guess the disney",
+    "highlight": "movie"
+  },
+  "noun": "disney movies",
+  "prompt": [
+    "what",
+    "movie*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 8
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 9
+    }
+  ],
+  "questions": [
+    {
+      "id": "pirates-of-the-caribbean",
+      "answer": "Pirates of the Caribbean",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Pirate flag",
+          "Ship",
+          "Desert island"
+        ],
+        "srcs": [
+          "ep/emoji/pirate-flag.svg",
+          "ep/emoji/ship.svg",
+          "ep/emoji/desert-island.svg"
+        ]
+      },
+      "year": 2003
+    },
+    {
+      "id": "zootopia",
+      "answer": "Zootopia",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Rabbit",
+          "Police officer",
+          "Fox"
+        ],
+        "srcs": [
+          "ep/emoji/rabbit.svg",
+          "ep/emoji/police-officer.svg",
+          "ep/emoji/fox.svg"
+        ]
+      },
+      "year": 2016
+    },
+    {
+      "id": "tangled",
+      "answer": "Tangled",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Princess",
+          "Lizard",
+          "Red paper lantern"
+        ],
+        "srcs": [
+          "ep/emoji/princess.svg",
+          "ep/emoji/lizard.svg",
+          "ep/emoji/red-paper-lantern.svg"
+        ]
+      },
+      "year": 2010
+    },
+    {
+      "id": "finding-nemo",
+      "answer": "Finding Nemo",
+      "fact": "Finding Nemo was inspired by the fish tank at a dentist its director loved visiting as a boy.",
+      "factSource": "https://en.wikipedia.org/wiki/Finding_Nemo",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Tropical fish",
+          "Magnifying glass tilted left"
+        ],
+        "srcs": [
+          "ep/emoji/tropical-fish.svg",
+          "ep/emoji/magnifying-glass-tilted-left.svg"
+        ]
+      },
+      "year": 2003
+    },
+    {
+      "id": "cinderella",
+      "answer": "Cinderella",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Princess",
+          "High-heeled shoe",
+          "Twelve oclock"
+        ],
+        "srcs": [
+          "ep/emoji/princess.svg",
+          "ep/emoji/high-heeled-shoe.svg",
+          "ep/emoji/twelve-oclock.svg"
+        ]
+      },
+      "year": 1950
+    },
+    {
+      "id": "mary-poppins",
+      "answer": "Mary Poppins",
+      "fact": "Mary Poppins earned 13 Oscar nominations, a Disney record, and won five.",
+      "factSource": "https://en.wikipedia.org/wiki/Mary_Poppins_(film)",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Umbrella",
+          "Spoon",
+          "Kite"
+        ],
+        "srcs": [
+          "ep/emoji/umbrella.svg",
+          "ep/emoji/spoon.svg",
+          "ep/emoji/kite.svg"
+        ]
+      },
+      "year": 1964
+    },
+    {
+      "id": "the-fox-and-the-hound",
+      "answer": "The Fox and the Hound",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Fox",
+          "Red heart",
+          "Dog"
+        ],
+        "srcs": [
+          "ep/emoji/fox.svg",
+          "ep/emoji/red-heart.svg",
+          "ep/emoji/dog.svg"
+        ]
+      },
+      "year": 1981
+    },
+    {
+      "id": "the-lion-king",
+      "answer": "The Lion King",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Lion",
+          "Crown"
+        ],
+        "srcs": [
+          "ep/emoji/lion.svg",
+          "ep/emoji/crown.svg"
+        ]
+      },
+      "year": 1994
+    },
+    {
+      "id": "the-muppet-christmas-carol",
+      "answer": "The Muppet Christmas Carol",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Frog",
+          "Christmas tree",
+          "Ghost"
+        ],
+        "srcs": [
+          "ep/emoji/frog.svg",
+          "ep/emoji/christmas-tree.svg",
+          "ep/emoji/ghost.svg"
+        ]
+      },
+      "year": 1992
+    },
+    {
+      "id": "brave",
+      "answer": "Brave",
+      "fact": "Brave was first announced under the title The Bear and the Bow.",
+      "factSource": "https://en.wikipedia.org/wiki/Brave_(2012_film)",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Woman red hair",
+          "Bow and arrow",
+          "Bear"
+        ],
+        "srcs": [
+          "ep/emoji/woman-red-hair.svg",
+          "ep/emoji/bow-and-arrow.svg",
+          "ep/emoji/bear.svg"
+        ]
+      },
+      "year": 2012
+    },
+    {
+      "id": "cruella",
+      "answer": "Cruella",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Sewing needle",
+          "Dress",
+          "Smiling face with horns"
+        ],
+        "srcs": [
+          "ep/emoji/sewing-needle.svg",
+          "ep/emoji/dress.svg",
+          "ep/emoji/smiling-face-with-horns.svg"
+        ]
+      },
+      "year": 2021
+    },
+    {
+      "id": "peter-pan",
+      "answer": "Peter Pan",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Woman fairy",
+          "Crocodile",
+          "Hook"
+        ],
+        "srcs": [
+          "ep/emoji/woman-fairy.svg",
+          "ep/emoji/crocodile.svg",
+          "ep/emoji/hook.svg"
+        ]
+      },
+      "year": 1953
+    },
+    {
+      "id": "frozen",
+      "answer": "Frozen",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Princess",
+          "Snowflake",
+          "Snowman"
+        ],
+        "srcs": [
+          "ep/emoji/princess.svg",
+          "ep/emoji/snowflake.svg",
+          "ep/emoji/snowman.svg"
+        ]
+      },
+      "year": 2013
+    },
+    {
+      "id": "cars",
+      "answer": "Cars",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Racing car",
+          "High voltage"
+        ],
+        "srcs": [
+          "ep/emoji/racing-car.svg",
+          "ep/emoji/high-voltage.svg"
+        ]
+      },
+      "year": 2006
+    },
+    {
+      "id": "toy-story",
+      "answer": "Toy Story",
+      "fact": "Toy Story was the first feature film animated entirely by computer.",
+      "factSource": "https://en.wikipedia.org/wiki/Toy_Story",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Cowboy hat face",
+          "Astronaut",
+          "Teddy bear"
+        ],
+        "srcs": [
+          "ep/emoji/cowboy-hat-face.svg",
+          "ep/emoji/astronaut.svg",
+          "ep/emoji/teddy-bear.svg"
+        ]
+      },
+      "year": 1995
+    },
+    {
+      "id": "pocahontas",
+      "answer": "Pocahontas",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Canoe",
+          "Raccoon",
+          "Leaf fluttering in wind"
+        ],
+        "srcs": [
+          "ep/emoji/canoe.svg",
+          "ep/emoji/raccoon.svg",
+          "ep/emoji/leaf-fluttering-in-wind.svg"
+        ]
+      },
+      "year": 1995
+    },
+    {
+      "id": "lightyear",
+      "answer": "Lightyear",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Astronaut",
+          "Rocket",
+          "Cat"
+        ],
+        "srcs": [
+          "ep/emoji/astronaut.svg",
+          "ep/emoji/rocket.svg",
+          "ep/emoji/cat.svg"
+        ]
+      },
+      "year": 2022
+    },
+    {
+      "id": "brother-bear",
+      "answer": "Brother Bear",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Boy",
+          "Right arrow",
+          "Bear",
+          "Moose"
+        ],
+        "srcs": [
+          "ep/emoji/boy.svg",
+          "ep/emoji/right-arrow.svg",
+          "ep/emoji/bear.svg",
+          "ep/emoji/moose.svg"
+        ]
+      },
+      "year": 2003
+    },
+    {
+      "id": "cool-runnings",
+      "answer": "Cool Runnings",
+      "fact": "Cool Runnings is loosely based on Jamaica's bobsleigh team at the 1988 Winter Olympics.",
+      "factSource": "https://en.wikipedia.org/wiki/Cool_Runnings",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Palm tree",
+          "Sled",
+          "Snowflake"
+        ],
+        "srcs": [
+          "ep/emoji/palm-tree.svg",
+          "ep/emoji/sled.svg",
+          "ep/emoji/snowflake.svg"
+        ]
+      },
+      "year": 1993
+    },
+    {
+      "id": "invincible",
+      "answer": "Invincible",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Beer mug",
+          "American football",
+          "Eagle"
+        ],
+        "srcs": [
+          "ep/emoji/beer-mug.svg",
+          "ep/emoji/american-football.svg",
+          "ep/emoji/eagle.svg"
+        ]
+      },
+      "year": 2006
+    },
+    {
+      "id": "the-haunted-mansion",
+      "answer": "The Haunted Mansion",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Derelict house",
+          "Ghost"
+        ],
+        "srcs": [
+          "ep/emoji/derelict-house.svg",
+          "ep/emoji/ghost.svg"
+        ]
+      },
+      "year": 2003
+    },
+    {
+      "id": "james-and-the-giant-peach",
+      "answer": "James and the Giant Peach",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Boy",
+          "Peach",
+          "Spider"
+        ],
+        "srcs": [
+          "ep/emoji/boy.svg",
+          "ep/emoji/peach.svg",
+          "ep/emoji/spider.svg"
+        ]
+      },
+      "year": 1996
+    },
+    {
+      "id": "homeward-bound-the-incredible-journey",
+      "answer": "Homeward Bound: The Incredible Journey",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Dog",
+          "Cat",
+          "Mountain",
+          "House"
+        ],
+        "srcs": [
+          "ep/emoji/dog.svg",
+          "ep/emoji/cat.svg",
+          "ep/emoji/mountain.svg",
+          "ep/emoji/house.svg"
+        ]
+      },
+      "year": 1993
+    },
+    {
+      "id": "the-aristocats",
+      "answer": "The Aristocats",
+      "fact": "The Aristocats was the last film project Walt Disney personally approved before he died.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Aristocats",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Top hat",
+          "Cat",
+          "Croissant"
+        ],
+        "srcs": [
+          "ep/emoji/top-hat.svg",
+          "ep/emoji/cat.svg",
+          "ep/emoji/croissant.svg"
+        ]
+      },
+      "year": 1970
+    },
+    {
+      "id": "101-dalmatians",
+      "answer": "101 Dalmatians",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Dog face",
+          "Dog face",
+          "Dog face",
+          "Coat"
+        ],
+        "srcs": [
+          "ep/emoji/dog-face.svg",
+          "ep/emoji/dog-face.svg",
+          "ep/emoji/dog-face.svg",
+          "ep/emoji/coat.svg"
+        ]
+      },
+      "year": 1961
+    },
+    {
+      "id": "monsters-university",
+      "answer": "Monsters University",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Eye",
+          "Ogre",
+          "Graduation cap"
+        ],
+        "srcs": [
+          "ep/emoji/eye.svg",
+          "ep/emoji/ogre.svg",
+          "ep/emoji/graduation-cap.svg"
+        ]
+      },
+      "year": 2013
+    },
+    {
+      "id": "honey-i-shrunk-the-kids",
+      "answer": "Honey, I Shrunk the Kids",
+      "fact": "It became the highest-grossing live-action Disney film, a record it held for five years.",
+      "factSource": "https://en.wikipedia.org/wiki/Honey,_I_Shrunk_the_Kids",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Honey pot",
+          "Child",
+          "Ant"
+        ],
+        "srcs": [
+          "ep/emoji/honey-pot.svg",
+          "ep/emoji/child.svg",
+          "ep/emoji/ant.svg"
+        ]
+      },
+      "year": 1989
+    },
+    {
+      "id": "bolt",
+      "answer": "Bolt",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Dog",
+          "High voltage",
+          "Hamster"
+        ],
+        "srcs": [
+          "ep/emoji/dog.svg",
+          "ep/emoji/high-voltage.svg",
+          "ep/emoji/hamster.svg"
+        ]
+      },
+      "year": 2008
+    },
+    {
+      "id": "a-goofy-movie",
+      "answer": "A Goofy Movie",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Dog face",
+          "Fishing pole",
+          "Automobile"
+        ],
+        "srcs": [
+          "ep/emoji/dog-face.svg",
+          "ep/emoji/fishing-pole.svg",
+          "ep/emoji/automobile.svg"
+        ]
+      },
+      "year": 1995
+    },
+    {
+      "id": "into-the-woods",
+      "answer": "Into the Woods",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Evergreen tree",
+          "Woman mage",
+          "Wolf"
+        ],
+        "srcs": [
+          "ep/emoji/evergreen-tree.svg",
+          "ep/emoji/woman-mage.svg",
+          "ep/emoji/wolf.svg"
+        ]
+      },
+      "year": 2014
+    },
+    {
+      "id": "eight-below",
+      "answer": "Eight Below",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Dog",
+          "Penguin",
+          "Ice"
+        ],
+        "srcs": [
+          "ep/emoji/dog.svg",
+          "ep/emoji/penguin.svg",
+          "ep/emoji/ice.svg"
+        ]
+      },
+      "year": 2006
+    },
+    {
+      "id": "flubber",
+      "answer": "Flubber",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man scientist",
+          "Test tube",
+          "Basketball"
+        ],
+        "srcs": [
+          "ep/emoji/man-scientist.svg",
+          "ep/emoji/test-tube.svg",
+          "ep/emoji/basketball.svg"
+        ]
+      },
+      "year": 1997
+    },
+    {
+      "id": "newsies",
+      "answer": "Newsies",
+      "fact": "Newsies flopped in theaters, then became a Broadway musical that won two Tony Awards.",
+      "factSource": "https://en.wikipedia.org/wiki/Newsies",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Newspaper",
+          "Boy",
+          "Musical notes"
+        ],
+        "srcs": [
+          "ep/emoji/newspaper.svg",
+          "ep/emoji/boy.svg",
+          "ep/emoji/musical-notes.svg"
+        ]
+      },
+      "year": 1992
+    },
+    {
+      "id": "around-the-world-in-80-days",
+      "answer": "Around the World in 80 Days",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Globe showing europe-africa",
+          "Passenger ship",
+          "Locomotive",
+          "Stopwatch"
+        ],
+        "srcs": [
+          "ep/emoji/globe-showing-europe-africa.svg",
+          "ep/emoji/passenger-ship.svg",
+          "ep/emoji/locomotive.svg",
+          "ep/emoji/stopwatch.svg"
+        ]
+      },
+      "year": 2004
+    },
+    {
+      "id": "the-mighty-ducks",
+      "answer": "The Mighty Ducks",
+      "fact": "A year after this film, Disney founded an NHL team called the Mighty Ducks of Anaheim.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Mighty_Ducks_(film)",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Duck",
+          "Ice hockey"
+        ],
+        "srcs": [
+          "ep/emoji/duck.svg",
+          "ep/emoji/ice-hockey.svg"
+        ]
+      },
+      "year": 1992
+    },
+    {
+      "id": "the-pacifier",
+      "answer": "The Pacifier",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Military helmet",
+          "Baby",
+          "Baby bottle"
+        ],
+        "srcs": [
+          "ep/emoji/military-helmet.svg",
+          "ep/emoji/baby.svg",
+          "ep/emoji/baby-bottle.svg"
+        ]
+      },
+      "year": 2005
+    },
+    {
+      "id": "pete-s-dragon",
+      "answer": "Pete's Dragon",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Boy",
+          "Dragon"
+        ],
+        "srcs": [
+          "ep/emoji/boy.svg",
+          "ep/emoji/dragon.svg"
+        ]
+      },
+      "year": 1977
+    },
+    {
+      "id": "the-black-hole",
+      "answer": "The Black Hole",
+      "fact": "The Black Hole was the first Disney film to get a PG rating.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Black_Hole_(1979_film)",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Milky way",
+          "Hole",
+          "Robot"
+        ],
+        "srcs": [
+          "ep/emoji/milky-way.svg",
+          "ep/emoji/hole.svg",
+          "ep/emoji/robot.svg"
+        ]
+      },
+      "year": 1979
+    },
+    {
+      "id": "bedknobs-and-broomsticks",
+      "answer": "Bedknobs and Broomsticks",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Bed",
+          "Broom",
+          "Magic wand"
+        ],
+        "srcs": [
+          "ep/emoji/bed.svg",
+          "ep/emoji/broom.svg",
+          "ep/emoji/magic-wand.svg"
+        ]
+      },
+      "year": 1971
+    },
+    {
+      "id": "old-yeller",
+      "answer": "Old Yeller",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Older person",
+          "Yellow circle",
+          "Dog"
+        ],
+        "srcs": [
+          "ep/emoji/older-person.svg",
+          "ep/emoji/yellow-circle.svg",
+          "ep/emoji/dog.svg"
+        ]
+      },
+      "year": 1957
+    },
+    {
+      "id": "planes",
+      "answer": "Planes",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Small airplane",
+          "Ear of corn",
+          "Trophy"
+        ],
+        "srcs": [
+          "ep/emoji/small-airplane.svg",
+          "ep/emoji/ear-of-corn.svg",
+          "ep/emoji/trophy.svg"
+        ]
+      },
+      "year": 2013
+    },
+    {
+      "id": "blank-check",
+      "answer": "Blank Check",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Boy",
+          "Pen",
+          "Money bag"
+        ],
+        "srcs": [
+          "ep/emoji/boy.svg",
+          "ep/emoji/pen.svg",
+          "ep/emoji/money-bag.svg"
+        ]
+      },
+      "year": 1994
+    },
+    {
+      "id": "hannah-montana-the-movie",
+      "answer": "Hannah Montana: The Movie",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Woman blonde hair",
+          "Microphone",
+          "Horse"
+        ],
+        "srcs": [
+          "ep/emoji/woman-blonde-hair.svg",
+          "ep/emoji/microphone.svg",
+          "ep/emoji/horse.svg"
+        ]
+      },
+      "year": 2009
+    },
+    {
+      "id": "secretariat",
+      "answer": "Secretariat",
+      "fact": "The real Secretariat was the first Triple Crown winner in 25 years.",
+      "factSource": "https://en.wikipedia.org/wiki/Secretariat_(film)",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Woman office worker",
+          "Horse racing",
+          "Crown"
+        ],
+        "srcs": [
+          "ep/emoji/woman-office-worker.svg",
+          "ep/emoji/horse-racing.svg",
+          "ep/emoji/crown.svg"
+        ]
+      },
+      "year": 2010
+    },
+    {
+      "id": "the-tigger-movie",
+      "answer": "The Tigger Movie",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Tiger",
+          "Pig",
+          "Bear"
+        ],
+        "srcs": [
+          "ep/emoji/tiger.svg",
+          "ep/emoji/pig.svg",
+          "ep/emoji/bear.svg"
+        ]
+      },
+      "year": 2000
+    },
+    {
+      "id": "the-odd-life-of-timothy-green",
+      "answer": "The Odd Life of Timothy Green",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Seedling",
+          "Boy",
+          "Green heart"
+        ],
+        "srcs": [
+          "ep/emoji/seedling.svg",
+          "ep/emoji/boy.svg",
+          "ep/emoji/green-heart.svg"
+        ]
+      },
+      "year": 2012
+    },
+    {
+      "id": "the-country-bears",
+      "answer": "The Country Bears",
+      "fact": "The film is based on the Country Bear Jamboree, a Disney theme park attraction.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Country_Bears",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Bear",
+          "Guitar",
+          "Cowboy hat face"
+        ],
+        "srcs": [
+          "ep/emoji/bear.svg",
+          "ep/emoji/guitar.svg",
+          "ep/emoji/cowboy-hat-face.svg"
+        ]
+      },
+      "year": 2002
+    },
+    {
+      "id": "iron-will",
+      "answer": "Iron Will",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Dog",
+          "Sled",
+          "Flexed biceps"
+        ],
+        "srcs": [
+          "ep/emoji/dog.svg",
+          "ep/emoji/sled.svg",
+          "ep/emoji/flexed-biceps.svg"
+        ]
+      },
+      "year": 1994
+    },
+    {
+      "id": "that-darn-cat",
+      "answer": "That Darn Cat!",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Cat",
+          "Watch",
+          "Detective"
+        ],
+        "srcs": [
+          "ep/emoji/cat.svg",
+          "ep/emoji/watch.svg",
+          "ep/emoji/detective.svg"
+        ]
+      },
+      "year": 1965
+    },
+    {
+      "id": "a-kid-in-king-arthur-s-court",
+      "answer": "A Kid in King Arthur's Court",
+      "fact": "It gave Daniel Craig and Kate Winslet some of their first film roles.",
+      "factSource": "https://en.wikipedia.org/wiki/A_Kid_in_King_Arthur%27s_Court",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Boy",
+          "Baseball",
+          "Castle"
+        ],
+        "srcs": [
+          "ep/emoji/boy.svg",
+          "ep/emoji/baseball.svg",
+          "ep/emoji/castle.svg"
+        ]
+      },
+      "year": 1995
+    }
+  ],
+  "copy": {
+    "titles": [
+      "Guess the Disney Movie from Emoji | 50 Films from Easy to Impossible",
+      "Disney Emoji Quiz | Can You Name These 50 Disney Movies?",
+      "Can You Guess 50 Disney and Pixar Movies from Emoji?"
+    ],
+    "title": "Guess the Disney Movie from Emoji | 50 Films from Easy to Impossible",
+    "description": "Fifty Disney and Pixar movies told only in emoji, from animated classics everyone has seen to live-action films only true fans remember. Each puzzle stays on screen for a few seconds, and every level is harder than the last. Keep score and see how far you get.",
+    "tags": [
+      "guess the disney movie",
+      "disney emoji quiz",
+      "disney quiz",
+      "emoji quiz",
+      "guess the movie from emoji",
+      "pixar quiz",
+      "disney movies",
+      "disney trivia",
+      "movie quiz",
+      "emoji challenge",
+      "quiz",
+      "trivia",
+      "easy to impossible",
+      "the lion king",
+      "frozen"
+    ],
+    "short": {
+      "title": "Can you name all 7 Disney movies from emoji? #shorts",
+      "description": "Name each Disney movie from its emoji before the timer runs out. #disney #emoji #quiz"
+    },
+    "pinnedComment": "How many of the 50 Disney movies did you get? Drop your score, and the puzzle that stumped you."
+  },
+  "short": {
+    "seconds": 6,
+    "picks": [
+      4,
+      6,
+      22,
+      25,
+      35,
+      37,
+      47
+    ],
+    "loop": true
+  },
+  "teaser": [
+    24,
+    39,
+    23
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "hocus-pocus",
+      "moana",
+      "the-hunchback-of-notre-dame",
+      "meet-the-robinsons",
+      "hoppers",
+      "hercules",
+      "treasure-planet",
+      "inside-out"
+    ],
+    "medium": [
+      "the-bfg",
+      "the-adventures-of-ichabod-and-mr-toad",
+      "sleeping-beauty",
+      "wreck-it-ralph",
+      "strange-world",
+      "the-lone-ranger",
+      "freaky-friday",
+      "luca"
+    ],
+    "hard": [
+      "the-game-plan",
+      "mcfarland-usa",
+      "saving-mr-banks",
+      "jungle-cruise",
+      "george-of-the-jungle",
+      "mars-needs-moms"
+    ],
+    "impossible": [
+      "the-love-bug",
+      "white-fang",
+      "million-dollar-arm",
+      "queen-of-katwe"
+    ]
+  },
+  "log": [
+    "2026-12-04T16:03:21.146Z created with 50 questions",
+    "2026-12-04T16:04:01.586Z swap Q4: Bridge to Terabithia -> Finding Nemo",
+    "2026-12-04T16:04:02.127Z swap Q5: Elio -> Cinderella",
+    "2026-12-04T16:04:02.674Z swap Q8: John Carter -> The Lion King",
+    "2026-12-04T16:04:03.249Z swap Q12: Wish -> Peter Pan",
+    "2026-12-04T16:04:03.800Z swap Q13: Frankenweenie -> Frozen",
+    "2026-12-04T16:06:50.698Z fetch: 50 questions updated",
+    "2026-12-04T16:08:19.912Z fetch: 1 questions updated",
+    "2026-12-04T16:11:22.280Z rendered",
+    "2026-12-04T16:11:49.099Z packaged",
+    "2026-12-04T16:12:34.660Z uploaded long: https://youtu.be/TFjoL7YD0TM",
+    "2026-12-04T16:12:46.580Z uploaded short: https://youtube.com/shorts/Zad2E-yCAx0",
+    "2026-12-04T16:13:32.616Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    }
+  ]
+}

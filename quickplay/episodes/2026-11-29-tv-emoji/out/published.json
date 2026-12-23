@@ -1,0 +1,20 @@
+{
+  "long": {
+    "id": "OrBJumGUAXk",
+    "url": "https://youtu.be/OrBJumGUAXk",
+    "uploadedAt": "2026-11-27T22:13:01.328Z",
+    "privacy": "private",
+    "publishAt": "2026-11-29T16:00:00.000Z",
+    "thumbnail": "out/thumb-a.png",
+    "comment": "UgxXde7LobnYQOXzeU54AaABAg"
+  },
+  "short": {
+    "id": "VSpyo8IeHRY",
+    "url": "https://youtube.com/shorts/VSpyo8IeHRY",
+    "uploadedAt": "2026-11-27T22:13:07.460Z",
+    "privacy": "private",
+    "publishAt": "2026-11-29T16:00:00.000Z",
+    "thumbnail": "out/thumb-short.png"
+  },
+  "processed": true
+}

@@ -1,0 +1,1116 @@
+{
+  "id": "2026-11-29-tv-emoji",
+  "date": "2026-11-29",
+  "format": "tv-emoji",
+  "title": {
+    "lead": "guess the",
+    "highlight": "tv show"
+  },
+  "noun": "tv shows",
+  "prompt": [
+    "what",
+    "show*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 7
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 8
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 9
+    }
+  ],
+  "questions": [
+    {
+      "id": "the-boys",
+      "answer": "The Boys",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man superhero",
+          "Drop of blood",
+          "Boy"
+        ],
+        "srcs": [
+          "ep/emoji/man-superhero.svg",
+          "ep/emoji/drop-of-blood.svg",
+          "ep/emoji/boy.svg"
+        ]
+      }
+    },
+    {
+      "id": "game-of-thrones",
+      "answer": "Game of Thrones",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Game die",
+          "Crown",
+          "Wolf",
+          "Snowflake"
+        ],
+        "srcs": [
+          "ep/emoji/game-die.svg",
+          "ep/emoji/crown.svg",
+          "ep/emoji/wolf.svg",
+          "ep/emoji/snowflake.svg"
+        ]
+      }
+    },
+    {
+      "id": "the-office",
+      "answer": "The Office",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Office building",
+          "Office worker",
+          "Video camera"
+        ],
+        "srcs": [
+          "ep/emoji/office-building.svg",
+          "ep/emoji/office-worker.svg",
+          "ep/emoji/video-camera.svg"
+        ]
+      }
+    },
+    {
+      "id": "the-simpsons",
+      "answer": "The Simpsons",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Doughnut",
+          "Radioactive",
+          "Yellow heart"
+        ],
+        "srcs": [
+          "ep/emoji/doughnut.svg",
+          "ep/emoji/radioactive.svg",
+          "ep/emoji/yellow-heart.svg"
+        ]
+      },
+      "fact": "Matt Groening named the family after his own, using Bart in place of his own name.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Simpsons"
+    },
+    {
+      "id": "spongebob-squarepants",
+      "answer": "SpongeBob SquarePants",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Sponge",
+          "Pineapple",
+          "Water wave"
+        ],
+        "srcs": [
+          "ep/emoji/sponge.svg",
+          "ep/emoji/pineapple.svg",
+          "ep/emoji/water-wave.svg"
+        ]
+      }
+    },
+    {
+      "id": "glee",
+      "answer": "Glee",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Grinning face with big eyes",
+          "School",
+          "Musical notes"
+        ],
+        "srcs": [
+          "ep/emoji/grinning-face-with-big-eyes.svg",
+          "ep/emoji/school.svg",
+          "ep/emoji/musical-notes.svg"
+        ]
+      }
+    },
+    {
+      "id": "friends",
+      "answer": "Friends",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Couch and lamp",
+          "Hot beverage",
+          "People hugging"
+        ],
+        "srcs": [
+          "ep/emoji/couch-and-lamp.svg",
+          "ep/emoji/hot-beverage.svg",
+          "ep/emoji/people-hugging.svg"
+        ]
+      },
+      "fact": "Friends was developed under the working title Insomnia Cafe.",
+      "factSource": "https://en.wikipedia.org/wiki/Friends"
+    },
+    {
+      "id": "rick-and-morty",
+      "answer": "Rick and Morty",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Old man",
+          "Boy",
+          "Cucumber",
+          "Alien"
+        ],
+        "srcs": [
+          "ep/emoji/old-man.svg",
+          "ep/emoji/boy.svg",
+          "ep/emoji/cucumber.svg",
+          "ep/emoji/alien.svg"
+        ]
+      }
+    },
+    {
+      "id": "house",
+      "answer": "House",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "House",
+          "Pill",
+          "Face with thermometer"
+        ],
+        "srcs": [
+          "ep/emoji/house.svg",
+          "ep/emoji/pill.svg",
+          "ep/emoji/face-with-thermometer.svg"
+        ]
+      }
+    },
+    {
+      "id": "breaking-bad",
+      "answer": "Breaking Bad",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man teacher",
+          "Test tube",
+          "Money bag",
+          "Desert"
+        ],
+        "srcs": [
+          "ep/emoji/man-teacher.svg",
+          "ep/emoji/test-tube.svg",
+          "ep/emoji/money-bag.svg",
+          "ep/emoji/desert.svg"
+        ]
+      }
+    },
+    {
+      "id": "grey-s-anatomy",
+      "answer": "Grey's Anatomy",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Grey heart",
+          "Anatomical heart",
+          "Hospital"
+        ],
+        "srcs": [
+          "ep/emoji/grey-heart.svg",
+          "ep/emoji/anatomical-heart.svg",
+          "ep/emoji/hospital.svg"
+        ]
+      },
+      "fact": "The title mixes Meredith Grey's surname with the anatomy textbook Gray's Anatomy.",
+      "factSource": "https://en.wikipedia.org/wiki/Grey%27s_Anatomy"
+    },
+    {
+      "id": "house-of-the-dragon",
+      "answer": "House of the Dragon",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "House",
+          "Dragon",
+          "Fire"
+        ],
+        "srcs": [
+          "ep/emoji/house.svg",
+          "ep/emoji/dragon.svg",
+          "ep/emoji/fire.svg"
+        ]
+      }
+    },
+    {
+      "id": "desperate-housewives",
+      "answer": "Desperate Housewives",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Anxious face with sweat",
+          "Woman",
+          "House with garden"
+        ],
+        "srcs": [
+          "ep/emoji/anxious-face-with-sweat.svg",
+          "ep/emoji/woman.svg",
+          "ep/emoji/house-with-garden.svg"
+        ]
+      }
+    },
+    {
+      "id": "lost",
+      "answer": "Lost",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Airplane",
+          "Collision",
+          "Desert island"
+        ],
+        "srcs": [
+          "ep/emoji/airplane.svg",
+          "ep/emoji/collision.svg",
+          "ep/emoji/desert-island.svg"
+        ]
+      },
+      "fact": "The pilot alone cost over $14 million to make.",
+      "factSource": "https://en.wikipedia.org/wiki/Lost_(TV_series)",
+      "year": 2004
+    },
+    {
+      "id": "the-last-of-us",
+      "answer": "The Last of Us",
+      "level": "easy",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Mushroom",
+          "Person zombie",
+          "Man",
+          "Girl"
+        ],
+        "srcs": [
+          "ep/emoji/mushroom.svg",
+          "ep/emoji/person-zombie.svg",
+          "ep/emoji/man.svg",
+          "ep/emoji/girl.svg"
+        ]
+      }
+    },
+    {
+      "id": "er",
+      "answer": "ER",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Ambulance",
+          "Hospital",
+          "Door"
+        ],
+        "srcs": [
+          "ep/emoji/ambulance.svg",
+          "ep/emoji/hospital.svg",
+          "ep/emoji/door.svg"
+        ]
+      }
+    },
+    {
+      "id": "fleabag",
+      "answer": "Fleabag",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Bug",
+          "Handbag",
+          "Woman"
+        ],
+        "srcs": [
+          "ep/emoji/bug.svg",
+          "ep/emoji/handbag.svg",
+          "ep/emoji/woman.svg"
+        ]
+      }
+    },
+    {
+      "id": "30-rock",
+      "answer": "30 Rock",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Television",
+          "Cityscape",
+          "Rock"
+        ],
+        "srcs": [
+          "ep/emoji/television.svg",
+          "ep/emoji/cityscape.svg",
+          "ep/emoji/rock.svg"
+        ]
+      },
+      "fact": "The name comes from 30 Rockefeller Plaza, home of NBC Studios and Saturday Night Live.",
+      "factSource": "https://en.wikipedia.org/wiki/30_Rock"
+    },
+    {
+      "id": "m-a-s-h",
+      "answer": "M*A*S*H",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Helicopter",
+          "Military helmet",
+          "Tent",
+          "Syringe"
+        ],
+        "srcs": [
+          "ep/emoji/helicopter.svg",
+          "ep/emoji/military-helmet.svg",
+          "ep/emoji/tent.svg",
+          "ep/emoji/syringe.svg"
+        ]
+      }
+    },
+    {
+      "id": "the-marvelous-mrs-maisel",
+      "answer": "The Marvelous Mrs. Maisel",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Woman",
+          "Microphone",
+          "Sparkles"
+        ],
+        "srcs": [
+          "ep/emoji/woman.svg",
+          "ep/emoji/microphone.svg",
+          "ep/emoji/sparkles.svg"
+        ]
+      }
+    },
+    {
+      "id": "boardwalk-empire",
+      "answer": "Boardwalk Empire",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Wood",
+          "Person walking",
+          "Crown"
+        ],
+        "srcs": [
+          "ep/emoji/wood.svg",
+          "ep/emoji/person-walking.svg",
+          "ep/emoji/crown.svg"
+        ]
+      }
+    },
+    {
+      "id": "arrested-development",
+      "answer": "Arrested Development",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Banana",
+          "Money bag",
+          "Police car",
+          "Building construction"
+        ],
+        "srcs": [
+          "ep/emoji/banana.svg",
+          "ep/emoji/money-bag.svg",
+          "ep/emoji/police-car.svg",
+          "ep/emoji/building-construction.svg"
+        ]
+      }
+    },
+    {
+      "id": "cheers",
+      "answer": "Cheers",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Clinking beer mugs",
+          "Waving hand",
+          "Baseball"
+        ],
+        "srcs": [
+          "ep/emoji/clinking-beer-mugs.svg",
+          "ep/emoji/waving-hand.svg",
+          "ep/emoji/baseball.svg"
+        ]
+      },
+      "fact": "Cheers ranked 74th of 77 shows in its first season and was nearly canceled.",
+      "factSource": "https://en.wikipedia.org/wiki/Cheers"
+    },
+    {
+      "id": "friday-night-lights",
+      "answer": "Friday Night Lights",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "American football",
+          "Stadium",
+          "Night with stars"
+        ],
+        "srcs": [
+          "ep/emoji/american-football.svg",
+          "ep/emoji/stadium.svg",
+          "ep/emoji/night-with-stars.svg"
+        ]
+      }
+    },
+    {
+      "id": "the-x-files",
+      "answer": "The X-Files",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Flying saucer",
+          "Detective",
+          "File folder"
+        ],
+        "srcs": [
+          "ep/emoji/flying-saucer.svg",
+          "ep/emoji/detective.svg",
+          "ep/emoji/file-folder.svg"
+        ]
+      }
+    },
+    {
+      "id": "pluribus",
+      "answer": "Pluribus",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Grinning face",
+          "Smiling face with smiling eyes",
+          "Beaming face with smiling eyes",
+          "Unamused face"
+        ],
+        "srcs": [
+          "ep/emoji/grinning-face.svg",
+          "ep/emoji/smiling-face-with-smiling-eyes.svg",
+          "ep/emoji/beaming-face-with-smiling-eyes.svg",
+          "ep/emoji/unamused-face.svg"
+        ]
+      },
+      "fact": "The title comes from e pluribus unum, a Latin motto meaning 'out of many, one'.",
+      "factSource": "https://en.wikipedia.org/wiki/Pluribus_(TV_series)"
+    },
+    {
+      "id": "arcane",
+      "answer": "Arcane",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Magic wand",
+          "Gear",
+          "Boxing glove",
+          "Bomb"
+        ],
+        "srcs": [
+          "ep/emoji/magic-wand.svg",
+          "ep/emoji/gear.svg",
+          "ep/emoji/boxing-glove.svg",
+          "ep/emoji/bomb.svg"
+        ]
+      }
+    },
+    {
+      "id": "the-pitt",
+      "answer": "The Pitt",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Hole",
+          "Stethoscope",
+          "Stopwatch"
+        ],
+        "srcs": [
+          "ep/emoji/hole.svg",
+          "ep/emoji/stethoscope.svg",
+          "ep/emoji/stopwatch.svg"
+        ]
+      },
+      "fact": "Each episode plays out in real time, covering about one hour of a 12-hour shift.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Pitt"
+    },
+    {
+      "id": "miami-vice",
+      "answer": "Miami Vice",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Flamingo",
+          "Palm tree",
+          "Sunglasses",
+          "Speedboat"
+        ],
+        "srcs": [
+          "ep/emoji/flamingo.svg",
+          "ep/emoji/palm-tree.svg",
+          "ep/emoji/sunglasses.svg",
+          "ep/emoji/speedboat.svg"
+        ]
+      }
+    },
+    {
+      "id": "law-order",
+      "answer": "Law & Order",
+      "level": "medium",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Police officer",
+          "Balance scale"
+        ],
+        "srcs": [
+          "ep/emoji/police-officer.svg",
+          "ep/emoji/balance-scale.svg"
+        ]
+      }
+    },
+    {
+      "id": "a-knight-of-the-seven-kingdoms",
+      "answer": "A Knight of the Seven Kingdoms",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Horse",
+          "Shield",
+          "Egg"
+        ],
+        "srcs": [
+          "ep/emoji/horse.svg",
+          "ep/emoji/shield.svg",
+          "ep/emoji/egg.svg"
+        ]
+      }
+    },
+    {
+      "id": "king-of-the-hill",
+      "answer": "King of the Hill",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Crown",
+          "Mountain",
+          "Fire"
+        ],
+        "srcs": [
+          "ep/emoji/crown.svg",
+          "ep/emoji/mountain.svg",
+          "ep/emoji/fire.svg"
+        ]
+      }
+    },
+    {
+      "id": "love-death-robots",
+      "answer": "Love, Death & Robots",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Red heart",
+          "Skull",
+          "Robot"
+        ],
+        "srcs": [
+          "ep/emoji/red-heart.svg",
+          "ep/emoji/skull.svg",
+          "ep/emoji/robot.svg"
+        ]
+      },
+      "fact": "The show's title is also written in emoji: a red heart, a red X and a robot.",
+      "factSource": "https://en.wikipedia.org/wiki/Love,_Death_%26_Robots"
+    },
+    {
+      "id": "three-s-company",
+      "answer": "Three's Company",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Woman",
+          "Man",
+          "Woman",
+          "Key"
+        ],
+        "srcs": [
+          "ep/emoji/woman.svg",
+          "ep/emoji/man.svg",
+          "ep/emoji/woman.svg",
+          "ep/emoji/key.svg"
+        ]
+      }
+    },
+    {
+      "id": "shrinking",
+      "answer": "Shrinking",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Pinching hand",
+          "Brain",
+          "Speech balloon"
+        ],
+        "srcs": [
+          "ep/emoji/pinching-hand.svg",
+          "ep/emoji/brain.svg",
+          "ep/emoji/speech-balloon.svg"
+        ]
+      }
+    },
+    {
+      "id": "dallas",
+      "answer": "Dallas",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Cowboy hat face",
+          "Oil drum",
+          "Money bag"
+        ],
+        "srcs": [
+          "ep/emoji/cowboy-hat-face.svg",
+          "ep/emoji/oil-drum.svg",
+          "ep/emoji/money-bag.svg"
+        ]
+      },
+      "fact": "The entire ninth season was later revealed to have been a dream.",
+      "factSource": "https://en.wikipedia.org/wiki/Dallas_(TV_series)"
+    },
+    {
+      "id": "cobra-kai",
+      "answer": "Cobra Kai",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Snake",
+          "Martial arts uniform",
+          "Oncoming fist"
+        ],
+        "srcs": [
+          "ep/emoji/snake.svg",
+          "ep/emoji/martial-arts-uniform.svg",
+          "ep/emoji/oncoming-fist.svg"
+        ]
+      }
+    },
+    {
+      "id": "margo-s-got-money-troubles",
+      "answer": "Margo's Got Money Troubles",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Woman",
+          "Baby",
+          "Money with wings"
+        ],
+        "srcs": [
+          "ep/emoji/woman.svg",
+          "ep/emoji/baby.svg",
+          "ep/emoji/money-with-wings.svg"
+        ]
+      }
+    },
+    {
+      "id": "emily-in-paris",
+      "answer": "Emily in Paris",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Woman",
+          "Croissant",
+          "Baguette bread"
+        ],
+        "srcs": [
+          "ep/emoji/woman.svg",
+          "ep/emoji/croissant.svg",
+          "ep/emoji/baguette-bread.svg"
+        ]
+      }
+    },
+    {
+      "id": "bojack-horseman",
+      "answer": "BoJack Horseman",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Horse face",
+          "Wine glass",
+          "Clapper board"
+        ],
+        "srcs": [
+          "ep/emoji/horse-face.svg",
+          "ep/emoji/wine-glass.svg",
+          "ep/emoji/clapper-board.svg"
+        ]
+      }
+    },
+    {
+      "id": "x-men-97",
+      "answer": "X-Men '97",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Dna",
+          "Woman superhero",
+          "Videocassette"
+        ],
+        "srcs": [
+          "ep/emoji/dna.svg",
+          "ep/emoji/woman-superhero.svg",
+          "ep/emoji/videocassette.svg"
+        ]
+      }
+    },
+    {
+      "id": "hacks",
+      "answer": "Hacks",
+      "level": "hard",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Old woman",
+          "Slot machine",
+          "Writing hand"
+        ],
+        "srcs": [
+          "ep/emoji/old-woman.svg",
+          "ep/emoji/slot-machine.svg",
+          "ep/emoji/writing-hand.svg"
+        ]
+      },
+      "fact": "Jean Smart won an Emmy for every season, a first for an actress on a multi-season show.",
+      "factSource": "https://en.wikipedia.org/wiki/Hacks"
+    },
+    {
+      "id": "big-love",
+      "answer": "Big Love",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man",
+          "Ring",
+          "Ring",
+          "Ring"
+        ],
+        "srcs": [
+          "ep/emoji/man.svg",
+          "ep/emoji/ring.svg",
+          "ep/emoji/ring.svg",
+          "ep/emoji/ring.svg"
+        ]
+      }
+    },
+    {
+      "id": "jury-duty",
+      "answer": "Jury Duty",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man judge",
+          "Busts in silhouette",
+          "Performing arts"
+        ],
+        "srcs": [
+          "ep/emoji/man-judge.svg",
+          "ep/emoji/busts-in-silhouette.svg",
+          "ep/emoji/performing-arts.svg"
+        ]
+      },
+      "fact": "The trial was fake, and only one juror, Ronald Gladden, didn't know it.",
+      "factSource": "https://en.wikipedia.org/wiki/Jury_Duty_(2023_TV_series)",
+      "year": 2023
+    },
+    {
+      "id": "lovecraft-country",
+      "answer": "Lovecraft Country",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Red heart",
+          "Octopus",
+          "World map"
+        ],
+        "srcs": [
+          "ep/emoji/red-heart.svg",
+          "ep/emoji/octopus.svg",
+          "ep/emoji/world-map.svg"
+        ]
+      }
+    },
+    {
+      "id": "magnum-p-i",
+      "answer": "Magnum, P.I.",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Detective",
+          "Hibiscus",
+          "Racing car"
+        ],
+        "srcs": [
+          "ep/emoji/detective.svg",
+          "ep/emoji/hibiscus.svg",
+          "ep/emoji/racing-car.svg"
+        ]
+      }
+    },
+    {
+      "id": "taxi",
+      "answer": "Taxi",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Statue of liberty",
+          "Yellow circle",
+          "Automobile"
+        ],
+        "srcs": [
+          "ep/emoji/statue-of-liberty.svg",
+          "ep/emoji/yellow-circle.svg",
+          "ep/emoji/automobile.svg"
+        ]
+      }
+    },
+    {
+      "id": "the-beverly-hillbillies",
+      "answer": "The Beverly Hillbillies",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Banjo",
+          "Mountain",
+          "Palm tree"
+        ],
+        "srcs": [
+          "ep/emoji/banjo.svg",
+          "ep/emoji/mountain.svg",
+          "ep/emoji/palm-tree.svg"
+        ]
+      },
+      "fact": "Sixteen of its episodes still rank among the 100 most-watched in American TV history.",
+      "factSource": "https://en.wikipedia.org/wiki/The_Beverly_Hillbillies"
+    },
+    {
+      "id": "the-andy-griffith-show",
+      "answer": "The Andy Griffith Show",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Man police officer",
+          "Boy",
+          "Fishing pole"
+        ],
+        "srcs": [
+          "ep/emoji/man-police-officer.svg",
+          "ep/emoji/boy.svg",
+          "ep/emoji/fishing-pole.svg"
+        ]
+      }
+    },
+    {
+      "id": "rugrats",
+      "answer": "Rugrats",
+      "level": "impossible",
+      "media": {
+        "kind": "emoji",
+        "names": [
+          "Baby",
+          "T-rex",
+          "Screwdriver"
+        ],
+        "srcs": [
+          "ep/emoji/baby.svg",
+          "ep/emoji/t-rex.svg",
+          "ep/emoji/screwdriver.svg"
+        ]
+      }
+    }
+  ],
+  "copy": {
+    "titles": [
+      "TV Show Emoji Quiz | 50 Shows from Easy to Impossible",
+      "Guess the TV Show from Emoji | 50 Shows from Easy to Impossible",
+      "Can You Name 50 TV Shows from Emoji? Easy to Impossible"
+    ],
+    "title": "TV Show Emoji Quiz | 50 Shows from Easy to Impossible",
+    "description": "Fifty TV shows told only in emoji, from sitcoms everyone has seen to dramas only superfans will catch. Each puzzle stays on screen for a few seconds, and every level is harder than the last. Keep score and see how many you get.",
+    "tags": [
+      "tv show quiz",
+      "emoji quiz",
+      "guess the tv show",
+      "guess the show from emoji",
+      "tv quiz",
+      "emoji challenge",
+      "tv trivia",
+      "sitcom quiz",
+      "quiz",
+      "trivia",
+      "easy to impossible",
+      "breaking bad",
+      "friends",
+      "the office"
+    ],
+    "short": {
+      "title": "Can you name all 7 shows from emoji? #shorts",
+      "description": "Name every TV show from its emoji before the timer runs out. #quiz #emoji #tvshows"
+    },
+    "pinnedComment": "How many of the 50 TV shows did you get? Tell us your score."
+  },
+  "short": {
+    "seconds": 6,
+    "picks": [
+      3,
+      10,
+      22,
+      28,
+      37,
+      41,
+      46
+    ],
+    "loop": true
+  },
+  "teaser": [
+    25,
+    15,
+    34
+  ],
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "south-park",
+      "stranger-things",
+      "better-call-saul",
+      "malcolm-in-the-middle",
+      "the-big-bang-theory",
+      "severance",
+      "parks-and-recreation"
+    ],
+    "medium": [
+      "nobody-wants-this",
+      "heroes",
+      "the-twilight-zone",
+      "the-west-wing",
+      "yellowjackets",
+      "fallout",
+      "homeland"
+    ],
+    "hard": [
+      "will-grace",
+      "killing-eve",
+      "house-of-cards",
+      "paradise"
+    ],
+    "impossible": [
+      "smiling-friends",
+      "ally-mcbeal",
+      "the-wonder-years",
+      "robot-chicken"
+    ]
+  },
+  "log": [
+    "2026-11-27T22:01:02.892Z created with 50 questions",
+    "2026-11-27T22:03:24.110Z swap Q4: Seinfeld -> The Simpsons",
+    "2026-11-27T22:03:24.953Z swap Q25: Andor -> The X-Files",
+    "2026-11-27T22:03:25.961Z swap Q32: The Studio -> King of the Hill",
+    "2026-11-27T22:03:26.957Z swap Q37: Entourage -> Cobra Kai",
+    "2026-11-27T22:06:18.527Z fetch: 49 questions updated",
+    "2026-11-27T22:06:28.010Z fetch: 1 questions updated",
+    "2026-11-27T22:07:14.303Z fetch: 0 questions updated",
+    "2026-11-27T22:07:34.771Z fetch: 4 questions updated",
+    "2026-11-27T22:12:11.621Z rendered",
+    "2026-11-27T22:12:33.982Z packaged",
+    "2026-11-27T22:13:01.329Z uploaded long: https://youtu.be/OrBJumGUAXk",
+    "2026-11-27T22:13:07.460Z uploaded short: https://youtube.com/shorts/VSpyo8IeHRY",
+    "2026-11-27T22:13:50.347Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    },
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-12-dog-breeds",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "8:44",
+    "title": "Guess the Dog Breed | 50 Dogs from Easy to Impossible",
+    "titleOptions": [
+      "Guess the Dog Breed | 50 Dogs from Easy to Impossible",
+      "Dog Breed Quiz: Can You Name These 50 Dogs from a Photo?",
+      "Name the Dog Breed in 5 Seconds | 50 Breeds, Easy to Impossible"
+    ],
+    "description": "50 dog breeds, from the Golden Retriever and the Dalmatian to the Azawakh and the Norwegian Lundehund. Each photo stays up for a few seconds, and the breeds get rarer as the levels go up. Keep score and see how many you can name.\n\nChapters\n0:00 Level 1: Easy\n2:11 Level 2: Medium\n4:34 Level 3: Hard\n6:42 Level 4: Impossible\n8:15 How did you do?\n\nCredits\nMusic: \"Funkorama\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Rufus46 (CC BY-SA 3.0)\nQ2: xJaM (talk · contribs) (CC BY-SA 3.0)\nQ3: Mops_oct09.jpg: Dagur Brynjólfsson from Hafnarfjordur, Icela (CC BY-SA 2.0)\nQ4: HeartSpoon (CC BY-SA 4.0)\nQ5: Bonnie van den Born, http://www.bonfoto.nl. The original upl (CC BY-SA 3.0)\nQ7: Svenska Mässan from Sweden (CC BY-SA 4.0)\nQ8: User:Erland22 (CC BY-SA 4.0)\nQ9: IDS.photos from Tiverton, UK (CC BY-SA 2.0)\nQ11: Or Logassi (CC BY-SA 4.0)\nQ12: Zingpix (CC BY 3.0)\nQ13: gomagoti (CC BY-SA 2.5)\nQ15: Bradlien (CC BY-SA 4.0)\nQ16: Mood210 (CC BY-SA 3.0)\nQ17: Gunnandreassen (CC BY-SA 3.0)\nQ18: christina (CC BY 2.0)\nQ19: Christopher Walker from Krakow, Poland (CC BY 2.0)\nQ20: Dog breed facts (CC BY-SA 4.0)\nQ21: Silke Hollje-Schumacher (CC BY-SA 3.0)\nQ22: Tommy Gildseth (CC BY 3.0)\nQ24: Canarian (CC BY-SA 3.0)\nQ25: Radovan Rohovsky (CC BY-SA 3.0)\nQ26: Jean-Pol GRANDMONT (CC BY 4.0)\nQ27: Andreas Schlaugat (CC BY 3.0)\nQ28: Yasu w (CC BY-SA 4.0)\nQ29: Photo by sannse (CC BY-SA 3.0)\nQ30, Q34: Canarian (CC BY-SA 4.0)\nQ32: Apdevries [2] (CC BY-SA 2.5)\nQ33: en:User:Sannse (CC BY-SA 3.0)\nQ35, Q42: Unknown author (CC BY-SA 3.0)\nQ36: Pleple2000 (CC BY-SA 3.0)\nQ37: sannse (CC BY-SA 3.0)\nQ38: Jan Eduard, corrected by Pleple2000 (CC BY-SA 3.0)\nQ39: Nutak at Dutch Wikipedia (Original text: NTCN, mw.G. Hajnova (CC BY-SA 3.0)\nQ40: Karen Elise Dahlmo (CC BY-SA 3.0)\nQ41: HawkNightingale175 (CC BY 4.0)\nQ43: Cufleadh (CC BY-SA 3.0)\nQ44: HiSa Hiller, Schweiz (CC BY-SA 3.0)\nQ45: Peter Kumpert, Germany (CC BY-SA 3.0 de)\nQ46: Veronica Druk (CC BY-SA 3.0)\nQ47: Joliot (CC BY-SA 3.0)\nQ48: Awsguy1 (CC BY-SA 3.0)\nQ49: Cristian.vantu (CC BY-SA 4.0)\nQ50: しでん at Japanese Wikipedia (CC BY-SA 3.0)",
+    "tags": [
+      "dog breed quiz",
+      "guess the dog breed",
+      "dog quiz",
+      "dog breeds",
+      "guess the dog",
+      "dog breed trivia",
+      "name the dog breed",
+      "animal quiz",
+      "dog trivia",
+      "picture quiz",
+      "guess the breed",
+      "trivia quiz",
+      "quiz"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 50 dog breeds did you get? Post your score, and the breed that stumped you."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:60",
+    "title": "Can you name all 8 of these dog breeds? #shorts",
+    "description": "Eight dog breeds, a few seconds each. How many can you name? #dogs #dogbreeds #quiz\n\nMusic: \"Funkorama\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Svenska Mässan from Sweden (CC BY-SA 4.0)\nQ3: christina (CC BY 2.0)\nQ4: Dog breed facts (CC BY-SA 4.0)\nQ5: Photo by sannse (CC BY-SA 3.0)\nQ6: Canarian (CC BY-SA 4.0)\nQ7: sannse (CC BY-SA 3.0)\nQ8: Cristian.vantu (CC BY-SA 4.0)",
+    "tags": [
+      "dog breed quiz",
+      "guess the dog breed",
+      "dog quiz",
+      "dog breeds",
+      "guess the dog",
+      "dog breed trivia",
+      "name the dog breed",
+      "animal quiz",
+      "dog trivia",
+      "picture quiz",
+      "guess the breed",
+      "trivia quiz",
+      "quiz"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

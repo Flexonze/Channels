@@ -1,0 +1,975 @@
+{
+ "source": "flag-icons (MIT), 4x3 SVGs",
+ "items": [
+  {
+   "id": "us",
+   "answer": "United States",
+   "tier": 1
+  },
+  {
+   "id": "gb",
+   "answer": "United Kingdom",
+   "tier": 1
+  },
+  {
+   "id": "ca",
+   "answer": "Canada",
+   "tier": 1
+  },
+  {
+   "id": "jp",
+   "answer": "Japan",
+   "tier": 1
+  },
+  {
+   "id": "br",
+   "answer": "Brazil",
+   "tier": 1
+  },
+  {
+   "id": "fr",
+   "answer": "France",
+   "tier": 1
+  },
+  {
+   "id": "de",
+   "answer": "Germany",
+   "tier": 1
+  },
+  {
+   "id": "it",
+   "answer": "Italy",
+   "tier": 1
+  },
+  {
+   "id": "es",
+   "answer": "Spain",
+   "tier": 1
+  },
+  {
+   "id": "mx",
+   "answer": "Mexico",
+   "tier": 1
+  },
+  {
+   "id": "cn",
+   "answer": "China",
+   "tier": 1
+  },
+  {
+   "id": "in",
+   "answer": "India",
+   "tier": 1
+  },
+  {
+   "id": "au",
+   "answer": "Australia",
+   "tier": 1
+  },
+  {
+   "id": "kr",
+   "answer": "South Korea",
+   "tier": 1
+  },
+  {
+   "id": "ar",
+   "answer": "Argentina",
+   "tier": 1
+  },
+  {
+   "id": "ru",
+   "answer": "Russia",
+   "tier": 1
+  },
+  {
+   "id": "tr",
+   "answer": "Turkey",
+   "tier": 1
+  },
+  {
+   "id": "ch",
+   "answer": "Switzerland",
+   "tier": 1
+  },
+  {
+   "id": "se",
+   "answer": "Sweden",
+   "tier": 1
+  },
+  {
+   "id": "gr",
+   "answer": "Greece",
+   "tier": 1
+  },
+  {
+   "id": "ie",
+   "answer": "Ireland",
+   "tier": 1
+  },
+  {
+   "id": "pt",
+   "answer": "Portugal",
+   "tier": 1
+  },
+  {
+   "id": "jm",
+   "answer": "Jamaica",
+   "tier": 1
+  },
+  {
+   "id": "ua",
+   "answer": "Ukraine",
+   "tier": 1
+  },
+  {
+   "id": "dk",
+   "answer": "Denmark",
+   "tier": 1
+  },
+  {
+   "id": "no",
+   "answer": "Norway",
+   "tier": 1
+  },
+  {
+   "id": "za",
+   "answer": "South Africa",
+   "tier": 1
+  },
+  {
+   "id": "eg",
+   "answer": "Egypt",
+   "tier": 1
+  },
+  {
+   "id": "nl",
+   "answer": "Netherlands",
+   "tier": 2
+  },
+  {
+   "id": "be",
+   "answer": "Belgium",
+   "tier": 2
+  },
+  {
+   "id": "at",
+   "answer": "Austria",
+   "tier": 2
+  },
+  {
+   "id": "fi",
+   "answer": "Finland",
+   "tier": 2
+  },
+  {
+   "id": "pl",
+   "answer": "Poland",
+   "tier": 2
+  },
+  {
+   "id": "nz",
+   "answer": "New Zealand",
+   "tier": 2
+  },
+  {
+   "id": "cl",
+   "answer": "Chile",
+   "tier": 2
+  },
+  {
+   "id": "co",
+   "answer": "Colombia",
+   "tier": 2
+  },
+  {
+   "id": "pe",
+   "answer": "Peru",
+   "tier": 2
+  },
+  {
+   "id": "cu",
+   "answer": "Cuba",
+   "tier": 2
+  },
+  {
+   "id": "ve",
+   "answer": "Venezuela",
+   "tier": 2
+  },
+  {
+   "id": "sa",
+   "answer": "Saudi Arabia",
+   "tier": 2
+  },
+  {
+   "id": "ae",
+   "answer": "United Arab Emirates",
+   "tier": 2
+  },
+  {
+   "id": "il",
+   "answer": "Israel",
+   "tier": 2
+  },
+  {
+   "id": "ng",
+   "answer": "Nigeria",
+   "tier": 2
+  },
+  {
+   "id": "ke",
+   "answer": "Kenya",
+   "tier": 2
+  },
+  {
+   "id": "ma",
+   "answer": "Morocco",
+   "tier": 2
+  },
+  {
+   "id": "vn",
+   "answer": "Vietnam",
+   "tier": 2
+  },
+  {
+   "id": "th",
+   "answer": "Thailand",
+   "tier": 2
+  },
+  {
+   "id": "id",
+   "answer": "Indonesia",
+   "tier": 2
+  },
+  {
+   "id": "ph",
+   "answer": "Philippines",
+   "tier": 2
+  },
+  {
+   "id": "my",
+   "answer": "Malaysia",
+   "tier": 2
+  },
+  {
+   "id": "sg",
+   "answer": "Singapore",
+   "tier": 2
+  },
+  {
+   "id": "pk",
+   "answer": "Pakistan",
+   "tier": 2
+  },
+  {
+   "id": "is",
+   "answer": "Iceland",
+   "tier": 2
+  },
+  {
+   "id": "cz",
+   "answer": "Czechia",
+   "tier": 2
+  },
+  {
+   "id": "hu",
+   "answer": "Hungary",
+   "tier": 2
+  },
+  {
+   "id": "hr",
+   "answer": "Croatia",
+   "tier": 2
+  },
+  {
+   "id": "ro",
+   "answer": "Romania",
+   "tier": 2
+  },
+  {
+   "id": "gh",
+   "answer": "Ghana",
+   "tier": 2
+  },
+  {
+   "id": "et",
+   "answer": "Ethiopia",
+   "tier": 2
+  },
+  {
+   "id": "ir",
+   "answer": "Iran",
+   "tier": 2
+  },
+  {
+   "id": "iq",
+   "answer": "Iraq",
+   "tier": 2
+  },
+  {
+   "id": "kp",
+   "answer": "North Korea",
+   "tier": 2
+  },
+  {
+   "id": "np",
+   "answer": "Nepal",
+   "tier": 2
+  },
+  {
+   "id": "lk",
+   "answer": "Sri Lanka",
+   "tier": 2
+  },
+  {
+   "id": "mn",
+   "answer": "Mongolia",
+   "tier": 2
+  },
+  {
+   "id": "qa",
+   "answer": "Qatar",
+   "tier": 2
+  },
+  {
+   "id": "lb",
+   "answer": "Lebanon",
+   "tier": 2
+  },
+  {
+   "id": "bo",
+   "answer": "Bolivia",
+   "tier": 3
+  },
+  {
+   "id": "py",
+   "answer": "Paraguay",
+   "tier": 3
+  },
+  {
+   "id": "uy",
+   "answer": "Uruguay",
+   "tier": 3
+  },
+  {
+   "id": "ec",
+   "answer": "Ecuador",
+   "tier": 3
+  },
+  {
+   "id": "cr",
+   "answer": "Costa Rica",
+   "tier": 3
+  },
+  {
+   "id": "pa",
+   "answer": "Panama",
+   "tier": 3
+  },
+  {
+   "id": "do",
+   "answer": "Dominican Republic",
+   "tier": 3
+  },
+  {
+   "id": "ht",
+   "answer": "Haiti",
+   "tier": 3
+  },
+  {
+   "id": "hn",
+   "answer": "Honduras",
+   "tier": 3
+  },
+  {
+   "id": "gt",
+   "answer": "Guatemala",
+   "tier": 3
+  },
+  {
+   "id": "sv",
+   "answer": "El Salvador",
+   "tier": 3
+  },
+  {
+   "id": "ni",
+   "answer": "Nicaragua",
+   "tier": 3
+  },
+  {
+   "id": "bs",
+   "answer": "Bahamas",
+   "tier": 3
+  },
+  {
+   "id": "bb",
+   "answer": "Barbados",
+   "tier": 3
+  },
+  {
+   "id": "tt",
+   "answer": "Trinidad and Tobago",
+   "tier": 3
+  },
+  {
+   "id": "dz",
+   "answer": "Algeria",
+   "tier": 3
+  },
+  {
+   "id": "tn",
+   "answer": "Tunisia",
+   "tier": 3
+  },
+  {
+   "id": "ly",
+   "answer": "Libya",
+   "tier": 3
+  },
+  {
+   "id": "sd",
+   "answer": "Sudan",
+   "tier": 3
+  },
+  {
+   "id": "sn",
+   "answer": "Senegal",
+   "tier": 3
+  },
+  {
+   "id": "ci",
+   "answer": "Ivory Coast",
+   "tier": 3
+  },
+  {
+   "id": "cm",
+   "answer": "Cameroon",
+   "tier": 3
+  },
+  {
+   "id": "ug",
+   "answer": "Uganda",
+   "tier": 3
+  },
+  {
+   "id": "tz",
+   "answer": "Tanzania",
+   "tier": 3
+  },
+  {
+   "id": "rw",
+   "answer": "Rwanda",
+   "tier": 3
+  },
+  {
+   "id": "zw",
+   "answer": "Zimbabwe",
+   "tier": 3
+  },
+  {
+   "id": "zm",
+   "answer": "Zambia",
+   "tier": 3
+  },
+  {
+   "id": "mz",
+   "answer": "Mozambique",
+   "tier": 3
+  },
+  {
+   "id": "ao",
+   "answer": "Angola",
+   "tier": 3
+  },
+  {
+   "id": "na",
+   "answer": "Namibia",
+   "tier": 3
+  },
+  {
+   "id": "bw",
+   "answer": "Botswana",
+   "tier": 3
+  },
+  {
+   "id": "mg",
+   "answer": "Madagascar",
+   "tier": 3
+  },
+  {
+   "id": "af",
+   "answer": "Afghanistan",
+   "tier": 3
+  },
+  {
+   "id": "bd",
+   "answer": "Bangladesh",
+   "tier": 3
+  },
+  {
+   "id": "bt",
+   "answer": "Bhutan",
+   "tier": 3
+  },
+  {
+   "id": "kh",
+   "answer": "Cambodia",
+   "tier": 3
+  },
+  {
+   "id": "la",
+   "answer": "Laos",
+   "tier": 3
+  },
+  {
+   "id": "mm",
+   "answer": "Myanmar",
+   "tier": 3
+  },
+  {
+   "id": "kz",
+   "answer": "Kazakhstan",
+   "tier": 3
+  },
+  {
+   "id": "uz",
+   "answer": "Uzbekistan",
+   "tier": 3
+  },
+  {
+   "id": "az",
+   "answer": "Azerbaijan",
+   "tier": 3
+  },
+  {
+   "id": "ge",
+   "answer": "Georgia",
+   "tier": 3
+  },
+  {
+   "id": "am",
+   "answer": "Armenia",
+   "tier": 3
+  },
+  {
+   "id": "by",
+   "answer": "Belarus",
+   "tier": 3
+  },
+  {
+   "id": "lt",
+   "answer": "Lithuania",
+   "tier": 3
+  },
+  {
+   "id": "lv",
+   "answer": "Latvia",
+   "tier": 3
+  },
+  {
+   "id": "ee",
+   "answer": "Estonia",
+   "tier": 3
+  },
+  {
+   "id": "sk",
+   "answer": "Slovakia",
+   "tier": 3
+  },
+  {
+   "id": "si",
+   "answer": "Slovenia",
+   "tier": 3
+  },
+  {
+   "id": "rs",
+   "answer": "Serbia",
+   "tier": 3
+  },
+  {
+   "id": "ba",
+   "answer": "Bosnia and Herzegovina",
+   "tier": 3
+  },
+  {
+   "id": "me",
+   "answer": "Montenegro",
+   "tier": 3
+  },
+  {
+   "id": "mk",
+   "answer": "North Macedonia",
+   "tier": 3
+  },
+  {
+   "id": "al",
+   "answer": "Albania",
+   "tier": 3
+  },
+  {
+   "id": "bg",
+   "answer": "Bulgaria",
+   "tier": 3
+  },
+  {
+   "id": "md",
+   "answer": "Moldova",
+   "tier": 3
+  },
+  {
+   "id": "cy",
+   "answer": "Cyprus",
+   "tier": 3
+  },
+  {
+   "id": "mt",
+   "answer": "Malta",
+   "tier": 3
+  },
+  {
+   "id": "lu",
+   "answer": "Luxembourg",
+   "tier": 3
+  },
+  {
+   "id": "mc",
+   "answer": "Monaco",
+   "tier": 3
+  },
+  {
+   "id": "li",
+   "answer": "Liechtenstein",
+   "tier": 4
+  },
+  {
+   "id": "sm",
+   "answer": "San Marino",
+   "tier": 4
+  },
+  {
+   "id": "va",
+   "answer": "Vatican City",
+   "tier": 4
+  },
+  {
+   "id": "ad",
+   "answer": "Andorra",
+   "tier": 4
+  },
+  {
+   "id": "kw",
+   "answer": "Kuwait",
+   "tier": 4
+  },
+  {
+   "id": "bh",
+   "answer": "Bahrain",
+   "tier": 4
+  },
+  {
+   "id": "om",
+   "answer": "Oman",
+   "tier": 4
+  },
+  {
+   "id": "ye",
+   "answer": "Yemen",
+   "tier": 4
+  },
+  {
+   "id": "jo",
+   "answer": "Jordan",
+   "tier": 4
+  },
+  {
+   "id": "sy",
+   "answer": "Syria",
+   "tier": 4
+  },
+  {
+   "id": "ag",
+   "answer": "Antigua and Barbuda",
+   "tier": 4
+  },
+  {
+   "id": "dm",
+   "answer": "Dominica",
+   "tier": 4
+  },
+  {
+   "id": "gd",
+   "answer": "Grenada",
+   "tier": 4
+  },
+  {
+   "id": "kn",
+   "answer": "Saint Kitts and Nevis",
+   "tier": 4
+  },
+  {
+   "id": "lc",
+   "answer": "Saint Lucia",
+   "tier": 4
+  },
+  {
+   "id": "vc",
+   "answer": "Saint Vincent and the Grenadines",
+   "tier": 4
+  },
+  {
+   "id": "bz",
+   "answer": "Belize",
+   "tier": 4
+  },
+  {
+   "id": "gy",
+   "answer": "Guyana",
+   "tier": 4
+  },
+  {
+   "id": "sr",
+   "answer": "Suriname",
+   "tier": 4
+  },
+  {
+   "id": "fj",
+   "answer": "Fiji",
+   "tier": 4
+  },
+  {
+   "id": "pg",
+   "answer": "Papua New Guinea",
+   "tier": 4
+  },
+  {
+   "id": "ws",
+   "answer": "Samoa",
+   "tier": 4
+  },
+  {
+   "id": "to",
+   "answer": "Tonga",
+   "tier": 4
+  },
+  {
+   "id": "tv",
+   "answer": "Tuvalu",
+   "tier": 4
+  },
+  {
+   "id": "ki",
+   "answer": "Kiribati",
+   "tier": 4
+  },
+  {
+   "id": "mh",
+   "answer": "Marshall Islands",
+   "tier": 4
+  },
+  {
+   "id": "fm",
+   "answer": "Micronesia",
+   "tier": 4
+  },
+  {
+   "id": "pw",
+   "answer": "Palau",
+   "tier": 4
+  },
+  {
+   "id": "nr",
+   "answer": "Nauru",
+   "tier": 4
+  },
+  {
+   "id": "sb",
+   "answer": "Solomon Islands",
+   "tier": 4
+  },
+  {
+   "id": "vu",
+   "answer": "Vanuatu",
+   "tier": 4
+  },
+  {
+   "id": "km",
+   "answer": "Comoros",
+   "tier": 4
+  },
+  {
+   "id": "sc",
+   "answer": "Seychelles",
+   "tier": 4
+  },
+  {
+   "id": "mu",
+   "answer": "Mauritius",
+   "tier": 4
+  },
+  {
+   "id": "mv",
+   "answer": "Maldives",
+   "tier": 4
+  },
+  {
+   "id": "mr",
+   "answer": "Mauritania",
+   "tier": 4
+  },
+  {
+   "id": "ml",
+   "answer": "Mali",
+   "tier": 4
+  },
+  {
+   "id": "ne",
+   "answer": "Niger",
+   "tier": 4
+  },
+  {
+   "id": "bf",
+   "answer": "Burkina Faso",
+   "tier": 4
+  },
+  {
+   "id": "td",
+   "answer": "Chad",
+   "tier": 4
+  },
+  {
+   "id": "cf",
+   "answer": "Central African Republic",
+   "tier": 4
+  },
+  {
+   "id": "cg",
+   "answer": "Republic of the Congo",
+   "tier": 4
+  },
+  {
+   "id": "cd",
+   "answer": "DR Congo",
+   "tier": 4
+  },
+  {
+   "id": "ga",
+   "answer": "Gabon",
+   "tier": 4
+  },
+  {
+   "id": "gq",
+   "answer": "Equatorial Guinea",
+   "tier": 4
+  },
+  {
+   "id": "st",
+   "answer": "São Tomé and Príncipe",
+   "tier": 4
+  },
+  {
+   "id": "gm",
+   "answer": "Gambia",
+   "tier": 4
+  },
+  {
+   "id": "gn",
+   "answer": "Guinea",
+   "tier": 4
+  },
+  {
+   "id": "gw",
+   "answer": "Guinea-Bissau",
+   "tier": 4
+  },
+  {
+   "id": "sl",
+   "answer": "Sierra Leone",
+   "tier": 4
+  },
+  {
+   "id": "lr",
+   "answer": "Liberia",
+   "tier": 4
+  },
+  {
+   "id": "tg",
+   "answer": "Togo",
+   "tier": 4
+  },
+  {
+   "id": "bj",
+   "answer": "Benin",
+   "tier": 4
+  },
+  {
+   "id": "er",
+   "answer": "Eritrea",
+   "tier": 4
+  },
+  {
+   "id": "dj",
+   "answer": "Djibouti",
+   "tier": 4
+  },
+  {
+   "id": "so",
+   "answer": "Somalia",
+   "tier": 4
+  },
+  {
+   "id": "ss",
+   "answer": "South Sudan",
+   "tier": 4
+  },
+  {
+   "id": "sz",
+   "answer": "Eswatini",
+   "tier": 4
+  },
+  {
+   "id": "ls",
+   "answer": "Lesotho",
+   "tier": 4
+  },
+  {
+   "id": "mw",
+   "answer": "Malawi",
+   "tier": 4
+  },
+  {
+   "id": "bi",
+   "answer": "Burundi",
+   "tier": 4
+  },
+  {
+   "id": "tl",
+   "answer": "Timor-Leste",
+   "tier": 4
+  },
+  {
+   "id": "bn",
+   "answer": "Brunei",
+   "tier": 4
+  },
+  {
+   "id": "tj",
+   "answer": "Tajikistan",
+   "tier": 4
+  },
+  {
+   "id": "tm",
+   "answer": "Turkmenistan",
+   "tier": 4
+  },
+  {
+   "id": "kg",
+   "answer": "Kyrgyzstan",
+   "tier": 4
+  },
+  {
+   "id": "cv",
+   "answer": "Cape Verde",
+   "tier": 4
+  }
+ ]
+}

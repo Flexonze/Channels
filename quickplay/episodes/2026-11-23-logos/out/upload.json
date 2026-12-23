@@ -1,0 +1,55 @@
+{
+  "id": "2026-11-23-logos",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "8:45",
+    "title": "Guess the Logo in 5 Seconds | 50 Logos from Easy to Impossible",
+    "titleOptions": [
+      "Guess the Logo in 5 Seconds | 50 Logos from Easy to Impossible",
+      "Can You Name These 50 Logos? Logo Quiz, Easy to Impossible",
+      "Logo Quiz: 50 Famous Logos. How Many Can You Get?"
+    ],
+    "description": "50 logos, four levels, a few seconds each. Keep score and tell us how many you got in the comments.\n\nEasy starts with the apps on your phone. Impossible ends with logos most people have never looked at twice.\n\nChapters\n0:00 Level 1: Easy\n2:11 Level 2: Medium\n4:36 Level 3: Hard\n6:43 Level 4: Impossible\n8:17 How did you do?\n\nCredits\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Wallpaper\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nLogos are trademarks of their owners and appear here for quiz purposes only. Quickplay is not affiliated with or endorsed by any of them. Logo artwork: Simple Icons (CC0).",
+    "tags": [
+      "guess the logo",
+      "logo quiz",
+      "logo challenge",
+      "quiz",
+      "trivia",
+      "guess the brand",
+      "brain games",
+      "quiz game",
+      "logo game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many did you get out of 50? Be honest."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:40",
+    "title": "Can you name all 6 logos? #shorts",
+    "description": "6 logos, 3 seconds each. The full quiz has 50.\n#logoquiz #quiz #shorts\n\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nLogos are trademarks of their owners and appear here for quiz purposes only. Quickplay is not affiliated with or endorsed by any of them. Logo artwork: Simple Icons (CC0).",
+    "tags": [
+      "guess the logo",
+      "logo quiz",
+      "logo challenge",
+      "quiz",
+      "trivia",
+      "guess the brand",
+      "brain games",
+      "quiz game",
+      "logo game",
+      "quickplay"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

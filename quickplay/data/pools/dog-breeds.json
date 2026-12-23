@@ -1,0 +1,1986 @@
+{
+  "source": "wiki-image",
+  "from": [
+    "List of dog breeds"
+  ],
+  "built": "2026-12-09",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "cane-corso",
+      "answer": "Cane Corso",
+      "tier": 1,
+      "wiki": "Cane Corso",
+      "views": 230320,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Cane_corso_temi_1_1024x768x24_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Claudio Domiziani (CC BY-SA 2.5)"
+    },
+    {
+      "id": "dachshund",
+      "answer": "Dachshund",
+      "tier": 1,
+      "wiki": "Dachshund",
+      "views": 163840,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8%28%EB%8B%A8%EB%AA%A8%EC%A2%85%29_%28Dachshund_%28Short%29%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.35,
+      "credit": "Katemil94 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "german-shepherd",
+      "answer": "German Shepherd",
+      "tier": 1,
+      "wiki": "German Shepherd",
+      "views": 109027,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/German_Shepherd_-_DSC_0346_%2810096362833%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.202,
+      "credit": "gomagoti (CC BY-SA 2.5)"
+    },
+    {
+      "id": "golden-retriever",
+      "answer": "Golden Retriever",
+      "tier": 1,
+      "wiki": "Golden Retriever",
+      "views": 108835,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_Retriever_Dukedestiny01_drvd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.266
+    },
+    {
+      "id": "chihuahua",
+      "answer": "Chihuahua",
+      "tier": 1,
+      "wiki": "Chihuahua (dog breed)",
+      "views": 100187,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Chihuahua1_bvdb.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.149,
+      "credit": "Bonnie van den Born, http://www.bonfoto.nl. The original upl (CC BY-SA 3.0)"
+    },
+    {
+      "id": "labrador-retriever",
+      "answer": "Labrador Retriever",
+      "tier": 1,
+      "wiki": "Labrador Retriever",
+      "views": 93797,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Labrador_on_Quantock_%282175262184%29.jpg/1280px-Labrador_on_Quantock_%282175262184%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.535,
+      "credit": "IDS.photos from Tiverton, UK (CC BY-SA 2.0)"
+    },
+    {
+      "id": "belgian-shepherd",
+      "answer": "Belgian Shepherd",
+      "tier": 1,
+      "wiki": "Belgian Shepherd",
+      "views": 88136,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/04_-_Belgian_shepherd_dog_varieties_-_Groenendael%2CTervuren%2C_Malinois%2C_Laekenois.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.911,
+      "credit": "Various, see description. Compiled by User:Adventurous36 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kangal",
+      "answer": "Kangal",
+      "tier": 1,
+      "wiki": "Kangal Shepherd Dog",
+      "views": 82401,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Kangal_front_on.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.154,
+      "credit": "Kangalshepherddog (CC BY-SA 4.0)"
+    },
+    {
+      "id": "shih-tzu",
+      "answer": "Shih Tzu",
+      "tier": 1,
+      "wiki": "Shih Tzu",
+      "views": 82213,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Shihtzu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.249
+    },
+    {
+      "id": "rottweiler",
+      "answer": "Rottweiler",
+      "tier": 1,
+      "wiki": "Rottweiler",
+      "views": 80504,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Rottweiler_standing_facing_left.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.316,
+      "credit": "Dr. Manfred Herrmann Allgemeiner Deutscher Rottweiler-Klub ( (CC BY-SA 3.0)"
+    },
+    {
+      "id": "shiba-inu",
+      "answer": "Shiba Inu",
+      "tier": 1,
+      "wiki": "Shiba Inu",
+      "views": 74767,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Taka_Shiba.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333
+    },
+    {
+      "id": "bernese-mountain-dog",
+      "answer": "Bernese Mountain Dog",
+      "tier": 1,
+      "wiki": "Bernese Mountain Dog",
+      "views": 73453,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/3-BerneseMountainDogInGrass.jpg/1280px-3-BerneseMountainDogInGrass.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "FriendlyToaster (CC BY 4.0)"
+    },
+    {
+      "id": "pomeranian",
+      "answer": "Pomeranian",
+      "tier": 1,
+      "wiki": "Pomeranian dog",
+      "views": 71215,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Pomeranian.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.208
+    },
+    {
+      "id": "borzoi",
+      "answer": "Borzoi",
+      "tier": 1,
+      "wiki": "Borzoi",
+      "views": 68844,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Chart_rosyjski_borzoj_rybnik-kamien_pl.jpg/1280px-Chart_rosyjski_borzoj_rybnik-kamien_pl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.151,
+      "credit": "Pleple2000 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "samoyed",
+      "answer": "Samoyed",
+      "tier": 1,
+      "wiki": "Samoyed dog",
+      "views": 67870,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Samojed00.jpg/1280px-Samojed00.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.972,
+      "credit": "No machine-readable author provided. Pleple2000 assumed (bas (CC BY-SA 3.0)"
+    },
+    {
+      "id": "border-collie",
+      "answer": "Border Collie",
+      "tier": 1,
+      "wiki": "Border Collie",
+      "views": 67356,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Border_Collie_600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.222,
+      "credit": "Unknown author (CC BY-SA 3.0)"
+    },
+    {
+      "id": "australian-cattle-dog",
+      "answer": "Australian Cattle Dog",
+      "tier": 1,
+      "wiki": "Australian Cattle Dog",
+      "views": 66851,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/ACD-blue-spud.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.25,
+      "credit": "Zingpix (CC BY 3.0)"
+    },
+    {
+      "id": "beagle",
+      "answer": "Beagle",
+      "tier": 1,
+      "wiki": "Beagle",
+      "views": 65021,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Beagle_600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.25,
+      "credit": "Unknown author (CC BY-SA 3.0)"
+    },
+    {
+      "id": "great-dane",
+      "answer": "Great Dane",
+      "tier": 1,
+      "wiki": "Great Dane",
+      "views": 63300,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Dog_niemiecki_%C5%BC%C3%B3%C5%82ty_LM980.jpg/1280px-Dog_niemiecki_%C5%BC%C3%B3%C5%82ty_LM980.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.03,
+      "credit": "Lilly M (CC BY-SA 2.5)"
+    },
+    {
+      "id": "rhodesian-ridgeback",
+      "answer": "Rhodesian Ridgeback",
+      "tier": 1,
+      "wiki": "Rhodesian Ridgeback",
+      "views": 62829,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Rhodesian_ridgeback.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.506,
+      "credit": "Bonnie van den Born, http://www.bonfoto.nl (CC BY-SA 3.0)"
+    },
+    {
+      "id": "doberman",
+      "answer": "Doberman",
+      "tier": 1,
+      "wiki": "Dobermann",
+      "views": 62176,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Dobermann_handling.jpg/1280px-Dobermann_handling.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Miroslav Cacik (Copyrighted free use)"
+    },
+    {
+      "id": "poodle",
+      "answer": "Poodle",
+      "tier": 1,
+      "wiki": "Poodle",
+      "views": 61833,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Full_attention_%288067543690%29.jpg/1280px-Full_attention_%288067543690%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.509,
+      "credit": "Tim Wilson from Blaine, MN, USA (CC BY 2.0)"
+    },
+    {
+      "id": "vizsla",
+      "answer": "Vizsla",
+      "tier": 1,
+      "wiki": "Vizsla",
+      "views": 61068,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Wy%C5%BCe%C5%82_w%C4%99gierski_g%C5%82adkow%C5%82osy_500.jpg/1280px-Wy%C5%BCe%C5%82_w%C4%99gierski_g%C5%82adkow%C5%82osy_500.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.952,
+      "credit": "Pleple2000 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "xoloitzcuintle",
+      "answer": "Xoloitzcuintle",
+      "tier": 1,
+      "wiki": "Xoloitzcuintle",
+      "views": 60651,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/BIR_Grupp_5-_MEXIKANSK_NAKENHUND%2C_Lokal_Hero%E2%80%99s_King_Og_Hart%E2%80%99s_Istas_%2823607403303%29.jpg/1280px-BIR_Grupp_5-_MEXIKANSK_NAKENHUND%2C_Lokal_Hero%E2%80%99s_King_Og_Hart%E2%80%99s_Istas_%2823607403303%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Svenska Mässan from Sweden (CC BY 2.0)"
+    },
+    {
+      "id": "american-bully",
+      "answer": "American Bully",
+      "tier": 1,
+      "wiki": "American Bully",
+      "views": 58747,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Champion_Charlie_Muscles_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.983,
+      "credit": "BullyB6 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jack-russell-terrier",
+      "answer": "Jack Russell Terrier",
+      "tier": 1,
+      "wiki": "Jack Russell Terrier",
+      "views": 57309,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Jack_Russell_Terrier_1.jpg/1280px-Jack_Russell_Terrier_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Plank (CC BY 3.0)"
+    },
+    {
+      "id": "cavalier-king-charles-spaniel",
+      "answer": "Cavalier King Charles Spaniel",
+      "tier": 1,
+      "wiki": "Cavalier King Charles Spaniel",
+      "views": 57169,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/CarterBIS.Tiki.13.6.09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.368,
+      "credit": "Andreweatock (CC BY-SA 3.0)"
+    },
+    {
+      "id": "staffordshire-bull-terrier",
+      "answer": "Staffordshire Bull Terrier",
+      "tier": 1,
+      "wiki": "Staffordshire Bull Terrier",
+      "views": 54983,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/%D7%A1%D7%90%D7%98%D7%A3_%D7%90%D7%A0%D7%92%D7%9C%D7%99.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.752,
+      "credit": "Or Logassi (CC BY-SA 4.0)"
+    },
+    {
+      "id": "irish-wolfhound",
+      "answer": "Irish Wolfhound",
+      "tier": 1,
+      "wiki": "Irish Wolfhound",
+      "views": 51963,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/%282%29_Irish_Wolfhound_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.257,
+      "credit": "Dux (CC BY-SA 3.0)"
+    },
+    {
+      "id": "american-pit-bull-terrier",
+      "answer": "American Pit Bull Terrier",
+      "tier": 1,
+      "wiki": "American Pit Bull Terrier",
+      "views": 51490,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/001_American_Pit_Bull_Terrier.jpg/1280px-001_American_Pit_Bull_Terrier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.6,
+      "credit": "https://www.flickr.com/people/geoggirl/ (CC BY 2.0)"
+    },
+    {
+      "id": "chow-chow",
+      "answer": "Chow Chow",
+      "tier": 1,
+      "wiki": "Chow Chow",
+      "views": 51477,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Chow-chow_in_Tallinn.JPG/1280px-Chow-chow_in_Tallinn.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.107,
+      "credit": "Томасина (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pug",
+      "answer": "Pug",
+      "tier": 1,
+      "wiki": "Pug",
+      "views": 50601,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mops_oct09_cropped2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.255,
+      "credit": "Mops_oct09.jpg: Dagur Brynjólfsson from Hafnarfjordur, Icela (CC BY-SA 2.0)"
+    },
+    {
+      "id": "bull-terrier",
+      "answer": "Bull Terrier",
+      "tier": 1,
+      "wiki": "Bull Terrier",
+      "views": 49135,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bullterrier-3453301920.jpg/1280px-Bullterrier-3453301920.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5
+    },
+    {
+      "id": "french-bulldog",
+      "answer": "French Bulldog",
+      "tier": 1,
+      "wiki": "French Bulldog",
+      "views": 48933,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/2008-07-28_Dog_at_Frolick_Field.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.348,
+      "credit": "Ildar Sagdejev (Specious) (CC BY-SA 4.0)"
+    },
+    {
+      "id": "akita",
+      "answer": "Akita",
+      "tier": 1,
+      "wiki": "Akita (dog breed)",
+      "views": 48277,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Akita_Collage.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.088,
+      "credit": "Peter Theakston; Keetanii; Melodorakitas; Sevenfatdogs (CC BY 3.0)"
+    },
+    {
+      "id": "australian-shepherd",
+      "answer": "Australian Shepherd",
+      "tier": 1,
+      "wiki": "Australian Shepherd",
+      "views": 48026,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Australian_Shepherd_Blue_Merle.jpg/1280px-Australian_Shepherd_Blue_Merle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.311,
+      "credit": "Martin Voss (CC BY-SA 3.0)"
+    },
+    {
+      "id": "boerboel",
+      "answer": "Boerboel",
+      "tier": 1,
+      "wiki": "Boerboel",
+      "views": 47579,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Boerboelmusta3.jpg/1280px-Boerboelmusta3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.296,
+      "credit": "Canarian (CC BY 4.0)"
+    },
+    {
+      "id": "newfoundland",
+      "answer": "Newfoundland",
+      "tier": 1,
+      "wiki": "Newfoundland dog",
+      "views": 45571,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Newfoundland_dog_Smoky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.667,
+      "credit": "Flickr user DanDee Shots (CC BY 2.0)"
+    },
+    {
+      "id": "english-bulldog",
+      "answer": "English Bulldog",
+      "tier": 1,
+      "wiki": "Bulldog",
+      "views": 44139,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Whitebulldog.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333,
+      "credit": "Av3553 at English Wikipedia. (GFDL)"
+    },
+    {
+      "id": "siberian-husky",
+      "answer": "Siberian Husky",
+      "tier": 1,
+      "wiki": "Siberian Husky",
+      "views": 43842,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Husky_L.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.382,
+      "credit": "xJaM (talk · contribs) (CC BY-SA 3.0)"
+    },
+    {
+      "id": "havanese",
+      "answer": "Havanese",
+      "tier": 1,
+      "wiki": "Havanese dog",
+      "views": 43431,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/A_Havanese_judging.jpg/1280px-A_Havanese_judging.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.105,
+      "credit": "audrey_sel (CC BY-SA 2.0)"
+    },
+    {
+      "id": "basset-hound",
+      "answer": "Basset Hound",
+      "tier": 1,
+      "wiki": "Basset Hound",
+      "views": 41755,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/BassetHound_profil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.501
+    },
+    {
+      "id": "alaskan-malamute",
+      "answer": "Alaskan Malamute",
+      "tier": 1,
+      "wiki": "Alaskan Malamute",
+      "views": 40393,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Alaskan_Malamute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.233,
+      "credit": "SCMW (CC BY 3.0)"
+    },
+    {
+      "id": "saint-bernard",
+      "answer": "Saint Bernard",
+      "tier": 1,
+      "wiki": "St. Bernard (dog breed)",
+      "views": 39775,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hummel_Vedor_vd_Robandahoeve.jpg/1280px-Hummel_Vedor_vd_Robandahoeve.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Blanky (CC BY-SA 3.0)"
+    },
+    {
+      "id": "greyhound",
+      "answer": "Greyhound",
+      "tier": 1,
+      "wiki": "Greyhound",
+      "views": 39281,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/GraceTheGreyhound.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333,
+      "credit": "Neurodoc (CC BY-SA 3.0)"
+    },
+    {
+      "id": "great-pyrenees",
+      "answer": "Great Pyrenees",
+      "tier": 1,
+      "wiki": "Pyrenean Mountain Dog",
+      "views": 39195,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Great_Pyrenees_Mountain_Dog_2.png/1280px-Great_Pyrenees_Mountain_Dog_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "HeartSpoon (CC BY-SA 4.0)"
+    },
+    {
+      "id": "saluki",
+      "answer": "Saluki",
+      "tier": 1,
+      "wiki": "Saluki",
+      "views": 39053,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Red_Smooth_Saluki.jpg/1280px-Red_Smooth_Saluki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.23,
+      "credit": "r. (CC BY-SA 3.0)"
+    },
+    {
+      "id": "bichon-frise",
+      "answer": "Bichon Frisé",
+      "tier": 1,
+      "wiki": "Bichon Frisé",
+      "views": 38552,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bichon_Fris%C3%A9_-_studdogbichon.jpg/1280px-Bichon_Fris%C3%A9_-_studdogbichon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.386,
+      "credit": "Heike Andres (CC BY-SA 3.0 de)"
+    },
+    {
+      "id": "dogo-argentino",
+      "answer": "Dogo Argentino",
+      "tier": 1,
+      "wiki": "Dogo Argentino",
+      "views": 37854,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Argentine_Dogo_%28535032632%29_%28cropped%29.jpg/1280px-Argentine_Dogo_%28535032632%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Ricardo Martins from Gent, Belgium (CC BY 2.0)"
+    },
+    {
+      "id": "basenji",
+      "answer": "Basenji",
+      "tier": 1,
+      "wiki": "Basenji",
+      "views": 37658,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Basenji_Profile_%28loosercrop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.09,
+      "credit": "fugzu (CC BY 2.0)"
+    },
+    {
+      "id": "pekingese",
+      "answer": "Pekingese",
+      "tier": 1,
+      "wiki": "Pekingese",
+      "views": 37563,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/1AKC_Pekingese_Dog_Show_2011.jpg/1280px-1AKC_Pekingese_Dog_Show_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.463,
+      "credit": "SheltieBoy (CC BY 2.0)"
+    },
+    {
+      "id": "black-mouth-cur",
+      "answer": "Black Mouth Cur",
+      "tier": 1,
+      "wiki": "Black Mouth Cur",
+      "views": 37080,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Black_mouth_cur-10_%28cropped%29.jpg/1280px-Black_mouth_cur-10_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.335,
+      "credit": "Greg Hume (CC BY-SA 4.0)"
+    },
+    {
+      "id": "leonberger",
+      "answer": "Leonberger",
+      "tier": 1,
+      "wiki": "Leonberger",
+      "views": 36501,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Leonberger_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333,
+      "credit": "Kurre92 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "dalmatian",
+      "answer": "Dalmatian",
+      "tier": 1,
+      "wiki": "Dalmatian dog",
+      "views": 36156,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Sun_Dog_Dalmatian.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Bradlien (CC BY-SA 4.0)"
+    },
+    {
+      "id": "yorkshire-terrier",
+      "answer": "Yorkshire Terrier",
+      "tier": 1,
+      "wiki": "Yorkshire Terrier",
+      "views": 35900,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/%282_version%29_Grupp_3%2C_YORKSHIRETERRIER%2C_NO_UCH_SE_UCH_Oxzar_Amazing_Bel%E2%80%99s_Toffy_%2824310212305%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.805,
+      "credit": "Svenska Mässan from Sweden (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bloodhound",
+      "answer": "Bloodhound",
+      "tier": 1,
+      "wiki": "Bloodhound",
+      "views": 35255,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bloodhound_Erland22.jpg/1280px-Bloodhound_Erland22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.413,
+      "credit": "User:Erland22 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "weimaraner",
+      "answer": "Weimaraner",
+      "tier": 1,
+      "wiki": "Weimaraner",
+      "views": 35042,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Weimaraner_Freika-2.jpg/1280px-Weimaraner_Freika-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.826,
+      "credit": "Rufus46 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "catahoula-leopard-dog",
+      "answer": "Catahoula Leopard Dog",
+      "tier": 1,
+      "wiki": "Catahoula Leopard Dog",
+      "views": 34781,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/02._Coahoma_Arkansas_Logan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.319,
+      "credit": "Nagygabornet (CC BY-SA 4.0)"
+    },
+    {
+      "id": "caucasian-shepherd-dog",
+      "answer": "Caucasian Shepherd Dog",
+      "tier": 1,
+      "wiki": "Caucasian Shepherd Dog",
+      "views": 34728,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Owczarek_kaukaski_65556.jpg/1280px-Owczarek_kaukaski_65556.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.199,
+      "credit": "Pleple2000 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "tibetan-mastiff",
+      "answer": "Tibetan Mastiff",
+      "tier": 1,
+      "wiki": "Tibetan Mastiff",
+      "views": 34521,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/BIR_Grupp_2-_TIBETANSK_MASTIFF%2C_Legenda_Tibeta_Temudzhin_%2823938629470%29.jpg/1280px-BIR_Grupp_2-_TIBETANSK_MASTIFF%2C_Legenda_Tibeta_Temudzhin_%2823938629470%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Svenska Mässan from Sweden (CC BY 2.0)"
+    },
+    {
+      "id": "english-mastiff",
+      "answer": "English Mastiff",
+      "tier": 2,
+      "wiki": "English Mastiff",
+      "views": 34377,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Westgort_Anticipation_17_months.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.456,
+      "credit": "Radovan Rohovsky (CC BY-SA 3.0)"
+    },
+    {
+      "id": "lagotto-romagnolo",
+      "answer": "Lagotto Romagnolo",
+      "tier": 2,
+      "wiki": "Lagotto Romagnolo",
+      "views": 34288,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Bellalagotto4.jpg/1280px-Bellalagotto4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.3,
+      "credit": "Entheta (CC BY-SA 3.0)"
+    },
+    {
+      "id": "afghan-hound",
+      "answer": "Afghan Hound",
+      "tier": 2,
+      "wiki": "Afghan Hound",
+      "views": 34239,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Afghan_dog_-_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.134,
+      "credit": "Weaveravel (CC BY-SA 4.0)"
+    },
+    {
+      "id": "boston-terrier",
+      "answer": "Boston Terrier",
+      "tier": 2,
+      "wiki": "Boston Terrier",
+      "views": 33750,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Boston-terrier-carlos-de.JPG/1280px-Boston-terrier-carlos-de.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Andreas Schlaugat (CC BY 3.0)"
+    },
+    {
+      "id": "whippet",
+      "answer": "Whippet",
+      "tier": 2,
+      "wiki": "Whippet",
+      "views": 33590,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Whippet_2018_6.jpg/1280px-Whippet_2018_6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.249,
+      "credit": "Canarian (CC BY-SA 4.0)"
+    },
+    {
+      "id": "american-staffordshire-terrier",
+      "answer": "American Staffordshire Terrier",
+      "tier": 2,
+      "wiki": "American Staffordshire Terrier",
+      "views": 33454,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/AMERICAN_STAFFORDSHIRE_TERRIER%2C_Zican%E2%80%99s_Bz_Ez_Dragon_%2824208348891%29.2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.946,
+      "credit": "Svenska Mässan from Sweden (CC BY-SA 4.0)"
+    },
+    {
+      "id": "presa-canario",
+      "answer": "Presa Canario",
+      "tier": 2,
+      "wiki": "Presa Canario",
+      "views": 33453,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Canarianpresa%2C_fawn_bitch.jpg/1280px-Canarianpresa%2C_fawn_bitch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.703,
+      "credit": "Canarian (CC BY 4.0)"
+    },
+    {
+      "id": "lhasa-apso",
+      "answer": "Lhasa Apso",
+      "tier": 2,
+      "wiki": "Lhasa Apso",
+      "views": 32902,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Aishia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.449,
+      "credit": "Elminjas at Dutch Wikipedia (CC BY-SA 3.0)"
+    },
+    {
+      "id": "maltese",
+      "answer": "Maltese",
+      "tier": 2,
+      "wiki": "Maltese dog",
+      "views": 32607,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Maltese_600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1,
+      "credit": "Sannse (CC BY-SA 3.0)"
+    },
+    {
+      "id": "australian-kelpie",
+      "answer": "Australian Kelpie",
+      "tier": 2,
+      "wiki": "Australian Kelpie",
+      "views": 32012,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hilu_the_Australian_Kelpie_dog.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.387
+    },
+    {
+      "id": "miniature-schnauzer",
+      "answer": "Miniature Schnauzer",
+      "tier": 2,
+      "wiki": "Miniature Schnauzer",
+      "views": 30858,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Miniature_Schnauzer_salt_%26_pepper_%28cropped%29.jpg/1280px-Miniature_Schnauzer_salt_%26_pepper_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.332,
+      "credit": "Canarian (CC BY-SA 3.0)"
+    },
+    {
+      "id": "german-shorthaired-pointer",
+      "answer": "German Shorthaired Pointer",
+      "tier": 2,
+      "wiki": "German Shorthaired Pointer",
+      "views": 28110,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Duitse_staande_korthaar_10-10-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.506,
+      "credit": "Bonnie van den Born, http://www.bonfoto.nl (CC BY-SA 3.0)"
+    },
+    {
+      "id": "nova-scotia-duck-tolling-retriever",
+      "answer": "Nova Scotia Duck Tolling Retriever",
+      "tier": 2,
+      "wiki": "Nova Scotia Duck Tolling Retriever",
+      "views": 27381,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Duck_Toller.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.252
+    },
+    {
+      "id": "english-springer-spaniel",
+      "answer": "English Springer Spaniel",
+      "tier": 2,
+      "wiki": "English Springer Spaniel",
+      "views": 26543,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Springer_Spaniel_Wide_Shot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333
+    },
+    {
+      "id": "cairn-terrier",
+      "answer": "Cairn Terrier",
+      "tier": 2,
+      "wiki": "Cairn Terrier",
+      "views": 26023,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Cairn-Terrier-Garten1.jpg/1280px-Cairn-Terrier-Garten1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Ronald Müller-Hagen (Ketterechts) (CC BY-SA 3.0)"
+    },
+    {
+      "id": "boxer",
+      "answer": "Boxer",
+      "tier": 2,
+      "wiki": "Boxer (dog breed)",
+      "views": 25782,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Male_fawn_Boxer_undocked.jpg/1280px-Male_fawn_Boxer_undocked.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.357,
+      "credit": "Mood210 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "west-highland-white-terrier",
+      "answer": "West Highland White Terrier",
+      "tier": 2,
+      "wiki": "West Highland White Terrier",
+      "views": 25093,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/West_Highland_White_Terrier_Krakow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.193,
+      "credit": "Christopher Walker from Krakow, Poland (CC BY 2.0)"
+    },
+    {
+      "id": "rat-terrier",
+      "answer": "Rat Terrier",
+      "tier": 2,
+      "wiki": "Rat Terrier",
+      "views": 24945,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Amberina_the_Rat_Terrier.jpg/1280px-Amberina_the_Rat_Terrier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.25,
+      "credit": "Jadenschaul (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bedlington-terrier",
+      "answer": "Bedlington Terrier",
+      "tier": 2,
+      "wiki": "Bedlington Terrier",
+      "views": 24263,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Boutchie_apres_championnat_004.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333,
+      "credit": "David Owsiany (CC BY-SA 4.0)"
+    },
+    {
+      "id": "irish-setter",
+      "answer": "Irish Setter",
+      "tier": 2,
+      "wiki": "Irish Setter",
+      "views": 24044,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Can_Setter_dog_GFDL.jpg/1280px-Can_Setter_dog_GFDL.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedi (CC BY-SA 3.0)"
+    },
+    {
+      "id": "italian-greyhound",
+      "answer": "Italian Greyhound",
+      "tier": 2,
+      "wiki": "Italian Greyhound",
+      "views": 23819,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Italian_Greyhound_standing_gray_%28cropped%29.jpg/1280px-Italian_Greyhound_standing_gray_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.751,
+      "credit": "christina (CC BY 2.0)"
+    },
+    {
+      "id": "scottish-terrier",
+      "answer": "Scottish Terrier",
+      "tier": 2,
+      "wiki": "Scottish Terrier",
+      "views": 23795,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Scottish_Terrier_Photo_of_Face.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.8,
+      "credit": "Elise Carroll (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bullmastiff",
+      "answer": "Bullmastiff",
+      "tier": 2,
+      "wiki": "Bullmastiff",
+      "views": 23654,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Bullmastiff_edited.JPG/1280px-Bullmastiff_edited.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.148,
+      "credit": "Fausto Moreno (CC BY-SA 3.0)"
+    },
+    {
+      "id": "english-cocker-spaniel",
+      "answer": "English Cocker Spaniel",
+      "tier": 2,
+      "wiki": "English Cocker Spaniel",
+      "views": 23078,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/%22Bill%22_-_Cocker_spaniel_anglais_2.JPG/1280px-%22Bill%22_-_Cocker_spaniel_anglais_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Jean-Pol GRANDMONT (CC BY 4.0)"
+    },
+    {
+      "id": "coton-de-tulear",
+      "answer": "Coton de Tulear",
+      "tier": 2,
+      "wiki": "Coton de Tulear",
+      "views": 22898,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Coton_de_Tular_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.385,
+      "credit": "Uschi Goess (eingestellt von Caronna) (CC BY-SA 3.0)"
+    },
+    {
+      "id": "dutch-shepherd",
+      "answer": "Dutch Shepherd",
+      "tier": 2,
+      "wiki": "Dutch Shepherd",
+      "views": 22679,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Luna-orig-modified.Feb_2019.DSC_4339-SharpenAI-Softness.jpg/1280px-Luna-orig-modified.Feb_2019.DSC_4339-SharpenAI-Softness.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.143,
+      "credit": "CaroleField (CC BY-SA 4.0)"
+    },
+    {
+      "id": "rough-collie",
+      "answer": "Rough Collie",
+      "tier": 2,
+      "wiki": "Rough Collie",
+      "views": 22624,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Rough-Collie-japan08_%28cropped%29.jpg/1280px-Rough-Collie-japan08_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Yasu w (CC BY-SA 4.0)"
+    },
+    {
+      "id": "beauceron",
+      "answer": "Beauceron",
+      "tier": 2,
+      "wiki": "Beauceron",
+      "views": 21895,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/BeauceronStand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.288,
+      "credit": "Stefan Schmitz (CC BY-SA 3.0 de)"
+    },
+    {
+      "id": "schipperke",
+      "answer": "Schipperke",
+      "tier": 2,
+      "wiki": "Schipperke",
+      "views": 21635,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Schipperke0001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.338
+    },
+    {
+      "id": "king-charles-spaniel",
+      "answer": "King Charles Spaniel",
+      "tier": 2,
+      "wiki": "King Charles Spaniel",
+      "views": 21465,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/King_Charles_Spaniel_200.jpg/1280px-King_Charles_Spaniel_200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.802,
+      "credit": "Pleple2000 10:18, 5 April 2006 (UTC) (CC BY-SA 3.0)"
+    },
+    {
+      "id": "miniature-pinscher",
+      "answer": "Miniature Pinscher",
+      "tier": 2,
+      "wiki": "Miniature Pinscher",
+      "views": 20741,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Miniature_pinscher.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.504,
+      "credit": "Sebastian Wallin. Sebastian Wallin. Sebwal (CC BY 3.0)"
+    },
+    {
+      "id": "portuguese-water-dog",
+      "answer": "Portuguese Water Dog",
+      "tier": 2,
+      "wiki": "Portuguese Water Dog",
+      "views": 20660,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/C%C3%A3o_de_agua_Portugu%C3%AAs_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.171,
+      "credit": "Silke Hollje-Schumacher (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pembroke-welsh-corgi",
+      "answer": "Pembroke Welsh Corgi",
+      "tier": 2,
+      "wiki": "Pembroke Welsh Corgi",
+      "views": 20582,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Welsh_Pembroke_Corgi.jpg/1280px-Welsh_Pembroke_Corgi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.335,
+      "credit": "Dog breed facts (CC BY-SA 4.0)"
+    },
+    {
+      "id": "shetland-sheepdog",
+      "answer": "Shetland Sheepdog",
+      "tier": 2,
+      "wiki": "Shetland Sheepdog",
+      "views": 20544,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Shetland_Sheepdog_sable.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333,
+      "credit": "Flickr user nickobec (Nick Cowie) (CC BY-SA 2.0)"
+    },
+    {
+      "id": "american-bulldog",
+      "answer": "American Bulldog",
+      "tier": 2,
+      "wiki": "American Bulldog",
+      "views": 20348,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/American_Bulldog_600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1,
+      "credit": "Photo by sannse (CC BY-SA 3.0)"
+    },
+    {
+      "id": "giant-schnauzer",
+      "answer": "Giant Schnauzer",
+      "tier": 2,
+      "wiki": "Giant Schnauzer",
+      "views": 20292,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Nev_Lemar_Barbara1.jpg/1280px-Nev_Lemar_Barbara1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.227,
+      "credit": "Petrucha (CC BY-SA 3.0)"
+    },
+    {
+      "id": "keeshond",
+      "answer": "Keeshond",
+      "tier": 2,
+      "wiki": "Keeshond",
+      "views": 20111,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Keeshond_Majic_standing_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.091,
+      "credit": "dancing with wolves (CC BY 2.0)"
+    },
+    {
+      "id": "dogue-de-bordeaux",
+      "answer": "Dogue de Bordeaux",
+      "tier": 2,
+      "wiki": "Dogue de Bordeaux",
+      "views": 19237,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/French_Mastiff_female_4.jpg/1280px-French_Mastiff_female_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.294,
+      "credit": "Canarian (CC BY-SA 4.0)"
+    },
+    {
+      "id": "central-asian-shepherd-dog",
+      "answer": "Central Asian Shepherd Dog",
+      "tier": 2,
+      "wiki": "Central Asian Shepherd Dog",
+      "views": 19133,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/2.CAO_in_Hungary.jpg/1280px-2.CAO_in_Hungary.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.263,
+      "credit": "Halalosirambankiskecskek (CC BY-SA 4.0)"
+    },
+    {
+      "id": "maremma-sheepdog",
+      "answer": "Maremma Sheepdog",
+      "tier": 2,
+      "wiki": "Maremmano-Abruzzese Sheepdog",
+      "views": 19051,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Cane_Pastore_Abruzzese_Abruzzo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.247,
+      "credit": "The original uploader was MGerety at English Wikipedia. (CC BY-SA 3.0)"
+    },
+    {
+      "id": "neapolitan-mastiff",
+      "answer": "Neapolitan Mastiff",
+      "tier": 2,
+      "wiki": "Neapolitan Mastiff",
+      "views": 18399,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/5_Year_old_male_in_Napoli_Stance_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.571,
+      "credit": "Philip Thompson (CC BY-SA 3.0)"
+    },
+    {
+      "id": "border-terrier",
+      "answer": "Border Terrier",
+      "tier": 2,
+      "wiki": "Border Terrier",
+      "views": 17801,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Border_Terrier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.232,
+      "credit": "Unknown author (GPL)"
+    },
+    {
+      "id": "old-english-sheepdog",
+      "answer": "Old English Sheepdog",
+      "tier": 2,
+      "wiki": "Old English Sheepdog",
+      "views": 16940,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Old_English_Sheepdog_%28side%29.jpg/1280px-Old_English_Sheepdog_%28side%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.361,
+      "credit": "AKS.9955 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "boykin-spaniel",
+      "answer": "Boykin Spaniel",
+      "tier": 2,
+      "wiki": "Boykin Spaniel",
+      "views": 16445,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Boykin_Spaniel_April_Jet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.499,
+      "credit": "jetsonphoto (CC BY-SA 2.0)"
+    },
+    {
+      "id": "scottish-deerhound",
+      "answer": "Scottish Deerhound",
+      "tier": 2,
+      "wiki": "Scottish Deerhound",
+      "views": 16359,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Karrie.JPG/1280px-Karrie.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.504,
+      "credit": "Sisteskrik (CC BY-SA 3.0)"
+    },
+    {
+      "id": "czechoslovakian-wolfdog",
+      "answer": "Czechoslovakian Wolfdog",
+      "tier": 2,
+      "wiki": "Czechoslovakian Wolfdog",
+      "views": 16277,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Czechoslovakian-wolfdog-profile_big.jpg/1280px-Czechoslovakian-wolfdog-profile_big.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.115,
+      "credit": "Pandora666 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "plott-hound",
+      "answer": "Plott Hound",
+      "tier": 2,
+      "wiki": "Plott Hound",
+      "views": 16094,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Plotthund_Kynnagardens_Ziggy_Lundamo.JPG/1280px-Plotthund_Kynnagardens_Ziggy_Lundamo.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Plotthund (CC BY-SA 3.0)"
+    },
+    {
+      "id": "flat-coated-retriever",
+      "answer": "Flat-coated Retriever",
+      "tier": 2,
+      "wiki": "Flat-coated Retriever",
+      "views": 15006,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Flat_Coated_Retriever_-_black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.335,
+      "credit": "Gunnandreassen (CC BY-SA 3.0)"
+    },
+    {
+      "id": "chinese-crested-dog",
+      "answer": "Chinese Crested Dog",
+      "tier": 2,
+      "wiki": "Chinese Crested Dog",
+      "views": 14741,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/IndyStands.jpg/1280px-IndyStands.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.504,
+      "credit": "Tommy Gildseth (CC BY 3.0)"
+    },
+    {
+      "id": "bluetick-coonhound",
+      "answer": "Bluetick Coonhound",
+      "tier": 2,
+      "wiki": "Bluetick Coonhound",
+      "views": 14727,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/BluetickCoonhound.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.22
+    },
+    {
+      "id": "pointer",
+      "answer": "Pointer",
+      "tier": 2,
+      "wiki": "Pointer (dog breed)",
+      "views": 14554,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/English_Pointer_orange-white.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.292,
+      "credit": "Canarian (CC BY-SA 3.0)"
+    },
+    {
+      "id": "soft-coated-wheaten-terrier",
+      "answer": "Soft-coated Wheaten Terrier",
+      "tier": 2,
+      "wiki": "Soft-coated Wheaten Terrier",
+      "views": 14203,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Soft-Coated_Wheaten_Terrier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.217,
+      "credit": "Terrierkännaren (CC BY-SA 3.0)"
+    },
+    {
+      "id": "american-eskimo-dog",
+      "answer": "American Eskimo Dog",
+      "tier": 2,
+      "wiki": "American Eskimo Dog",
+      "views": 13814,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/American_Eskimo_Dog_1.jpg/1280px-American_Eskimo_Dog_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.178,
+      "credit": "Christmas w/a K (CC BY-SA 2.0)"
+    },
+    {
+      "id": "german-pinscher",
+      "answer": "German Pinscher",
+      "tier": 2,
+      "wiki": "German Pinscher",
+      "views": 13673,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bvdb-duitse_pincher.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.663,
+      "credit": "Bonnie van den Born, http://www.bonfoto.nl (CC BY-SA 3.0)"
+    },
+    {
+      "id": "bracco-italiano",
+      "answer": "Bracco Italiano",
+      "tier": 2,
+      "wiki": "Bracco Italiano",
+      "views": 13592,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Bracco_Italiano_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.351,
+      "credit": "Mohawk28 at German Wikipedia (CC BY-SA 3.0)"
+    },
+    {
+      "id": "tibetan-terrier",
+      "answer": "Tibetan Terrier",
+      "tier": 2,
+      "wiki": "Tibetan Terrier",
+      "views": 13241,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Tibet_Terrier_Bennie_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.923
+    },
+    {
+      "id": "komondor",
+      "answer": "Komondor",
+      "tier": 2,
+      "wiki": "Komondor",
+      "views": 13013,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Komondor_delvin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.942,
+      "credit": "Nikki68 at Russian Wikipedia (CC BY 2.5)"
+    },
+    {
+      "id": "black-and-tan-coonhound",
+      "answer": "Black and Tan Coonhound",
+      "tier": 2,
+      "wiki": "Black and Tan Coonhound",
+      "views": 12907,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Black_and_Tan_Coonhound.jpg/1280px-Black_and_Tan_Coonhound.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.099,
+      "credit": "Steffen Heinz (Caronna) (CC BY-SA 2.5)"
+    },
+    {
+      "id": "affenpinscher",
+      "answer": "Affenpinscher",
+      "tier": 2,
+      "wiki": "Affenpinscher",
+      "views": 12778,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Affenpinscher.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.297,
+      "credit": "Unknown author (GPL)"
+    },
+    {
+      "id": "biewer-terrier",
+      "answer": "Biewer Terrier",
+      "tier": 2,
+      "wiki": "Biewer Terrier",
+      "views": 12549,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/BiewerH%C3%BCndin.jpg/1280px-BiewerH%C3%BCndin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.506,
+      "credit": "Detlef Breiting (CC BY-SA 3.0)"
+    },
+    {
+      "id": "puli",
+      "answer": "Puli",
+      "tier": 3,
+      "wiki": "Puli dog",
+      "views": 12540,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/PuliBlack_wb.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.276,
+      "credit": "Original uploader was Elf at en.wikipedia (CC BY-SA 3.0)"
+    },
+    {
+      "id": "jindo",
+      "answer": "Jindo",
+      "tier": 3,
+      "wiki": "Korean Jindo",
+      "views": 12461,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/ARIRANG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Herocosmos (CC BY-SA 4.0)"
+    },
+    {
+      "id": "brittany",
+      "answer": "Brittany",
+      "tier": 3,
+      "wiki": "Brittany Spaniel",
+      "views": 12149,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Zuri_txakurra_1_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.334,
+      "credit": "Olatz / souligne (CC BY-SA 4.0)"
+    },
+    {
+      "id": "wire-fox-terrier",
+      "answer": "Wire Fox Terrier",
+      "tier": 3,
+      "wiki": "Wire Fox Terrier",
+      "views": 12070,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Elias1%C4%8Derven2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.194
+    },
+    {
+      "id": "english-setter",
+      "answer": "English Setter",
+      "tier": 3,
+      "wiki": "English Setter",
+      "views": 12012,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/EnglishSetter9_fx_wb.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333,
+      "credit": "Elf at English Wikipedia (CC BY-SA 3.0)"
+    },
+    {
+      "id": "clumber-spaniel",
+      "answer": "Clumber Spaniel",
+      "tier": 3,
+      "wiki": "Clumber Spaniel",
+      "views": 11970,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Clumber_spaniel_rybnik_kamien_pppl.jpg/1280px-Clumber_spaniel_rybnik_kamien_pppl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.101,
+      "credit": "Pleple2000 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "japanese-spitz",
+      "answer": "Japanese Spitz",
+      "tier": 3,
+      "wiki": "Japanese Spitz",
+      "views": 11963,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/BIR_Grupp_5-_JAPANSK_SPETS%2C_Chezzay%E2%80%99s_Nice_N%E2%80%99Easy_%2823938629860%29.jpg/1280px-BIR_Grupp_5-_JAPANSK_SPETS%2C_Chezzay%E2%80%99s_Nice_N%E2%80%99Easy_%2823938629860%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Svenska Mässan from Sweden (CC BY 2.0)"
+    },
+    {
+      "id": "norwegian-elkhound",
+      "answer": "Norwegian Elkhound",
+      "tier": 3,
+      "wiki": "Norwegian Elkhound",
+      "views": 11952,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Elkhound2020_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.699,
+      "credit": "HawkNightingale175 (CC BY 4.0)"
+    },
+    {
+      "id": "american-cocker-spaniel",
+      "answer": "American Cocker Spaniel",
+      "tier": 3,
+      "wiki": "American Cocker Spaniel",
+      "views": 11883,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/PointbreakHoneyimHome.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.366,
+      "credit": "Kulala (CC BY-SA 4.0)"
+    },
+    {
+      "id": "chesapeake-bay-retriever",
+      "answer": "Chesapeake Bay Retriever",
+      "tier": 3,
+      "wiki": "Chesapeake Bay Retriever",
+      "views": 11813,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/CH_Chesapeake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.223
+    },
+    {
+      "id": "bouvier-des-flandres",
+      "answer": "Bouvier des Flandres",
+      "tier": 3,
+      "wiki": "Bouvier des Flandres",
+      "views": 11453,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Bouvier.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333,
+      "credit": "Basco at Dutch Wikipedia (Original text: annekedirven@tiscal (CC BY-SA 3.0)"
+    },
+    {
+      "id": "dandie-dinmont-terrier",
+      "answer": "Dandie Dinmont Terrier",
+      "tier": 3,
+      "wiki": "Dandie Dinmont Terrier",
+      "views": 11300,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Dandie_Dinmont_Terrier_600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.405,
+      "credit": "en:User:Sannse (CC BY-SA 3.0)"
+    },
+    {
+      "id": "redbone-coonhound",
+      "answer": "Redbone Coonhound",
+      "tier": 3,
+      "wiki": "Redbone Coonhound",
+      "views": 11184,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Redbone-coonhound-detail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.31,
+      "credit": "127177p (CC BY-SA 4.0)"
+    },
+    {
+      "id": "norfolk-terrier",
+      "answer": "Norfolk Terrier",
+      "tier": 3,
+      "wiki": "Norfolk Terrier",
+      "views": 11034,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Norfolk_terrier_CAC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.226,
+      "credit": "Nutak at Dutch Wikipedia (Original text: NTCN, mw.G. Hajnova (CC BY-SA 3.0)"
+    },
+    {
+      "id": "tosa",
+      "answer": "Tosa",
+      "tier": 3,
+      "wiki": "Tosa (dog breed)",
+      "views": 10683,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/BUKADAI_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.241,
+      "credit": "BUKADAI..JPG: Ludivine HOUDAS derivative work: Caronna (talk (CC BY-SA 3.0)"
+    },
+    {
+      "id": "treeing-walker-coonhound",
+      "answer": "Treeing Walker Coonhound",
+      "tier": 3,
+      "wiki": "Treeing Walker Coonhound",
+      "views": 10515,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Treeing-walker-coonhound-standing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333
+    },
+    {
+      "id": "finnish-lapphund",
+      "answer": "Finnish Lapphund",
+      "tier": 3,
+      "wiki": "Finnish Lapphund",
+      "views": 10495,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Finnish_Lapphund_Glenchess_Revontuli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.132,
+      "credit": "Apdevries [2] (CC BY-SA 2.5)"
+    },
+    {
+      "id": "black-russian-terrier",
+      "answer": "Black Russian Terrier",
+      "tier": 3,
+      "wiki": "Black Russian Terrier",
+      "views": 10385,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Wystawa_Rybnik_02.10.2011_czarny_terier_rosyjski_2pl.jpg/1280px-Wystawa_Rybnik_02.10.2011_czarny_terier_rosyjski_2pl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.41,
+      "credit": "Pleple2000 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "kooikerhondje",
+      "answer": "Kooikerhondje",
+      "tier": 3,
+      "wiki": "Kooikerhondje",
+      "views": 10373,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Kooiker03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.263,
+      "credit": "Unknown author (CC BY 2.5)"
+    },
+    {
+      "id": "akbash",
+      "answer": "Akbash",
+      "tier": 3,
+      "wiki": "Akbash",
+      "views": 10263,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Akba%C5%9F_cinsi_k%C3%B6pek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.778,
+      "credit": "Ramazanondersen (CC BY-SA 4.0)"
+    },
+    {
+      "id": "white-swiss-shepherd-dog",
+      "answer": "White Swiss Shepherd Dog",
+      "tier": 3,
+      "wiki": "White Swiss Shepherd Dog",
+      "views": 10129,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/White_Swiss_Shepherd_Dog_Djinn_%28cropped%29.JPG/1280px-White_Swiss_Shepherd_Dog_Djinn_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333
+    },
+    {
+      "id": "greenland-dog",
+      "answer": "Greenland Dog",
+      "tier": 3,
+      "wiki": "Greenland Dog",
+      "views": 10060,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Greenland_dog_upernavik_2007-06-02_sample.jpg/1280px-Greenland_dog_upernavik_2007-06-02_sample.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Slaunger, edited by Thegreenj (CC BY-SA 3.0)"
+    },
+    {
+      "id": "blue-lacy",
+      "answer": "Blue Lacy",
+      "tier": 3,
+      "wiki": "Blue Lacy",
+      "views": 10009,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BlueLacyInBluebonnets.jpg/1280px-BlueLacyInBluebonnets.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "CJP125 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "german-wirehaired-pointer",
+      "answer": "German Wirehaired Pointer",
+      "tier": 3,
+      "wiki": "German Wirehaired Pointer",
+      "views": 9741,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dan_vom_hardenberg_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.334,
+      "credit": "JainaKo (CC BY-SA 3.0)"
+    },
+    {
+      "id": "karelian-bear-dog",
+      "answer": "Karelian Bear Dog",
+      "tier": 3,
+      "wiki": "Karelian Bear Dog",
+      "views": 9723,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Karelski_pies_na_nied%C5%BAwiedzie_sylwetka.JPG/1280px-Karelski_pies_na_nied%C5%BAwiedzie_sylwetka.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Fraczek.marcin (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pharaoh-hound",
+      "answer": "Pharaoh Hound",
+      "tier": 3,
+      "wiki": "Pharaoh Hound",
+      "views": 9634,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pies_faraona_e34.jpg/1280px-Pies_faraona_e34.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1,
+      "credit": "Pleple2000 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "american-foxhound",
+      "answer": "American Foxhound",
+      "tier": 3,
+      "wiki": "American Foxhound",
+      "views": 9555,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/AmericanFoxhound2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.172,
+      "credit": "Unknown author (CC BY-SA 3.0)"
+    },
+    {
+      "id": "canaan-dog",
+      "answer": "Canaan Dog",
+      "tier": 3,
+      "wiki": "Canaan Dog",
+      "views": 9218,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/CanaanDogChakede.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.422,
+      "credit": "Canaan Dog, Hodowla Samorodok Hanaana http://www.ruscanaan.r (CC BY-SA 3.0)"
+    },
+    {
+      "id": "fila-brasileiro",
+      "answer": "Fila Brasileiro",
+      "tier": 3,
+      "wiki": "Fila Brasileiro",
+      "views": 9073,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Fila_brasileiro_ppk9.jpg/1280px-Fila_brasileiro_ppk9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.987,
+      "credit": "Pleple2000 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "swedish-vallhund",
+      "answer": "Swedish Vallhund",
+      "tier": 3,
+      "wiki": "Swedish Vallhund",
+      "views": 9064,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/V%C3%A4stg%C3%B6taspets_hane_5_%C3%A5r.jpg/1280px-V%C3%A4stg%C3%B6taspets_hane_5_%C3%A5r.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.506,
+      "credit": "TS Eriksson (CC BY 3.0)"
+    },
+    {
+      "id": "greater-swiss-mountain-dog",
+      "answer": "Greater Swiss Mountain Dog",
+      "tier": 3,
+      "wiki": "Greater Swiss Mountain Dog",
+      "views": 8983,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Greater_Swiss_Mountain_Dog_2018.jpg/1280px-Greater_Swiss_Mountain_Dog_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.389,
+      "credit": "Canarian (CC BY-SA 4.0)"
+    },
+    {
+      "id": "eurasier",
+      "answer": "Eurasier",
+      "tier": 3,
+      "wiki": "Eurasier",
+      "views": 8587,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Eurasier_BailyWtatze.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.259
+    },
+    {
+      "id": "kuvasz",
+      "answer": "Kuvasz",
+      "tier": 3,
+      "wiki": "Kuvasz",
+      "views": 8577,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Kuvasz_named_Kan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.395
+    },
+    {
+      "id": "irish-terrier",
+      "answer": "Irish Terrier",
+      "tier": 3,
+      "wiki": "Irish Terrier",
+      "views": 8555,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/IrishTerrierSydenhamHillWoods.jpg/1280px-IrishTerrierSydenhamHillWoods.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Andrew Clark (CC BY-SA 4.0)"
+    },
+    {
+      "id": "skye-terrier",
+      "answer": "Skye Terrier",
+      "tier": 3,
+      "wiki": "Skye Terrier",
+      "views": 8329,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Skye_terrier_800.jpg/1280px-Skye_terrier_800.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.351,
+      "credit": "Pleple2000 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "norwich-terrier",
+      "answer": "Norwich Terrier",
+      "tier": 3,
+      "wiki": "Norwich Terrier",
+      "views": 8262,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Norwichterrier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.845,
+      "credit": "H. Gisin (CC BY-SA 3.0)"
+    },
+    {
+      "id": "wirehaired-pointing-griffon",
+      "answer": "Wirehaired Pointing Griffon",
+      "tier": 3,
+      "wiki": "Wirehaired Pointing Griffon",
+      "views": 8147,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/GCH_Int_Ch_UCH_Zerubbabel_von_Herrenhausen_CGC_MHA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.731,
+      "credit": "CarolPtak (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lakeland-terrier",
+      "answer": "Lakeland Terrier",
+      "tier": 3,
+      "wiki": "Lakeland Terrier",
+      "views": 8025,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Lakeland_Terrier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.179,
+      "credit": "sannse (CC BY-SA 3.0)"
+    },
+    {
+      "id": "briard",
+      "answer": "Briard",
+      "tier": 3,
+      "wiki": "Briard",
+      "views": 7781,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Briard_fauve.JPG/1280px-Briard_fauve.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Birgit Balzer, Deutschland (uploaded by Caronna 17:00, 10 Fe (CC BY-SA 3.0)"
+    },
+    {
+      "id": "ibizan-hound",
+      "answer": "Ibizan Hound",
+      "tier": 3,
+      "wiki": "Ibizan Hound",
+      "views": 7704,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Podenco_z_ibizy_645.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.124,
+      "credit": "Jan Eduard, corrected by Pleple2000 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "manchester-terrier",
+      "answer": "Manchester Terrier",
+      "tier": 3,
+      "wiki": "Manchester Terrier",
+      "views": 7667,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Mancherster_Terrier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.149,
+      "credit": "Unknown author (GPL)"
+    },
+    {
+      "id": "spinone-italiano",
+      "answer": "Spinone Italiano",
+      "tier": 3,
+      "wiki": "Spinone Italiano",
+      "views": 7621,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/05042363_Spinone_braun.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333,
+      "credit": "Alephalpha (CC BY-SA 3.0)"
+    },
+    {
+      "id": "otterhound",
+      "answer": "Otterhound",
+      "tier": 3,
+      "wiki": "Otterhound",
+      "views": 7328,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Two_otterhounds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.505
+    },
+    {
+      "id": "gordon-setter",
+      "answer": "Gordon Setter",
+      "tier": 3,
+      "wiki": "Gordon Setter",
+      "views": 7293,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Orrvilas_enska_w800px.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.246,
+      "credit": "Unknown author (CC BY-SA 3.0)"
+    },
+    {
+      "id": "norwegian-lundehund",
+      "answer": "Norwegian Lundehund",
+      "tier": 3,
+      "wiki": "Norwegian Lundehund",
+      "views": 7145,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lundehund-2003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.361,
+      "credit": "Karen Elise Dahlmo (CC BY-SA 3.0)"
+    },
+    {
+      "id": "bearded-collie",
+      "answer": "Bearded Collie",
+      "tier": 3,
+      "wiki": "Bearded Collie",
+      "views": 7056,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Bearded_Collie_600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.111,
+      "credit": "Unknown author (CC BY-SA 3.0)"
+    },
+    {
+      "id": "sealyham-terrier",
+      "answer": "Sealyham Terrier",
+      "tier": 3,
+      "wiki": "Sealyham Terrier",
+      "views": 6959,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/SealyhamTerrier01.jpg/1280px-SealyhamTerrier01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333
+    },
+    {
+      "id": "basset-fauve-de-bretagne",
+      "answer": "Basset Fauve de Bretagne",
+      "tier": 3,
+      "wiki": "Basset Fauve de Bretagne",
+      "views": 6903,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Basset_Fauve_de_Bretagne_600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.5,
+      "credit": "Unknown author (CC BY-SA 3.0)"
+    },
+    {
+      "id": "galgo-espanol",
+      "answer": "Galgo Español",
+      "tier": 4,
+      "wiki": "Galgo Español",
+      "views": 6842,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Galgo_espagnol_006_%28lightened%29.jpg/1280px-Galgo_espagnol_006_%28lightened%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.922
+    },
+    {
+      "id": "hovawart",
+      "answer": "Hovawart",
+      "tier": 4,
+      "wiki": "Hovawart",
+      "views": 6712,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Helos_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.335,
+      "credit": "Ursula Schneider / Nürmbrecht (CC BY-SA 3.0)"
+    },
+    {
+      "id": "japanese-chin",
+      "answer": "Japanese Chin",
+      "tier": 4,
+      "wiki": "Japanese Chin",
+      "views": 6536,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Chin_posing.jpg/1280px-Chin_posing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.974,
+      "credit": "Joliot (CC BY-SA 3.0)"
+    },
+    {
+      "id": "welsh-terrier",
+      "answer": "Welsh Terrier",
+      "tier": 4,
+      "wiki": "Welsh Terrier",
+      "views": 6361,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Terier_walijski_suka_2009_pl.jpg/1280px-Terier_walijski_suka_2009_pl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.27,
+      "credit": "Pleple2000 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "welsh-springer-spaniel",
+      "answer": "Welsh Springer Spaniel",
+      "tier": 4,
+      "wiki": "Welsh Springer Spaniel",
+      "views": 6304,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Welsh_Springer_Spaniel_1.jpg/1280px-Welsh_Springer_Spaniel_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.348
+    },
+    {
+      "id": "portuguese-podengo",
+      "answer": "Portuguese Podengo",
+      "tier": 4,
+      "wiki": "Portuguese Podengo",
+      "views": 6247,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Evitarocks_%28cropped%29.jpg/1280px-Evitarocks_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.194,
+      "credit": "APPMGC (CC BY-SA 3.0)"
+    },
+    {
+      "id": "spanish-water-dog",
+      "answer": "Spanish Water Dog",
+      "tier": 4,
+      "wiki": "Spanish Water Dog",
+      "views": 6235,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Perro_agua_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.123
+    },
+    {
+      "id": "field-spaniel",
+      "answer": "Field Spaniel",
+      "tier": 4,
+      "wiki": "Field Spaniel",
+      "views": 6188,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Field_spaniel_581.jpg/1280px-Field_spaniel_581.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.965,
+      "credit": "Pleple2000 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "finnish-spitz",
+      "answer": "Finnish Spitz",
+      "tier": 4,
+      "wiki": "Finnish Spitz",
+      "views": 6157,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Finnish_Spitz_600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1,
+      "credit": "Unknown author (CC BY-SA 3.0)"
+    },
+    {
+      "id": "australian-silky-terrier",
+      "answer": "Australian Silky Terrier",
+      "tier": 4,
+      "wiki": "Australian Silky Terrier",
+      "views": 6132,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Australian_Silky_Terrier_Alana_Of_Silky%27s_Dream.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.129,
+      "credit": "Ofsilkysdream (CC BY-SA 3.0)"
+    },
+    {
+      "id": "irish-water-spaniel",
+      "answer": "Irish Water Spaniel",
+      "tier": 4,
+      "wiki": "Irish Water Spaniel",
+      "views": 6099,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ierse_Water_Spaniel.jpg/1280px-Ierse_Water_Spaniel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Roete002 (CC BY 4.0)"
+    },
+    {
+      "id": "azawakh",
+      "answer": "Azawakh",
+      "tier": 4,
+      "wiki": "Azawakh",
+      "views": 6080,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Bistrita_2015_%2822%29.jpg/1280px-Bistrita_2015_%2822%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1,
+      "credit": "Cristian.vantu (CC BY-SA 4.0)"
+    },
+    {
+      "id": "glen-of-imaal-terrier",
+      "answer": "Glen of Imaal Terrier",
+      "tier": 4,
+      "wiki": "Glen of Imaal Terrier",
+      "views": 6033,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Blue_Brindle_Adult_Glen_of_Imaal_Terrier.jpg/1280px-Blue_Brindle_Adult_Glen_of_Imaal_Terrier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Irish-Terrier-2023 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "russian-toy",
+      "answer": "Russian Toy",
+      "tier": 4,
+      "wiki": "Russian Toy",
+      "views": 5918,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/RusskiyToyWelpe9Mon.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.025
+    },
+    {
+      "id": "sloughi",
+      "answer": "Sloughi",
+      "tier": 4,
+      "wiki": "Sloughi",
+      "views": 5813,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sloughi_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.799,
+      "credit": "Denhulde (CC BY-SA 3.0)"
+    },
+    {
+      "id": "berger-picard",
+      "answer": "Berger Picard",
+      "tier": 4,
+      "wiki": "Berger Picard",
+      "views": 5789,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Picard_Delice_Stacked.jpg/1280px-Picard_Delice_Stacked.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.395,
+      "credit": "Cufleadh (CC BY-SA 3.0)"
+    },
+    {
+      "id": "english-foxhound",
+      "answer": "English Foxhound",
+      "tier": 4,
+      "wiki": "English Foxhound",
+      "views": 5686,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/English_Foxhound_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.501,
+      "credit": "Flickr user Thowra_uk (CC BY 2.0)"
+    },
+    {
+      "id": "bavarian-mountain-hound",
+      "answer": "Bavarian Mountain Hound",
+      "tier": 4,
+      "wiki": "Bavarian Mountain Hound",
+      "views": 5656,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Zoran_Spod_Ruskiej_Granicy_the_Bavarian_Mountain_Hound.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.547,
+      "credit": "Ralf Lotys (Sicherlich) (CC BY 3.0)"
+    },
+    {
+      "id": "hokkaido",
+      "answer": "Hokkaido",
+      "tier": 4,
+      "wiki": "Hokkaido (dog breed)",
+      "views": 5488,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Hokkaidou_inu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.037,
+      "credit": "しでん at Japanese Wikipedia (CC BY-SA 3.0)"
+    },
+    {
+      "id": "kerry-blue-terrier",
+      "answer": "Kerry Blue Terrier",
+      "tier": 4,
+      "wiki": "Kerry Blue Terrier",
+      "views": 5401,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kerry_Blue_Terrier.jpg/1280px-Kerry_Blue_Terrier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.027,
+      "credit": "Peter Kumpert, Germany (CC BY-SA 3.0 de)"
+    },
+    {
+      "id": "kai-ken",
+      "answer": "Kai Ken",
+      "tier": 4,
+      "wiki": "Kai Ken",
+      "views": 5371,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Kai-front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.896,
+      "credit": "Kei87c1 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tibetan-spaniel",
+      "answer": "Tibetan Spaniel",
+      "tier": 4,
+      "wiki": "Tibetan spaniel",
+      "views": 5245,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Tibetansk_spaniel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.478,
+      "credit": "No machine-readable author provided. Wolfman1 assumed (based (CC BY-SA 3.0)"
+    },
+    {
+      "id": "thai-ridgeback",
+      "answer": "Thai Ridgeback",
+      "tier": 4,
+      "wiki": "Thai Ridgeback",
+      "views": 4875,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Thai-Ridgeback.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.452,
+      "credit": "HiSa Hiller, Schweiz (CC BY-SA 3.0)"
+    },
+    {
+      "id": "appenzeller-sennenhund",
+      "answer": "Appenzeller Sennenhund",
+      "tier": 4,
+      "wiki": "Appenzeller Sennenhund",
+      "views": 4741,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Eisa_Kessy_v_Br%C3%BCnggberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.712,
+      "credit": "Appenzeller Blaess (CC BY-SA 3.0)"
+    },
+    {
+      "id": "entlebucher-mountain-dog",
+      "answer": "Entlebucher Mountain Dog",
+      "tier": 4,
+      "wiki": "Entlebucher Mountain Dog",
+      "views": 4680,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Elio_v_Schaerlig_im_Juni_2007_klein.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.135,
+      "credit": "Serge Renggli (CC BY-SA 2.0 de)"
+    },
+    {
+      "id": "icelandic-sheepdog",
+      "answer": "Icelandic Sheepdog",
+      "tier": 4,
+      "wiki": "Icelandic Sheepdog",
+      "views": 4670,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Icelandic_Sheepdog_Alisa_von_Lehenberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1,
+      "credit": "Veronica Druk (CC BY-SA 3.0)"
+    },
+    {
+      "id": "cirneco-dell-etna",
+      "answer": "Cirneco dell'Etna",
+      "tier": 4,
+      "wiki": "Cirneco dell'Etna",
+      "views": 4638,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Cirneco_dell_Etna_611.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.052,
+      "credit": "de:Benutzer:Jan Eduard, contrast Pleple2000 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "volpino-italiano",
+      "answer": "Volpino Italiano",
+      "tier": 4,
+      "wiki": "Volpino Italiano",
+      "views": 4502,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Szpic_miniaturowy_Volpino_MWPR_Katowice_2008_%28cropped%29.JPG/1280px-Szpic_miniaturowy_Volpino_MWPR_Katowice_2008_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Lilly M real name: Małgorzata Miłaszewska (CC BY-SA 3.0)"
+    },
+    {
+      "id": "bolognese",
+      "answer": "Bolognese",
+      "tier": 4,
+      "wiki": "Bolognese (dog breed)",
+      "views": 4442,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Male_adult_bolognese_dog_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.148,
+      "credit": "Mrtibbs1999 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "petit-basset-griffon-vendeen",
+      "answer": "Petit Basset Griffon Vendéen",
+      "tier": 4,
+      "wiki": "Petit Basset Griffon Vendéen",
+      "views": 4350,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/P_Basset_Griffon_Vendeen_600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.429,
+      "credit": "Sannse (CC BY-SA 3.0)"
+    },
+    {
+      "id": "lancashire-heeler",
+      "answer": "Lancashire Heeler",
+      "tier": 4,
+      "wiki": "Lancashire Heeler",
+      "views": 4332,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Grupp_1%2C_LANCASHIRE_HEELER%2C_NO_UCH_NO_V-14_NO_V-15_SE_UCH_St%C3%A5hlskyttens_Longed_For_Antony_%2824284065606%29.jpg/1280px-Grupp_1%2C_LANCASHIRE_HEELER%2C_NO_UCH_NO_V-14_NO_V-15_SE_UCH_St%C3%A5hlskyttens_Longed_For_Antony_%2824284065606%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Svenska Mässan from Sweden (CC BY 2.0)"
+    },
+    {
+      "id": "american-water-spaniel",
+      "answer": "American Water Spaniel",
+      "tier": 4,
+      "wiki": "American Water Spaniel",
+      "views": 4320,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Chien_d%27eau_americain_champion_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.213,
+      "credit": "Awsguy1 (CC BY-SA 3.0)"
+    }
+  ]
+}

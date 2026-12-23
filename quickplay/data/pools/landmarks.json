@@ -1,0 +1,1727 @@
+{
+  "source": "wiki-image",
+  "from": [
+    "New 7 Wonders of the World",
+    "Lists of World Heritage Sites"
+  ],
+  "built": "2026-12-03",
+  "note": "Built by qp pool. Tiers are cut by Wikipedia pageviews over 60 days, most viewed easiest. Edit a tier by hand where it is clearly off.",
+  "items": [
+    {
+      "id": "mount-everest",
+      "answer": "Mount Everest",
+      "tier": 1,
+      "wiki": "Mount Everest",
+      "views": 391411,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg/1280px-Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Rdevany (CC BY-SA 3.0)"
+    },
+    {
+      "id": "statue-of-liberty",
+      "answer": "Statue of Liberty",
+      "tier": 1,
+      "wiki": "Statue of Liberty",
+      "views": 246027,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Front_view_of_Statue_of_Liberty_%28cropped%29.jpg/1280px-Front_view_of_Statue_of_Liberty_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.653
+    },
+    {
+      "id": "sagrada-familia",
+      "answer": "Sagrada Família",
+      "tier": 1,
+      "wiki": "Sagrada Família",
+      "views": 235852,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.687,
+      "credit": "Canaan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "eiffel-tower",
+      "answer": "Eiffel Tower",
+      "tier": 1,
+      "wiki": "Eiffel Tower",
+      "views": 233667,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Eiffel_Tower_logo.svg/1280px-Eiffel_Tower_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.779
+    },
+    {
+      "id": "great-wall-of-china",
+      "answer": "Great Wall of China",
+      "tier": 1,
+      "wiki": "Great Wall of China",
+      "views": 214374,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/1280px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.506,
+      "credit": "Severin.stalder (CC BY-SA 3.0)"
+    },
+    {
+      "id": "taj-mahal",
+      "answer": "Taj Mahal",
+      "tier": 1,
+      "wiki": "Taj Mahal",
+      "views": 213653,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1280px-Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.521,
+      "credit": "Yann; edited by Jim Carter (CC BY-SA 4.0)"
+    },
+    {
+      "id": "burj-khalifa",
+      "answer": "Burj Khalifa",
+      "tier": 1,
+      "wiki": "Burj Khalifa",
+      "views": 202137,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/1280px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.498,
+      "credit": "imran shahabuddin (CC BY 2.0)"
+    },
+    {
+      "id": "machu-picchu",
+      "answer": "Machu Picchu",
+      "tier": 1,
+      "wiki": "Machu Picchu",
+      "views": 178447,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/1280px-Machu_Picchu%2C_2023_%28012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Draceane (CC BY-SA 4.0)"
+    },
+    {
+      "id": "stonehenge",
+      "answer": "Stonehenge",
+      "tier": 1,
+      "wiki": "Stonehenge",
+      "views": 176618,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/1280px-Stonehenge2007_07_30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "garethwiscombe (CC BY 2.0)"
+    },
+    {
+      "id": "mount-rushmore",
+      "answer": "Mount Rushmore",
+      "tier": 1,
+      "wiki": "Mount Rushmore",
+      "views": 175363,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mount_Rushmore_detail_view_%28100MP%29.jpg/1280px-Mount_Rushmore_detail_view_%28100MP%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.471,
+      "credit": "Thomas Wolf, www.foto-tw.de (CC BY-SA 3.0)"
+    },
+    {
+      "id": "colosseum",
+      "answer": "Colosseum",
+      "tier": 1,
+      "wiki": "Colosseum",
+      "views": 169694,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/1280px-Colosseo_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.427,
+      "credit": "FeaturedPics (CC BY-SA 4.0)"
+    },
+    {
+      "id": "hagia-sophia",
+      "answer": "Hagia Sophia",
+      "tier": 1,
+      "wiki": "Hagia Sophia",
+      "views": 156890,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/1280px-Hagia_Sophia_%28228968325%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.655,
+      "credit": "Adli Wahid (CC BY-SA 3.0)"
+    },
+    {
+      "id": "empire-state-building",
+      "answer": "Empire State Building",
+      "tier": 1,
+      "wiki": "Empire State Building",
+      "views": 154723,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Empire_State_Building_%28aerial_view%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.666
+    },
+    {
+      "id": "pompeii",
+      "answer": "Pompeii",
+      "tier": 1,
+      "wiki": "Pompeii",
+      "views": 137355,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg/1280px-Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.626,
+      "credit": "Carsten Steger (CC BY-SA 4.0)"
+    },
+    {
+      "id": "petra",
+      "answer": "Petra",
+      "tier": 1,
+      "wiki": "Petra",
+      "views": 128646,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/1280px-Al_Deir_Petra.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Azurfrog (CC BY-SA 3.0)"
+    },
+    {
+      "id": "mount-kilimanjaro",
+      "answer": "Mount Kilimanjaro",
+      "tier": 1,
+      "wiki": "Mount Kilimanjaro",
+      "views": 123999,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/1280px-Kilimanjaro_from_Amboseli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.494,
+      "credit": "Sergey Pesterev (CC BY-SA 4.0)"
+    },
+    {
+      "id": "angkor-wat",
+      "answer": "Angkor Wat",
+      "tier": 1,
+      "wiki": "Angkor Wat",
+      "views": 123433,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/1280px-Angkor_Wat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.471,
+      "credit": "Bjørn Christian Tørrissen (CC BY-SA 4.0)"
+    },
+    {
+      "id": "christ-the-redeemer",
+      "answer": "Christ the Redeemer",
+      "tier": 1,
+      "wiki": "Christ the Redeemer (statue)",
+      "views": 118567,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/1280px-Christ_the_Redeemer_-_Cristo_Redentor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Arne Müseler (CC BY-SA 3.0 de)"
+    },
+    {
+      "id": "mount-fuji",
+      "answer": "Mount Fuji",
+      "tier": 1,
+      "wiki": "Mount Fuji",
+      "views": 111314,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/1280px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.044,
+      "credit": "Suicasmo (CC BY-SA 4.0)"
+    },
+    {
+      "id": "neuschwanstein-castle",
+      "answer": "Neuschwanstein Castle",
+      "tier": 1,
+      "wiki": "Neuschwanstein Castle",
+      "views": 107029,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg/1280px-Schloss_Neuschwanstein_%2845_mm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.314,
+      "credit": "AuHaidhausen (CC BY 4.0)"
+    },
+    {
+      "id": "panama-canal",
+      "answer": "Panama Canal",
+      "tier": 1,
+      "wiki": "Panama Canal",
+      "views": 105593,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Panama_Canal_Map_EN.svg/1280px-Panama_Canal_Map_EN.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.969,
+      "credit": "Thoroe (CC BY-SA 2.0)"
+    },
+    {
+      "id": "one-world-trade-center",
+      "answer": "One World Trade Center",
+      "tier": 1,
+      "wiki": "One World Trade Center",
+      "views": 103577,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Lower_Manhattan_Skyline_2026_013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.75,
+      "credit": "Kidfly182 (CC BY 4.0)"
+    },
+    {
+      "id": "golden-gate-bridge",
+      "answer": "Golden Gate Bridge",
+      "tier": 1,
+      "wiki": "Golden Gate Bridge",
+      "views": 103188,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/1280px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.6,
+      "credit": "Frank Schulenburg (CC BY-SA 4.0)"
+    },
+    {
+      "id": "st-peter-s-basilica",
+      "answer": "St. Peter's Basilica",
+      "tier": 1,
+      "wiki": "St. Peter's Basilica",
+      "views": 99433,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/1280px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.914,
+      "credit": "Alvesgaspar (CC BY-SA 4.0)"
+    },
+    {
+      "id": "cologne-cathedral",
+      "answer": "Cologne Cathedral",
+      "tier": 1,
+      "wiki": "Cologne Cathedral",
+      "views": 98722,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg/1280px-K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.616,
+      "credit": "Raimond Spekking (CC BY-SA 4.0)"
+    },
+    {
+      "id": "mont-saint-michel",
+      "answer": "Mont-Saint-Michel",
+      "tier": 1,
+      "wiki": "Mont-Saint-Michel",
+      "views": 98387,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/1280px-Mont-Saint-Michel_vu_du_ciel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.778,
+      "credit": "Amaustan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "palace-of-versailles",
+      "answer": "Palace of Versailles",
+      "tier": 1,
+      "wiki": "Palace of Versailles",
+      "views": 96192,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg/1280px-Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.911,
+      "credit": "ToucanWings (CC BY-SA 3.0)"
+    },
+    {
+      "id": "forbidden-city",
+      "answer": "Forbidden City",
+      "tier": 1,
+      "wiki": "Forbidden City",
+      "views": 94784,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/1280px-The_Forbidden_City_-_View_from_Coal_Hill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2,
+      "credit": "Pixelflake (CC BY-SA 3.0)"
+    },
+    {
+      "id": "hadrian-s-wall",
+      "answer": "Hadrian's Wall",
+      "tier": 1,
+      "wiki": "Hadrian's Wall",
+      "views": 94219,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Hadrians_Wall_map.svg/1280px-Hadrians_Wall_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.804,
+      "credit": "Hadrians_Wall_map.png: Created by NormanEinstein, September  (CC BY-SA 3.0)"
+    },
+    {
+      "id": "alhambra",
+      "answer": "Alhambra",
+      "tier": 1,
+      "wiki": "Alhambra",
+      "views": 93319,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.502
+    },
+    {
+      "id": "notre-dame-de-paris",
+      "answer": "Notre-Dame de Paris",
+      "tier": 1,
+      "wiki": "Notre-Dame de Paris",
+      "views": 91657,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/1280px-Notre-Dame_de_Paris%2C_4_October_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.515
+    },
+    {
+      "id": "chichen-itza",
+      "answer": "Chichén Itzá",
+      "tier": 1,
+      "wiki": "Chichen Itza",
+      "views": 89991,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/1280px-Chichen_Itza_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.881,
+      "credit": "Daniel Schwen (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tower-of-london",
+      "answer": "Tower of London",
+      "tier": 1,
+      "wiki": "Tower of London",
+      "views": 89245,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tower_of_London_from_the_Shard_%288515883950%29.jpg/1280px-Tower_of_London_from_the_Shard_%288515883950%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.54,
+      "credit": "[Duncan] from Nottingham, UK (CC BY 2.0)"
+    },
+    {
+      "id": "leaning-tower-of-pisa",
+      "answer": "Leaning Tower of Pisa",
+      "tier": 1,
+      "wiki": "Leaning Tower of Pisa",
+      "views": 88933,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Italy_-_Pisa_-_Leaning_Tower.jpg/1280px-Italy_-_Pisa_-_Leaning_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.717,
+      "credit": "Arne Müseler (CC BY-SA 3.0 de)"
+    },
+    {
+      "id": "westminster-abbey",
+      "answer": "Westminster Abbey",
+      "tier": 1,
+      "wiki": "Westminster Abbey",
+      "views": 85636,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Westminster_Abbey%2C_Westminster.jpg/1280px-Westminster_Abbey%2C_Westminster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.497,
+      "credit": "Antiquary (CC BY 4.0)"
+    },
+    {
+      "id": "mount-vesuvius",
+      "answer": "Mount Vesuvius",
+      "tier": 1,
+      "wiki": "Mount Vesuvius",
+      "views": 84596,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Il_cratere_del_Vulcano_-_panoramio.jpg/1280px-Il_cratere_del_Vulcano_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.78,
+      "credit": "pietro scerrato (CC BY 3.0)"
+    },
+    {
+      "id": "arc-de-triomphe",
+      "answer": "Arc de Triomphe",
+      "tier": 1,
+      "wiki": "Arc de Triomphe",
+      "views": 83976,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg/1280px-Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "ZeusUpsistos (CC BY-SA 4.0)"
+    },
+    {
+      "id": "statue-of-unity",
+      "answer": "Statue of Unity",
+      "tier": 1,
+      "wiki": "Statue of Unity",
+      "views": 83143,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Statue_of_Unity.jpg/1280px-Statue_of_Unity.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "Snehrashmi (CC BY-SA 4.0)"
+    },
+    {
+      "id": "willis-tower",
+      "answer": "Willis Tower",
+      "tier": 1,
+      "wiki": "Willis Tower",
+      "views": 81696,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sears_Tower%2C_Wacker_Drive_and_Jackson_Boulevard%2C_Chicago%2C_IL_-_54189600901.jpg/1280px-Sears_Tower%2C_Wacker_Drive_and_Jackson_Boulevard%2C_Chicago%2C_IL_-_54189600901.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "w_lemay (CC BY-SA 2.0)"
+    },
+    {
+      "id": "moai",
+      "answer": "Moai",
+      "tier": 1,
+      "wiki": "Moai",
+      "views": 79512,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/AhuTongariki.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333,
+      "credit": "Ian Sewell (CC BY 2.5)"
+    },
+    {
+      "id": "teotihuacan",
+      "answer": "Teotihuacan",
+      "tier": 1,
+      "wiki": "Teotihuacan",
+      "views": 78991,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg/1280px-ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.504,
+      "credit": "Hdlrosa (CC BY-SA 4.0)"
+    },
+    {
+      "id": "dead-sea",
+      "answer": "Dead Sea",
+      "tier": 1,
+      "wiki": "Dead Sea",
+      "views": 78658,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Dead_Sea_beach_00.JPG/1280px-Dead_Sea_beach_00.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "لا روسا (CC BY-SA 4.0)"
+    },
+    {
+      "id": "brooklyn-bridge",
+      "answer": "Brooklyn Bridge",
+      "tier": 1,
+      "wiki": "Brooklyn Bridge",
+      "views": 77755,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/1280px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 3,
+      "credit": "Christian David (CC BY-SA 4.0)"
+    },
+    {
+      "id": "grand-canyon",
+      "answer": "Grand Canyon",
+      "tier": 1,
+      "wiki": "Grand Canyon",
+      "views": 74655,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Canyon_River_Tree_%28165872763%29.jpeg/1280px-Canyon_River_Tree_%28165872763%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.556,
+      "credit": "Lennart Sikkema (CC BY 3.0)"
+    },
+    {
+      "id": "hoover-dam",
+      "answer": "Hoover Dam",
+      "tier": 1,
+      "wiki": "Hoover Dam",
+      "views": 74580,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2017_Aerial_view_Hoover_Dam_4774.jpg/1280px-2017_Aerial_view_Hoover_Dam_4774.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.25,
+      "credit": "Mariordo (Mario Roberto Durán Ortiz) (CC BY-SA 4.0)"
+    },
+    {
+      "id": "acropolis-of-athens",
+      "answer": "Acropolis of Athens",
+      "tier": 1,
+      "wiki": "Acropolis of Athens",
+      "views": 74002,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/1280px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Giles Laurent (CC BY-SA 4.0)"
+    },
+    {
+      "id": "uluru",
+      "answer": "Uluru",
+      "tier": 1,
+      "wiki": "Uluru",
+      "views": 73040,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ULURU.jpg/1280px-ULURU.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Ek2030372672 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "taipei-101",
+      "answer": "Taipei 101",
+      "tier": 1,
+      "wiki": "Taipei 101",
+      "views": 69871,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Taipei_101_logo.svg/1280px-Taipei_101_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.339
+    },
+    {
+      "id": "matterhorn",
+      "answer": "Matterhorn",
+      "tier": 1,
+      "wiki": "Matterhorn",
+      "views": 67599,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg/1280px-Matterhorn_from_Domh%C3%BCtte_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Photo: chil, on Camptocamp.org Derivative work:Zacharie Gros (CC BY-SA 3.0)"
+    },
+    {
+      "id": "palace-of-westminster",
+      "answer": "Palace of Westminster",
+      "tier": 1,
+      "wiki": "Palace of Westminster",
+      "views": 64782,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg/1280px-Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333
+    },
+    {
+      "id": "blenheim-palace",
+      "answer": "Blenheim Palace",
+      "tier": 1,
+      "wiki": "Blenheim Palace",
+      "views": 63906,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Blenheim_Palace_North_Gate_2014.jpg/1280px-Blenheim_Palace_North_Gate_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.707,
+      "credit": "Blenheim Palace (CC BY 4.0)"
+    },
+    {
+      "id": "great-barrier-reef",
+      "answer": "Great Barrier Reef",
+      "tier": 1,
+      "wiki": "Great Barrier Reef",
+      "views": 60932,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/ISS-45_StoryOfWater%2C_Great_Barrier_Reef%2C_Australia.jpg/1280px-ISS-45_StoryOfWater%2C_Great_Barrier_Reef%2C_Australia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.502
+    },
+    {
+      "id": "sydney-opera-house",
+      "answer": "Sydney Opera House",
+      "tier": 2,
+      "wiki": "Sydney Opera House",
+      "views": 57200,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sydney_Opera_House_2026.jpg/1280px-Sydney_Opera_House_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "BAVhah (CC BY-SA 4.0)"
+    },
+    {
+      "id": "washington-monument",
+      "answer": "Washington Monument",
+      "tier": 2,
+      "wiki": "Washington Monument",
+      "views": 55954,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Washington_Monument_2022.jpg/1280px-Washington_Monument_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Greyfiveys (CC BY-SA 4.0)"
+    },
+    {
+      "id": "petronas-towers",
+      "answer": "Petronas Towers",
+      "tier": 2,
+      "wiki": "Petronas Towers",
+      "views": 55423,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Petronas_Towers_Logo.svg/1280px-Petronas_Towers_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.754
+    },
+    {
+      "id": "cn-tower",
+      "answer": "CN Tower",
+      "tier": 2,
+      "wiki": "CN Tower",
+      "views": 55029,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/CN_Tower_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.974
+    },
+    {
+      "id": "mecca-royal-clock-tower",
+      "answer": "Mecca Royal Clock Tower",
+      "tier": 2,
+      "wiki": "The Clock Towers",
+      "views": 51175,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Abraj_Al_Bait_Tower_2017.jpg/1280px-Abraj_Al_Bait_Tower_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "King Eliot (CC BY-SA 4.0)"
+    },
+    {
+      "id": "masjid-al-haram",
+      "answer": "Masjid al-Haram",
+      "tier": 2,
+      "wiki": "Masjid al-Haram",
+      "views": 50421,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg/1280px-Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.222,
+      "credit": "Saudipics.com (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tokyo-skytree",
+      "answer": "Tokyo Skytree",
+      "tier": 2,
+      "wiki": "Tokyo Skytree",
+      "views": 49738,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg/1280px-Tokyo_Skytree_2014_%E2%85%A2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.653,
+      "credit": "Kakidai (CC BY-SA 3.0)"
+    },
+    {
+      "id": "moscow-kremlin",
+      "answer": "Moscow Kremlin",
+      "tier": 2,
+      "wiki": "Kremlin",
+      "views": 49120,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Moscow_Kremlin_%288281675670%29.jpg/1280px-Moscow_Kremlin_%288281675670%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.491,
+      "credit": "Pavel Kazachkov from Moscow, Russia (CC BY 2.0)"
+    },
+    {
+      "id": "iguazu-falls",
+      "answer": "Iguazu Falls",
+      "tier": 2,
+      "wiki": "Iguazu Falls",
+      "views": 49088,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg/1280px-Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.622,
+      "credit": "Mariordo (Mario Roberto Durán Ortiz) (CC BY-SA 4.0)"
+    },
+    {
+      "id": "giant-s-causeway",
+      "answer": "Giant's Causeway",
+      "tier": 2,
+      "wiki": "Giant's Causeway",
+      "views": 46711,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Causeway-code_poet-4.jpg/1280px-Causeway-code_poet-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "code poet on flickr. (CC BY-SA 2.0)"
+    },
+    {
+      "id": "mysore-palace",
+      "answer": "Mysore Palace",
+      "tier": 2,
+      "wiki": "Mysore Palace",
+      "views": 45212,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mysore_Palace_Morning.jpg/1280px-Mysore_Palace_Morning.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.051,
+      "credit": "Muhammad Mahdi Karim (GFDL 1.2)"
+    },
+    {
+      "id": "florence-cathedral",
+      "answer": "Florence Cathedral",
+      "tier": 2,
+      "wiki": "Florence Cathedral",
+      "views": 43990,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg/1280px-Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.494,
+      "credit": "Gary Campbell-Hall (CC BY 2.0)"
+    },
+    {
+      "id": "milan-cathedral",
+      "answer": "Milan Cathedral",
+      "tier": 2,
+      "wiki": "Milan Cathedral",
+      "views": 43711,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Milan_Cathedral_from_Piazza_del_Duomo.jpg/1280px-Milan_Cathedral_from_Piazza_del_Duomo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.33,
+      "credit": "Jiuguang Wang (CC BY-SA 3.0)"
+    },
+    {
+      "id": "pyramids-of-giza",
+      "answer": "Pyramids of Giza",
+      "tier": 2,
+      "wiki": "Giza pyramid complex",
+      "views": 43460,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/1280px-Pyramids_of_the_Giza_Necropolis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.4,
+      "credit": "KennyOMG (CC BY-SA 4.0)"
+    },
+    {
+      "id": "victoria-falls",
+      "answer": "Victoria Falls",
+      "tier": 2,
+      "wiki": "Victoria Falls",
+      "views": 42592,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_04.jpg/1280px-Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.644,
+      "credit": "Diego Delso (CC BY-SA 4.0)"
+    },
+    {
+      "id": "schonbrunn-palace",
+      "answer": "Schönbrunn Palace",
+      "tier": 2,
+      "wiki": "Schönbrunn Palace",
+      "views": 39762,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG/1280px-Wien_-_Schloss_Sch%C3%B6nbrunn.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.463,
+      "credit": "C.Stadler/Bwag (CC BY-SA 4.0)"
+    },
+    {
+      "id": "marina-bay-sands",
+      "answer": "Marina Bay Sands",
+      "tier": 2,
+      "wiki": "Marina Bay Sands",
+      "views": 38528,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Marina_Bay_Sands_%28I%29.jpg/1280px-Marina_Bay_Sands_%28I%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "This Photo was taken by Supanut Arunoprayote. Feel free to u (CC BY 4.0)"
+    },
+    {
+      "id": "mosque-cathedral-of-cordoba",
+      "answer": "Mosque–Cathedral of Córdoba",
+      "tier": 2,
+      "wiki": "Mosque–Cathedral of Córdoba",
+      "views": 37419,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.506,
+      "credit": "Toni Castillo Quero (CC BY-SA 2.0)"
+    },
+    {
+      "id": "himeji-castle",
+      "answer": "Himeji Castle",
+      "tier": 2,
+      "wiki": "Himeji Castle",
+      "views": 36494,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Nikos Kitsakis (CC BY-SA 4.0)"
+    },
+    {
+      "id": "topkap-palace",
+      "answer": "Topkapı Palace",
+      "tier": 2,
+      "wiki": "Topkapı Palace",
+      "views": 35680,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Topkap%C4%B1_-_01.jpg/1280px-Topkap%C4%B1_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2,
+      "credit": "Carlos Delgado (CC BY-SA 3.0)"
+    },
+    {
+      "id": "prophet-s-mosque",
+      "answer": "Prophet's Mosque",
+      "tier": 2,
+      "wiki": "Prophet's Mosque",
+      "views": 35203,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Masjid_Nabawi_The_Prophet%27s_Mosque%2C_Madina.jpg/1280px-Masjid_Nabawi_The_Prophet%27s_Mosque%2C_Madina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.969,
+      "credit": "Muhammad Mahdi Karim (GFDL 1.2)"
+    },
+    {
+      "id": "edinburgh-castle",
+      "answer": "Edinburgh Castle",
+      "tier": 2,
+      "wiki": "Edinburgh Castle",
+      "views": 32971,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Edinburgh_Castle_from_Esplanade_20211019.jpg/1280px-Edinburgh_Castle_from_Esplanade_20211019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.394,
+      "credit": "Daniel Kraft (CC BY-SA 3.0)"
+    },
+    {
+      "id": "angel-falls",
+      "answer": "Angel Falls",
+      "tier": 2,
+      "wiki": "Angel Falls",
+      "views": 30207,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/SaltoAngel1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.656,
+      "credit": "Rich Childs (CC BY 2.0)"
+    },
+    {
+      "id": "roman-forum",
+      "answer": "Roman Forum",
+      "tier": 2,
+      "wiki": "Roman Forum",
+      "views": 30072,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg/1280px-Foro_Romano_Musei_Capitolini_Roma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.434,
+      "credit": "This Photo was taken by Wolfgang Moroder. Feel free to use m (CC BY-SA 3.0)"
+    },
+    {
+      "id": "canterbury-cathedral",
+      "answer": "Canterbury Cathedral",
+      "tier": 2,
+      "wiki": "Canterbury Cathedral",
+      "views": 29570,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Canterbury_Cathedral_evening_%284902497028%29.jpg/1280px-Canterbury_Cathedral_evening_%284902497028%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.836,
+      "credit": "Tony Hisgett from Birmingham, UK (CC BY 2.0)"
+    },
+    {
+      "id": "lincoln-memorial",
+      "answer": "Lincoln Memorial",
+      "tier": 2,
+      "wiki": "Lincoln Memorial",
+      "views": 29094,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lincoln_Memorial_east_side.JPG/1280px-Lincoln_Memorial_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.317,
+      "credit": "Martin Falbisoner (CC BY-SA 3.0)"
+    },
+    {
+      "id": "potala-palace",
+      "answer": "Potala Palace",
+      "tier": 2,
+      "wiki": "Potala Palace",
+      "views": 28998,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Potala.jpg/1280px-Potala.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Ondřej Žváček (CC BY 2.5)"
+    },
+    {
+      "id": "palace-of-the-parliament",
+      "answer": "Palace of the Parliament",
+      "tier": 2,
+      "wiki": "Palace of the Parliament",
+      "views": 28105,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/18/Bucharest_-_Palace_of_the_Parliament_%282024%29_%282%29.jpg/1280px-Bucharest_-_Palace_of_the_Parliament_%282024%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.667,
+      "credit": "Jorge Franganillo (CC-BY-2.0)"
+    },
+    {
+      "id": "lotte-world-tower",
+      "answer": "Lotte World Tower",
+      "tier": 2,
+      "wiki": "Lotte World Tower",
+      "views": 25377,
+      "image": "https://upload.wikimedia.org/wikipedia/en/2/28/Lotte_World_Tower_day_view_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.427,
+      "credit": "kallerna (CC-BY-SA-4.0)"
+    },
+    {
+      "id": "tulum",
+      "answer": "Tulum",
+      "tier": 2,
+      "wiki": "Tulum",
+      "views": 24889,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tulum_2.jpg/1280px-Tulum_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.778,
+      "credit": "Popo le Chien (CC BY-SA 3.0)"
+    },
+    {
+      "id": "hiroshima-peace-memorial",
+      "answer": "Hiroshima Peace Memorial",
+      "tier": 2,
+      "wiki": "Hiroshima Peace Memorial",
+      "views": 24793,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Genbaku_Dome04-r.JPG/1280px-Genbaku_Dome04-r.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Oilstreet (CC BY 2.5)"
+    },
+    {
+      "id": "table-mountain",
+      "answer": "Table Mountain",
+      "tier": 2,
+      "wiki": "Table Mountain",
+      "views": 24177,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/1280px-Table_Mountain_DanieVDM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.529,
+      "credit": "Danie van der Merwe from Cape Town, South Africa (CC BY 2.0)"
+    },
+    {
+      "id": "st-stephen-s-cathedral",
+      "answer": "St. Stephen's Cathedral",
+      "tier": 2,
+      "wiki": "St. Stephen's Cathedral, Vienna",
+      "views": 23654,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/1280px-Wien_-_Stephansdom_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.667,
+      "credit": "C.Stadler/Bwag (CC BY-SA 4.0)"
+    },
+    {
+      "id": "umayyad-mosque",
+      "answer": "Umayyad Mosque",
+      "tier": 2,
+      "wiki": "Umayyad Mosque",
+      "views": 22941,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Umayyad_Mosque%2C_Damascus.jpg/1280px-Umayyad_Mosque%2C_Damascus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.487,
+      "credit": "Bernard Gagnon (CC BY-SA 3.0)"
+    },
+    {
+      "id": "chapultepec-castle",
+      "answer": "Chapultepec Castle",
+      "tier": 2,
+      "wiki": "Chapultepec Castle",
+      "views": 22733,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Chapultepec_Castle_Mexico_City.webp/1280px-Chapultepec_Castle_Mexico_City.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Sisgeo (CC BY-SA 4.0)"
+    },
+    {
+      "id": "york-minster",
+      "answer": "York Minster",
+      "tier": 2,
+      "wiki": "York Minster",
+      "views": 22701,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/York_Minster_%282797690%29.jpg/1280px-York_Minster_%282797690%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333
+    },
+    {
+      "id": "seville-cathedral",
+      "answer": "Seville Cathedral",
+      "tier": 2,
+      "wiki": "Seville Cathedral",
+      "views": 22425,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sevilla_Cathedral_-_Southeast.jpg/1280px-Sevilla_Cathedral_-_Southeast.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.341,
+      "credit": "Ingo Mehling (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ha-long-bay",
+      "answer": "Ha Long Bay",
+      "tier": 2,
+      "wiki": "Hạ Long Bay",
+      "views": 22406,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/1280px-Ha_Long_Bay_in_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.425,
+      "credit": "Taewangkorea (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ulm-minster",
+      "answer": "Ulm Minster",
+      "tier": 2,
+      "wiki": "Ulm Minster",
+      "views": 22204,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Landappbw_526530_1820_Ulmer_M%C3%BCnster_Luftaufnahme_Ulmer_M%C3%BCnster_%28cropped%29.jpg/1280px-Landappbw_526530_1820_Ulmer_M%C3%BCnster_Luftaufnahme_Ulmer_M%C3%BCnster_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.747
+    },
+    {
+      "id": "skara-brae",
+      "answer": "Skara Brae",
+      "tier": 2,
+      "wiki": "Skara Brae",
+      "views": 22111,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2018_07_12_Schottland_%2894%29.jpg/1280px-2018_07_12_Schottland_%2894%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Bewahrerderwerte (CC BY-SA 4.0)"
+    },
+    {
+      "id": "cliffs-of-moher",
+      "answer": "Cliffs of Moher",
+      "tier": 2,
+      "wiki": "Cliffs of Moher",
+      "views": 21809,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cliffs-Of-Moher-OBriens-From-South.JPG/1280px-Cliffs-Of-Moher-OBriens-From-South.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Bjørn Christian Tørrissen (CC BY-SA 3.0)"
+    },
+    {
+      "id": "dolmabahce-palace",
+      "answer": "Dolmabahçe Palace",
+      "tier": 2,
+      "wiki": "Dolmabahçe Palace",
+      "views": 21342,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Dolmabahce_Istanbul_Turkey.jpg/1280px-Dolmabahce_Istanbul_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.829,
+      "credit": "flowcomm (CC BY 2.0)"
+    },
+    {
+      "id": "kiyomizu-dera",
+      "answer": "Kiyomizu-dera",
+      "tier": 2,
+      "wiki": "Kiyomizu-dera",
+      "views": 21339,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/1280px-Kiyomizu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.498,
+      "credit": "Jordy Meow (CC BY-SA 3.0)"
+    },
+    {
+      "id": "chartres-cathedral",
+      "answer": "Chartres Cathedral",
+      "tier": 2,
+      "wiki": "Chartres Cathedral",
+      "views": 21242,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Notre_Dame_de_Chartres.jpg/1280px-Notre_Dame_de_Chartres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.31,
+      "credit": "Olvr (CC BY-SA 3.0)"
+    },
+    {
+      "id": "strasbourg-cathedral",
+      "answer": "Strasbourg Cathedral",
+      "tier": 2,
+      "wiki": "Strasbourg Cathedral",
+      "views": 21078,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Strasbourg_Cathedral_Exterior_-_Diliff.jpg/1280px-Strasbourg_Cathedral_Exterior_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.782,
+      "credit": "Diliff (CC BY-SA 3.0)"
+    },
+    {
+      "id": "royal-palace-of-madrid",
+      "answer": "Royal Palace of Madrid",
+      "tier": 2,
+      "wiki": "Royal Palace of Madrid",
+      "views": 20664,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg/1280px-Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.323,
+      "credit": "Tim Adams (CC BY-SA 4.0)"
+    },
+    {
+      "id": "forth-bridge",
+      "answer": "Forth Bridge",
+      "tier": 2,
+      "wiki": "Forth Bridge",
+      "views": 20505,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Forth_Bridge_2022.jpg/1280px-Forth_Bridge_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.939,
+      "credit": "MrMasterKeyboard (CC BY-SA 4.0)"
+    },
+    {
+      "id": "canton-tower",
+      "answer": "Canton Tower",
+      "tier": 2,
+      "wiki": "Canton Tower",
+      "views": 20394,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Canton_Tower_20241027_%28cropped%29.jpg/1280px-Canton_Tower_20241027_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.529,
+      "credit": "Tim Wu (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ostankino-tower",
+      "answer": "Ostankino Tower",
+      "tier": 2,
+      "wiki": "Ostankino Tower",
+      "views": 20222,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%9E%D1%81%D1%82%D0%B0%D0%BD%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%BE%D0%BC.jpg/1280px-%D0%9E%D1%81%D1%82%D0%B0%D0%BD%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%BE%D0%BC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.489,
+      "credit": "Klodklodklod77 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "lakhta-center",
+      "answer": "Lakhta Center",
+      "tier": 2,
+      "wiki": "Lakhta Center",
+      "views": 20123,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%D0%9B%D0%B0%D1%85%D1%82%D0%B0_%D1%86%D0%B5%D0%BD%D1%82%D1%80_2021.jpg/1280px-%D0%9B%D0%B0%D1%85%D1%82%D0%B0_%D1%86%D0%B5%D0%BD%D1%82%D1%80_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.78,
+      "credit": "Anton Galakhov (CC BY-SA 4.0)"
+    },
+    {
+      "id": "alcazar-of-seville",
+      "answer": "Alcázar of Seville",
+      "tier": 2,
+      "wiki": "Alcázar of Seville",
+      "views": 19775,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Sevilla-2-2_%2848040287512%29-edit.jpg/1280px-Sevilla-2-2_%2848040287512%29-edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Ajay Suresh from New York, NY, USA. Edited by MenkinAlRire (CC BY 2.0)"
+    },
+    {
+      "id": "paricutin",
+      "answer": "Parícutin",
+      "tier": 2,
+      "wiki": "Parícutin",
+      "views": 19560,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Paricutin.jpg/1280px-Paricutin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.542,
+      "credit": "Karla Yannín Alcázar Quintero (photographer) (CC BY 2.0)"
+    },
+    {
+      "id": "salisbury-cathedral",
+      "answer": "Salisbury Cathedral",
+      "tier": 3,
+      "wiki": "Salisbury Cathedral",
+      "views": 19258,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/SalisburyCathedral-wyrdlight-EastExt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.211,
+      "credit": "Antony McCallum: Who is the uploader, photographer, full cop (CC BY-SA 4.0)"
+    },
+    {
+      "id": "itaipu-dam",
+      "answer": "Itaipu Dam",
+      "tier": 3,
+      "wiki": "Itaipu Dam",
+      "views": 19079,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Itaipu_geral.jpg/1280px-Itaipu_geral.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.575,
+      "credit": "Jonas de Carvalho (CC BY-SA 2.0)"
+    },
+    {
+      "id": "leshan-giant-buddha",
+      "answer": "Leshan Giant Buddha",
+      "tier": 3,
+      "wiki": "Leshan Giant Buddha",
+      "views": 18973,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/36275-Leshan_%2849067653383%29.jpg/1280px-36275-Leshan_%2849067653383%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "xiquinhosilva (CC BY 2.0)"
+    },
+    {
+      "id": "reims-cathedral",
+      "answer": "Reims Cathedral",
+      "tier": 3,
+      "wiki": "Reims Cathedral",
+      "views": 18434,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Exterior_view_of_the_west_facade_of_Notre-Dame_Cathedral_in_Reims.jpg/1280px-Exterior_view_of_the_west_facade_of_Notre-Dame_Cathedral_in_Reims.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.643,
+      "credit": "Gennadii Saus i Segura (CC BY-SA 4.0)"
+    },
+    {
+      "id": "merdeka-118",
+      "answer": "Merdeka 118",
+      "tier": 3,
+      "wiki": "Merdeka Maybank",
+      "views": 18153,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Merdeka_Tower_20241022_-_full_2_%28Cropped%29.jpg/1280px-Merdeka_Tower_20241022_-_full_2_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.514
+    },
+    {
+      "id": "itsukushima-shrine",
+      "answer": "Itsukushima Shrine",
+      "tier": 3,
+      "wiki": "Itsukushima Shrine",
+      "views": 18090,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg/1280px-Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "redlegsfan21 (CC BY-SA 2.0)"
+    },
+    {
+      "id": "jama-masjid",
+      "answer": "Jama Masjid",
+      "tier": 3,
+      "wiki": "Jama Masjid, Delhi",
+      "views": 17916,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Jama_Masjid_-_In_the_Noon.jpg/1280px-Jama_Masjid_-_In_the_Noon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.494,
+      "credit": "Bikashrd (CC BY-SA 4.0)"
+    },
+    {
+      "id": "landmark-81",
+      "answer": "Landmark 81",
+      "tier": 3,
+      "wiki": "Landmark 81",
+      "views": 17714,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ho_Chi_Minh_City_panorama_2019_%28cropped%29.jpg/1280px-Ho_Chi_Minh_City_panorama_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.668,
+      "credit": "Lê Minh Phát (CC BY 2.0)"
+    },
+    {
+      "id": "roman-baths",
+      "answer": "Roman Baths",
+      "tier": 3,
+      "wiki": "Roman Baths (Bath)",
+      "views": 17532,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg/1280px-Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.149,
+      "credit": "Diliff (CC BY 2.5)"
+    },
+    {
+      "id": "sheikh-zayed-grand-mosque",
+      "answer": "Sheikh Zayed Grand Mosque",
+      "tier": 3,
+      "wiki": "Sheikh Zayed Grand Mosque",
+      "views": 17266,
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7d/Sheikh_Zayed_Mosque_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1,
+      "credit": "Wikiemirati (CC-BY-SA-4.0)"
+    },
+    {
+      "id": "peterhof-palace",
+      "answer": "Peterhof Palace",
+      "tier": 3,
+      "wiki": "Peterhof Palace",
+      "views": 17177,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Peterhof_Palace%2C_Saint_Petersburg%2C_Russia_%2844408938295%29.jpg/1280px-Peterhof_Palace%2C_Saint_Petersburg%2C_Russia_%2844408938295%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.709,
+      "credit": "Ninara from Helsinki, Finland (CC BY 2.0)"
+    },
+    {
+      "id": "pont-du-gard",
+      "answer": "Pont du Gard",
+      "tier": 3,
+      "wiki": "Pont du Gard",
+      "views": 16784,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/1280px-Pont_du_Gard_BLS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.592,
+      "credit": "Benh LIEU SONG (Flickr) (CC BY-SA 3.0)"
+    },
+    {
+      "id": "oriental-pearl-tower",
+      "answer": "Oriental Pearl Tower",
+      "tier": 3,
+      "wiki": "Oriental Pearl Tower",
+      "views": 16762,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Oriental_Pearl_Tower_20251126.jpg/1280px-Oriental_Pearl_Tower_20251126.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.478,
+      "credit": "This Photo was taken by Supanut Arunoprayote. Feel free to u (CC BY 4.0)"
+    },
+    {
+      "id": "arch-of-constantine",
+      "answer": "Arch of Constantine",
+      "tier": 3,
+      "wiki": "Arch of Constantine",
+      "views": 16595,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Arch_of_Constantine_%28Rome%29_-_South_side%2C_from_Via_triumphalis.jpg/1280px-Arch_of_Constantine_%28Rome%29_-_South_side%2C_from_Via_triumphalis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.185,
+      "credit": "NikonZ7II (Paris Orlando) (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ely-cathedral",
+      "answer": "Ely Cathedral",
+      "tier": 3,
+      "wiki": "Ely Cathedral",
+      "views": 15956,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ely_Cathedral_from_Quanea_Drove_F.jpg/1280px-Ely_Cathedral_from_Quanea_Drove_F.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Verbcatcher (CC BY-SA 4.0)"
+    },
+    {
+      "id": "st-vitus-cathedral",
+      "answer": "St. Vitus Cathedral",
+      "tier": 3,
+      "wiki": "St. Vitus Cathedral",
+      "views": 15855,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/PragueCathedral03.jpg/1280px-PragueCathedral03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.344,
+      "credit": "MathKnight and Zachi Evenor (CC BY 2.5)"
+    },
+    {
+      "id": "durham-cathedral",
+      "answer": "Durham Cathedral",
+      "tier": 3,
+      "wiki": "Durham Cathedral",
+      "views": 15647,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Durham_MMB_02_Cathedral.jpg/1280px-Durham_MMB_02_Cathedral.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.66,
+      "credit": "mattbuck (category) (CC BY-SA 4.0)"
+    },
+    {
+      "id": "hassan-ii-mosque",
+      "answer": "Hassan II Mosque",
+      "tier": 3,
+      "wiki": "Hassan II Mosque",
+      "views": 14417,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/ce/Hassan_II_mosque%2C_Casablanca_2.jpg/1280px-Hassan_II_mosque%2C_Casablanca_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.962,
+      "credit": "Petar Milošević (CC-BY-SA-4.0)"
+    },
+    {
+      "id": "palace-of-fontainebleau",
+      "answer": "Palace of Fontainebleau",
+      "tier": 3,
+      "wiki": "Palace of Fontainebleau",
+      "views": 13308,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ch%C3%A2teau_de_Fontainebleau_%28Fontainebleau%29_edited_%281%29.jpg/1280px-Ch%C3%A2teau_de_Fontainebleau_%28Fontainebleau%29_edited_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 3,
+      "credit": "Gzen92 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "matthias-church",
+      "answer": "Matthias Church",
+      "tier": 3,
+      "wiki": "Matthias Church",
+      "views": 13248,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/MatyasTemplomFotoThalerTamas20162.JPG/1280px-MatyasTemplomFotoThalerTamas20162.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.223,
+      "credit": "Thaler Tamas (CC BY-SA 4.0)"
+    },
+    {
+      "id": "badshahi-mosque",
+      "answer": "Badshahi Mosque",
+      "tier": 3,
+      "wiki": "Badshahi Mosque",
+      "views": 12995,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Badshahi_Mosque_front_picture.jpg/1280px-Badshahi_Mosque_front_picture.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Romero Maia (CC BY-SA 4.0)"
+    },
+    {
+      "id": "wawel-castle",
+      "answer": "Wawel Castle",
+      "tier": 3,
+      "wiki": "Wawel Castle",
+      "views": 12919,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Wawel_%284%29.jpg/1280px-Wawel_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Monika Towiańska (CC BY-SA 4.0)"
+    },
+    {
+      "id": "spring-temple-buddha",
+      "answer": "Spring Temple Buddha",
+      "tier": 3,
+      "wiki": "Spring Temple Buddha",
+      "views": 12863,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Spring_Temple_Buddha_picturing_Vairocana%2C_in_Lushan_County%2C_Henan%2C_China.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.652,
+      "credit": "Zgpdszz (CC BY-SA 3.0)"
+    },
+    {
+      "id": "castillo-san-felipe-del-morro",
+      "answer": "Castillo San Felipe del Morro",
+      "tier": 3,
+      "wiki": "Castillo San Felipe del Morro",
+      "views": 12693,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Castillo_San_Felipe_Del_Morro_%2816869927311%29.jpg/1280px-Castillo_San_Felipe_Del_Morro_%2816869927311%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.367,
+      "credit": "Chad Sparkes from Kissimmee,Florida, United States (CC BY 2.0)"
+    },
+    {
+      "id": "lake-bled",
+      "answer": "Lake Bled",
+      "tier": 3,
+      "wiki": "Lake Bled",
+      "views": 12252,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Lake_Bled_from_the_Mountain.jpg/1280px-Lake_Bled_from_the_Mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Canadianhockey91 (CC BY-SA 3.0)"
+    },
+    {
+      "id": "shanghai-world-financial-center",
+      "answer": "Shanghai World Financial Center",
+      "tier": 3,
+      "wiki": "Shanghai World Financial Center",
+      "views": 12015,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Shanghai_World_Financial_Center_%28March_9th_2024%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.468,
+      "credit": "Bechology (CC BY 4.0)"
+    },
+    {
+      "id": "cairo-citadel",
+      "answer": "Cairo Citadel",
+      "tier": 3,
+      "wiki": "Cairo Citadel",
+      "views": 11820,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Flickr_-_HuTect_ShOts_-_Citadel_of_Salah_El.Din_and_Masjid_Muhammad_Ali_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_%D9%88%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_-_Cairo_-_Egypt_-_17_04_2010_%284%29.jpg/1280px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.637,
+      "credit": "Ahmed Al.Badawy from Cairo, Egypt (CC BY-SA 2.0)"
+    },
+    {
+      "id": "royal-palace-of-caserta",
+      "answer": "Royal Palace of Caserta",
+      "tier": 3,
+      "wiki": "Royal Palace of Caserta",
+      "views": 11501,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Aerial_image_of_the_Palace_of_Caserta_%28view_from_the_south%29.jpg/1280px-Aerial_image_of_the_Palace_of_Caserta_%28view_from_the_south%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.529,
+      "credit": "Carsten Steger (CC BY-SA 4.0)"
+    },
+    {
+      "id": "garuda-wisnu-kencana",
+      "answer": "Garuda Wisnu Kencana",
+      "tier": 3,
+      "wiki": "Garuda Wisnu Kencana statue",
+      "views": 11460,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Patung_Garuda_Wisnu_Kencana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.27,
+      "credit": "AntaraTV (CC BY 3.0)"
+    },
+    {
+      "id": "caernarfon-castle",
+      "answer": "Caernarfon Castle",
+      "tier": 3,
+      "wiki": "Caernarfon Castle",
+      "views": 11161,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Caernarfon_Castle_1994.jpg/1280px-Caernarfon_Castle_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Herbert Ortner (CC BY 4.0)"
+    },
+    {
+      "id": "african-renaissance-monument",
+      "answer": "African Renaissance Monument",
+      "tier": 3,
+      "wiki": "African Renaissance Monument",
+      "views": 10741,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0c/Monument_de_la_Renaissance_africaine_%28cropped%29.JPG/1280px-Monument_de_la_Renaissance_africaine_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.821,
+      "credit": "Peal1903 (CC-BY-3.0)"
+    },
+    {
+      "id": "mother-ukraine",
+      "answer": "Mother Ukraine",
+      "tier": 3,
+      "wiki": "Mother Ukraine",
+      "views": 10508,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/43/%C2%AB%D0%91%D0%B0%D1%82%D1%8C%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0-%D0%9C%D0%B0%D1%82%D0%B8_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D1%96_%D0%BF%D0%BE%D1%85%D0%BC%D1%83%D1%80%D0%BE%D0%B3%D0%BE_%D0%BD%D0%B5%D0%B1%D0%B0%C2%BB.jpg/1280px-%C2%AB%D0%91%D0%B0%D1%82%D1%8C%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0-%D0%9C%D0%B0%D1%82%D0%B8_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D1%96_%D0%BF%D0%BE%D1%85%D0%BC%D1%83%D1%80%D0%BE%D0%B3%D0%BE_%D0%BD%D0%B5%D0%B1%D0%B0%C2%BB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Арманов (CC-BY-SA-4.0)"
+    },
+    {
+      "id": "milford-sound",
+      "answer": "Milford Sound",
+      "tier": 3,
+      "wiki": "Milford Sound",
+      "views": 10424,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Milford_Sound_%28New_Zealand%29.JPG/1280px-Milford_Sound_%28New_Zealand%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.765,
+      "credit": "Maros M r a z (Maros) (CC BY-SA 3.0)"
+    },
+    {
+      "id": "palais-des-papes",
+      "answer": "Palais des Papes",
+      "tier": 3,
+      "wiki": "Palais des Papes",
+      "views": 10412,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Avignon_Palais_des_Papes_2013.jpg/1280px-Avignon_Palais_des_Papes_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.362,
+      "credit": "François de Dijon (CC BY-SA 3.0)"
+    },
+    {
+      "id": "villa-savoye",
+      "answer": "Villa Savoye",
+      "tier": 3,
+      "wiki": "Villa Savoye",
+      "views": 10383,
+      "image": "https://upload.wikimedia.org/wikipedia/en/3/3c/VillaSavoye.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333,
+      "credit": "Valueyou (talk) (CC-BY-SA-3.0)"
+    },
+    {
+      "id": "amiens-cathedral",
+      "answer": "Amiens Cathedral",
+      "tier": 3,
+      "wiki": "Amiens Cathedral",
+      "views": 10216,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/0_Amiens_-_Cath%C3%A9drale_Notre-Dame_%281%29.JPG/1280px-0_Amiens_-_Cath%C3%A9drale_Notre-Dame_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.651,
+      "credit": "Jean-Pol GRANDMONT (CC BY 3.0)"
+    },
+    {
+      "id": "horyu-ji",
+      "answer": "Hōryū-ji",
+      "tier": 3,
+      "wiki": "Hōryū-ji",
+      "views": 10110,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Horyu-ji11s3200.jpg/1280px-Horyu-ji11s3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "663highland (CC BY-SA 4.0)"
+    },
+    {
+      "id": "faisal-mosque",
+      "answer": "Faisal Mosque",
+      "tier": 3,
+      "wiki": "Faisal Mosque",
+      "views": 9699,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ali_Mujtaba_WLM2017_FAISAL_MOSQUE_019.jpg/1280px-Ali_Mujtaba_WLM2017_FAISAL_MOSQUE_019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.589,
+      "credit": "Ali Mujtaba (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ushiku-daibutsu",
+      "answer": "Ushiku Daibutsu",
+      "tier": 3,
+      "wiki": "Ushiku Daibutsu",
+      "views": 8962,
+      "image": "https://upload.wikimedia.org/wikipedia/en/6/62/Ushiku.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.364,
+      "credit": "Sandunruki (CC-BY-3.0)"
+    },
+    {
+      "id": "great-mosque-of-samarra",
+      "answer": "Great Mosque of Samarra",
+      "tier": 3,
+      "wiki": "Great Mosque of Samarra",
+      "views": 8880,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Samrraa_05.jpg/1280px-Samrraa_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Fakhri Mahmood (CC BY-SA 4.0)"
+    },
+    {
+      "id": "city-of-arts-and-sciences",
+      "answer": "City of Arts and Sciences",
+      "tier": 3,
+      "wiki": "City of Arts and Sciences",
+      "views": 8823,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Logo_Ciudad_de_las_Artes_y_de_las_Ciencias.svg/1280px-Logo_Ciudad_de_las_Artes_y_de_las_Ciencias.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.974
+    },
+    {
+      "id": "jin-mao-tower",
+      "answer": "Jin Mao Tower",
+      "tier": 3,
+      "wiki": "Jin Mao Tower",
+      "views": 8598,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Jin_Mao_Tower_Pudong_21860-Shanghai_%2832939744091%29.jpg/1280px-Jin_Mao_Tower_Pudong_21860-Shanghai_%2832939744091%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.497,
+      "credit": "xiquinhosilva (CC BY 2.0)"
+    },
+    {
+      "id": "sassi-di-matera",
+      "answer": "Sassi di Matera",
+      "tier": 4,
+      "wiki": "Sassi di Matera",
+      "views": 8343,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Matera_boenisch_nov_2005.jpg/1280px-Matera_boenisch_nov_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Bönisch (CC BY-SA 2.0 de)"
+    },
+    {
+      "id": "jefferson-memorial",
+      "answer": "Jefferson Memorial",
+      "tier": 4,
+      "wiki": "Jefferson Memorial",
+      "views": 8302,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/JeffersonMemorialNightFB.jpg/1280px-JeffersonMemorialNightFB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.322,
+      "credit": "Brian Hamfeldt (CC BY-SA 4.0)"
+    },
+    {
+      "id": "bell-rock-lighthouse",
+      "answer": "Bell Rock Lighthouse",
+      "tier": 4,
+      "wiki": "Bell Rock Lighthouse",
+      "views": 7422,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Bell_Rock_Lighthouse_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1,
+      "credit": "Derek Robertson (CC BY-SA 2.0)"
+    },
+    {
+      "id": "royal-castle-warsaw",
+      "answer": "Royal Castle, Warsaw",
+      "tier": 4,
+      "wiki": "Royal Castle, Warsaw",
+      "views": 7078,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Royal_Castle_in_Warsaw%2C_Poland%2C_2022%2C_03.jpg/1280px-Royal_Castle_in_Warsaw%2C_Poland%2C_2022%2C_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Chris Olszewski (CC BY-SA 4.0)"
+    },
+    {
+      "id": "great-buddha-of-thailand",
+      "answer": "Great Buddha of Thailand",
+      "tier": 4,
+      "wiki": "Great Buddha of Thailand",
+      "views": 6990,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ang_Thong_-_Wiset_Chai_Chan_%282024%29_Great_Buddha_of_Thailand%2C_Wat_Muang_-_img_01.jpg/1280px-Ang_Thong_-_Wiset_Chai_Chan_%282024%29_Great_Buddha_of_Thailand%2C_Wat_Muang_-_img_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Chainwit. (CC BY 4.0)"
+    },
+    {
+      "id": "dean-s-blue-hole",
+      "answer": "Dean's Blue Hole",
+      "tier": 4,
+      "wiki": "Dean's Blue Hole",
+      "views": 6725,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Dean%E2%80%99s_Blue_Hole.jpg/1280px-Dean%E2%80%99s_Blue_Hole.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.526,
+      "credit": "Oceanwave77 (CC BY-SA 4.0)"
+    },
+    {
+      "id": "fountains-abbey",
+      "answer": "Fountains Abbey",
+      "tier": 4,
+      "wiki": "Fountains Abbey",
+      "views": 6410,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Studley_Royal_Park_-_Fountains_Abbey_-_02.jpg/1280px-Studley_Royal_Park_-_Fountains_Abbey_-_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.333,
+      "credit": "Benjamin Smith (CC BY-SA 4.0)"
+    },
+    {
+      "id": "azure-window",
+      "answer": "Azure Window",
+      "tier": 4,
+      "wiki": "Azure Window",
+      "views": 6201,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg/1280px-Malta_Gozo%2C_Azure_Window_%2810264176345%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.494,
+      "credit": "Berit Watkin from Redhill/Surrey, UK (CC BY 2.0)"
+    },
+    {
+      "id": "cite-de-carcassonne",
+      "answer": "Cité de Carcassonne",
+      "tier": 4,
+      "wiki": "Cité de Carcassonne",
+      "views": 6149,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/1_carcassonne_aerial_2016.jpg/1280px-1_carcassonne_aerial_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.695,
+      "credit": "Chensiyuan (CC BY-SA 4.0)"
+    },
+    {
+      "id": "maison-carree",
+      "answer": "Maison Carrée",
+      "tier": 4,
+      "wiki": "Maison carrée",
+      "views": 5739,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Maison_Carree_in_Nimes_%2816%29.jpg/1280px-Maison_Carree_in_Nimes_%2816%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.423,
+      "credit": "Krzysztof Golik (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kaieteur-falls",
+      "answer": "Kaieteur Falls",
+      "tier": 4,
+      "wiki": "Kaieteur Falls",
+      "views": 5726,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/GuyanaKaieteurFalls2004.jpg/1280px-GuyanaKaieteurFalls2004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.802,
+      "credit": "Sorenriise at English Wikipedia (CC BY-SA 3.0)"
+    },
+    {
+      "id": "arc-de-triomphe-du-carrousel",
+      "answer": "Arc de Triomphe du Carrousel",
+      "tier": 4,
+      "wiki": "Arc de Triomphe du Carrousel",
+      "views": 5554,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Paris_-_Jardin_des_Tuileries_-_Arc_de_Triomphe_du_Carrousel_-_PA00085992_-_003.jpg/1280px-Paris_-_Jardin_des_Tuileries_-_Arc_de_Triomphe_du_Carrousel_-_PA00085992_-_003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.413,
+      "credit": "Thesupermat (CC BY-SA 3.0)"
+    },
+    {
+      "id": "istiqlal-mosque",
+      "answer": "Istiqlal Mosque",
+      "tier": 4,
+      "wiki": "Istiqlal Mosque, Jakarta",
+      "views": 5455,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/25/Masjid_Istiqlal_-_Panoramio.jpg/1280px-Masjid_Istiqlal_-_Panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.624,
+      "credit": "musnahterinjak (CC-BY-SA-3.0)"
+    },
+    {
+      "id": "burgos-cathedral",
+      "answer": "Burgos Cathedral",
+      "tier": 4,
+      "wiki": "Burgos Cathedral",
+      "views": 4640,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/FP_Burgos_Cathedral_2026_-_West_Fa%C3%A7ade.jpg/1280px-FP_Burgos_Cathedral_2026_-_West_Fa%C3%A7ade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1,
+      "credit": "Fernando (CC BY-SA 4.0)"
+    },
+    {
+      "id": "wellington-arch",
+      "answer": "Wellington Arch",
+      "tier": 4,
+      "wiki": "Wellington Arch",
+      "views": 4636,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/London_Wellington_Arch_P1130942.jpg/1280px-London_Wellington_Arch_P1130942.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Ermell (CC BY-SA 4.0)"
+    },
+    {
+      "id": "castel-del-monte",
+      "answer": "Castel del Monte",
+      "tier": 4,
+      "wiki": "Castel del Monte, Apulia",
+      "views": 4622,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Castel_del_Monte_-_Andria.jpg/1280px-Castel_del_Monte_-_Andria.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.39,
+      "credit": "ParisTaras (CC BY-SA 4.0)"
+    },
+    {
+      "id": "puerto-princesa-underground-river",
+      "answer": "Puerto Princesa Underground River",
+      "tier": 4,
+      "wiki": "Puerto Princesa Subterranean River National Park",
+      "views": 4131,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Puerto-Princesa_Subterranean_River_National_Park-112012.jpg/1280px-Puerto-Princesa_Subterranean_River_National_Park-112012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.504,
+      "credit": "Ron Van Oers (CC BY-SA 3.0 igo)"
+    },
+    {
+      "id": "wilanow-palace",
+      "answer": "Wilanów Palace",
+      "tier": 4,
+      "wiki": "Wilanów Palace",
+      "views": 3744,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Garden_facade_of_the_Wilan%C3%B3w_Palace%2C_2019%2C_02.jpg/1280px-Garden_facade_of_the_Wilan%C3%B3w_Palace%2C_2019%2C_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.54,
+      "credit": "Chris Olszewski (CC BY-SA 4.0)"
+    },
+    {
+      "id": "kazan-kremlin",
+      "answer": "Kazan Kremlin",
+      "tier": 4,
+      "wiki": "Kazan Kremlin",
+      "views": 3683,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B5%D0%BC%D0%BB%D1%8C._%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D1%81_%D0%BA%D0%BE%D0%BB%D0%B5%D1%81%D0%B0_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F.jpg/1280px-%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B5%D0%BC%D0%BB%D1%8C._%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D1%81_%D0%BA%D0%BE%D0%BB%D0%B5%D1%81%D0%B0_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.5,
+      "credit": "Fendes (CC BY-SA 4.0)"
+    },
+    {
+      "id": "pont-d-avignon",
+      "answer": "Pont d'Avignon",
+      "tier": 4,
+      "wiki": "Pont Saint-Bénézet",
+      "views": 3586,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/%22Sur_le_Pont_d%27Avignon_on_y_danse%22_is_the_famous_song%2C_but_now_we_see_only_many_tourist_just_standing_there_-_panoramio.jpg/1280px-%22Sur_le_Pont_d%27Avignon_on_y_danse%22_is_the_famous_song%2C_but_now_we_see_only_many_tourist_just_standing_there_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.932,
+      "credit": "Henk Monster (CC BY 3.0)"
+    },
+    {
+      "id": "emirates-palace",
+      "answer": "Emirates Palace",
+      "tier": 4,
+      "wiki": "Emirates Palace Mandarin Oriental, Abu Dhabi",
+      "views": 3477,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Emirates_Palace.jpg/1280px-Emirates_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.531,
+      "credit": "Chris Down (CC BY 4.0)"
+    },
+    {
+      "id": "guanyin-of-nanshan",
+      "answer": "Guanyin of Nanshan",
+      "tier": 4,
+      "wiki": "Guanyin of Nanshan",
+      "views": 3033,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/HainanSanya2.jpg/1280px-HainanSanya2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 0.75,
+      "credit": "Fanghong (CC BY-SA 4.0)"
+    },
+    {
+      "id": "jeita-grotto",
+      "answer": "Jeita Grotto",
+      "tier": 4,
+      "wiki": "Jeita Grotto",
+      "views": 2058,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Upper_Jeita_Grotto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 1.333,
+      "credit": "kcakduman (CC BY 2.0)"
+    },
+    {
+      "id": "place-stanislas",
+      "answer": "Place Stanislas",
+      "tier": 4,
+      "wiki": "Place Stanislas",
+      "views": 1819,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Vue_de_nuit_de_la_Place_Stanislas_%C3%A0_Nancy.jpg/1280px-Vue_de_nuit_de_la_Place_Stanislas_%C3%A0_Nancy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.7,
+      "credit": "Nicolas Cornet (CC BY-SA 4.0)"
+    },
+    {
+      "id": "cordouan-lighthouse",
+      "answer": "Cordouan Lighthouse",
+      "tier": 4,
+      "wiki": "Cordouan Lighthouse",
+      "views": 1624,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Cordouan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "aspect": 0.737,
+      "credit": "Thibault Grouas (GPL)"
+    },
+    {
+      "id": "azienki-palace",
+      "answer": "Łazienki Palace",
+      "tier": 4,
+      "wiki": "Palace on the Isle",
+      "views": 1570,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Pa%C5%82ac_na_wyspie%2C_%C5%81azienki_Kr%C3%B3lewskie%2C_Warszawa_2021.jpg/1280px-Pa%C5%82ac_na_wyspie%2C_%C5%81azienki_Kr%C3%B3lewskie%2C_Warszawa_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 1.504,
+      "credit": "Maciej Rolkowski (CC BY-SA 4.0)"
+    },
+    {
+      "id": "belogradchik-rocks",
+      "answer": "Belogradchik Rocks",
+      "tier": 4,
+      "wiki": "Belogradchik Rocks",
+      "views": 812,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%92%D0%B8%D0%B4%D0%B8%D0%BD_-_%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D0%BA_-_%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D1%88%D0%BA%D0%B8_%D1%81%D0%BA%D0%B0%D0%BB%D0%B8_-_%2812%29.jpg/1280px-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%92%D0%B8%D0%B4%D0%B8%D0%BD_-_%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D0%BA_-_%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D1%88%D0%BA%D0%B8_%D1%81%D0%BA%D0%B0%D0%BB%D0%B8_-_%2812%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "aspect": 2.941,
+      "credit": "Камен Ханджиев (CC BY-SA 4.0)"
+    }
+  ]
+}

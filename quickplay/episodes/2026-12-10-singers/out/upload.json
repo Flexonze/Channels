@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-10-singers",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "8:44",
+    "title": "Guess the Singer | 50 Music Stars from Easy to Impossible",
+    "titleOptions": [
+      "Guess the Singer | 50 Music Stars from Easy to Impossible",
+      "Singer Quiz: Can You Name These 50 Famous Singers?",
+      "Guess 50 Famous Singers from One Photo | Easy to Impossible"
+    ],
+    "description": "Fifty of the best-selling and most-streamed singers, one photo each. It opens with pop stars everyone knows and works up to country legends and global stars only big music fans will name. Keep score and see how far you get before the impossible round.\n\nChapters\n0:00 Level 1: Easy\n2:11 Level 2: Medium\n4:34 Level 3: Hard\n6:42 Level 4: Impossible\n8:15 How did you do?\n\nCredits\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Frank Sun (CC BY-SA 4.0)\nQ3: Colleen Sturtevant (CC BY-SA 4.0)\nQ5, Q10, Q11, Q13, Q15, Q19, Q20, Q22, Q26, Q29, Q31, Q41: Raph_PH (CC BY 2.0)\nQ6: Adam Bielawski (CC BY-SA 3.0)\nQ7: PhilipRomano (CC BY-SA 4.0)\nQ8: Number 10 (CC BY 2.0)\nQ9: Raph_PH (CC BY-SA 4.0)\nQ12: SIGMA (CC BY 3.0)\nQ14: slgckgc (CC BY 4.0)\nQ16: Rich Esteban (CC BY-SA 4.0)\nQ17: Bryan Berlin (CC BY-SA 4.0)\nQ23: Kevin Payravi (CC BY-SA 4.0)\nQ25: Angela George (CC BY-SA 3.0)\nQ27: nagi usano from Tokyo, Japan (CC BY-SA 2.0)\nQ30: Steve Kwak (CC BY 2.0)\nQ32, Q42: PhilipRomanoPhoto (CC BY 4.0)\nQ36: Prime Minister's Office (GODL-India)\nQ39: Cosmopolitan UK (CC BY 3.0)\nQ43: Villa Records México (CC BY 3.0)\nQ44: Bede735 (CC BY-SA 3.0)\nQ45: Junta de Andalucía (CC BY-SA 2.0)\nQ47: Bollywood Hungama (CC BY 3.0)\nQ48: Jeff Pinilla (CC BY 3.0)\nQ50: Thesavagenorwegian (CC BY 4.0)",
+    "tags": [
+      "guess the singer",
+      "singer quiz",
+      "music quiz",
+      "famous singers",
+      "pop music quiz",
+      "celebrity quiz",
+      "guess the celebrity",
+      "music trivia",
+      "pop trivia",
+      "picture quiz",
+      "face quiz",
+      "easy to impossible quiz",
+      "quiz game"
+    ],
+    "thumbnail": "out/thumb-a.png",
+    "testThumbnails": [
+      "out/thumb-b.png",
+      "out/thumb-c.png"
+    ],
+    "comment": "How many of the 50 singers did you name? Drop your score, and the singer who stumped you."
+  },
+  "short": {
+    "file": "out/short.mp4",
+    "duration": "0:60",
+    "title": "Can you name these 8 singers before the timer runs out? #shorts",
+    "description": "Eight famous singers, a few seconds each. How many did you get? #singers #music #quiz\n\nMusic: \"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/\nImages come from Wikipedia and Wikimedia Commons and belong to their authors and rights holders. They are shown for quiz purposes.\nImage credits, by question:\nQ1: Colleen Sturtevant (CC BY-SA 4.0)\nQ2, Q5, Q7: Raph_PH (CC BY 2.0)\nQ3: Bryan Berlin (CC BY-SA 4.0)\nQ8: Villa Records México (CC BY 3.0)",
+    "tags": [
+      "guess the singer",
+      "singer quiz",
+      "music quiz",
+      "famous singers",
+      "pop music quiz",
+      "celebrity quiz",
+      "guess the celebrity",
+      "music trivia",
+      "pop trivia",
+      "picture quiz",
+      "face quiz",
+      "easy to impossible quiz",
+      "quiz game"
+    ],
+    "thumbnail": "out/thumb-short.png"
+  }
+}

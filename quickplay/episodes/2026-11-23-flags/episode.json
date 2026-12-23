@@ -1,0 +1,692 @@
+{
+  "id": "2026-11-23-flags",
+  "date": "2026-11-23",
+  "format": "flags",
+  "title": {
+    "lead": "guess the",
+    "highlight": "flag"
+  },
+  "noun": "flags",
+  "prompt": [
+    "whose",
+    "flag*",
+    "|",
+    "is",
+    "this?"
+  ],
+  "levels": [
+    {
+      "key": "easy",
+      "count": 15,
+      "seconds": 5
+    },
+    {
+      "key": "medium",
+      "count": 15,
+      "seconds": 6
+    },
+    {
+      "key": "hard",
+      "count": 12,
+      "seconds": 7
+    },
+    {
+      "key": "impossible",
+      "count": 8,
+      "seconds": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "se",
+      "answer": "Sweden",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/se.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "kr",
+      "answer": "South Korea",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/kr.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "jp",
+      "answer": "Japan",
+      "level": "easy",
+      "fact": "Japan had no law naming its national flag until 1999.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Japan",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/jp.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "ar",
+      "answer": "Argentina",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ar.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "ua",
+      "answer": "Ukraine",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ua.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "it",
+      "answer": "Italy",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/it.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "fr",
+      "answer": "France",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/fr.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "de",
+      "answer": "Germany",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/de.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "gb",
+      "answer": "United Kingdom",
+      "level": "easy",
+      "fact": "Wales is the only UK country not represented on the Union Jack.",
+      "factSource": "https://en.wikipedia.org/wiki/Union_Jack",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/gb.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "ru",
+      "answer": "Russia",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ru.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "za",
+      "answer": "South Africa",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/za.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "ca",
+      "answer": "Canada",
+      "level": "easy",
+      "fact": "The maple leaf on Canada's flag has 11 points.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Canada",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ca.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "es",
+      "answer": "Spain",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/es.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "no",
+      "answer": "Norway",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/no.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "cn",
+      "answer": "China",
+      "level": "easy",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/cn.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "sa",
+      "answer": "Saudi Arabia",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/sa.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "nz",
+      "answer": "New Zealand",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/nz.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "il",
+      "answer": "Israel",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/il.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "nl",
+      "answer": "Netherlands",
+      "level": "medium",
+      "fact": "The Dutch flag is the oldest tricolour flag still in continuous use.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_the_Netherlands",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/nl.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "gh",
+      "answer": "Ghana",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/gh.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "sg",
+      "answer": "Singapore",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/sg.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "ke",
+      "answer": "Kenya",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ke.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "pe",
+      "answer": "Peru",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/pe.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "be",
+      "answer": "Belgium",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/be.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "cz",
+      "answer": "Czechia",
+      "level": "medium",
+      "fact": "The blue triangle was added in 1920 because the white-over-red flag looked like Poland's.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_the_Czech_Republic",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/cz.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "vn",
+      "answer": "Vietnam",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/vn.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "iq",
+      "answer": "Iraq",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/iq.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "ng",
+      "answer": "Nigeria",
+      "level": "medium",
+      "fact": "Nigeria's flag won a nationwide contest against more than 3,000 other entries.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Nigeria",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ng.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "is",
+      "answer": "Iceland",
+      "level": "medium",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/is.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "id",
+      "answer": "Indonesia",
+      "level": "medium",
+      "fact": "Indonesia's flag is nearly identical to Monaco's, apart from the red and the proportions.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Indonesia",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/id.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "bb",
+      "answer": "Barbados",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/bb.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "bo",
+      "answer": "Bolivia",
+      "level": "hard",
+      "fact": "Landlocked Bolivia still has a naval flag, flown by navy boats on rivers and lakes.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Bolivia",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/bo.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "sv",
+      "answer": "El Salvador",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/sv.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "zw",
+      "answer": "Zimbabwe",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/zw.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "bd",
+      "answer": "Bangladesh",
+      "level": "hard",
+      "fact": "The red disc sits slightly off-centre so it looks centred when the flag is flying.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Bangladesh",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/bd.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "mm",
+      "answer": "Myanmar",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/mm.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "ge",
+      "answer": "Georgia",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ge.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "af",
+      "answer": "Afghanistan",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/af.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "lt",
+      "answer": "Lithuania",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/lt.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "tz",
+      "answer": "Tanzania",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/tz.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "ee",
+      "answer": "Estonia",
+      "level": "hard",
+      "fact": "Under Soviet rule, even using blue, black and white together was punishable by law.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Estonia",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ee.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "sn",
+      "answer": "Senegal",
+      "level": "hard",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/sn.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "ad",
+      "answer": "Andorra",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ad.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "km",
+      "answer": "Comoros",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/km.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "ki",
+      "answer": "Kiribati",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ki.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "gy",
+      "answer": "Guyana",
+      "level": "impossible",
+      "fact": "The Golden Arrowhead was designed by an American, vexillologist Whitney Smith.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Guyana",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/gy.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "kn",
+      "answer": "Saint Kitts and Nevis",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/kn.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "cf",
+      "answer": "Central African Republic",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/cf.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "ws",
+      "answer": "Samoa",
+      "level": "impossible",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/ws.svg",
+        "aspect": 1.3333333333333333
+      }
+    },
+    {
+      "id": "gd",
+      "answer": "Grenada",
+      "level": "impossible",
+      "fact": "The small shape on the left is a nutmeg, the islands' main export.",
+      "factSource": "https://en.wikipedia.org/wiki/Flag_of_Grenada",
+      "media": {
+        "kind": "image",
+        "src": "ep/flags/gd.svg",
+        "aspect": 1.3333333333333333
+      }
+    }
+  ],
+  "short": {
+    "seconds": 3,
+    "picks": [
+      14,
+      18,
+      21,
+      30,
+      39,
+      43
+    ]
+  },
+  "teaser": [
+    25,
+    19,
+    24
+  ],
+  "copy": {
+    "titles": [
+      "Guess the Country by Its Flag | 50 Flags from Easy to Impossible",
+      "Flag Quiz: Can You Name All 50 Flags?",
+      "How Many of These 50 Flags Do You Know? Easy to Impossible"
+    ],
+    "title": "Guess the Country by Its Flag | 50 Flags from Easy to Impossible",
+    "description": "50 national flags, four levels, a few seconds each. Keep score and see how far you get before the flags stop looking familiar.\n\nEasy starts with flags you would see at any Olympics. Impossible ends with Pacific islands, the Caribbean and a few countries that rarely make the news. Some answers come with a quick fact about the flag.",
+    "tags": [
+      "guess the flag",
+      "flag quiz",
+      "flags of the world",
+      "country flags",
+      "guess the country",
+      "geography quiz",
+      "flag challenge",
+      "world flags",
+      "quiz",
+      "trivia",
+      "brain games",
+      "quiz game",
+      "quickplay"
+    ],
+    "short": {
+      "title": "Name these 6 flags in 3 seconds each #shorts",
+      "description": "6 flags, 3 seconds each. All 50 are in the full quiz.\n#flagquiz #geography #shorts"
+    },
+    "pinnedComment": "How many of the 50 flags did you get? Which one caught you out?"
+  },
+  "status": "uploaded",
+  "spares": {
+    "easy": [
+      "dk",
+      "ch",
+      "ie",
+      "au",
+      "br",
+      "jm",
+      "us",
+      "pt"
+    ],
+    "medium": [
+      "pl",
+      "ir",
+      "qa",
+      "hr",
+      "et",
+      "np",
+      "pk",
+      "my"
+    ],
+    "hard": [
+      "md",
+      "kz",
+      "ba",
+      "bg",
+      "zm",
+      "ao"
+    ],
+    "impossible": [
+      "cv",
+      "va",
+      "sz",
+      "mw"
+    ]
+  },
+  "log": [
+    "2026-11-23T22:17:50.302Z created with 50 questions",
+    "2026-11-23T22:23:09.426Z rendered",
+    "2026-11-23T22:26:31.714Z rendered",
+    "2026-11-23T22:39:18.447Z rendered",
+    "2026-11-23T22:39:35.042Z packaged",
+    "2026-11-23T23:08:03.463Z packaged",
+    "2026-11-24T16:58:09.137Z rendered",
+    "2026-11-24T16:58:23.655Z packaged",
+    "2026-11-24T17:17:02.631Z rendered",
+    "2026-11-24T17:17:03.168Z packaged",
+    "2026-11-25T16:00:59.028Z uploaded long: https://youtu.be/XoNMJs_Rk04",
+    "2026-11-25T16:01:04.881Z uploaded short: https://youtube.com/shorts/hCWQZ6oCXfQ",
+    "2026-11-25T16:01:48.364Z uploaded"
+  ],
+  "music": [
+    {
+      "src": "audio/music/carefree.mp3",
+      "frames": 6154
+    },
+    {
+      "src": "audio/music/run-amok.mp3",
+      "frames": 3213
+    },
+    {
+      "src": "audio/music/wallpaper.mp3",
+      "frames": 6601
+    },
+    {
+      "src": "audio/music/life-of-riley.mp3",
+      "frames": 7060
+    },
+    {
+      "src": "audio/music/hyperfun.mp3",
+      "frames": 6999
+    },
+    {
+      "src": "audio/music/pixel-peeker-polka-faster.mp3",
+      "frames": 6060
+    },
+    {
+      "src": "audio/music/funkorama.mp3",
+      "frames": 6043
+    }
+  ]
+}

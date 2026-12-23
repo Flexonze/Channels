@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-25-songs-2026",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:34",
+    "title": "Guess the 2026 Song | 40 Hits, 4 Choices",
+    "titleOptions": [
+      "Guess the 2026 Song | 40 Hits, 4 Choices",
+      "2026 Music Quiz: Name 40 of the Year's Songs",
+      "How Well Do You Know the Songs of 2026? | A, B, C or D"
+    ],
+    "description": "40 songs that charted in 2026, and a few seconds of each. Pick A, B, C or D before the timer runs out.\n\nIt starts with the ones you couldn't get away from, like I Just Might and Drop Dead, and works its way down to the ones you only heard once. There are four levels, and the later songs are worth more points. After most answers you hear a story about the song.\n\nA new quiz every day on @quickplay-daily\n\nChapters\n0:00 Level 1: Easy\n3:04 Level 2: Medium\n6:14 Level 3: Hard\n8:12 Level 4: Impossible\n9:12 How did you do?\n\nCredits\nMusic: made with Eleven Music (AI generated)\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+    "tags": [
+      "guess the song 2026",
+      "2026 songs",
+      "songs of 2026",
+      "music quiz 2026",
+      "guess the song",
+      "music quiz",
+      "name that tune",
+      "2026 hits",
+      "best songs of 2026",
+      "year in review",
+      "song quiz",
+      "pop music quiz",
+      "quiz",
+      "trivia"
+    ],
+    "thumbnail": "out/thumb.png",
+    "songs": true,
+    "ai": true,
+    "comment": "What did you score out of 86? And what was your song of the year?"
+  },
+  "shorts": [
+    {
+      "kind": "mini",
+      "file": "out/short-mini.mp4",
+      "duration": "0:52",
+      "title": "Guess the 2026 song: A, B, C or D? #shorts",
+      "description": "Five songs from this year, four choices each.\n#musicquiz #2026songs #quiz\n\nFull quiz: \"Guess the 2026 Song | 40 Hits, 4 Choices\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+      "tags": [
+        "guess the song 2026",
+        "2026 songs",
+        "songs of 2026",
+        "music quiz 2026",
+        "guess the song",
+        "music quiz",
+        "name that tune",
+        "2026 hits",
+        "best songs of 2026",
+        "year in review",
+        "song quiz",
+        "pop music quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-mini.png",
+      "songs": true,
+      "ai": true
+    },
+    {
+      "kind": "missing-letters",
+      "file": "out/short-missing-letters.mp4",
+      "duration": "0:48",
+      "title": "Guess the 2026 song with most letters missing #shorts",
+      "description": "Six songs from this year, and most of the letters are gone.\n#songs2026 #musicquiz #quiz\n\nFull quiz: \"Guess the 2026 Song | 40 Hits, 4 Choices\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nSong previews via Deezer. Songs belong to their artists and labels and are played for quiz purposes.",
+      "tags": [
+        "guess the song 2026",
+        "2026 songs",
+        "songs of 2026",
+        "music quiz 2026",
+        "guess the song",
+        "music quiz",
+        "name that tune",
+        "2026 hits",
+        "best songs of 2026",
+        "year in review",
+        "song quiz",
+        "pop music quiz",
+        "quiz",
+        "trivia"
+      ],
+      "thumbnail": "out/thumb-missing-letters.png",
+      "ai": true
+    }
+  ]
+}

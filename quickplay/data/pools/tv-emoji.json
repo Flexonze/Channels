@@ -1,0 +1,1160 @@
+{
+  "source": "fluent",
+  "from": [
+    "Primetime Emmy Award for Outstanding Drama Series",
+    "Primetime Emmy Award for Outstanding Comedy Series",
+    "List of animated television series"
+  ],
+  "built": "2026-11-26",
+  "note": "Built by qp pool, tiers from Wikipedia pageviews over 60 days. Reviewed 2026-11-26: removed people, channels and a year page that the Emmy lists link, shows whose name an emoji answer would confuse with a film, and The Cosby Show; moved the best-known shows to easy and recent shows that pageviews overrate down.",
+  "items": [
+    {
+      "id": "ted-lasso",
+      "answer": "Ted Lasso",
+      "tier": 1,
+      "wiki": "Ted Lasso",
+      "views": 1186371
+    },
+    {
+      "id": "breaking-bad",
+      "answer": "Breaking Bad",
+      "tier": 1,
+      "wiki": "Breaking Bad",
+      "views": 543990
+    },
+    {
+      "id": "grey-s-anatomy",
+      "answer": "Grey's Anatomy",
+      "tier": 1,
+      "wiki": "Grey's Anatomy",
+      "views": 475728
+    },
+    {
+      "id": "south-park",
+      "answer": "South Park",
+      "tier": 1,
+      "wiki": "South Park",
+      "views": 465125
+    },
+    {
+      "id": "the-sopranos",
+      "answer": "The Sopranos",
+      "tier": 1,
+      "wiki": "The Sopranos",
+      "views": 390899
+    },
+    {
+      "id": "game-of-thrones",
+      "answer": "Game of Thrones",
+      "tier": 1,
+      "wiki": "Game of Thrones",
+      "views": 376267
+    },
+    {
+      "id": "severance",
+      "answer": "Severance",
+      "tier": 1,
+      "wiki": "Severance (TV series)",
+      "views": 358474
+    },
+    {
+      "id": "the-simpsons",
+      "answer": "The Simpsons",
+      "tier": 1,
+      "wiki": "The Simpsons",
+      "views": 335549
+    },
+    {
+      "id": "stranger-things",
+      "answer": "Stranger Things",
+      "tier": 1,
+      "wiki": "Stranger Things",
+      "views": 330716
+    },
+    {
+      "id": "dexter",
+      "answer": "Dexter",
+      "tier": 1,
+      "wiki": "Dexter (TV series)",
+      "views": 328490
+    },
+    {
+      "id": "friends",
+      "answer": "Friends",
+      "tier": 1,
+      "wiki": "Friends",
+      "views": 303347
+    },
+    {
+      "id": "better-call-saul",
+      "answer": "Better Call Saul",
+      "tier": 1,
+      "wiki": "Better Call Saul",
+      "views": 291000
+    },
+    {
+      "id": "house-of-the-dragon",
+      "answer": "House of the Dragon",
+      "tier": 1,
+      "wiki": "House of the Dragon",
+      "views": 290000
+    },
+    {
+      "id": "the-big-bang-theory",
+      "answer": "The Big Bang Theory",
+      "tier": 1,
+      "wiki": "The Big Bang Theory",
+      "views": 289574
+    },
+    {
+      "id": "the-office",
+      "answer": "The Office",
+      "tier": 1,
+      "wiki": "The Office (American TV series)",
+      "views": 268924
+    },
+    {
+      "id": "wednesday",
+      "answer": "Wednesday",
+      "tier": 1,
+      "wiki": "Wednesday (TV series)",
+      "views": 242829
+    },
+    {
+      "id": "the-bear",
+      "answer": "The Bear",
+      "tier": 1,
+      "wiki": "The Bear (TV series)",
+      "views": 242403
+    },
+    {
+      "id": "the-last-of-us",
+      "answer": "The Last of Us",
+      "tier": 1,
+      "wiki": "The Last of Us (TV series)",
+      "views": 239180
+    },
+    {
+      "id": "modern-family",
+      "answer": "Modern Family",
+      "tier": 1,
+      "wiki": "Modern Family",
+      "views": 236795
+    },
+    {
+      "id": "euphoria",
+      "answer": "Euphoria",
+      "tier": 1,
+      "wiki": "Euphoria (American TV series)",
+      "views": 225933
+    },
+    {
+      "id": "spongebob-squarepants",
+      "answer": "SpongeBob SquarePants",
+      "tier": 1,
+      "wiki": "SpongeBob SquarePants",
+      "views": 216000
+    },
+    {
+      "id": "glee",
+      "answer": "Glee",
+      "tier": 1,
+      "wiki": "Glee (TV series)",
+      "views": 200463
+    },
+    {
+      "id": "family-guy",
+      "answer": "Family Guy",
+      "tier": 1,
+      "wiki": "Family Guy",
+      "views": 200023
+    },
+    {
+      "id": "bridgerton",
+      "answer": "Bridgerton",
+      "tier": 1,
+      "wiki": "Bridgerton",
+      "views": 198923
+    },
+    {
+      "id": "house",
+      "answer": "House",
+      "tier": 1,
+      "wiki": "House (TV series)",
+      "views": 197345
+    },
+    {
+      "id": "the-boys",
+      "answer": "The Boys",
+      "tier": 1,
+      "wiki": "The Boys (TV series)",
+      "views": 186425
+    },
+    {
+      "id": "desperate-housewives",
+      "answer": "Desperate Housewives",
+      "tier": 1,
+      "wiki": "Desperate Housewives",
+      "views": 184803
+    },
+    {
+      "id": "the-crown",
+      "answer": "The Crown",
+      "tier": 1,
+      "wiki": "The Crown (TV series)",
+      "views": 180094
+    },
+    {
+      "id": "sex-and-the-city",
+      "answer": "Sex and the City",
+      "tier": 1,
+      "wiki": "Sex and the City",
+      "views": 179741
+    },
+    {
+      "id": "seinfeld",
+      "answer": "Seinfeld",
+      "tier": 1,
+      "wiki": "Seinfeld",
+      "views": 177270
+    },
+    {
+      "id": "two-and-a-half-men",
+      "answer": "Two and a Half Men",
+      "tier": 1,
+      "wiki": "Two and a Half Men",
+      "views": 176222
+    },
+    {
+      "id": "futurama",
+      "answer": "Futurama",
+      "tier": 1,
+      "wiki": "Futurama",
+      "views": 165590
+    },
+    {
+      "id": "lost",
+      "answer": "Lost",
+      "tier": 1,
+      "wiki": "Lost (TV series)",
+      "views": 159065,
+      "year": 2004
+    },
+    {
+      "id": "parks-and-recreation",
+      "answer": "Parks and Recreation",
+      "tier": 1,
+      "wiki": "Parks and Recreation",
+      "views": 158367
+    },
+    {
+      "id": "rick-and-morty",
+      "answer": "Rick and Morty",
+      "tier": 1,
+      "wiki": "Rick and Morty",
+      "views": 157000
+    },
+    {
+      "id": "malcolm-in-the-middle",
+      "answer": "Malcolm in the Middle",
+      "tier": 1,
+      "wiki": "Malcolm in the Middle",
+      "views": 153423
+    },
+    {
+      "id": "how-i-met-your-mother",
+      "answer": "How I Met Your Mother",
+      "tier": 1,
+      "wiki": "How I Met Your Mother",
+      "views": 142556
+    },
+    {
+      "id": "squid-game",
+      "answer": "Squid Game",
+      "tier": 1,
+      "wiki": "Squid Game",
+      "views": 137235
+    },
+    {
+      "id": "slow-horses",
+      "answer": "Slow Horses",
+      "tier": 2,
+      "wiki": "Slow Horses",
+      "views": 1928637
+    },
+    {
+      "id": "the-diplomat",
+      "answer": "The Diplomat",
+      "tier": 2,
+      "wiki": "The Diplomat (American TV series)",
+      "views": 1347601
+    },
+    {
+      "id": "nobody-wants-this",
+      "answer": "Nobody Wants This",
+      "tier": 2,
+      "wiki": "Nobody Wants This",
+      "views": 654965
+    },
+    {
+      "id": "yellowjackets",
+      "answer": "Yellowjackets",
+      "tier": 2,
+      "wiki": "Yellowjackets (TV series)",
+      "views": 441494
+    },
+    {
+      "id": "the-pitt",
+      "answer": "The Pitt",
+      "tier": 2,
+      "wiki": "The Pitt",
+      "views": 367000
+    },
+    {
+      "id": "twin-peaks",
+      "answer": "Twin Peaks",
+      "tier": 2,
+      "wiki": "Twin Peaks",
+      "views": 355352
+    },
+    {
+      "id": "pluribus",
+      "answer": "Pluribus",
+      "tier": 2,
+      "wiki": "Pluribus (TV series)",
+      "views": 335277
+    },
+    {
+      "id": "abbott-elementary",
+      "answer": "Abbott Elementary",
+      "tier": 2,
+      "wiki": "Abbott Elementary",
+      "views": 316772
+    },
+    {
+      "id": "the-white-lotus",
+      "answer": "The White Lotus",
+      "tier": 2,
+      "wiki": "The White Lotus",
+      "views": 298525
+    },
+    {
+      "id": "the-americans",
+      "answer": "The Americans",
+      "tier": 2,
+      "wiki": "The Americans",
+      "views": 289817
+    },
+    {
+      "id": "succession",
+      "answer": "Succession",
+      "tier": 2,
+      "wiki": "Succession (TV series)",
+      "views": 268146
+    },
+    {
+      "id": "the-x-files",
+      "answer": "The X-Files",
+      "tier": 2,
+      "wiki": "The X-Files",
+      "views": 246604
+    },
+    {
+      "id": "the-handmaid-s-tale",
+      "answer": "The Handmaid's Tale",
+      "tier": 2,
+      "wiki": "The Handmaid's Tale (TV series)",
+      "views": 244000
+    },
+    {
+      "id": "true-detective",
+      "answer": "True Detective",
+      "tier": 2,
+      "wiki": "True Detective",
+      "views": 238149
+    },
+    {
+      "id": "3-body-problem",
+      "answer": "3 Body Problem",
+      "tier": 2,
+      "wiki": "3 Body Problem (TV series)",
+      "views": 237557
+    },
+    {
+      "id": "only-murders-in-the-building",
+      "answer": "Only Murders in the Building",
+      "tier": 2,
+      "wiki": "Only Murders in the Building",
+      "views": 226289
+    },
+    {
+      "id": "mad-men",
+      "answer": "Mad Men",
+      "tier": 2,
+      "wiki": "Mad Men",
+      "views": 217994
+    },
+    {
+      "id": "law-order",
+      "answer": "Law & Order",
+      "tier": 2,
+      "wiki": "Law & Order",
+      "views": 210716
+    },
+    {
+      "id": "downton-abbey",
+      "answer": "Downton Abbey",
+      "tier": 2,
+      "wiki": "Downton Abbey",
+      "views": 192052
+    },
+    {
+      "id": "the-west-wing",
+      "answer": "The West Wing",
+      "tier": 2,
+      "wiki": "The West Wing",
+      "views": 191435
+    },
+    {
+      "id": "homeland",
+      "answer": "Homeland",
+      "tier": 2,
+      "wiki": "Homeland (TV series)",
+      "views": 187389
+    },
+    {
+      "id": "what-we-do-in-the-shadows",
+      "answer": "What We Do in the Shadows",
+      "tier": 2,
+      "wiki": "What We Do in the Shadows (TV series)",
+      "views": 178518
+    },
+    {
+      "id": "er",
+      "answer": "ER",
+      "tier": 2,
+      "wiki": "ER (TV series)",
+      "views": 175757
+    },
+    {
+      "id": "andor",
+      "answer": "Andor",
+      "tier": 2,
+      "wiki": "Andor",
+      "views": 172000
+    },
+    {
+      "id": "the-twilight-zone",
+      "answer": "The Twilight Zone",
+      "tier": 2,
+      "wiki": "The Twilight Zone",
+      "views": 169169,
+      "year": 1959
+    },
+    {
+      "id": "shogun",
+      "answer": "Shōgun",
+      "tier": 2,
+      "wiki": "Shōgun (2024 TV series)",
+      "views": 161481,
+      "year": 2024
+    },
+    {
+      "id": "fleabag",
+      "answer": "Fleabag",
+      "tier": 2,
+      "wiki": "Fleabag",
+      "views": 160405
+    },
+    {
+      "id": "fallout",
+      "answer": "Fallout",
+      "tier": 2,
+      "wiki": "Fallout (American TV series)",
+      "views": 155478
+    },
+    {
+      "id": "miami-vice",
+      "answer": "Miami Vice",
+      "tier": 2,
+      "wiki": "Miami Vice",
+      "views": 154525
+    },
+    {
+      "id": "ozark",
+      "answer": "Ozark",
+      "tier": 2,
+      "wiki": "Ozark (TV series)",
+      "views": 152344
+    },
+    {
+      "id": "friday-night-lights",
+      "answer": "Friday Night Lights",
+      "tier": 2,
+      "wiki": "Friday Night Lights (TV series)",
+      "views": 151488
+    },
+    {
+      "id": "the-good-wife",
+      "answer": "The Good Wife",
+      "tier": 2,
+      "wiki": "The Good Wife",
+      "views": 151055
+    },
+    {
+      "id": "the-golden-girls",
+      "answer": "The Golden Girls",
+      "tier": 2,
+      "wiki": "The Golden Girls",
+      "views": 150519
+    },
+    {
+      "id": "curb-your-enthusiasm",
+      "answer": "Curb Your Enthusiasm",
+      "tier": 2,
+      "wiki": "Curb Your Enthusiasm",
+      "views": 147722
+    },
+    {
+      "id": "boardwalk-empire",
+      "answer": "Boardwalk Empire",
+      "tier": 2,
+      "wiki": "Boardwalk Empire",
+      "views": 147526
+    },
+    {
+      "id": "true-blood",
+      "answer": "True Blood",
+      "tier": 2,
+      "wiki": "True Blood",
+      "views": 146902
+    },
+    {
+      "id": "cheers",
+      "answer": "Cheers",
+      "tier": 2,
+      "wiki": "Cheers",
+      "views": 145859
+    },
+    {
+      "id": "heroes",
+      "answer": "Heroes",
+      "tier": 2,
+      "wiki": "Heroes (American TV series)",
+      "views": 143953
+    },
+    {
+      "id": "m-a-s-h",
+      "answer": "M*A*S*H",
+      "tier": 2,
+      "wiki": "M*A*S*H (TV series)",
+      "views": 142334
+    },
+    {
+      "id": "this-is-us",
+      "answer": "This Is Us",
+      "tier": 2,
+      "wiki": "This Is Us",
+      "views": 138187
+    },
+    {
+      "id": "schitt-s-creek",
+      "answer": "Schitt's Creek",
+      "tier": 2,
+      "wiki": "Schitt's Creek",
+      "views": 137331
+    },
+    {
+      "id": "scrubs",
+      "answer": "Scrubs",
+      "tier": 2,
+      "wiki": "Scrubs (2001 TV series)",
+      "views": 134117,
+      "year": 2001
+    },
+    {
+      "id": "arrested-development",
+      "answer": "Arrested Development",
+      "tier": 2,
+      "wiki": "Arrested Development",
+      "views": 128555
+    },
+    {
+      "id": "frasier",
+      "answer": "Frasier",
+      "tier": 2,
+      "wiki": "Frasier",
+      "views": 127877
+    },
+    {
+      "id": "six-feet-under",
+      "answer": "Six Feet Under",
+      "tier": 2,
+      "wiki": "Six Feet Under (TV series)",
+      "views": 125000
+    },
+    {
+      "id": "westworld",
+      "answer": "Westworld",
+      "tier": 2,
+      "wiki": "Westworld (TV series)",
+      "views": 121648
+    },
+    {
+      "id": "everybody-loves-raymond",
+      "answer": "Everybody Loves Raymond",
+      "tier": 2,
+      "wiki": "Everybody Loves Raymond",
+      "views": 121135
+    },
+    {
+      "id": "the-good-place",
+      "answer": "The Good Place",
+      "tier": 2,
+      "wiki": "The Good Place",
+      "views": 118686
+    },
+    {
+      "id": "the-marvelous-mrs-maisel",
+      "answer": "The Marvelous Mrs. Maisel",
+      "tier": 2,
+      "wiki": "The Marvelous Mrs. Maisel",
+      "views": 117145
+    },
+    {
+      "id": "30-rock",
+      "answer": "30 Rock",
+      "tier": 2,
+      "wiki": "30 Rock",
+      "views": 117061
+    },
+    {
+      "id": "phineas-and-ferb",
+      "answer": "Phineas and Ferb",
+      "tier": 2,
+      "wiki": "Phineas and Ferb",
+      "views": 115652
+    },
+    {
+      "id": "columbo",
+      "answer": "Columbo",
+      "tier": 2,
+      "wiki": "Columbo",
+      "views": 113647
+    },
+    {
+      "id": "arcane",
+      "answer": "Arcane",
+      "tier": 2,
+      "wiki": "Arcane (TV series)",
+      "views": 110686
+    },
+    {
+      "id": "bob-s-burgers",
+      "answer": "Bob's Burgers",
+      "tier": 2,
+      "wiki": "Bob's Burgers",
+      "views": 107532
+    },
+    {
+      "id": "the-gilded-age",
+      "answer": "The Gilded Age",
+      "tier": 3,
+      "wiki": "The Gilded Age (TV series)",
+      "views": 656000
+    },
+    {
+      "id": "paradise",
+      "answer": "Paradise",
+      "tier": 3,
+      "wiki": "Paradise (2025 TV series)",
+      "views": 232563,
+      "year": 2025
+    },
+    {
+      "id": "over-the-garden-wall",
+      "answer": "Over the Garden Wall",
+      "tier": 3,
+      "wiki": "Over the Garden Wall",
+      "views": 229709
+    },
+    {
+      "id": "girls",
+      "answer": "Girls",
+      "tier": 3,
+      "wiki": "Girls (TV series)",
+      "views": 198057
+    },
+    {
+      "id": "a-knight-of-the-seven-kingdoms",
+      "answer": "A Knight of the Seven Kingdoms",
+      "tier": 3,
+      "wiki": "A Knight of the Seven Kingdoms (TV series)",
+      "views": 184000
+    },
+    {
+      "id": "your-friends-neighbors",
+      "answer": "Your Friends & Neighbors",
+      "tier": 3,
+      "wiki": "Your Friends & Neighbors (TV series)",
+      "views": 156407
+    },
+    {
+      "id": "hacks",
+      "answer": "Hacks",
+      "tier": 3,
+      "wiki": "Hacks",
+      "views": 145444
+    },
+    {
+      "id": "shrinking",
+      "answer": "Shrinking",
+      "tier": 3,
+      "wiki": "Shrinking",
+      "views": 132349
+    },
+    {
+      "id": "the-morning-show",
+      "answer": "The Morning Show",
+      "tier": 3,
+      "wiki": "The Morning Show (American TV series)",
+      "views": 121558
+    },
+    {
+      "id": "the-mandalorian",
+      "answer": "The Mandalorian",
+      "tier": 3,
+      "wiki": "The Mandalorian",
+      "views": 107000
+    },
+    {
+      "id": "deadwood",
+      "answer": "Deadwood",
+      "tier": 3,
+      "wiki": "Deadwood (TV series)",
+      "views": 106844
+    },
+    {
+      "id": "pen15",
+      "answer": "Pen15",
+      "tier": 3,
+      "wiki": "Pen15",
+      "views": 105200
+    },
+    {
+      "id": "american-dad",
+      "answer": "American Dad!",
+      "tier": 3,
+      "wiki": "American Dad!",
+      "views": 103844
+    },
+    {
+      "id": "veep",
+      "answer": "Veep",
+      "tier": 3,
+      "wiki": "Veep",
+      "views": 103340
+    },
+    {
+      "id": "house-of-cards",
+      "answer": "House of Cards",
+      "tier": 3,
+      "wiki": "House of Cards (American TV series)",
+      "views": 102000
+    },
+    {
+      "id": "24",
+      "answer": "24",
+      "tier": 3,
+      "wiki": "24 (TV series)",
+      "views": 100785
+    },
+    {
+      "id": "adventure-time",
+      "answer": "Adventure Time",
+      "tier": 3,
+      "wiki": "Adventure Time",
+      "views": 100229
+    },
+    {
+      "id": "killing-eve",
+      "answer": "Killing Eve",
+      "tier": 3,
+      "wiki": "Killing Eve",
+      "views": 99557
+    },
+    {
+      "id": "bojack-horseman",
+      "answer": "BoJack Horseman",
+      "tier": 3,
+      "wiki": "BoJack Horseman",
+      "views": 98656
+    },
+    {
+      "id": "mr-robot",
+      "answer": "Mr. Robot",
+      "tier": 3,
+      "wiki": "Mr. Robot",
+      "views": 98199
+    },
+    {
+      "id": "margo-s-got-money-troubles",
+      "answer": "Margo's Got Money Troubles",
+      "tier": 3,
+      "wiki": "Margo's Got Money Troubles",
+      "views": 98044
+    },
+    {
+      "id": "emily-in-paris",
+      "answer": "Emily in Paris",
+      "tier": 3,
+      "wiki": "Emily in Paris",
+      "views": 97817
+    },
+    {
+      "id": "cobra-kai",
+      "answer": "Cobra Kai",
+      "tier": 3,
+      "wiki": "Cobra Kai",
+      "views": 95916
+    },
+    {
+      "id": "king-of-the-hill",
+      "answer": "King of the Hill",
+      "tier": 3,
+      "wiki": "King of the Hill",
+      "views": 92861
+    },
+    {
+      "id": "orange-is-the-new-black",
+      "answer": "Orange Is the New Black",
+      "tier": 3,
+      "wiki": "Orange Is the New Black",
+      "views": 92542
+    },
+    {
+      "id": "boston-legal",
+      "answer": "Boston Legal",
+      "tier": 3,
+      "wiki": "Boston Legal",
+      "views": 92019
+    },
+    {
+      "id": "the-powerpuff-girls",
+      "answer": "The Powerpuff Girls",
+      "tier": 3,
+      "wiki": "The Powerpuff Girls",
+      "views": 91509
+    },
+    {
+      "id": "kate-allie",
+      "answer": "Kate & Allie",
+      "tier": 3,
+      "wiki": "Kate & Allie",
+      "views": 90835
+    },
+    {
+      "id": "silicon-valley",
+      "answer": "Silicon Valley",
+      "tier": 3,
+      "wiki": "Silicon Valley (TV series)",
+      "views": 88670
+    },
+    {
+      "id": "x-men-97",
+      "answer": "X-Men '97",
+      "tier": 3,
+      "wiki": "X-Men '97",
+      "views": 88000
+    },
+    {
+      "id": "bewitched",
+      "answer": "Bewitched",
+      "tier": 3,
+      "wiki": "Bewitched",
+      "views": 87873
+    },
+    {
+      "id": "barry",
+      "answer": "Barry",
+      "tier": 3,
+      "wiki": "Barry (TV series)",
+      "views": 87517
+    },
+    {
+      "id": "murder-she-wrote",
+      "answer": "Murder, She Wrote",
+      "tier": 3,
+      "wiki": "Murder, She Wrote",
+      "views": 84366
+    },
+    {
+      "id": "the-studio",
+      "answer": "The Studio",
+      "tier": 3,
+      "wiki": "The Studio (TV series)",
+      "views": 84164
+    },
+    {
+      "id": "three-s-company",
+      "answer": "Three's Company",
+      "tier": 3,
+      "wiki": "Three's Company",
+      "views": 82730
+    },
+    {
+      "id": "the-flintstones",
+      "answer": "The Flintstones",
+      "tier": 3,
+      "wiki": "The Flintstones",
+      "views": 82386
+    },
+    {
+      "id": "the-waltons",
+      "answer": "The Waltons",
+      "tier": 3,
+      "wiki": "The Waltons",
+      "views": 82002
+    },
+    {
+      "id": "blue-eye-samurai",
+      "answer": "Blue Eye Samurai",
+      "tier": 3,
+      "wiki": "Blue Eye Samurai",
+      "views": 81183
+    },
+    {
+      "id": "dallas",
+      "answer": "Dallas",
+      "tier": 3,
+      "wiki": "Dallas (TV series)",
+      "views": 80426
+    },
+    {
+      "id": "i-love-lucy",
+      "answer": "I Love Lucy",
+      "tier": 3,
+      "wiki": "I Love Lucy",
+      "views": 80007
+    },
+    {
+      "id": "home-improvement",
+      "answer": "Home Improvement",
+      "tier": 3,
+      "wiki": "Home Improvement (TV series)",
+      "views": 77500
+    },
+    {
+      "id": "will-grace",
+      "answer": "Will & Grace",
+      "tier": 3,
+      "wiki": "Will & Grace",
+      "views": 76103
+    },
+    {
+      "id": "entourage",
+      "answer": "Entourage",
+      "tier": 3,
+      "wiki": "Entourage (American TV series)",
+      "views": 75182
+    },
+    {
+      "id": "the-practice",
+      "answer": "The Practice",
+      "tier": 3,
+      "wiki": "The Practice",
+      "views": 74547
+    },
+    {
+      "id": "love-death-robots",
+      "answer": "Love, Death & Robots",
+      "tier": 3,
+      "wiki": "Love, Death & Robots",
+      "views": 72327
+    },
+    {
+      "id": "widow-s-bay",
+      "answer": "Widow's Bay",
+      "tier": 4,
+      "wiki": "Widow's Bay",
+      "views": 832696
+    },
+    {
+      "id": "ally-mcbeal",
+      "answer": "Ally McBeal",
+      "tier": 4,
+      "wiki": "Ally McBeal",
+      "views": 70909
+    },
+    {
+      "id": "magnum-p-i",
+      "answer": "Magnum, P.I.",
+      "tier": 4,
+      "wiki": "Magnum, P.I.",
+      "views": 69406
+    },
+    {
+      "id": "rugrats",
+      "answer": "Rugrats",
+      "tier": 4,
+      "wiki": "Rugrats",
+      "views": 68986
+    },
+    {
+      "id": "all-in-the-family",
+      "answer": "All in the Family",
+      "tier": 4,
+      "wiki": "All in the Family",
+      "views": 67786
+    },
+    {
+      "id": "the-rockford-files",
+      "answer": "The Rockford Files",
+      "tier": 4,
+      "wiki": "The Rockford Files",
+      "views": 66559
+    },
+    {
+      "id": "the-wonder-years",
+      "answer": "The Wonder Years",
+      "tier": 4,
+      "wiki": "The Wonder Years",
+      "views": 64210
+    },
+    {
+      "id": "smiling-friends",
+      "answer": "Smiling Friends",
+      "tier": 4,
+      "wiki": "Smiling Friends",
+      "views": 64000
+    },
+    {
+      "id": "atlanta",
+      "answer": "Atlanta",
+      "tier": 4,
+      "wiki": "Atlanta (TV series)",
+      "views": 63711
+    },
+    {
+      "id": "the-beverly-hillbillies",
+      "answer": "The Beverly Hillbillies",
+      "tier": 4,
+      "wiki": "The Beverly Hillbillies",
+      "views": 63363
+    },
+    {
+      "id": "reservation-dogs",
+      "answer": "Reservation Dogs",
+      "tier": 4,
+      "wiki": "Reservation Dogs",
+      "views": 63314
+    },
+    {
+      "id": "bonanza",
+      "answer": "Bonanza",
+      "tier": 4,
+      "wiki": "Bonanza",
+      "views": 63267
+    },
+    {
+      "id": "ugly-betty",
+      "answer": "Ugly Betty",
+      "tier": 4,
+      "wiki": "Ugly Betty",
+      "views": 62204
+    },
+    {
+      "id": "archer",
+      "answer": "Archer",
+      "tier": 4,
+      "wiki": "Archer (2009 TV series)",
+      "views": 61326,
+      "year": 2009
+    },
+    {
+      "id": "regular-show",
+      "answer": "Regular Show",
+      "tier": 4,
+      "wiki": "Regular Show",
+      "views": 61033
+    },
+    {
+      "id": "picket-fences",
+      "answer": "Picket Fences",
+      "tier": 4,
+      "wiki": "Picket Fences",
+      "views": 60369
+    },
+    {
+      "id": "robot-chicken",
+      "answer": "Robot Chicken",
+      "tier": 4,
+      "wiki": "Robot Chicken",
+      "views": 60000
+    },
+    {
+      "id": "the-andy-griffith-show",
+      "answer": "The Andy Griffith Show",
+      "tier": 4,
+      "wiki": "The Andy Griffith Show",
+      "views": 59971
+    },
+    {
+      "id": "the-man-from-u-n-c-l-e",
+      "answer": "The Man from U.N.C.L.E.",
+      "tier": 4,
+      "wiki": "The Man from U.N.C.L.E.",
+      "views": 59046
+    },
+    {
+      "id": "lovecraft-country",
+      "answer": "Lovecraft Country",
+      "tier": 4,
+      "wiki": "Lovecraft Country (TV series)",
+      "views": 58785
+    },
+    {
+      "id": "big-love",
+      "answer": "Big Love",
+      "tier": 4,
+      "wiki": "Big Love",
+      "views": 58655
+    },
+    {
+      "id": "taxi",
+      "answer": "Taxi",
+      "tier": 4,
+      "wiki": "Taxi (TV series)",
+      "views": 57620
+    },
+    {
+      "id": "kim-possible",
+      "answer": "Kim Possible",
+      "tier": 4,
+      "wiki": "Kim Possible",
+      "views": 56731
+    },
+    {
+      "id": "family-ties",
+      "answer": "Family Ties",
+      "tier": 4,
+      "wiki": "Family Ties",
+      "views": 56616
+    },
+    {
+      "id": "dead-to-me",
+      "answer": "Dead to Me",
+      "tier": 4,
+      "wiki": "Dead to Me (TV series)",
+      "views": 56368
+    },
+    {
+      "id": "jury-duty",
+      "answer": "Jury Duty",
+      "tier": 4,
+      "wiki": "Jury Duty (2023 TV series)",
+      "views": 54723,
+      "year": 2023
+    }
+  ]
+}

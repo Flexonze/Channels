@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-19-logos",
+  "category": {
+    "id": "24",
+    "name": "Entertainment"
+  },
+  "long": {
+    "file": "out/long.mp4",
+    "duration": "9:06",
+    "title": "Guess the Logo Zoomed In | 36 Logos, Easy to Impossible",
+    "titleOptions": [
+      "Guess the Logo Zoomed In | 36 Logos, Easy to Impossible",
+      "Zoomed In Logo Quiz: Can You Name All 36?",
+      "36 Logos, Way Too Close Up. How Many Can You Name?"
+    ],
+    "description": "36 famous logos, and every one starts zoomed all the way in. The picture pulls back as the timer runs, so the sooner you recognize it, the better: answers before halfway are worth double points.\n\nFour levels, from logos you see every day to a few that take a second look. After each answer you hear something about the company, like who came up with it or where the name comes from. Keep score and see how close you get to a perfect one.\n\nA new quiz every day on @quickplay-daily\n\nChapters\n0:00 Level 1: Easy\n2:58 Level 2: Medium\n6:06 Level 3: Hard\n7:52 Level 4: Impossible\n8:48 How did you do?\n\nCredits\nMusic: made with Eleven Music (AI generated)\nLogos are trademarks of their owners and appear here for quiz purposes only. Quickplay is not affiliated with or endorsed by any of them. Logo artwork: Simple Icons (CC0).",
+    "tags": [
+      "guess the logo",
+      "logo quiz",
+      "zoomed in logo quiz",
+      "guess the logo zoomed in",
+      "logo challenge",
+      "brand quiz",
+      "guess the brand",
+      "logos",
+      "zoomed in quiz",
+      "quiz",
+      "trivia",
+      "quiz game",
+      "hard logo quiz"
+    ],
+    "thumbnail": "out/thumb.png",
+    "ai": true,
+    "comment": "What did you score? With every double, a perfect game is 150 points. And which logo fooled you the longest?"
+  },
+  "shorts": [
+    {
+      "kind": "mini",
+      "file": "out/short-mini.mp4",
+      "duration": "0:48",
+      "title": "Guess the logo before it zooms out #shorts",
+      "description": "Five logos, six seconds each. How many can you get?\n#logoquiz #quiz #guessthelogo\n\nFull quiz: \"Guess the Logo Zoomed In | 36 Logos, Easy to Impossible\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nLogos are trademarks of their owners and appear here for quiz purposes only. Quickplay is not affiliated with or endorsed by any of them. Logo artwork: Simple Icons (CC0).",
+      "tags": [
+        "guess the logo",
+        "logo quiz",
+        "zoomed in logo quiz",
+        "guess the logo zoomed in",
+        "logo challenge",
+        "brand quiz",
+        "guess the brand",
+        "logos",
+        "zoomed in quiz",
+        "quiz",
+        "trivia",
+        "quiz game",
+        "hard logo quiz"
+      ],
+      "thumbnail": "out/thumb-mini.png",
+      "ai": true
+    },
+    {
+      "kind": "real-or-fake",
+      "file": "out/short-real-or-fake.mp4",
+      "duration": "0:40",
+      "title": "Real or fake? 5 logos, 5 names #shorts",
+      "description": "Is that really the right name for the logo?\n#logoquiz #realorfake #quiz\n\nFull quiz: \"Guess the Logo Zoomed In | 36 Logos, Easy to Impossible\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nLogos are trademarks of their owners and appear here for quiz purposes only. Quickplay is not affiliated with or endorsed by any of them. Logo artwork: Simple Icons (CC0).",
+      "tags": [
+        "guess the logo",
+        "logo quiz",
+        "zoomed in logo quiz",
+        "guess the logo zoomed in",
+        "logo challenge",
+        "brand quiz",
+        "guess the brand",
+        "logos",
+        "zoomed in quiz",
+        "quiz",
+        "trivia",
+        "quiz game",
+        "hard logo quiz"
+      ],
+      "thumbnail": "out/thumb-real-or-fake.png",
+      "ai": true
+    },
+    {
+      "kind": "missing-letters",
+      "file": "out/short-missing-letters.mp4",
+      "duration": "0:48",
+      "title": "Guess the brand with most letters missing #shorts",
+      "description": "Six famous brands, and most of the letters are gone. Fill them in before the timer runs out.\n#brandquiz #wordgame #quiz\n\nFull quiz: \"Guess the Logo Zoomed In | 36 Logos, Easy to Impossible\" on @quickplay-daily\n\nMusic: made with Eleven Music (AI generated)\nLogos are trademarks of their owners and appear here for quiz purposes only. Quickplay is not affiliated with or endorsed by any of them. Logo artwork: Simple Icons (CC0).",
+      "tags": [
+        "guess the logo",
+        "logo quiz",
+        "zoomed in logo quiz",
+        "guess the logo zoomed in",
+        "logo challenge",
+        "brand quiz",
+        "guess the brand",
+        "logos",
+        "zoomed in quiz",
+        "quiz",
+        "trivia",
+        "quiz game",
+        "hard logo quiz"
+      ],
+      "thumbnail": "out/thumb-missing-letters.png",
+      "ai": true
+    }
+  ]
+}
