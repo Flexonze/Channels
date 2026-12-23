@@ -10,5 +10,9 @@
       "Edit(./episodes/**)",
       "Write(./episodes/**)"
     ]
+  },
+  "attribution": {
+    "commit": "",
+    "pr": ""
   }
 }
