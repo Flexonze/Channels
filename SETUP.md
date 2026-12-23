@@ -13,7 +13,7 @@ What has to exist before the second channel. Once it's done, this file can go.
 - [ ] Create the private GitHub repo, empty, and push this folder to it.
 - [ ] Decide if scheduled runs should commit and push their changes. Recommended: otherwise the backup goes stale.
 - [ ] Turn on 2-step verification for the Google account and check its recovery email and phone. It holds every channel.
-- [ ] Choose the second channel (`IDEAS.md`), so the shared code fits a real case.
+- [ ] Choose the second channel, so the shared code fits a real case.
 - [ ] Optional, before December 31: create and phone-verify that channel under a temporary name. If YouTube counts by calendar year, that keeps both of 2027's verifications free.
 
 ## Claude

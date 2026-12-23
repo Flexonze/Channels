@@ -2,7 +2,7 @@
 
 **To start:** open Claude Code in this folder and say `New channel: <your idea>. Follow NEW-CHANNEL.md.` Claude copies this list into the channel's folder, does its steps, and stops when it needs you.
 
-**Before the second channel**, the one-time work in `SETUP.md` has to be done. Ideas and research are in `IDEAS.md`.
+**Before the second channel**, the one-time work in `SETUP.md` has to be done.
 
 ## 1. Idea
 
