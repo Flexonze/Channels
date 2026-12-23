@@ -33,7 +33,7 @@ Quickplay's code can't be copied as it is: uploads, stats and the weekly report 
   - Needs the quiz parts taken out: upload texts, the weekly report, quality checks, captions, the test that compares looks.
   - Stays in Quickplay: questions, pools, games, levels, Wikipedia tiers.
 - [ ] 🤖 One login per channel, all using the same Google Cloud app. The login check names the connected channel and refuses to upload if it's the wrong one.
-- [ ] 🤖 One shared ElevenLabs budget, so one channel can't use up another's credits.
+- [ ] 🤖 Shared services: move the ElevenLabs key and the Google app file from Quickplay's folder in `~/.config/` to a shared one that every channel reads, and give each channel a monthly share of the credits, so one can't use up another's (see "What channels share").
 - [ ] 🤖 A render lock, so two channels never render at the same time.
 - [ ] 🤖 Clean-up: delete the big video files some time after they're public. Quickplay keeps everything, about 500 MB a day, and this Mac has 124 GB free.
 - [ ] 🤖 Build `_template/`: the empty channel with its `CLAUDE.md`, strategy page, two skills and permission list.
@@ -150,6 +150,25 @@ So:
 5. Turn on the AI disclosure for AI music and anything realistic. Plain cartoon animation [doesn't need it](https://support.google.com/youtube/answer/14328491).
 6. One new channel at a time.
 
+## What channels share
+
+The rule: **share everything a viewer can't see or hear.** Pay for a service once, set it up once, and let every channel use it.
+
+| Shared by all | Each channel has its own |
+|---|---|
+| Subscriptions and their keys (ElevenLabs today, anything added later) | Its voice, picked from that same subscription |
+| The Google account, the Google Cloud project and its app | Its YouTube channel and login |
+| Code: upload, schedule, stats, voice, audio, rendering, clean-up | Its look, animation and thumbnails |
+| Installed tools and voice models, and the source fetchers (Steam, Wikipedia and so on) | Its music and sound effects, made with the shared subscription |
+| Lessons about YouTube that hold for any channel | Its strategy, tests and numbers |
+
+When a new paid service comes up:
+
+1. 👀 Claude says what it costs, which channels would use it, and what it replaces. You decide and pay.
+2. 🧍 You make one account and one key, for all channels.
+3. 🤖 The key goes in the shared folder in `~/.config/`, never in git, and the code for it goes in `engine/`.
+4. 🤖 Each channel gets a monthly share. When a channel's share runs out, it falls back to a free option or waits. It never takes another channel's share and never buys more.
+
 ## Part 4. What limits the number of channels
 
 | Limit | Today | Room for |
@@ -182,7 +201,7 @@ Channels/
 
 Everything is one git repository, except videos, downloaded pictures and sound, and installed tools. Claude's memory is shared by all channels, so each note says which channel it's about.
 
-Logins and keys stay outside, in `~/.config/`, one folder per channel.
+Logins and keys stay outside, in `~/.config/`: one shared folder for services, and one per channel for its YouTube login.
 
 ## Part 6. The three ideas so far
 
